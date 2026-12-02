@@ -1,0 +1,90 @@
+{
+  "mode": "sample",
+  "steps": [
+    {
+      "directory": "phase50/finite",
+      "command": [
+        "six.py"
+      ],
+      "result": 0,
+      "cpu_s": 0.964,
+      "wall_s": 0.964
+    },
+    {
+      "directory": "phase50/finite",
+      "command": [
+        "overlap.py",
+        "low"
+      ],
+      "result": 0,
+      "cpu_s": 15.92,
+      "wall_s": 15.922
+    },
+    {
+      "directory": "phase50/finite",
+      "command": [
+        "overlap.py",
+        "all"
+      ],
+      "result": 0,
+      "cpu_s": 15.654,
+      "wall_s": 15.696
+    },
+    {
+      "directory": "phase50/finite",
+      "command": [
+        "geometry.py",
+        "9",
+        "20",
+        "--k",
+        "4"
+      ],
+      "result": 0,
+      "cpu_s": 8.871,
+      "wall_s": 11.524
+    },
+    {
+      "directory": "phase51/finite",
+      "command": [
+        "slice.py",
+        "14"
+      ],
+      "result": 0,
+      "cpu_s": 12.842,
+      "wall_s": 16.156
+    },
+    {
+      "directory": "phase51/finite",
+      "command": [
+        "density.py",
+        "screen",
+        "14",
+        "--depth",
+        "10"
+      ],
+      "result": 0,
+      "cpu_s": 15.97,
+      "wall_s": 20.624
+    },
+    {
+      "directory": "phase51/finite",
+      "command": [
+        "density.py",
+        "screen",
+        "14",
+        "--depth",
+        "22",
+        "--previous",
+        "10"
+      ],
+      "result": 0,
+      "cpu_s": 7.669,
+      "wall_s": 9.322
+    }
+  ],
+  "cpu_s": 77.89,
+  "wall_s": 90.355,
+  "max_child_rss_KiB": 238764,
+  "support_sha256": "b1f44e23886987eb712f0f0d185b3391aef4178065ba346f002b07a67c07c041",
+  "extra_sha256": "540dd2a0f61a44e3e60d90d59ab8beac230f7b09e3b559e0a24f31b1fb61db08"
+}

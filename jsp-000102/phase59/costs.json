@@ -1,0 +1,16 @@
+{
+  "units": "process CPU seconds, including children for the cold native jobs",
+  "scope": "Measured runs by component; repeated audits are separate and do not extend mathematical coverage.",
+  "new_adjacent_148": {"discovery":108.960,"DRAT_clean":59.792,"archive_bytes":43241115},
+  "new_independent_triad_67": {"discovery":29.500,"DRAT_clean":18.423,"additional_independent_geometric_and_DRAT_audit":19.113,"archive_bytes":13262581},
+  "adjacent_geometry": {"two_generators_and_parity_reaudit":25.586},
+  "union_8161": {"canonical_merge":6.938},
+  "triad_geometry": {"direct":4.359,"compare_previous":5.484,"upper_seeds_census":10.672},
+  "full_final_lean_rebuild": {"cpu":105.609,"wall":104.910,"peak_single_process_bytes":2939641856},
+  "global_dichotomy_only": {"cpu":14.25,"peak_bytes":680640512},
+  "all_68_global_search_charts": {"complete_bounded_survey":24.875,"interrupted_initial_attempt_without_a_per_formula_wall_timer":146.609},
+  "previous_sources_clean_replay": {"19_jobs":157.742,"7_extra_jobs":77.890},
+  "fixed_layer_study": {"three_pricing_batches":15.468,"clean_audit":1.139},
+  "paid_compute": false
+}
+

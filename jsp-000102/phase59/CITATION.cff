@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this research note if you use these finite exclusions."
+title: "Two repair obstructions for direction profile (88,85,85,85,85,85,85,85) in the eight-cube"
+type: software
+authors:
+  - given-names: "yicheng"
+    family-names: "qiao"
+date-released: "2026-12-03"
+repository-code: "https://github.com/YichengQiao/hypercube-c4-density"
+license: MIT
+

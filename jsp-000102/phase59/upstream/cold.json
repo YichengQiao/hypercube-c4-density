@@ -1,0 +1,234 @@
+{
+  "mode": "all",
+  "commands": 19,
+  "inputs": 176,
+  "steps": {
+    "ledger53": {
+      "command": [
+        "phase53/finite",
+        "replay.py",
+        "--ledger"
+      ],
+      "returncode": 0,
+      "cpu_s": 2.377,
+      "wall_s": 2.381,
+      "last_line": "new 1638 remaining distance >=2 3521 recorded CPU 84.966"
+    },
+    "adjacent_primary": {
+      "command": [
+        "phase59/adjacent",
+        "replay.py",
+        "--geometry"
+      ],
+      "returncode": 0,
+      "cpu_s": 13.844,
+      "wall_s": 17.012,
+      "last_line": "counts {'new-to-comparison': (714, 148), 'distant/g9-16.txt.gz': (2859, 440), 'earlier-split': (1728, 252), 'g9-16.txt.gz': (138, 33)} CPU 13.835 wall 16.945 peak_KiB 235844"
+    },
+    "adjacent_independent": {
+      "command": [
+        "phase59/adjacent",
+        "independent.py"
+      ],
+      "returncode": 0,
+      "cpu_s": 8.279,
+      "wall_s": 9.54,
+      "last_line": "1 [368, 49462, 17918, 17918, 0, 17918] 5754 5439 {'cpu': 8.266, 'wall': 9.487, 'peak_kib': 219240}"
+    },
+    "two_minimum_nine_splits": {
+      "command": [
+        "phase50/finite",
+        "replay.py"
+      ],
+      "returncode": 0,
+      "cpu_s": 34.886,
+      "wall_s": 39.949,
+      "last_line": "7 commands, CPU 34.882 wall 39.925 peak KiB 158876"
+    },
+    "fourteen_thirty": {
+      "command": [
+        "phase51/finite",
+        "replay.py"
+      ],
+      "returncode": 0,
+      "cpu_s": 33.0,
+      "wall_s": 36.821,
+      "last_line": "jobs 5 CPU 32.997 wall 36.798 peak KiB 218964"
+    },
+    "shape53_short": {
+      "command": [
+        "phase53/finite",
+        "blind.py"
+      ],
+      "returncode": 0,
+      "cpu_s": 6.515,
+      "wall_s": 8.016,
+      "last_line": "28 [356, 28602, 739, 739, 60, 679] 313 290 {'cpu': 6.509, 'wall': 7.975, 'peak_kib': 218892}"
+    },
+    "shape53_far": {
+      "command": [
+        "phase53/finite",
+        "blind.py",
+        "--far"
+      ],
+      "returncode": 0,
+      "cpu_s": 6.866,
+      "wall_s": 8.823,
+      "last_line": "5 [54, 8236, 5976, 5976, 0, 5976] 1892 1891 {'cpu': 6.858, 'wall': 8.778, 'peak_kib': 219276}"
+    },
+    "terminal53_short": {
+      "command": [
+        "phase53/finite",
+        "run.py",
+        "audit"
+      ],
+      "returncode": 0,
+      "cpu_s": 3.427,
+      "wall_s": 5.086,
+      "last_line": "[232, 971374, 270, 605, 1] [40, 104] [[12, 40, 104, 0, 0, 2224, 101747]] 0 {'cpu': 3.421, 'wall': 5.034, 'peak_kib': 158648}"
+    },
+    "terminal53_far": {
+      "command": [
+        "phase53/finite",
+        "sub.py",
+        "far",
+        "audit"
+      ],
+      "returncode": 0,
+      "cpu_s": 2.581,
+      "wall_s": 4.054,
+      "last_line": "[1406, 5732426, 1408, 3936, 1] [15, 28] [[12, 15, 28, 0, 0, 523, 12811]] 0 {'cpu': 2.575, 'wall': 3.99, 'peak_kib': 158700}"
+    },
+    "primary53_four_parameters": {
+      "command": [
+        "phase53/finite",
+        "run.py",
+        "geometry"
+      ],
+      "returncode": 0,
+      "cpu_s": 9.205,
+      "wall_s": 12.921,
+      "last_line": "g9-16-k4-r 4 290 {'cpu': 9.196, 'wall': 12.868, 'peak_kib': 235648}"
+    },
+    "separate53_four_parameters": {
+      "command": [
+        "phase53/finite",
+        "run.py",
+        "separate"
+      ],
+      "returncode": 0,
+      "cpu_s": 0.068,
+      "wall_s": 0.068,
+      "last_line": "{'classes': 232, 'input': 290, 'sha': 'ade8d1a24b2c0eb7c16968059f8f696a7eae0a76898866b786f8f39fced75abc', 'types': [[[12, 14, 16], 2], [[12, 16], 123], [[12, 16, 18], 21], [[12, 16, 20], 8], [[12, 16, 22], 7], [[14, 16], 2], [[16], 40], [[16, 18], 48], [[16, 20], 13], [[16, 20, 22], 14], [[16, 22], 12]]}"
+    },
+    "primary53_distant": {
+      "command": [
+        "phase53/finite",
+        "sub.py",
+        "distant",
+        "geometry"
+      ],
+      "returncode": 0,
+      "cpu_s": 11.778,
+      "wall_s": 14.935,
+      "last_line": "g9-16-k4-r 1 7022 {'cpu': 11.765, 'wall': 14.871, 'peak_kib': 235840}"
+    },
+    "separate53_distant": {
+      "command": [
+        "phase53/finite",
+        "sub.py",
+        "distant",
+        "separate"
+      ],
+      "returncode": 0,
+      "cpu_s": 2.308,
+      "wall_s": 2.309,
+      "last_line": "{'classes': 4927, 'sha': 'fcfe33ed308b7376477c8a01c39a570a781b5c475cc9e6877700f5f0dc4d8cbf', 'old': 2025, 'this_phase': 70, 'total': 7022}"
+    },
+    "primary53_far": {
+      "command": [
+        "phase53/finite",
+        "sub.py",
+        "far",
+        "geometry"
+      ],
+      "returncode": 0,
+      "cpu_s": 9.577,
+      "wall_s": 12.441,
+      "last_line": "g9-16-k4-r 1 1891 {'cpu': 9.568, 'wall': 12.378, 'peak_kib': 235484}"
+    },
+    "separate53_far": {
+      "command": [
+        "phase53/finite",
+        "sub.py",
+        "far",
+        "separate"
+      ],
+      "returncode": 0,
+      "cpu_s": 0.792,
+      "wall_s": 0.792,
+      "last_line": "{'classes': 1406, 'sha': 'e2a4a1c7f40931dcd0d0f3b61c884ec007387f16cbee384eed7b33f3b95f8ed6', 'old': 451, 'this_phase': 34, 'total': 1891}"
+    },
+    "roles53_short_10": {
+      "command": [
+        "phase53/finite",
+        "run.py",
+        "screen"
+      ],
+      "returncode": 0,
+      "cpu_s": 3.799,
+      "wall_s": 6.569,
+      "last_line": "g9-16-shard-0-232-d10 [('coarse', 232, 39378, 0), ('fields', 232, 22022, 0), ('local', 40, 104, 122203)] {'cpu': 3.743, 'wall': 6.513, 'rss_kib': 142080, 'stage_cpu': {'coarse': 0.7007, 'fields': 1.1641, 'local': 1.8773}}"
+    },
+    "roles53_short_22": {
+      "command": [
+        "phase53/finite",
+        "run.py",
+        "screen",
+        "--depth",
+        "22",
+        "--previous",
+        "10"
+      ],
+      "returncode": 0,
+      "cpu_s": 1.669,
+      "wall_s": 2.604,
+      "last_line": "g9-16-shard-0-232-d22 [('local', 0, 0, 45008)] {'cpu': 1.613, 'wall': 2.548, 'rss_kib': 124624, 'stage_cpu': {'local': 1.6108}}"
+    },
+    "roles53_far_10": {
+      "command": [
+        "phase53/finite",
+        "sub.py",
+        "far",
+        "screen"
+      ],
+      "returncode": 0,
+      "cpu_s": 5.575,
+      "wall_s": 7.77,
+      "last_line": "g9-16-shard-0-1406-d10 [('coarse', 1406, 156949, 0), ('fields', 1368, 113646, 0), ('local', 15, 28, 553507)] {'cpu': 5.515, 'wall': 7.71, 'rss_kib': 142308, 'stage_cpu': {'coarse': 1.3541, 'fields': 1.6442, 'local': 2.5137}}"
+    },
+    "roles53_far_22": {
+      "command": [
+        "phase53/finite",
+        "sub.py",
+        "far",
+        "screen",
+        "--depth",
+        "22",
+        "--previous",
+        "10"
+      ],
+      "returncode": 0,
+      "cpu_s": 1.183,
+      "wall_s": 2.064,
+      "last_line": "g9-16-shard-0-1406-d22 [('local', 0, 0, 7731)] {'cpu': 1.129, 'wall': 2.01, 'rss_kib': 124508, 'stage_cpu': {'local': 1.1259}}"
+    }
+  },
+  "cpu_s": 157.742,
+  "wall_s": 194.161,
+  "max_child_rss_KiB": 235844,
+  "unchanged_inputs": true,
+  "fresh_extraction": true,
+  "archive_sha256": "b1f44e23886987eb712f0f0d185b3391aef4178065ba346f002b07a67c07c041",
+  "zip_members": 180
+}

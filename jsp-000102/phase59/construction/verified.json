@@ -1,0 +1,93 @@
+{
+ "checked": {
+  "fixed_layers": 131,
+  "price_vectors": 351,
+  "closed_all_boards_per_removed_count": [
+   131,
+   131,
+   64
+  ],
+  "connector_sets_per_removed_count": [
+   44,
+   79464,
+   46168584
+  ],
+  "aligned_pair_matching_44_45_46plus": [
+   4,
+   3,
+   3994
+  ],
+  "brute_two_edge_deletions": 131830,
+  "physical": {
+   "edges": 680,
+   "columns": [
+    84,
+    87,
+    85,
+    84,
+    86,
+    85,
+    84,
+    85
+   ],
+   "squares": [
+    1,
+    299,
+    15,
+    1477,
+    0
+   ]
+  },
+  "negative_control": {
+   "edges": 683,
+   "columns": [
+    85,
+    88,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85
+   ],
+   "squares": [
+    0,
+    295,
+    6,
+    1490,
+    1
+   ]
+  },
+  "positive_control": {
+   "edges": 682,
+   "columns": [
+    85,
+    88,
+    85,
+    85,
+    85,
+    85,
+    85,
+    84
+   ],
+   "squares": [
+    0,
+    295,
+    12,
+    1485,
+    0
+   ]
+  },
+  "winner_fixed_side_and_index": [
+   1,
+   29
+  ],
+  "reference_overlap": 84,
+  "winner_sha256": "8af2e1e0b54a34f2a8a57edbb785d534bf032f458456ac81a0a4d143a326cf25"
+ },
+ "cost": {
+  "cpu": 1.275,
+  "wall": 2.006,
+  "peak_KiB": 120704
+ }
+}

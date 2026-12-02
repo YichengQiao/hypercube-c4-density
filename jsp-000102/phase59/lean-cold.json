@@ -1,0 +1,104 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "targets": [
+    "AdjacentRouting",
+    "Triad59",
+    "Unique59"
+  ],
+  "modules": {
+    "PlaneParity": {
+      "wall_s": 3.265,
+      "output": "'Q8PlaneParity.plane_eq' depends on axioms: [propext, Quot.sound]\n'Q8PlaneParity.seven_odd_planes' depends on axioms: [propext, Quot.sound]\n'Q8PlaneParity.plane_count_from_colors' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 3.344,
+      "peak_bytes": 718147584,
+      "sha256": "99c242e3acf1361d8b005de6b0b972caba80916e387168ac32f586064baf3c93"
+    },
+    "Physical": {
+      "wall_s": 18.147,
+      "output": "",
+      "cpu_s": 18.016,
+      "peak_bytes": 2929332224,
+      "sha256": "62fc414fc3d4adc66f0b75a33b35fc4d634482c00bd8db321ff563fa55c37bfd"
+    },
+    "FirstRow": {
+      "wall_s": 16.945,
+      "output": "'Q8ProfileCertificate.no_A_from_families' depends on axioms: [propext, Quot.sound]\n'Q8ProfileCertificate.row353_fifteen' depends on axioms: [propext]\n'Q8ProfileCertificate.row353_no_A' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 16.859,
+      "peak_bytes": 2939641856,
+      "sha256": "cf2989aa78d7d2ac95a939c69b0897f3892dc130d402c6a05741f04dc79b3e65"
+    },
+    "Batch": {
+      "wall_s": 12.635,
+      "output": "'Q8Batch.col_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Q8Batch.row_excludes_A' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 12.562,
+      "peak_bytes": 2019008512,
+      "sha256": "0ea534f98f0bb9a716f7238d8d6deb799bbc7d3500c0a4c7173f1725842652d2"
+    },
+    "AdjacentRouting": {
+      "wall_s": 22.978,
+      "output": "'Adjacent59.valid' depends on axioms: [propext]\n'Adjacent59.filtered' depends on axioms: [propext]\n'Adjacent59.counts' does not depend on any axioms\n'Adjacent59.routes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 24.156,
+      "peak_bytes": 2917728256,
+      "sha256": "d1b7ada721d85a0c99de339db1a91e4df59ca3537d31fbd9299d749e47787802"
+    },
+    "Triad59": {
+      "wall_s": 16.571,
+      "output": "'Triad59.starSeven' depends on axioms: [propext]\n'Triad59.shoreTwentyOne' depends on axioms: [propext, Quot.sound]\n'Triad59.independent_cover' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 16.422,
+      "peak_bytes": 2785390592,
+      "sha256": "4ee852e66d4a99dc675b9e3c7187d1b3a6c479c64c3462ef4a35f9fc2c3795f7"
+    },
+    "Triangle59": {
+      "wall_s": 1.791,
+      "output": "'Triangle59.allPairs' depends on axioms: [propext]\n'Triangle59.positiveTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 1.844,
+      "peak_bytes": 368451584,
+      "sha256": "ce0f32254364b02195a3b70cce390c21f1aa8565f1d86a5bdad897c4b253f827"
+    },
+    "Dense59": {
+      "wall_s": 1.201,
+      "output": "'Dense59.denseQuadrant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Dense59.pairAverage' depends on axioms: [propext, Quot.sound]\n'Dense59.complementaryHits' depends on axioms: [propext, Quot.sound]\n'Dense59.facetCap' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 1.219,
+      "peak_bytes": 284176384,
+      "sha256": "5ca29d161e75cf2576de4092f5028759e2967ff9563239c5494d3fab5efd6dcc"
+    },
+    "DenseTriangle59": {
+      "wall_s": 0.928,
+      "output": "'DenseTriangle59.physicalPositive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DenseTriangle59.canonicalGood' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DenseTriangle59.canonicalPositive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 0.906,
+      "peak_bytes": 289533952,
+      "sha256": "e670b570f094dabcd7e80c7b897c49a2689e55c09206df7feb195e1470476232"
+    },
+    "TournamentSlots59": {
+      "wall_s": 4.644,
+      "output": "",
+      "cpu_s": 4.641,
+      "peak_bytes": 680476672,
+      "sha256": "758e4b87ef7a394c73669639dba670a9da3006bf0d7d775ad3ec005be72d83cd"
+    },
+    "Tournament59": {
+      "wall_s": 0.981,
+      "output": "'Tournament59.tripleSum' depends on axioms: [propext, Quot.sound]\n'Tournament59.regularOfCuts' depends on axioms: [propext, Quot.sound]\n'Tournament59.markScore' depends on axioms: [propext]",
+      "cpu_s": 0.984,
+      "peak_bytes": 295493632,
+      "sha256": "9cc1401ddf2eb79abcd92e6d8d63f611e6e7b8dc16052429ed4188fb216b70bb"
+    },
+    "Global59": {
+      "wall_s": 3.052,
+      "output": "'Global59.trianglesNegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Global59.regular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Global59.physicalRegular' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 3.047,
+      "peak_bytes": 522182656,
+      "sha256": "d62802ab8f763e216d373225150640353a979391b7d68d8013eff9532c9f63ef"
+    },
+    "Unique59": {
+      "wall_s": 1.573,
+      "output": "'Unique59.uniqueOfCap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Unique59.physicalDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 1.609,
+      "peak_bytes": 349343744,
+      "sha256": "e490193c03e209d618e194532268174750da99fb80c274bd7ec91fd6d1ba9448"
+    }
+  },
+  "wall_s": 104.91,
+  "cpu_s": 105.609,
+  "peak_single_bytes": 2939641856
+}

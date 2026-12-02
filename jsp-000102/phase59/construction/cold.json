@@ -1,0 +1,112 @@
+{
+ "scope": "fresh isolated copy with only the listed inputs, no ancestor project files",
+ "sha256": {
+  "replay.py": "7677dbaffebe81c840467cda361ccd215a7d3bcc9e39cb3c7cb9b9a8acf6f6c2",
+  "check.cpp": "15769ab3d0f11ba0c54f3b84e9978043f5eea05eadd317829010a799221b059b",
+  "source/one-square.edges": "00ba0454a85c3db7ecf4a76d76468ac9d2e4eb73c4fac189740272ff8cd4b6b4",
+  "source/facet-0.json": "e2c9e8bcdb57bc64a4505a175a9d698b9139ef4c7b564797e9fcb7fd978e147d",
+  "source/facet-1.json": "240de8e00b64137a2370f772c1c388210ae4191d9e828d93e0a88c59ba6249aa",
+  "prices.json.gz": "38d1652a9b9689ee4134012998bbe5d353c267a0abad4d2bd1765a84ebac03e7",
+  "refinement.json.gz": "44568ee072a8d55fef80d095005956475969220b4f6458b3c9a765923c84d9cb",
+  "tail.json.gz": "d3953e9b2945ff3ba18f406a0c3d7f95a89fa3c4b74f6830e04444cb6d838553",
+  "winner.edges": "8af2e1e0b54a34f2a8a57edbb785d534bf032f458456ac81a0a4d143a326cf25",
+  "attained.edges": "8af2e1e0b54a34f2a8a57edbb785d534bf032f458456ac81a0a4d143a326cf25",
+  "verified.json": "7b2157b84392d65e5b424e1777011239ed33d8b168848b55af15b522691b0bf7"
+ },
+ "cpu": 1.139,
+ "peak_KiB": 120796,
+ "wall": 1.809,
+ "result": {
+  "checked": {
+   "fixed_layers": 131,
+   "price_vectors": 351,
+   "closed_all_boards_per_removed_count": [
+    131,
+    131,
+    64
+   ],
+   "connector_sets_per_removed_count": [
+    44,
+    79464,
+    46168584
+   ],
+   "aligned_pair_matching_44_45_46plus": [
+    4,
+    3,
+    3994
+   ],
+   "brute_two_edge_deletions": 131830,
+   "physical": {
+    "edges": 680,
+    "columns": [
+     84,
+     87,
+     85,
+     84,
+     86,
+     85,
+     84,
+     85
+    ],
+    "squares": [
+     1,
+     299,
+     15,
+     1477,
+     0
+    ]
+   },
+   "negative_control": {
+    "edges": 683,
+    "columns": [
+     85,
+     88,
+     85,
+     85,
+     85,
+     85,
+     85,
+     85
+    ],
+    "squares": [
+     0,
+     295,
+     6,
+     1490,
+     1
+    ]
+   },
+   "positive_control": {
+    "edges": 682,
+    "columns": [
+     85,
+     88,
+     85,
+     85,
+     85,
+     85,
+     85,
+     84
+    ],
+    "squares": [
+     0,
+     295,
+     12,
+     1485,
+     0
+    ]
+   },
+   "winner_fixed_side_and_index": [
+    1,
+    29
+   ],
+   "reference_overlap": 84,
+   "winner_sha256": "8af2e1e0b54a34f2a8a57edbb785d534bf032f458456ac81a0a4d143a326cf25"
+  },
+  "cost": {
+   "cpu": 1.075,
+   "wall": 1.522,
+   "peak_KiB": 120796
+  }
+ }
+}

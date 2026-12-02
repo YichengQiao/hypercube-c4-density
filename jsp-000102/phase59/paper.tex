@@ -1,0 +1,91 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=21mm,bottom=22mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[hidelinks,pdfauthor={yicheng qiao},pdftitle={Two repair obstructions for direction profile (88,85,85,85,85,85,85,85) in the eight-cube}]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\newtheorem{thm}{Theorem}
+\newcommand{\name}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\profile}{(88,85^7)}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Two repair obstructions for direction profile\\[3pt]
+\(\profile\) in the eight-cube}\\[7pt]
+{\large yicheng qiao}\\[3pt]3 December 2026
+\end{center}
+\begin{abstract}
+We exclude two families of square-free candidates with one direction of size 88 and seven of size 85 in \(Q_8\). Both have 53 even-occupancy squares, a minimizing direction crossed by nine defects, and a facet split of 16 and 28. For repair parameters \((9,2)\) we finish the adjacent pair and join all shore distances into 8,161 distinct square syndromes. For \((8,3)\) we exclude every independent three-point shore. Its only possible distance triple before the physical tests is \((2,2,2)\). The 148 new two-point refutations and 67 three-point refutations replay independently. Lean proves the new parity routing, the physical three-star restriction and a dichotomy for every graph of the prescribed profile. Its 68 covering SAT charts remain open. The unrestricted extremal number remains 682 or 683.
+\end{abstract}
+\section*{The cube and the two-point catalogue}
+A direction flips one bit. In a closed walk every direction occurs evenly often. A simple four-step cycle therefore uses two directions twice and alternates them: two consecutive flips of the same bit would repeat a vertex. Each such cycle is one of \(\binom82 2^6=1792\) coordinate squares. There are \(8\cdot 2^7=1024\) edges. Deleting edges preserves square-freeness. The published bounds are \(682\leq\mathrm{ex}(Q_8,C_4)\leq683\) \cite{zhou,minamoto}.
+
+If every direction of a 683-edge graph contains at least 85 edges, the eight nonnegative excesses over 85 sum to three. The three partitions give \((88,85^7),(87,86,85^6),(86^3,85^5)\). The earlier physical Lean result is \name{Q8Directions.counterexample_profile}. We address the first profile.
+
+For a set \(T\) of switches (edge toggles), its syndrome consists of the squares meeting \(T\) oddly. A candidate \(G\) with precisely those even squares has \(G\mathbin\triangle T\) odd on every square. Use the phase-53 normalization at distance 15 from an all-odd graph. A minimizing direction crosses nine even squares and its two \(Q_7\) facets contain 16 and 28 horizontal defects. The lower and upper minimum repair sizes are \(4\) and \(l\), with \(s\) vertical switches. Our two-point result concerns \((l,s)=(9,2)\). Hamming distance one between the two positions has one orbit. Two placement programs agree on each of 5,439 canonical sets of 53 faces. After earlier allocations 714 types are new.
+
+\begin{thm}[Physical parity routing]\label{th:route}
+For these 714 stored repair words, an A-profile graph with the corresponding face-family parities must lie over one of the 148 listed words.
+\end{thm}
+The kernel checks the two literal lists and applies the parity of direction pairs to the physical cube. The declarations are \name{Adjacent59.routes} and \name{Adjacent59.counts}. The enumeration producing the input words is separate.
+
+\newpage
+\section*{Joining distances and checking physical assignments}
+The catalogue at distances at least two has 7,022 syndromes. Its intersection with the adjacent catalogue has size 4,300. We translate and permute each actual set of 53 faces, compare complete sorted images, and check the transformation itself. Direction labels may be exchanged throughout this comparison. The disjoint allocation of the union is
+\begin{center}
+\begin{tabular}{lrr}
+\toprule Assigned evidence & All & A parity passes\\ \midrule
+Earlier complete horizontal splits & 2,312 &336\\
+Four earlier parameter rows &208&50\\
+Earlier distance-at-least-three frontier &1,406&204\\
+Published distance-two residual &3,521&560\\
+New adjacent residual &714&148\\ \midrule
+Total &8,161&1,298\\ \bottomrule
+\end{tabular}
+\end{center}
+The first three rows use the earlier native finite reductions. The fourth uses the released parity, physical Lean, and DRAT results \cite{previous}. For the fifth, all 148 new Boolean instances have independently replayed DRAT refutations. This completes the A exclusion for this two-point normalization. The 148 physical exclusions also hold without fixing direction counts.
+
+For any selected subgraph \(X\), let \(F,Z,O\) count full, empty and opposite-two-edge squares, and put \(q(X)=\sum_v(d_X(v)-5)(d_X(v)-6)/2\). Counting pairs of incident edges by vertex and by square gives
+\[
+q(X)+O(X)+3|X|-2048=Z(X)+F(X).
+\]
+For a square-free target with 683 edges, \(Z(G)\ge1+q(G)+O(G)\). Set \(U=G\cup T\) and \(r=|T\setminus G|\). The all-odd graph in \(U\) meets every square. Hence \(F(U)\ge1+3r+q(U)+O(U)\). Each full union square must meet \(T\) at least twice: \(G\) and \(G\triangle T\) each miss an edge and the two missing edges in this square differ. The CNFs keep degree terms only at switch endpoints and corners of possible empty squares. All omitted terms are nonnegative. Square parities, physical edges, and the gates implementing the two inequalities give an assignment from every actual counterexample. The C certificate checker replays the propositional refutations. This graph-to-CNF argument and the aggregate exclusion are not end-to-end Lean theorems.
+
+\section*{Three independent vertical positions}
+Write \(A,B\) for the lower and upper repair edge sets on the common labelled \(Q_7\), \(S\) for the vertical positions, and \(C=\delta S\) for their seven-cube edge boundary. The nine crossing defects form \(A\triangle B\triangle C\). We now take \((|A|,|B|,|S|)=(4,8,3)\).
+\begin{thm}[Three-star saturation]
+If the three vertices of \(S\) are pairwise distinct and nonadjacent, then \(A,B\) are disjoint subsets of \(C\).
+\end{thm}
+Indeed \(|C|=21=4+8+9\). The symmetric difference of the three sets \(A,B,A\triangle B\triangle C\) is \(C\). Equality in the union bound forces pairwise disjointness. Lean proves this on the 448 physical edges in \name{Triad59.independent_cover}, using \name{Triad59.shoreTwentyOne}.
+
+\newpage
+\section*{Why only one independent distance triple survives}
+A minimum repair in \(Q_7\) uses at most three edges at any vertex. Toggling all seven incident edges preserves square parity and would shorten a repair of degree at least four. The eight edges of \(B\) consequently have star sizes \(3,3,2\). Their 48 square incidences give 28 odd squares. Thus
+\(\sum_f\lfloor|B\cap f|/2\rfloor=(48-28)/2=10\).
+
+Pairs within a single star account for at most
+\(\binom32+\binom32+\binom22=7\) of these cancellations. A square can meet at most two independent shore vertices. Each additional cancellation requires two shore vertices in the same square, at Hamming distance two. Any such pair lies in just one square and can contribute at most one extra cancellation there. All three shore pairs must therefore have distance two.
+
+Distances classify triples under translations, coordinate permutations and vertex relabeling: after moving one vertex to zero, the two other supports are determined up to a permutation by their two cardinalities and intersection size. For each independent triple we enumerate the \(3\binom72\binom73^2=77,175\) upper choices. The 17 triple orbits give upper solutions only at \((2,2,2)\). There are 1,500 labelled upper choices there. Choosing four of the remaining 13 edges for \(A\) and enforcing 16 lower defects leaves 36,816 placements. Direction parity retains 6,912, giving 67 full square syndromes after cube isometries. All 67 physical formulas have independently checked DRAT refutations. Their full face sets are disjoint from the 8,161 two-point entries. For \((8,3)\), an A candidate must therefore contain a neighboring pair of vertical switches.
+
+\section*{A constraint without a repair assumption}
+\begin{thm}[Dense six-face]
+For each pair of directions of size 85, the four six-faces they define contain 513 edges in total. At least one contains 129 or more.
+\end{thm}
+Every edge outside the two directions belongs to exactly one of the four faces. This physical count is \name{Dense59.denseQuadrant}. Mark every such dense face.
+\begin{thm}[Physical dichotomy, \name{Unique59.physicalDichotomy}]
+Some geometric edge in the 88-direction lies in at least seven marked faces, or the marks encode a regular tournament on seven coordinates after coordinate reversals.
+\end{thm}
+In the latter case each light-normal facet has 296--302 edges, using the published six-cube bound of 132. Choosing seven marked pairs in the first case and quotienting by coordinate permutations gives 65 covering charts. The three tournament orbits give three more. All 68 unrestricted A formulas remain open after bounded SAT probes.
+
+\smallskip\noindent
+The general A decision is open. The six neighboring three-point shapes, the other minimum-nine splits and other defect counts remain outside the two exclusions here. The lower bound uses Minamoto's explicit graph. The upper bound uses Zhou et al.; this work does not give a new Lean proof of that upper bound.
+
+\begin{thebibliography}{9}\small
+\bibitem{zhou} Z. Zhou et al., \emph{The Extremal Number \(\mathrm{ex}(Q_7,C_4)\) and Further Bounds for \(C_4\)-Free Hypercube Subgraphs}, \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}.
+\bibitem{minamoto} M. Minamoto, \emph{\(C_4\)-Free Subgraphs of the Hypercubes \(Q_6,Q_7,Q_8\)}, \href{https://arxiv.org/abs/2603.29127v5}{arXiv:2603.29127v5}.
+\bibitem{previous} yicheng qiao, \emph{Direction profile \(\profile\) excludes 3,521 specified distance-two square syndromes in the eight-cube}, \href{https://github.com/YichengQiao/hypercube-c4-density/releases/tag/q8-distance-two-v1}{release q8-distance-two-v1}.
+\end{thebibliography}
+\end{document}
+

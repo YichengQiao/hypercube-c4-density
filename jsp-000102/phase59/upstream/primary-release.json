@@ -1,0 +1,13 @@
+{
+  "files": {
+    "jsp-000102/phase50/finite/g9-20-k6-s4-o1-r.txt.gz": "e7c5596127d217998c71e3233a97854be96f608f74ed1d40277a5772fe3aa304",
+    "jsp-000102/phase50/finite/g9-20-k6-s4-o2-r.txt.gz": "710dbed7a3837a99db9286f215c2155570d5ba79da1955e7520bf3d605e2a6be",
+    "jsp-000102/phase50/finite/g9-20-k6-s4-o3-r.txt.gz": "59033a37efcfcb6d757e1944246ce42837efd5ad4db791fa3d742f04bfebaa04",
+    "jsp-000102/phase50/finite/g9-20-k6-s4-r.txt.gz": "51be30617b76db265d977ecbdbee5483fc1c8153a35726d2c0d2a0ad4c5b9a94",
+    "jsp-000102/phase50/finite/overlap.py": "c35b9bd9381631326e6290009237f007f1ed8eba926715eaa62cab94c1cd81ee",
+    "jsp-000102/phase50/finite/six.py": "90ea274f4b586f14e651ea2781e379b4449458a7cd27df52de0d5da789bbe3db",
+    "jsp-000102/phase51/finite/slice.py": "b1b9bdee57739fedb5f4221301a8b1574b73b457d4dde2239a704a3d07c958db"
+  },
+  "zip_bytes": 34526,
+  "sha256": "540dd2a0f61a44e3e60d90d59ab8beac230f7b09e3b559e0a24f31b1fb61db08"
+}

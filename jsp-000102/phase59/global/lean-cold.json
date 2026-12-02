@@ -1,0 +1,61 @@
+{
+  "sha256": {
+    "Dense59": "5ca29d161e75cf2576de4092f5028759e2967ff9563239c5494d3fab5efd6dcc",
+    "Triangle59": "ce0f32254364b02195a3b70cce390c21f1aa8565f1d86a5bdad897c4b253f827",
+    "DenseTriangle59": "e670b570f094dabcd7e80c7b897c49a2689e55c09206df7feb195e1470476232",
+    "TournamentSlots59": "758e4b87ef7a394c73669639dba670a9da3006bf0d7d775ad3ec005be72d83cd",
+    "Tournament59": "9cc1401ddf2eb79abcd92e6d8d63f611e6e7b8dc16052429ed4188fb216b70bb",
+    "Global59": "d62802ab8f763e216d373225150640353a979391b7d68d8013eff9532c9f63ef",
+    "Unique59": "e490193c03e209d618e194532268174750da99fb80c274bd7ec91fd6d1ba9448"
+  },
+  "modules": {
+    "Dense59": {
+      "wall_seconds": 1.0276,
+      "cpu_seconds": 1.0312,
+      "peak_rss_bytes": 283910144
+    },
+    "Triangle59": {
+      "wall_seconds": 1.6679,
+      "cpu_seconds": 1.6875,
+      "peak_rss_bytes": 368349184
+    },
+    "DenseTriangle59": {
+      "wall_seconds": 0.9115,
+      "cpu_seconds": 0.9375,
+      "peak_rss_bytes": 290037760
+    },
+    "TournamentSlots59": {
+      "wall_seconds": 4.8345,
+      "cpu_seconds": 4.7969,
+      "peak_rss_bytes": 680640512
+    },
+    "Tournament59": {
+      "wall_seconds": 0.9901,
+      "cpu_seconds": 0.9688,
+      "peak_rss_bytes": 294404096
+    },
+    "Global59": {
+      "wall_seconds": 3.1494,
+      "cpu_seconds": 3.1875,
+      "peak_rss_bytes": 522506240
+    },
+    "Unique59": {
+      "wall_seconds": 1.6528,
+      "cpu_seconds": 1.6406,
+      "peak_rss_bytes": 349376512
+    }
+  },
+  "axioms": {
+    "Dense59": "'Dense59.denseQuadrant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Dense59.pairAverage' depends on axioms: [propext, Quot.sound]\n'Dense59.complementaryHits' depends on axioms: [propext, Quot.sound]\n'Dense59.facetCap' depends on axioms: [propext, Quot.sound]",
+    "Triangle59": "'Triangle59.allPairs' depends on axioms: [propext]\n'Triangle59.positiveTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "DenseTriangle59": "'DenseTriangle59.physicalPositive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DenseTriangle59.canonicalGood' depends on axioms: [propext, Classical.choice, Quot.sound]\n'DenseTriangle59.canonicalPositive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "TournamentSlots59": "",
+    "Tournament59": "'Tournament59.tripleSum' depends on axioms: [propext, Quot.sound]\n'Tournament59.regularOfCuts' depends on axioms: [propext, Quot.sound]\n'Tournament59.markScore' depends on axioms: [propext]",
+    "Global59": "'Global59.trianglesNegative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Global59.regular' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Global59.physicalRegular' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Unique59": "'Unique59.uniqueOfCap' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Unique59.physicalDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "wall_seconds": 14.2338,
+  "cpu_seconds": 14.25,
+  "peak_rss_bytes": 680640512
+}

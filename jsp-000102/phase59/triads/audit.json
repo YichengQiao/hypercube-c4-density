@@ -1,0 +1,51 @@
+{
+  "checked": {
+    "three_star_upper_assignments": 77175,
+    "upper_28": 1500,
+    "upper_lower_28_16": 36816,
+    "profile_A_labelled": 6912,
+    "different_input_words": 67,
+    "different_canonical_images": 67,
+    "explicit_stabilizer_elements": 144,
+    "covered_by_stabilizer": 6912,
+    "further_full_cube_witnesses": 0,
+    "distance_argument": {
+      "independent_distance_types": 17,
+      "star_sizes": [
+        2,
+        3,
+        3
+      ],
+      "required_cancellations": 10,
+      "within_center_pair_budget": 7,
+      "possible_distances": [
+        2,
+        2,
+        2
+      ]
+    },
+    "physical_shapes": {
+      "1": 13,
+      "7": 54
+    },
+    "word_sha256": "ff915004854276911f9a65a6609b199a9fe036e9cfaa7ad88ab0e9bcdec1b189",
+    "proof_archive_sha256": "28d5170eb5ecea9af359c853724950bf0a5d9884ceedde10a575e0e9ec312b86",
+    "physical_encoder_sha256": "e2d7ba1a0d92bccd25ae4814fe2c8996d3dc4a0d872109c9794e53004fd19c62",
+    "c_checker_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+    "proofs": 67,
+    "proof_bytes": 52859898,
+    "index_digest": "6015c8864902fc31105b363d8139d3b9bf6e5e5313f6dbed14366c4412537fcc",
+    "square_counts_per_graph": [
+      1792,
+      53,
+      16,
+      28,
+      9
+    ]
+  },
+  "cost": {
+    "cpu_seconds": 18.433,
+    "wall_seconds": 19.346,
+    "max_RSS_KiB": 73248
+  }
+}

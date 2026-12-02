@@ -1,0 +1,51 @@
+{
+ "checked": {
+  "charts": [
+   {
+    "i": 0,
+    "j": 28,
+    "matching": 45,
+    "pairs": []
+   },
+   {
+    "i": 0,
+    "j": 29,
+    "matching": 44,
+    "pairs": []
+   },
+   {
+    "i": 0,
+    "j": 30,
+    "matching": 44,
+    "pairs": []
+   },
+   {
+    "i": 0,
+    "j": 84,
+    "matching": 44,
+    "pairs": []
+   },
+   {
+    "i": 15,
+    "j": 0,
+    "matching": 45,
+    "pairs": []
+   },
+   {
+    "i": 15,
+    "j": 28,
+    "matching": 45,
+    "pairs": []
+   },
+   {
+    "i": 15,
+    "j": 84,
+    "matching": 44,
+    "pairs": []
+   }
+  ],
+  "example": null
+ },
+ "cpu": 1.382366947,
+ "peak_KiB": 17576
+}

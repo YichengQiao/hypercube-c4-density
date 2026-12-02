@@ -1,0 +1,18 @@
+{
+ "checked": {
+  "pairs": 4001,
+  "passed_prefilter": 52,
+  "at_least681": [],
+  "winner": null,
+  "best": 680,
+  "hist": [
+   1,
+   299,
+   15,
+   1477,
+   0
+  ]
+ },
+ "cpu": 0.307079746,
+ "peak_KiB": 17384
+}

@@ -1,0 +1,14 @@
+{
+  "driver_sha256": {
+    "SCOPE.md": "8a38b0795fd0528a1374a7900f6b83c9e3203ed4d8efe3b9aa5344cb68664865",
+    "jobs.py": "aea971060450acf88ac27406bed06aa14c350b5fcf1c45c5ad1643524e5313dd",
+    "verify.py": "45b685c3b04aefc1a6e8689ee2f32e756d255a114bf002e7e22b24a334dddbd8"
+  },
+  "manifest_sha256": "1d64568e2fc71e1cdf3da3aa2cfb8cde1db53b9bb51641a80258be84b5d5232b",
+  "sha256": "b1f44e23886987eb712f0f0d185b3391aef4178065ba346f002b07a67c07c041",
+  "source_bytes": 1901295,
+  "source_files": 176,
+  "traced_inputs": 167,
+  "zip_bytes": 1690500,
+  "zip_members": 180
+}

@@ -1,0 +1,114 @@
+{
+  "known682": {
+    "accepted": true,
+    "errors": [],
+    "dimension": 8,
+    "ambient_vertices": 256,
+    "vertices_incident": 256,
+    "ambient_edges": 1024,
+    "distinct_unit_edges": 682,
+    "direction_counts_lsb_first": [
+      82,
+      86,
+      82,
+      86,
+      88,
+      84,
+      86,
+      88
+    ],
+    "degree_histogram": {
+      "4": 2,
+      "5": 168,
+      "6": 86
+    },
+    "coordinate_faces_checked": 1792,
+    "face_histogram_0_through_4": [
+      0,
+      301,
+      0,
+      1491,
+      0
+    ],
+    "four_cycles_via_common_neighbors": 0,
+    "first_four_cycle": null,
+    "sha256": "edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d"
+  },
+  "one_square": {
+    "accepted": false,
+    "errors": [
+      "found 1 four-cycles"
+    ],
+    "dimension": 8,
+    "ambient_vertices": 256,
+    "vertices_incident": 256,
+    "ambient_edges": 1024,
+    "distinct_unit_edges": 683,
+    "direction_counts_lsb_first": [
+      85,
+      88,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85
+    ],
+    "degree_histogram": {
+      "5": 170,
+      "6": 86
+    },
+    "coordinate_faces_checked": 1792,
+    "face_histogram_0_through_4": [
+      0,
+      295,
+      6,
+      1490,
+      1
+    ],
+    "four_cycles_via_common_neighbors": 1,
+    "first_four_cycle": [
+      37,
+      39,
+      167,
+      165
+    ],
+    "sha256": "00ba0454a85c3db7ecf4a76d76468ac9d2e4eb73c4fac189740272ff8cd4b6b4"
+  },
+  "attained680": {
+    "accepted": true,
+    "errors": [],
+    "dimension": 8,
+    "ambient_vertices": 256,
+    "vertices_incident": 256,
+    "ambient_edges": 1024,
+    "distinct_unit_edges": 680,
+    "direction_counts_lsb_first": [
+      84,
+      87,
+      85,
+      84,
+      86,
+      85,
+      84,
+      85
+    ],
+    "degree_histogram": {
+      "3": 1,
+      "4": 4,
+      "5": 165,
+      "6": 86
+    },
+    "coordinate_faces_checked": 1792,
+    "face_histogram_0_through_4": [
+      1,
+      299,
+      15,
+      1477,
+      0
+    ],
+    "four_cycles_via_common_neighbors": 0,
+    "first_four_cycle": null,
+    "sha256": "8af2e1e0b54a34f2a8a57edbb785d534bf032f458456ac81a0a4d143a326cf25"
+  }
+}

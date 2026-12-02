@@ -1,0 +1,37 @@
+{
+  "parent_census": {
+    "new-to-comparison": [
+      714,
+      148
+    ],
+    "distant/g9-16.txt.gz": [
+      2859,
+      440
+    ],
+    "earlier-split": [
+      1728,
+      252
+    ],
+    "g9-16.txt.gz": [
+      138,
+      33
+    ]
+  },
+  "new_count": 714,
+  "selected": 148,
+  "checked": 148,
+  "status_counts": {
+    "UNSAT": 148
+  },
+  "not_processed": [],
+  "local_sat": [],
+  "unknown": [],
+  "proof_bytes": 168974020,
+  "cpu_seconds": 59.6377,
+  "wall_seconds": 60.7699,
+  "max_rss_kib": 88344,
+  "archive_sha256": "9e32ce326af7866fd5609b6d61c56676be92b289ad0cfa4c14be39331e4c2b78",
+  "manifest_sha256": "fe59f582bd6fe8365d9329519514e59d540f6c17f4ddd743188a431849f37b42",
+  "wrapper_cpu_seconds": 59.7915,
+  "wrapper_wall_seconds": 61.9047
+}
