@@ -1,0 +1,45 @@
+# Seven-dimensional facets for the 129-edge six-face case
+
+We constructed square-free seven-dimensional facets of every required size, 298, 299 and 300. All 391 cube-isometry classes in the initial collection realize the required opposite six-face counts. In the two indicated extensions of the collection we also found examples of the exact local profile. The maximum square-free eight-dimensional gluing in each of the three searches below is **674**. Both the 298+300 and 299+299 splits attain it.
+
+## Physical target and input
+
+Consider a proposed 683-edge graph whose direction sizes are seven 85s and one 88. Cut a direction of size 85. In the regular-tournament case from [phase 60](../../phase60/tournament/README.md), a horizontal facet of size *e* must have one distinguished direction with 1539 − 5e edges. The required counts are 49, 44 and 39 for the three sizes. Among the other six normals, three pairs of opposite six-faces have counts 128 and 129, and the other three pairs have 128 and 128. Subtracting the opposite counts from *e* gives three directional sizes e − 257 and three e − 256. Each seven-face therefore has a distinguished axis and two distinguished triples.
+
+The two facet sizes sum to 598. To preserve the required 88 and six 85s horizontally, their distinguished axes agree and their triples are paired complementarily. Fixing the first labelled facet, exactly 3! × 3! × 128 = 4,608 cube isometries of the second obey these direction counts. We test every one whenever a row below says “all”. These are single-facet necessary six-face conditions. Agreement of counts for all 21 pairs of light axes is a further constraint on the glued graph.
+
+The primary generator starts from a vertex bit on each of the 128 vertices of a seven-cube. An edge in direction i is selected when the parity of the lower-index coordinates, plus both endpoint bits, is odd. On every coordinate square each endpoint bit appears twice, and the two relevant coordinate prefixes sum to one modulo two. Thus each square initially has one or three selected edges. A bounded search deletes edges while preserving square-freeness to reach the requested face counts. Its 18,000 deterministic restarts gave 392 distinct labelled edge sets. Counts by size were 158, 160 and 74. Up to cube isometry there are 158, 160 and 73. The archive includes the raw vertex bits and deletions in `spins.txt`, and `layer298.edges`, `layer299.edges`, `layer300.edges` give one explicit edge list per size. Each line lists the two decimal vertex labels. This generator samples possible facets.
+
+The independent library comparison in `library.py` checks the 8,254 earlier seven-facet representatives, all 5,760 labelled facets of 360 further graphs, and 133 local facet variants. Zero pass the single-facet test above, an isometry invariant. This certifies absence from those specific catalogues. File hashes and exact counts are in `library.json`. The earlier inputs are `phase60/tournament/representatives.txt.gz`, `phase51/anchor-audit/seedbook.gz`, `phase54/construct/new.json`, and the three files in `phase59/construction/source/`.
+
+## Exact gluing searches
+
+For two square-free facets with edge sets F and H, selected crossing sites form an independent set in the bipartite graph with edge set F intersection H. Each edge of this intersection is precisely one possible vertical square when both crossing sites are selected. By the bipartite matching theorem a maximum set has size 128 minus the maximum matching size. Across all listed placements every intersection has a matching of size at least 52. The two explicit 674-edge witnesses per row supply the converse at the maximum. Their direction counts in the saved labelling are 85, 85, 85, 85, 85, 85, 88, 76.
+
+| Horizontal search | Pair and alignment coverage | Checked placements | Maximum |
+|---|---|---:|---:|
+| 391 initial isometry types | All 24,414 eligible unordered pairs, all complementary alignments | 112,499,712 | 674 |
+| All heavy-side reallocations of the 391 seeds | One archived optimal seed alignment per pair, all reallocations of both sides and their relative heavy reflection | 2,384,236 | 674 |
+| Labelled one- or two-edge trades from the 36 participants in any of the 23 seed pairs with optimum 674 | 575 resulting types, all 64,883 eligible unordered pairs and all complementary alignments | 298,980,864 | 674 |
+
+In the second row we fix the heavy-direction edges. For each projected horizontal edge we fix its number of selected copies on the two heavy sides. When this number is one, the copy can move between sides. On a projected square with all four stacks nonempty, the singleton choices must put at least one on each side. With an empty stack the square is safe. Squares through the heavy direction cannot become full because the double stacks and heavy edges stay fixed. Two singleton choices on a fully supported square force their flip bits relative to the seed to be equal. Contract these equalities and enumerate the remaining Boolean constraints. Simultaneously flipping every bit merely translates the heavy axis. Across 391 seeds there are 3,983 solutions after fixing this sign, at most 320 per seed. Relative reflection of the two seeds was restored in the gluing test. Relative to the corresponding fixed seed alignments, 521 pairs gained crossings. Other relative alignments of these new variants were not exhausted.
+
+In the third row we preserve all labelled directional counts and the counts of the six lower light-normal facets, which also fix the six upper counts. An edge carries one base-four digit in its direction and one digit for each of these lower facets containing it. Equal signature sums for equally many deleted and added edges are exactly the marginal conditions for at most two of each, since no digit can carry. For each proposed addition, each old three-edge square that it closes needs a deletion. The other three edges of these squares are disjoint from one square to the next. We enumerate eligible deletion pairs and explicitly check all affected squares, including squares containing both additions. The 575 types include the unedited seeds. Their size counts are 238, 77 and 260. We tested one round from the specified 36 seeds.
+
+The six lower witnesses are `paired-*.edges`, `stacks-*.edges` and `trade-*.edges`. The 683-edge negative control `A-with-squares.edges` realizes the exact eight direction counts and contains 22 full squares. Its square histogram (zero through four edges) is 1, 274, 66, 1429, 22. Exactly seven of its 21 light/light pairs have the required four six-face counts. The negative-control search is heuristic. On any placement covered above, 85 crossing sites leave only 43 omitted sites. These can cover at most 43 edges of a fixed 52-edge matching, leaving at least nine full squares. We did not attain this lower bound.
+
+## Reproduction
+
+Use Linux or WSL on x86-64 with Python 3.10 or later and a C++20 compiler (`g++`, POPCNT). Run in this directory.
+
+```sh
+python3 -B replay.py --physical
+python3 -B replay.py
+python3 -B replay.py --full
+```
+
+The first command independently reconstructs the 392 inputs, checks all 672 coordinate squares per input, tests the sole ambiguity after the orbit invariant, and checks every one of the 1,792 squares of each of the seven saved eight-cubes. For each graph and each crossing axis it measures both directions of change along all seven axes of its crossing-site indicator. All 56 indicators have a coordinate with changes of both signs, so none become monotone by choosing axis orientations. The counts are in `audit.json`.
+
+The default command additionally verifies explicit matchings under inverse placement for the original **labelled** graphs (113,227,776 positions including isometric duplicates) and all 298,980,864 trade positions. A separate bit-parallel truth-table evaluator checks the 3,983 legal heavy-side assignments and all 2,384,236 marked stack positions. It shares the encoding of contracted stack equalities and reconstruction of the archived labels with the main enumeration. Every resulting facet is checked directly against the physical square and face conditions. All matching upper bounds use actual disjoint edges. The independent check uses a second greedy order or ordinary augmenting paths whenever the first greedy matching has fewer than 52 edges.
+
+The default command was run from a fresh temporary directory with only this collection present. It took **11.979 CPU seconds, 13.751 elapsed seconds and 113,608 KiB peak resident memory**. `cold.json` records hashes of every copied file. The five main computations took respectively 3.566, 10.147, 1.546, 14.858 and 1.069 CPU seconds for generation, seed pairing, heavy-side choices, trades and the negative control. Their individual receipts include elapsed time and memory. The full command repeats them. Add `--library` in the complete project tree to repeat the optional check against older inputs. The offline default needs none of those files.

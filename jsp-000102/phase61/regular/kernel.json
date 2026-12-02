@@ -1,0 +1,27 @@
+{
+  "checked": {
+    "Boundary61": [
+      "1b0b8ab859845bddf96d183c61f3e9c9a93e19b9f80bdf8f72c46614c2442873",
+      [
+        "'Boundary61.internalBound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Boundary61.sixSlices' does not depend on any axioms",
+        "'Boundary61.fiveSlices' does not depend on any axioms",
+        "'Boundary61.squareCharge' depends on axioms: [propext]",
+        "'Boundary61.fiveFace' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Boundary61.uniformFour' depends on axioms: [propext, Quot.sound]"
+      ]
+    ],
+    "Rank61": [
+      "7571ca54bf1e0f2d85828ad790d4525860783d6e82a1153173b08a6848aa734e",
+      [
+        "'Rank61.twoLayerIncidence' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Rank61.threeCover' depends on axioms: [propext]"
+      ]
+    ]
+  },
+  "wall_seconds": {
+    "Boundary61": 9.2326,
+    "Rank61": 3.7827
+  },
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "distance": 6,
+    "row": 0,
+    "word": [
+      4,
+      5,
+      6,
+      7,
+      15,
+      128,
+      1015,
+      1025,
+      1026,
+      1027,
+      1033,
+      1034,
+      1035,
+      1971,
+      2002
+    ],
+    "cnf_sha256": "3ca62b0b5b1cbcd527742b4b2f4482c76ce5fa6a531f18313985376af01135d0",
+    "lrat_sha256": "2b6751460117e5f6044f81a53c2cc328de3acf6d6bc8f6725a520db52581c2b0",
+    "bytes_lrat": 3815187,
+    "lean_wall_s": 1.536,
+    "axioms": "'Shore61.D6Row0000.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Shore61.D6Row0000.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+  }
+]

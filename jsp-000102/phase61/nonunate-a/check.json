@@ -1,0 +1,82 @@
+{
+  "checked": {
+    "small": {
+      "2": {
+        "tables_per_cross_axis": 4,
+        "nonunate": [
+          0,
+          0
+        ]
+      },
+      "3": {
+        "tables_per_cross_axis": 16,
+        "nonunate": [
+          2,
+          2,
+          2
+        ]
+      },
+      "4": {
+        "tables_per_cross_axis": 256,
+        "nonunate": [
+          152,
+          152,
+          152,
+          152
+        ]
+      },
+      "joint_Q3": [
+        4096,
+        8
+      ]
+    },
+    "physical": {
+      "paired-299-299.edges": {
+        "sizes": [
+          88,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          76
+        ],
+        "squares": 0,
+        "overlay": true,
+        "compound": false
+      },
+      "A-with-squares.edges": {
+        "sizes": [
+          88,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85
+        ],
+        "squares": 22,
+        "overlay": true,
+        "compound": false
+      },
+      "signed-downsets": {
+        "sizes": [
+          88,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85,
+          85
+        ],
+        "squares": 940,
+        "overlay": false,
+        "compound": false
+      }
+    }
+  },
+  "cpu": 0.297
+}

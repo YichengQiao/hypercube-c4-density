@@ -1,0 +1,16 @@
+{
+ "checked": {
+  "families": 391,
+  "assignments": 3983,
+  "max_assignments": 320,
+  "placements": 2384236,
+  "first_greedy": 2001114,
+  "second_greedy": 307410,
+  "scalar": 75712
+ },
+ "cost": {
+  "cpu": 2.061,
+  "wall": 2.866,
+  "peak_KiB": 113528
+ }
+}

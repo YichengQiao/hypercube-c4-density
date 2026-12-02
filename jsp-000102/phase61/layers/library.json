@@ -1,0 +1,24 @@
+{
+ "checked": {
+  "sha256": {
+   "representatives.txt.gz": "50e66f81e90e15a9150c1a493b9849a8f748229985dbff7720741ef417bfda9b",
+   "seedbook.gz": "1743c0c8a45f023b35f9fda4879b2e0682651dc113da3ee8e283028adee5e500",
+   "new.json": "370174589fd76719d78dcaad55ea7d927fcd912ae6b08243ff4adbf03f90f779",
+   "facet-0.json": "e2c9e8bcdb57bc64a4505a175a9d698b9139ef4c7b564797e9fcb7fd978e147d",
+   "facet-1.json": "240de8e00b64137a2370f772c1c388210ae4191d9e828d93e0a88c59ba6249aa",
+   "one-square.edges": "00ba0454a85c3db7ecf4a76d76468ac9d2e4eb73c4fac189740272ff8cd4b6b4"
+  },
+  "tested": [
+   8254,
+   5760,
+   133
+  ],
+  "passing": [
+   [],
+   [],
+   []
+  ]
+ },
+ "cpu": 0.378198976,
+ "peak_KiB": 22488
+}

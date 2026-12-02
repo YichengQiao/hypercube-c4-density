@@ -1,0 +1,121 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "targets": [
+    "DirectionProfile",
+    "Monotone61",
+    "Chart61",
+    "Shore19",
+    "Boundary61",
+    "Rank61"
+  ],
+  "modules": {
+    "WitnessData": {
+      "wall_s": 1.465,
+      "output": "",
+      "cpu_s": 1.406,
+      "peak_bytes": 297267200,
+      "sha256": "623b243740c155e59a93a7487c43b8c07c4e143f728ca06956a0239551c26194"
+    },
+    "Certificate": {
+      "wall_s": 42.28,
+      "output": "'Q8Certificate.atLeast682' depends on axioms: [propext, Quot.sound]\n'Q8Certificate.plus08_hasCycle' depends on axioms: [propext]",
+      "cpu_s": 41.578,
+      "peak_bytes": 4882096128,
+      "sha256": "692a036a1dede5bb2ea30f24913345fc2ee46a691d7f75a369e05453f3bb9a6e"
+    },
+    "DirectionProfile": {
+      "wall_s": 2.511,
+      "output": "'Q8Directions.axis_spec' depends on axioms: [propext, Quot.sound]\n'Q8Directions.classify_counts' depends on axioms: [propext, Quot.sound]\n'Q8Directions.counterexample_profile' depends on axioms: [propext, Quot.sound]\n'Q8Directions.small_iff_no_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 2.547,
+      "peak_bytes": 341536768,
+      "sha256": "3c005f23ab893c81e58b5888a9fd99282c8e9ce0cd6cdcd270929c8c55ee6a3f"
+    },
+    "Capacity61": {
+      "wall_s": 8.415,
+      "output": "'Capacity61.slot' does not depend on any axioms\n'Capacity61.arbitrarySlot' does not depend on any axioms\n'Capacity61.cell11' depends on axioms: [propext, Quot.sound]\n'Capacity61.cell11_empty' depends on axioms: [propext, Quot.sound]\n'Capacity61.cell00' depends on axioms: [propext, Quot.sound]\n'Capacity61.cell11_global' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 8.484,
+      "peak_bytes": 1005002752,
+      "sha256": "0b8290bb765ef43d8512812caf2b7d969adc83fdbb534340feff562acd8e6c0d"
+    },
+    "Dense59": {
+      "wall_s": 1.204,
+      "output": "'Dense59.denseQuadrant' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Dense59.pairAverage' depends on axioms: [propext, Quot.sound]\n'Dense59.complementaryHits' depends on axioms: [propext, Quot.sound]\n'Dense59.facetCap' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 1.203,
+      "peak_bytes": 283967488,
+      "sha256": "5ca29d161e75cf2576de4092f5028759e2967ff9563239c5494d3fab5efd6dcc"
+    },
+    "Partition61": {
+      "wall_s": 3.915,
+      "output": "'Partition61.diag' depends on axioms: [propext, Quot.sound]\n'Partition61.partition' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Partition61.byDirection' depends on axioms: [propext, Quot.sound]\n'Partition61.verticalHoles' depends on axioms: [propext, Quot.sound]\n'Partition61.canonicalEdges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Partition61.canonicalDir' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 4.031,
+      "peak_bytes": 615071744,
+      "sha256": "e4e4e703021ae709c2e8a8072dad98210b7b38b4c6b253140cfc9ceede300e62"
+    },
+    "Incidence61": {
+      "wall_s": 6.39,
+      "output": "'Incidence61.normalized_bound' depends on axioms: [propext, Quot.sound]\n'Incidence61.low_filled' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 6.297,
+      "peak_bytes": 732016640,
+      "sha256": "86395174a9f2fa78866e89f593040125ce399f9f718aa676a67d029f69ff21fe"
+    },
+    "MonoRank61": {
+      "wall_s": 6.278,
+      "output": "'MonoRank61.no_high' depends on axioms: [propext, Quot.sound]\n'MonoRank61.bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.219,
+      "peak_bytes": 605900800,
+      "sha256": "a7af79636e4b37b407277ebe9f41f4e1b3e46e0f9617fee78f4815d3c7afae57"
+    },
+    "PhysicalPrice61": {
+      "wall_s": 2.415,
+      "output": "'PhysicalPrice61.faceCost_eq' depends on axioms: [propext, Quot.sound]\n'PhysicalPrice61.score_eq' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 2.422,
+      "peak_bytes": 405413888,
+      "sha256": "c63137db824085f632c6d0b9488d984ae88a7579118c2ff9a28862f2a4d0be14"
+    },
+    "Monotone61": {
+      "wall_s": 3.136,
+      "output": "'Monotone61.no_downset' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 3.094,
+      "peak_bytes": 400740352,
+      "sha256": "d6571b9b27ca1c9549349eb99bdbb812dbe0feac7ab3baf648cd449343dc9879"
+    },
+    "Chart61": {
+      "wall_s": 4.654,
+      "output": "'Chart61.no_unate_holes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Chart61.normalize_ideal' depends on axioms: [propext, Quot.sound]\n'Chart61.rechart_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Chart61.no_signed_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Chart61.rechart_square' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Chart61.rechart_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Chart61.rechart_dir' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Chart61.sparse_length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Chart61.sparse_dir' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Chart61.normalize' depends on axioms: [propext, Quot.sound]\n'Chart61.upper_iff' depends on axioms: [propext, Quot.sound]\n'Chart61.noSquare_iff' depends on axioms: [propext, Quot.sound]\n'Chart61.faceCount_move' depends on axioms: [propext, Quot.sound]\n'Chart61.dirCount_move' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 4.812,
+      "peak_bytes": 591994880,
+      "sha256": "af3cd3c898de45a696c6df4d3cc8fad112c56c68a09aaaad0275524fe8748cd9"
+    },
+    "Triad59": {
+      "wall_s": 16.931,
+      "output": "'Triad59.starSeven' depends on axioms: [propext]\n'Triad59.shoreTwentyOne' depends on axioms: [propext, Quot.sound]\n'Triad59.independent_cover' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 16.891,
+      "peak_bytes": 2785316864,
+      "sha256": "4ee852e66d4a99dc675b9e3c7187d1b3a6c479c64c3462ef4a35f9fc2c3795f7"
+    },
+    "Shore19": {
+      "wall_s": 3.507,
+      "output": "'Shore19.cutNineteen' depends on axioms: [propext]\n'Shore19.symmetricIntersection' depends on axioms: [propext, Quot.sound]\n'Shore19.twoCases' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shore19.lowerOutside' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shore19.prefixTwelve' depends on axioms: [propext, Quot.sound]\n'Shore19.fourthMustShare' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shore19.sixThrough' does not depend on any axioms\n'Shore19.sharedAtMostOne' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 3.547,
+      "peak_bytes": 518807552,
+      "sha256": "95237ec5098d4e895a39a7f617f2a247be70b5ee6a03405242cc6ffd17b0cbc0"
+    },
+    "Boundary61": {
+      "wall_s": 10.216,
+      "output": "'Boundary61.internalBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Boundary61.sixSlices' does not depend on any axioms\n'Boundary61.fiveSlices' does not depend on any axioms\n'Boundary61.squareCharge' depends on axioms: [propext]\n'Boundary61.fiveFace' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Boundary61.uniformFour' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 10.141,
+      "peak_bytes": 1463365632,
+      "sha256": "1b0b8ab859845bddf96d183c61f3e9c9a93e19b9f80bdf8f72c46614c2442873"
+    },
+    "Rank61": {
+      "wall_s": 4.395,
+      "output": "'Rank61.twoLayerIncidence' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Rank61.threeCover' depends on axioms: [propext]",
+      "cpu_s": 4.406,
+      "peak_bytes": 668299264,
+      "sha256": "7571ca54bf1e0f2d85828ad790d4525860783d6e82a1153173b08a6848aa734e"
+    }
+  },
+  "wall_s": 118.058,
+  "cpu_s": 117.078,
+  "peak_single_bytes": 4882096128
+}

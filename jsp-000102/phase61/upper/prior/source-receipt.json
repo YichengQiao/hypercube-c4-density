@@ -1,0 +1,15 @@
+{
+  "q8-pricing-inputs.tar.gz": {
+    "bytes": 23945992,
+    "sha256": "2111648cdc216739310100011af9439f9f02006eeec235c444f786036f663338"
+  },
+  "q8-traces.tar.gz": {
+    "bytes": 185004509,
+    "sha256": "8497565d7699e8d5733df1cc0f7ea5a88369f9d2132d911ad09698a471f0d28b"
+  },
+  "source": {
+    "git_revision": "47fa353234ddb9adeab83dd91abbae16e649a52b",
+    "q8_git_blobs_checked": 72,
+    "bytes": 14071503
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "author_stage": "q4",
+  "stdout": [
+    "PASS: exact separation margin 782808475930428709/4209067950080000000000.",
+    "PASS: complete Q4 maximization."
+  ],
+  "criterion": {
+    "status": "PASS",
+    "check": "exact separation arithmetic against the supplied Q4 transcript",
+    "delta": "92993/500000000",
+    "query_max": "-13/22400000000",
+    "uniform_error": "529874002317/601295421440000000000",
+    "alpha_max": "276661617/1027604480000000000",
+    "beta_max": "1/250000000",
+    "exact_safe_margin": "782808475930428709/4209067950080000000000",
+    "oracle_raw_maximum": -37440,
+    "oracle_stdout_sha256": "94d36eb5aacd7bcb9d1f62fa95a46fb9ce37a7d59198da285043504ab7fc7195",
+    "matrix_sha256": "1a909bcc59b9ff22c679fc0d2c0ffed6e6a145e83688053793319e746feee372",
+    "linear_sha256": "1c2c16f76a493f9b171a145d7748b7993b1e092a5716524f43f9d6ef03c02506"
+  },
+  "query_hashes": {
+    "oracle_linear.txt": "1c2c16f76a493f9b171a145d7748b7993b1e092a5716524f43f9d6ef03c02506",
+    "oracle_matrices.txt": "1a909bcc59b9ff22c679fc0d2c0ffed6e6a145e83688053793319e746feee372"
+  },
+  "full_oracle_log": [
+    "INDEPENDENT_RAW_FUNCTIONAL D_metadata=1 target_metadata=-1 denominator_metadata=64512",
+    "MATRIX_MAX_ABS face=4998062567 vertex=4112566526",
+    "ABSOLUTE_SCORE_BOUND 645539045695488 less_than_int64=1 accumulator_bits=128",
+    "FLAG_COUNT root=0 count=240",
+    "FLAG_COUNT root=1 count=212",
+    "FLAG_COUNT root=3 count=190",
+    "FLAG_COUNT root=6 count=187",
+    "FLAG_COUNT root=7 count=170",
+    "Q3_LEGAL_BY_SIX_SQUARE_TESTS 2902",
+    "ORDERED_LAYER_PAIRS 8421604",
+    "PAIR_ORBITS 90179",
+    "ORBIT_CARDINALITY_SUM 8421604",
+    "ORBIT_HISTOGRAM 1:1 3:1 4:2 6:8 8:9 12:46 16:15 24:355 32:11 48:4216 96:85515",
+    "PROCESSED_PAIR_ORBITS 90179",
+    "LEGAL_MARKED_COMPLETIONS 13150453",
+    "EDGE_HISTOGRAM 0:1 1:9 2:45 3:187 4:776 5:3184 6:12020 7:40041 8:115608 9:286984 10:609716 11:1103989 12:1694369 13:2187019 14:2347669 15:2063163 16:1452446 17:795085 18:324838 19:93594 20:17616 21:1954 22:131 23:8 24:1",
+    "EXACT_RAW_MAX -37440",
+    "WITNESS_MASK 146532333",
+    "MAXIMIZING_MARKED_COMPLETIONS 3",
+    "LITERAL_WITNESS_SCORE -37440",
+    "LITERAL_COMMON_NEIGHBOR_CHECK PASS",
+    "WITNESS_ALL_Q4_ISOMETRIES 384 PASS",
+    "COMPARISON_WITNESS_MASK 3923956094",
+    "COMPARISON_WITNESS_RAW_SCORE -1208920334000",
+    "RAW_MAX_COMPARISON_4924508303670 DIFFERENT",
+    "WITNESS_EDGE_LIST 0-1 0-4 1-3 2-3 2-6 3-7 4-5 4-6 5-7 8-10 8-12 9-11 9-13 10-11 11-15 12-13 12-14 14-15 3-11",
+    "ELAPSED_SECONDS 7.87447",
+    "STATUS COMPLETE_LEGAL_Q4_MAXIMUM"
+  ],
+  "parent_cpu_s": 0.003042099999999999,
+  "child_cpu_s": 9.564608,
+  "child_peak_KiB": 150992,
+  "wall_s": 10.949604133013054
+}

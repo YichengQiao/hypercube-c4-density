@@ -1,0 +1,29 @@
+{
+  "author_stage": "reconstruct",
+  "stdout": [
+    "PASS: exact separation margin 782808475930428709/4209067950080000000000.",
+    "PASS: exact reconstruction matches both Q4 query files."
+  ],
+  "criterion": {
+    "status": "PASS",
+    "check": "exact separation arithmetic against the supplied Q4 transcript",
+    "delta": "92993/500000000",
+    "query_max": "-13/22400000000",
+    "uniform_error": "529874002317/601295421440000000000",
+    "alpha_max": "276661617/1027604480000000000",
+    "beta_max": "1/250000000",
+    "exact_safe_margin": "782808475930428709/4209067950080000000000",
+    "oracle_raw_maximum": -37440,
+    "oracle_stdout_sha256": "2cf205f95bb85584a2093947517cd069263c69a14b96f3b6c28c0b6976ec2808",
+    "matrix_sha256": "1a909bcc59b9ff22c679fc0d2c0ffed6e6a145e83688053793319e746feee372",
+    "linear_sha256": "1c2c16f76a493f9b171a145d7748b7993b1e092a5716524f43f9d6ef03c02506"
+  },
+  "query_hashes": {
+    "oracle_linear.txt": "1c2c16f76a493f9b171a145d7748b7993b1e092a5716524f43f9d6ef03c02506",
+    "oracle_matrices.txt": "1a909bcc59b9ff22c679fc0d2c0ffed6e6a145e83688053793319e746feee372"
+  },
+  "parent_cpu_s": 0.006214051999999998,
+  "child_cpu_s": 2.56543,
+  "child_peak_KiB": 205464,
+  "wall_s": 11.279285053999047
+}

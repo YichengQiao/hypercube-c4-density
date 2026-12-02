@@ -1,0 +1,21 @@
+{
+  "checked": {
+    "layers": [
+      4,
+      3960,
+      7461
+    ],
+    "literal_Q4_masks": 1288,
+    "positive_Q8": 682,
+    "crossing_witness_faces": 560,
+    "actual_cross_raw_sum": -134913086093696,
+    "rooted_cross_upper": -30795848865800,
+    "example_margin": "9318752641486121839/12627203850240000000000",
+    "uniform_margin": "9659877186405103181/37881611550720000000000"
+  },
+  "cost": {
+    "cpu_s": 1.729,
+    "wall_s": 3.606,
+    "peak_KiB": 154532
+  }
+}

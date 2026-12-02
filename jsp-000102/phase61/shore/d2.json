@@ -1,0 +1,16 @@
+{
+  "distance": 2,
+  "upper_shores": 1232,
+  "upper_representatives": 1158,
+  "H": {
+    "13": 1058,
+    "11": 100
+  },
+  "counts": {
+    "labelled_lower": 60152,
+    "A_parity": 8265,
+    "min9": 5777
+  },
+  "classes": 4020,
+  "sha256": "af7eb611a563da1eed3e154a8958ae4ad5db6e562ee4af8f161c3315af3ba5bf"
+}

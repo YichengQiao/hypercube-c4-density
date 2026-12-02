@@ -1,0 +1,172 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=20mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks,pdfauthor={yicheng qiao},pdftitle={Excluding unate crossing masks in the three balanced 683-edge profiles of the eight-cube}]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\newtheorem{theorem}{Theorem}
+\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Excluding unate crossing masks in the three\\[3pt]balanced 683-edge profiles of the eight-cube}\\[7pt]
+yicheng qiao\\[3pt]3 December 2026
+\end{center}
+\begin{abstract}
+Consider the direction profiles $(88,85^7)$, $(87,86,85^6)$ and
+$(86^3,85^5)$ of a square-free subgraph of the eight-cube. For each
+choice of crossing axis we exclude every missing-edge mask that can
+become a downset by complementing coordinates. An incidence count over
+21 pairs of transverse axes contradicts the face capacities by at
+least three units. The argument uses the known square-free capacities
+56 and 132 of the five- and six-cubes.
+For the first profile we also give 184 refuted local formulas for two
+distance triples in a finite repair catalogue. The existence of any of
+the three profiles, and the extremal value 682 versus 683, remain open.
+\end{abstract}
+
+\section*{The direction condition}
+Write $d_i$ for the number of selected edges parallel to axis $i$. A
+closed walk in a cube flips each coordinate an even number of times.
+In a simple cycle of length four the flips must alternate between two
+distinct axes, since successive equal flips revisit a vertex. Thus it
+suffices to test the $\binom82 2^6=1792$ coordinate squares among the
+$8\cdot 2^7=1024$ edges. Deleting a selected edge preserves square
+freeness, so the 683-edge threshold is equivalent to existence at
+exactly 683. The current interval is $[682,683]$~\cite{zhou,minamoto}.
+If all eight counts are at least 85, their excesses over 85 sum to
+three. Sorting gives exactly the three profiles in the abstract
+(\lean{Q8Directions.counterexample_profile}).
+
+Fix any crossing axis, identify its edge positions with $Q_7$, and
+let $M$ be the positions at which the crossing edge is missing. A
+mask is \emph{unate} if some independent choices of coordinate
+complements make $M$ a downset for inclusion of supports.
+Equivalently, in each fixed transverse direction all transitions
+across its parallel edges have a consistent sign; constant
+directions allow either sign.
+\begin{theorem}\label{th:main}
+If a square-free graph on $Q_8$ has 683 edges and $d_i\ge85$ for
+every $i$, its missing-edge mask is non-unate along every crossing axis.
+\end{theorem}
+The signed statement for an arbitrary physical crossing axis is
+\lean{Chart61.no_unate_holes}. Its standard chart is
+\lean{Monotone61.no_downset}. Both expose the five- and six-face
+bounds. Relabelling the crossing axis and complementing
+transverse coordinates permute the physical edges, squares and faces.
+It therefore suffices to exclude a downset in the standard chart.
+
+\section*{Proof by charging pairs of transverse axes}
+Write $h$ for the crossing count. Thus $85\le h\le88$ and
+$m=|M|=128-h$ lies between 40 and 43. Suppose $M$ is a downset.
+For transverse axes $i,j$ write $E_{ab}$ for the edges within the
+six-face at $(x_i,x_j)=(a,b)$ and $u_{ab}$ for its missing crossing
+positions. The four counts sum to $683-d_i-d_j\ge510$ because the
+other six directions have at least 85 edges each. Each count is at most
+132, so all four are at least 114. If $u_{11}=0$, its 32 crossing
+edges permit at most one of each pair of horizontal copies of the 80
+edges of the projected five-cube. This gives $E_{11}\le112$, a
+contradiction. Thus $M$ meets every $11$-cell. Downward closure forces
+all 29 vertices of weight at most two into $M$.
+
+In the $00$-cell the two horizontal five-cubes each have at most 56
+edges, so $E_{00}+u_{00}\le144$. In the $11$-cell orient each
+horizontal slot upward by support inclusion. Two occupied copies need
+a hole at one of the crossing endpoints; downward closure gives one
+at the lower endpoint. A lower endpoint of weight $r$ has $7-r$
+outgoing slots. Adding the $32-u_{11}$ crossing edges gives
+\[
+ E_{11}\le 112+\sum_{v\in M\cap11}(6-|v|).
+\]
+Together with the two mixed six-face bounds this proves
+\[
+ (683-d_i-d_j)+u_{00}+\sum_{v\in M\cap11}(|v|-6)\le520.
+\]
+Sum over the 21 pairs. Every crossing edge is counted 21 times and
+every transverse edge 15 times. A hole of weight $r$ has total price
+$f(r)=\binom{7-r}{2}+(r-6)\binom r2$. Consequently
+\[
+  15\cdot683+6h+\sum_{v\in M}f(|v|)\le 10920.                 \tag{1}
+\]
+The prices in rank order are $21,15,6,-3,-9,-9,0,21$.
+The first 29 holes contribute 252. A five-set in $M$ would force
+16 additional subsets of size at least three, exceeding $m\le43$.
+If $n_r$ is the number of weight-$r$ holes, then $n_4\le n_3$:
+each four-set has four triples and each triple has at most four
+one-point extensions. Hence the remaining $m-29$ holes have
+average price at least $-6$, in the sense that their total is at
+least $-6(m-29)$. Inserting $\sum f\ge426-6m=6h-342$ into (1)
+gives $15\cdot683+12h\le11262$. At $h=85$ its left side is 11265.
+This proves Theorem~\ref{th:main}.
+
+\section*{Independent finite evidence for profile $(88,85^7)$}
+Here the additional assumptions concern the earlier 53-even-square
+catalogue: minimum directional defect nine, opposite facet defects
+16 and 28, a minimum repair of size 15 and a normalized decomposition
+using minimum seven-cube repairs of sizes four and eight in the two
+facets and three crossing toggles.
+Let $S$ be the three crossing positions and suppose just one pair is
+adjacent. Its distances have the form $(1,d,d+1)$, $2\le d\le6$.
+An isometry sends $S$ to the origin, its first neighbour, and a
+weight-$d$ vertex avoiding that first bit. The seven-cube edge
+boundary $C$ of the three positions has size 19. For the upper
+repair $B$ put $H=B\mathbin{\triangle} C$. The lower repair $U$
+satisfies $|U\mathbin{\triangle}H|=9$. Thus $(|H|,|B\cap C|,|U\cap H|)$
+is $(11,8,3)$ or $(13,7,4)$ (\lean{Shore19.twoCases}). A minimum upper repair has maximum
+degree three, since toggling a full star preserves its square
+parities and a star with four occupied edges shortens the repair.
+
+Two enumeration orders compare the upper repairs as labelled edge
+sets. Lower placements are tested for facet syndrome, profile parity
+and minimum directional defect. Canonicalization compares the full
+53-square syndrome under cube isometries. The resulting counts are
+\[
+\begin{array}{c|rrrrr}
+ d & 6&5&4&3&2\\\hline
+ \text{upper orbits}&41&160&312&418&1158\\
+ \text{syndrome classes passing the filters}&31&153&342&484&4020
+\end{array}
+\]
+For the first two columns all 184 physical formulas are unsatisfiable.
+Six already occur in the prior split ledger. The other 178 extend it;
+4,428 distinct previously unrefuted syndromes remain in the last three columns.
+Each formula enforces the target parity on touched squares, forbids
+full even target squares, and adds odd-parity clauses on disjoint squares
+whose edges already occur. Two further necessary inequalities count
+empty target squares and full squares in the union with the repair.
+The companion README details the finite clause semantics, the
+whole-formula proofs, their trust assumptions and the unpriced columns.
+This statement concerns only the named normalized repair cases.
+Separately a layer construction examined 391 new seven-cube isometry
+classes of sizes 298 to 300. Among the tested pairs matching the seven
+horizontal counts of A, the best gluing had 76 crossing edges and
+674 edges in all. An explicit 683-edge control contains 22 squares.
+
+\section*{Formal and computational record}
+\raggedright
+The main price inequality is \lean{Incidence61.normalized_bound}.
+The physical inputs are \lean{Partition61.partition},
+\lean{Capacity61.cell00} and \lean{Capacity61.cell11_global}.
+The low-rank condition and the price lower bound are
+\lean{Incidence61.low_filled} and \lean{MonoRank61.bound}.
+The printed assumptions of the combined theorem are \lean{propext},
+\lean{Classical.choice} and \lean{Quot.sound}. Sizes and physical axes
+agree with the 1,024-edge ordering by \lean{Partition61.canonicalEdges}
+and \lean{Partition61.canonicalDir}. Finite LRAT reflections have an
+additional native-evaluation assumption recorded separately per row.
+The public upper bound 683 is used by citation; the 682-edge witness
+has an independent exhaustive square check. No graph with 683 edges
+and zero squares or general upper bound 682 was obtained.
+\begin{thebibliography}{9}
+\bibitem{zhou} Z. Zhou et al., \emph{The Extremal Number
+$\mathrm{ex}(Q_7,C_4)$ and Further Bounds for $C_4$-Free Hypercube
+Subgraphs}, arXiv:2611.27284v2 (2026).
+\url{https://arxiv.org/abs/2611.27284v2}.
+\bibitem{minamoto} M. Minamoto, \emph{C4-free hypercube constructions},
+including the explicit eight-cube certificate, commit
+\texttt{918025df85b509c4311675e0d1ba65f26f23d98d}.
+\url{https://github.com/minamominamoto/c4free-hypercube}.
+\end{thebibliography}
+\end{document}
+

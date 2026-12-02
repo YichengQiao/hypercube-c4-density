@@ -1,0 +1,17 @@
+{
+ "checked": {
+  "labelled": {
+   "298": 158,
+   "299": 160,
+   "300": 74
+  },
+  "distinct_edge_sets": 392,
+  "last": "done 18000 411 392 1601 158 160 74",
+  "sha256": "ed225e78a16b2ccbf2aace428e81f2a0569252452f03cb4edbf9c673eb28e669"
+ },
+ "cost": {
+  "cpu": 3.566,
+  "wall": 4.565,
+  "peak_KiB": 130092
+ }
+}

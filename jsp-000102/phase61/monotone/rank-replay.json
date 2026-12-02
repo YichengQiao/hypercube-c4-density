@@ -1,0 +1,15 @@
+{
+ "checked": {
+  "source_sha256": "a7af79636e4b37b407277ebe9f41f4e1b3e46e0f9617fee78f4815d3c7afae57",
+  "stdout": [
+   "'MonoRank61.no_high' depends on axioms: [propext, Quot.sound]",
+   "'MonoRank61.bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+ },
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "cost": {
+  "cpu": 5.281,
+  "wall": 5.315,
+  "peak_KiB": 622952
+ }
+}

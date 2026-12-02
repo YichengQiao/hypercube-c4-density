@@ -1,0 +1,174 @@
+{
+  "author_stage": "q6",
+  "stdout": [
+    "PASS: 27 Q6 inputs reconstructed, 4,578,141 RUP additions checked."
+  ],
+  "cases": [
+    {
+      "name": "q6_fullstar_d4",
+      "cnf": "5fb1879495f4c2eeaa56acb6ff1124c296c32afaaa0ce3080d6620da858eb25d",
+      "trace": "13beccfc810ba6f083f325a33dd6cf637441eebf580fa4a6519d16d8694033ce",
+      "additions": 3337
+    },
+    {
+      "name": "q6_fullstar_d6",
+      "cnf": "4ee4f42ea1bfe896cc2b9d91210291aea9331cf9aebe0be799df21cdb4fa0e96",
+      "trace": "0e883dd62a9bd41cb8504bdae96ee20254e0dff2fe8bd4a431b8100f4cf182c6",
+      "additions": 75440
+    },
+    {
+      "name": "q6_gate_blocked_one",
+      "cnf": "9c8210c046155a915ec1f2e0820a60768a99f60586d3c0a178baedfbbb74af6d",
+      "trace": "3978b9e90fee6cb9d6348b39c67363eaa50285364c1f4875a9b1e825e87e4a88",
+      "additions": 6530
+    },
+    {
+      "name": "q6_gate_four_full_one",
+      "cnf": "ea38a8805599ed0d16b0b12b543c8b33231b51f29b554c99b1805285b33af24a",
+      "trace": "8b1f9260ff09f93e698cae3bccbf5d7e6e9ae97c16fd586cebbcb53358e366bc",
+      "additions": 75796
+    },
+    {
+      "name": "q6_gate_four_full_two",
+      "cnf": "6802d6bfad19e0ac5f13778b234c847ac2b00d48d9cb04060a891bb8cadb2c72",
+      "trace": "70fb76e02308f7a996fe1b93a464c38507e8018976b6a757e9346cb7b9bfe0e0",
+      "additions": 1547
+    },
+    {
+      "name": "q6_gate_three_full",
+      "cnf": "fd72ab005c8964478642458a84055ead0e6bf6024ae2686d68be5339c6317047",
+      "trace": "199ca5b4c223a7d508666a452cf795ca2bb64c8fd2ac637281a5520ef3d4fca6",
+      "additions": 115805
+    },
+    {
+      "name": "q6_low2_hole_m13_b0_six2",
+      "cnf": "5d270265bf2a2dc6aade261056d839207bdbc1375424d6795b497ee734eee4da",
+      "trace": "0565184dba73dd508f3736a99b1d98c4910116cc677bb41f7573c17b2741674c",
+      "additions": 246184
+    },
+    {
+      "name": "q6_low2_hole_m13_b16_six2",
+      "cnf": "6692333aa47c5120f58871f46cb7a28a8061b05dcc7459a96e73fa900501beb3",
+      "trace": "37d563a93535b1a316d1831421fda759afc0bb9eab7d4a5d69b66f884e5c56af",
+      "additions": 201654
+    },
+    {
+      "name": "q6_low2_hole_m13_b18_six2",
+      "cnf": "426fed3443a63efbd3c5993cc35f2cb547980d21c381b2766d9fb0f632e64a88",
+      "trace": "07e13b8d0fcb1ee6a6b50655c11a016f0c60e961d303322af759af3bb221d68b",
+      "additions": 158385
+    },
+    {
+      "name": "q6_low2_hole_m13_b2_six2",
+      "cnf": "022f64757d8999ed9d9e294805a78f65695b4b8e0735c4b73885c1c0bfea7814",
+      "trace": "534b086059f10075ddc29cdbfaa93923faba3e5ab7d78e63a57d1dc11d9ed8d5",
+      "additions": 208056
+    },
+    {
+      "name": "q6_low2_hole_m13_b48_six2",
+      "cnf": "2dddf3070cf6d1c7c66a46ae3e6b8c50dd0ec2c37e385afc0fdc2a730eee217e",
+      "trace": "bf6712a9c181ee2d6d6fa35455e448bd5143956d6d3947cd9393d998584116ab",
+      "additions": 188896
+    },
+    {
+      "name": "q6_low2_hole_m13_b50_six2",
+      "cnf": "6a5ebb44b6841a287b5d3243ae36903d5024d51f2b4f43328950f896d59db63a",
+      "trace": "13de2fe6a38fc50aa1c44c3109428c4028624722d47213fb0a2244e826f49d5a",
+      "additions": 219424
+    },
+    {
+      "name": "q6_low2_hole_m28_b0_six2",
+      "cnf": "19311fd4ad8a042c6dc6f54ab7f0dc64927d1ae673db3fda12e9376e32430631",
+      "trace": "93fe663294ab1eda53ec2129379c1dd91152c4505f2634f6437151e1a93300f0",
+      "additions": 326475
+    },
+    {
+      "name": "q6_low2_hole_m28_b1_six2",
+      "cnf": "4c1cb36c2dc2be9245d12995ce18f33d0fe7e6a09eb6a9738b904e5e352a0556",
+      "trace": "f26b3e87782c52b1863220602a254de9cc753d792a1ceee09fef6818c129568b",
+      "additions": 203730
+    },
+    {
+      "name": "q6_low2_hole_m28_b32_six2",
+      "cnf": "22806f0b568d20c29906222d086d7b03f1d3ce7fc798c76f75bcd1430f5430a9",
+      "trace": "36f00f663607da3a999b69beedfe506682c1bd5507d551e5104dc08be20cae5b",
+      "additions": 203378
+    },
+    {
+      "name": "q6_low2_hole_m28_b33_six2",
+      "cnf": "0c492bb7fbf103cdc924d535d4d8c1af0799063b5e0f213b37efc7b45fffa418",
+      "trace": "54aa584c20b9a5c7464971f99c3128f75fb0a403406c9f1839fe92105142252a",
+      "additions": 144825
+    },
+    {
+      "name": "q6_low2_hole_m28_b35_six2",
+      "cnf": "1d7217da9d7bce29a8f586ebb3b754b0763dbea407efb90d5aad2f70c7cb6211",
+      "trace": "7dedace7a88305fc3d42cd3bec4b64fd68ecb3ae9c9788decefdb7199af3c238",
+      "additions": 197805
+    },
+    {
+      "name": "q6_low2_hole_m28_b3_six2",
+      "cnf": "140518d05d26548fc36026237ce2cc3c4de2184140a6a8bf1fe299c28c249bc1",
+      "trace": "ae1cb25adc15b454ca201f640e5a419a16bb3592fd6545a7f4e3f5f9a2b9e7ce",
+      "additions": 205823
+    },
+    {
+      "name": "q6_low2_hole_m7_b0_six2",
+      "cnf": "0de8e2aa72249bc9c06ff934966d0102c1816d66b785b47106f96f8efd0b90d3",
+      "trace": "0b3797572c7f0393733a4a020de3bdd004e58b87f641bbd5cf2a1e8f56dcf652",
+      "additions": 560775
+    },
+    {
+      "name": "q6_low2_hole_m7_b24_six2",
+      "cnf": "0282a68ca7f7ab5a35062691618952bc4da96120f5b9659ad57a2d02573dc4a4",
+      "trace": "d6c020ef2f6f0638b3cd141af3b371eb367dce758de71cc0710525e73a44cd40",
+      "additions": 168516
+    },
+    {
+      "name": "q6_low2_hole_m7_b56_six2",
+      "cnf": "26e456cc8c38fb935fab4c8e1a60de4694178045830ea122c19ed4aea6f30402",
+      "trace": "c66b3ace0ebb6423503e66a0ef0dc268c75d344f4ba55ff2e60f885a2419d48e",
+      "additions": 257440
+    },
+    {
+      "name": "q6_low2_hole_m7_b8_six2",
+      "cnf": "47401889a5d376b6aa645425e3cf073a86440d758022bdb34e280121e077e9fb",
+      "trace": "5b498d7f8fc0926e07aef5c49ce8f02950574d39baa2c0a47eaa0628b87eaf57",
+      "additions": 222768
+    },
+    {
+      "name": "q6_one_hole_b24",
+      "cnf": "87d9c1259e1797cbb5c50ffdb36d8f85727fa39b9541c1e3a06d020f23a3183f",
+      "trace": "68a98993268d7ec11b08b9b53fb2910e745fe5a3f98a493f46fb5a3c8f909744",
+      "additions": 30488
+    },
+    {
+      "name": "q6_one_hole_b56",
+      "cnf": "6c770a1867634c079081d73d66bd63a8ad349b8f00711601f1f5bd58cb24c3a5",
+      "trace": "0b24db5196db160ef9bfbc356b54b1add6b7637239b0a6cf422dbd0afcd936f1",
+      "additions": 58600
+    },
+    {
+      "name": "q6_one_hole_b8",
+      "cnf": "b41ea9959a72b1b526c3a308d7fd502b4f6e9181bd4132c9e4bd0f8a36450789",
+      "trace": "93257681858d51b1d2798eea13b6355adf60236181aa23172f5e694ba2cf6bda",
+      "additions": 60247
+    },
+    {
+      "name": "q6_one_low_full_r2",
+      "cnf": "7a31597137ae98f6eb413974d478e755f144f1c375bd83e472b8948e93818282",
+      "trace": "cfaeb98f8c5dcdbf33b20d7ce2548493694288e23caa8895ae268324aef15d36",
+      "additions": 407926
+    },
+    {
+      "name": "q6_star159_c4",
+      "cnf": "dcf5b89039175ccb57ccf522b5295c03fd47b300bef4e35c88480212e19d1be1",
+      "trace": "6931036065cf90e86400272738cbee159e25f24be21a79a6aa2e4f6f89c9f95d",
+      "additions": 28291
+    }
+  ],
+  "parent_cpu_s": 0.026396443999999998,
+  "child_cpu_s": 496.82445,
+  "child_peak_KiB": 231212,
+  "wall_s": 269.0864348739997
+}

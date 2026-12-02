@@ -1,0 +1,23 @@
+{
+  "profile": [
+    88,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85
+  ],
+  "physical_variables": 1024,
+  "parent_sha256": "ecbeb0211d8b04ef770885dd832bc74c6c45c8b23a975bba771c2c88403ce9f4",
+  "original_variables": 3056,
+  "original_clauses": 17664,
+  "auxiliary_variables": 280,
+  "additional_clauses": 4720,
+  "variables": 3336,
+  "clauses": 22384,
+  "suffix_sha256": "be5a76355762cb9797bcf4f5bba534ce3f5e42ef3398e4997a2ae45706568e54",
+  "dimacs_sha256": "b7db66c75d2ddfea26c6b0ae0c46ffe737e767d74ef21d0ae026477a66c87562",
+  "dimacs_bytes": 592497
+}

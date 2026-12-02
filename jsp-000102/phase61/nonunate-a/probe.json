@@ -1,0 +1,14 @@
+{
+  "solver": "Glucose4",
+  "cpu": 3.9844,
+  "elapsed": 4.0432,
+  "timeout_seconds": 4.0,
+  "status": "UNKNOWN",
+  "dimacs_sha256": "b7db66c75d2ddfea26c6b0ae0c46ffe737e767d74ef21d0ae026477a66c87562",
+  "statistics": {
+    "restarts": 1786,
+    "conflicts": 302974,
+    "decisions": 1362587,
+    "propagations": 12691704
+  }
+}
