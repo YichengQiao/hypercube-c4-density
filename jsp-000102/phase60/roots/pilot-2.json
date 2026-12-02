@@ -1,0 +1,11 @@
+{
+  "chart": 2,
+  "variables": 49242,
+  "clauses": 382798,
+  "dimacs_bytes": 9633500,
+  "sha256": "5c055a92c9c0a3bc4a614f18ad67cfebc92e7d0626bf10f5b9c5b3cd5f7483dd",
+  "status": "UNKNOWN",
+  "wall_timer_seconds": 1.0,
+  "conflicts": 62496,
+  "cpu_seconds": 1.614
+}

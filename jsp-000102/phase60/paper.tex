@@ -1,0 +1,48 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks,pdfauthor={yicheng qiao},pdftitle={Twenty six-face count patterns in the regular branch of Q8 profile (88,85,85,85,85,85,85,85)}]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\newtheorem{thm}{Theorem}
+\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Twenty six-face count patterns in the regular\\[3pt]
+branch of the eight-cube profile \((88,85^7)\)}\\[7pt]
+yicheng qiao\\[3pt]3 December 2026
+\end{center}
+\begin{abstract}
+We give a twenty-state parametrization of four six-face counts in the regular-tournament branch of the eight-cube direction profile \((88,85^7)\). If all dense counts are 129, then every light-normal facet has 298, 299 or 300 edges, and no member of a tested 8,254-facet catalogue can occur. Separately, an unrestricted matching calculation over one 304-edge seven-cube graph and 131 prescribed 299-edge graphs bounds all their two-layer constructions by 678. The 683-edge existence problem remains open.
+\end{abstract}
+\section*{Four counts with fixed normals}
+For a pair of directions of size 85, the four orthogonal six-faces of the eight-cube have 513 edges in total. A six-face is dense when it contains at least 129 edges. The earlier Lean theorem \lean{Unique59.physicalDichotomy} shows that if no heavy-direction geometric edge lies in seven dense light-pair faces, every light pair has exactly one dense quadrant. Its location is determined by a regular tournament after coordinate reversals. This is the regular branch. Use the published six-cube upper bound \(\mathrm{ex}(Q_6,C_4)=132\) as an input.
+\begin{thm}
+For every light pair in the regular branch, after placing the dense cell first, the four counts are
+\[
+  (129+x+y+z,\ 128-x,\ 128-y,\ 128-z),
+  \qquad x,y,z\ge0,\quad x+y+z\le3 .
+\]
+For a given ordering the deficits are unique, and there are twenty ordered triples.
+\end{thm}
+The three small cells have size at most 128. Subtracting their sizes from 513 gives the displayed dense count, which is at most 132. The physical existence, uniqueness and enumeration declarations are \lean{Tournament60.physicalTables}, \lean{Tournament60.codeUnique} and \lean{Tournament60.twenty}. These are necessary count patterns; no realization is asserted for an individual pattern.
+
+Write \(E\) for the size of a light-normal seven-facet and \(h\) for its heavy-direction count. Its 14 six-faces count each edge six times. Omitting the two six-faces with heavy normals counts each heavy edge six times and each other edge five times, giving \(5E+h\). The physical double count is \lean{Facet60.physicalRows}.
+
+\newpage
+\section*{A smaller case for the global decision}
+Let \(m\) be the largest dense light-pair count. Exactly three of the 12 light-normal six-faces in a fixed light-normal seven-facet can be dense. Its two heavy-normal six-faces have size at most 132. It follows that \(6E\le3m+9\cdot128+2\cdot132\). For \(m=129,130,131,132\) this bounds \(E\) by \(300,301,301,302\), respectively. When \(m=129\) the 12 light-normal counts sum to \(3\cdot129+9\cdot128=1539\). The opposite facet contains \(598-E\) edges. Thus the only ordered pairs \((E,h)\) are \((298,49),(299,44),(300,39)\). The arithmetic implications are \lean{Tournament60.facetUpper} and \lean{Tournament60.at129}.
+
+Of 8,254 catalogue layers, 8,161 have between 296 and 302 edges. The twenty-state constraints and the three-dense-face condition leave 761 layer types before the opposite facet is chosen. Requiring \(m=129\) leaves zero. Graphs outside the catalogue remain possible. The three global tournament charts have coordinate automorphism groups of orders 7, 3 and 21. Direct permutation enumeration partitions their 21 dense faces into 3, 7 and 1 orbits, respectively. In the last chart any densest face can be moved to a fixed position. This operation moves the whole graph and assumes no symmetry of its chosen edges. The \(m=129\) formula for that chart has 49,242 variables and 382,798 clauses. Its one-second search returned UNKNOWN.
+
+\section*{Independent two-layer experiment}
+Generate an all-odd 304-edge graph \(H\subseteq Q_7\) by vertex switches. Let \(K\) range over 131 specified 299-edge seven-cube graphs. For intact layers a set of vertical edges is square-free exactly when its positions form an independent set of \(H\cap K\). This bipartite graph has independence number \(128-\nu(H\cap K)\), where \(\nu\) is the maximum matching size. Removing one horizontal edge decreases the matching number by at most one; it cannot increase the combined optimum. Testing all \(131\cdot 2^7 7! = 84{,}510{,}720\) relative positions gives minimum matching size 53, attained. Thus even with arbitrary deletions the family optimum is \(304+299+128-53=678\).
+
+For horizontal direction counts \((88,85^6)\), five horizontal deletions are required. Enumerating the possible deletions from the two prescribed parent layers gives residual matching number at least 52. The five attaining edges belong to both parents; one can remove either copy of each. The 32 resulting witnesses realize all six ordered layer splits from \(299+299\) to \(304+294\), each with 76 vertical edges and 674 edges in total. All 1,792 squares were inspected for each witness. This covers this family of parents; other choices of parent layers remain open.
+
+\smallskip\noindent
+The input upper bounds and earlier project are identified in the \href{https://github.com/YichengQiao/hypercube-c4-density}{project repository} and in \href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2}. The \texttt{tournament}, \texttt{roots} and \texttt{layers} supplements contain the counts, code, source locks and actual edge tables for the respective calculations.
+\end{document}
+

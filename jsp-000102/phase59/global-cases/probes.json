@@ -1,8 +1,10 @@
 {
   "solver": "Glucose4",
+  "python_sat": "1.9.dev25",
+  "system": "Linux",
   "conflict_budget": 100,
   "wall_timer_seconds_per_search": 0.3,
-  "cpu_seconds": 24.875,
+  "cpu_seconds": 4.394,
   "rows": [
     {
       "group": "seven_faces",
@@ -21,7 +23,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "5df265de5aa69dfd84db78db2cdf9cd90e347525835824458c16875cfeed43f3",
-      "conflicts": 29910,
+      "conflicts": 880,
       "status": "UNKNOWN"
     },
     {
@@ -31,7 +33,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "f0fb2651feb83d3ee914ac3de51d9d8ad38e92554d0f15898de0fc04a1579452",
-      "conflicts": 28885,
+      "conflicts": 1453,
       "status": "UNKNOWN"
     },
     {
@@ -41,7 +43,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "63f49755775944bf20c6546b0afb1ea2a5c638701de0c6e225ceb4fbd0c2bc9b",
-      "conflicts": 27929,
+      "conflicts": 1098,
       "status": "UNKNOWN"
     },
     {
@@ -51,7 +53,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "cfcd1320273932f3d1f7e594197ca91737fb82676b404d14bf4b57389838bc92",
-      "conflicts": 29290,
+      "conflicts": 890,
       "status": "UNKNOWN"
     },
     {
@@ -61,7 +63,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "e45483efc4c7ee086b1ef688f8538c1d8053581f97a4049e68accef9edf9423c",
-      "conflicts": 28616,
+      "conflicts": 1199,
       "status": "UNKNOWN"
     },
     {
@@ -71,7 +73,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "4cc51d140004d2f7836b68bc99acad2ba09fdbbb2c0d3fdb768ac3f7cb35bb9c",
-      "conflicts": 29166,
+      "conflicts": 1112,
       "status": "UNKNOWN"
     },
     {
@@ -81,7 +83,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "e633c3a07c334e2113e2c75d1b646bbbc778462bec28cbc86f227b43624281e7",
-      "conflicts": 31113,
+      "conflicts": 760,
       "status": "UNKNOWN"
     },
     {
@@ -91,7 +93,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "3fdf8257efbfe35116e03ce866eb2637884364c93b2b867f04db6a190e801a62",
-      "conflicts": 30011,
+      "conflicts": 760,
       "status": "UNKNOWN"
     },
     {
@@ -101,7 +103,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "ea09f6be058785650e02ea36dd58983283438ebe5a842ee279f9bdbd24cc8f1f",
-      "conflicts": 27120,
+      "conflicts": 376,
       "status": "UNKNOWN"
     },
     {
@@ -111,7 +113,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "a5b0df0e2e1a7fcc8fe5cef5836024fbdd4cf62087375c57b595a9c55dd86d5f",
-      "conflicts": 30691,
+      "conflicts": 376,
       "status": "UNKNOWN"
     },
     {
@@ -121,7 +123,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "c569d6f12544f9cf942749dea5ba3197de3fac12752c48849af2032732618b10",
-      "conflicts": 26275,
+      "conflicts": 376,
       "status": "UNKNOWN"
     },
     {
@@ -131,7 +133,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "cf481713ad46b8079fde807c2bb39897519dee6267ba1bf212a7c7a592aedbde",
-      "conflicts": 27772,
+      "conflicts": 374,
       "status": "UNKNOWN"
     },
     {
@@ -141,7 +143,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "b9e90f2543d78003d15fdbac768799a2932b7a837827164ae8a6e5f05c742ecb",
-      "conflicts": 27737,
+      "conflicts": 501,
       "status": "UNKNOWN"
     },
     {
@@ -151,7 +153,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "e2b85068e316e515e3a2bda06906a80a6eee3515441651b4b4f0b5d4925969f2",
-      "conflicts": 29718,
+      "conflicts": 458,
       "status": "UNKNOWN"
     },
     {
@@ -161,7 +163,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "e5acafabebb86abcfeb60189fcdd037f535bdc4811f07df15f8c6c8da7b5b633",
-      "conflicts": 28829,
+      "conflicts": 458,
       "status": "UNKNOWN"
     },
     {
@@ -171,7 +173,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "8fb3886b7075a0e8f7790ccb4263274c9c5311a689cbf1945f58dd16e0839176",
-      "conflicts": 29142,
+      "conflicts": 458,
       "status": "UNKNOWN"
     },
     {
@@ -181,7 +183,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "efb31c7fb57997d40b4bc0ec8a264409995b44c5f48c7c73a14ffb4553ba6d9c",
-      "conflicts": 28564,
+      "conflicts": 458,
       "status": "UNKNOWN"
     },
     {
@@ -191,7 +193,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "3c03e7c0e2ee7ace8eb86baef044ee8fc3d310b72f838bb4048f9612f7e29b8b",
-      "conflicts": 29791,
+      "conflicts": 458,
       "status": "UNKNOWN"
     },
     {
@@ -201,7 +203,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "68d4dd1a64902c3580955233bff1800ad293007a7ab0af82757728b0490cb3c1",
-      "conflicts": 28613,
+      "conflicts": 458,
       "status": "UNKNOWN"
     },
     {
@@ -211,7 +213,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "b4f42c5fcb7ee6c1dad343d596034679117b443e9a954ac520c730b4406820a8",
-      "conflicts": 29265,
+      "conflicts": 458,
       "status": "UNKNOWN"
     },
     {
@@ -221,7 +223,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "3c5b85479af5afb6e0d82e8ca4b6015e7fde6f52499991cf8fc50e5b9cc3aac7",
-      "conflicts": 29653,
+      "conflicts": 993,
       "status": "UNKNOWN"
     },
     {
@@ -231,7 +233,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "80d47eb2fec3b35c287eb3dffbbbefbd17239bf37cb668bae1bf8d0328ebad34",
-      "conflicts": 28504,
+      "conflicts": 1632,
       "status": "UNKNOWN"
     },
     {
@@ -241,7 +243,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "d0b777aedc5612d13d7eee2bc4ca255fcf0b7fd73f2398c56c40006b51e2ab0f",
-      "conflicts": 28573,
+      "conflicts": 1144,
       "status": "UNKNOWN"
     },
     {
@@ -251,7 +253,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "81a6c6554f566796eef2fabfeba43757da609e12eb8cc830289ef0312972129e",
-      "conflicts": 27800,
+      "conflicts": 1144,
       "status": "UNKNOWN"
     },
     {
@@ -261,7 +263,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "5a20c43857ac98a8b394166729de7b6fe69bfa4f4a3a8295ee439e821bf6cae3",
-      "conflicts": 27684,
+      "conflicts": 1000,
       "status": "UNKNOWN"
     },
     {
@@ -271,7 +273,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "f96258aa25da248d98f389fb8ad2e83e1e152b5417d729814549410b1f605809",
-      "conflicts": 26497,
+      "conflicts": 1000,
       "status": "UNKNOWN"
     },
     {
@@ -281,7 +283,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "8d7bee067288e4ecff0e3f86bef1734b04eab6ea4a61396108ba4ca361f820d0",
-      "conflicts": 27710,
+      "conflicts": 1000,
       "status": "UNKNOWN"
     },
     {
@@ -291,7 +293,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "de61e1fa1bc3ec99beec684a1db3416c35da1ef31e7e5c5488557b2ecca9b83f",
-      "conflicts": 28785,
+      "conflicts": 812,
       "status": "UNKNOWN"
     },
     {
@@ -301,7 +303,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "ebffeb1a96236eef89c58f45e4351acfd0b545f05d704b276d344d11c2b0e2ac",
-      "conflicts": 30166,
+      "conflicts": 812,
       "status": "UNKNOWN"
     },
     {
@@ -311,7 +313,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "676f5a70892da696718aa45b63eae067ed754baff254754d5db7279c4f2f5517",
-      "conflicts": 29821,
+      "conflicts": 957,
       "status": "UNKNOWN"
     },
     {
@@ -321,7 +323,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "20d1cc1dae718bb6a5d74455c55b1b02a997b97b24d017a18f7f2bd892e9f587",
-      "conflicts": 31700,
+      "conflicts": 957,
       "status": "UNKNOWN"
     },
     {
@@ -331,7 +333,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "cc2ec1e8e9a1783399a9bfc7eb372ec7e57f308315c790c3276905cbad5aea61",
-      "conflicts": 29065,
+      "conflicts": 897,
       "status": "UNKNOWN"
     },
     {
@@ -341,7 +343,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "87851985d081bccea40838fe0fb395068da60ef794c372b6a3b5f98afaa8d509",
-      "conflicts": 30966,
+      "conflicts": 897,
       "status": "UNKNOWN"
     },
     {
@@ -351,7 +353,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "9700fc9d2fed5aa9558554bc652174f815c32357180205318bfef0a7375845f8",
-      "conflicts": 27571,
+      "conflicts": 719,
       "status": "UNKNOWN"
     },
     {
@@ -361,7 +363,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "74490d9484cc2b3f113dd449ef2c288117ca17922de972f704562dff8ec04796",
-      "conflicts": 31382,
+      "conflicts": 719,
       "status": "UNKNOWN"
     },
     {
@@ -371,7 +373,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "8d43605b09f6984dac7973e7dac00e8bbda47f76e1765771911c8fb3679537e6",
-      "conflicts": 27558,
+      "conflicts": 719,
       "status": "UNKNOWN"
     },
     {
@@ -381,7 +383,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "828909211832127bbc80eb8f0d14b241484b271e578411c22efdb397982ef0f0",
-      "conflicts": 27713,
+      "conflicts": 719,
       "status": "UNKNOWN"
     },
     {
@@ -391,7 +393,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "6aae4d9412f203dfb1eaf7c033ec3355db7c35fe54be622345dd9bb0a7b51c7b",
-      "conflicts": 25782,
+      "conflicts": 719,
       "status": "UNKNOWN"
     },
     {
@@ -401,7 +403,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "ccf2ccaac1aad918104fbf3c0a93547f46caa329466ff0591525e433ed7d0f9d",
-      "conflicts": 28775,
+      "conflicts": 452,
       "status": "UNKNOWN"
     },
     {
@@ -411,7 +413,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "c251b9840276641c667782180c71dbef8a1667e33b0b6a1cd5d1f7a2c5128c57",
-      "conflicts": 26812,
+      "conflicts": 1012,
       "status": "UNKNOWN"
     },
     {
@@ -421,7 +423,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "77d83fd7a9711a99abcba3d393677f00cc7ffe83986f3924ddde4850e21455e3",
-      "conflicts": 29532,
+      "conflicts": 920,
       "status": "UNKNOWN"
     },
     {
@@ -431,7 +433,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "6f995e229afd8f0bc7b866c76a490f99793a92ee213678b76e03550c13f01964",
-      "conflicts": 29111,
+      "conflicts": 803,
       "status": "UNKNOWN"
     },
     {
@@ -441,7 +443,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "0c226f4b27e4b4b661609885974caa68b6e8499d00b3e3145539eba6e00a1882",
-      "conflicts": 29515,
+      "conflicts": 803,
       "status": "UNKNOWN"
     },
     {
@@ -451,7 +453,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "53c772eb725cf239a26416cb9e68e02f41603548a24127181a7f3d38b086270d",
-      "conflicts": 29116,
+      "conflicts": 476,
       "status": "UNKNOWN"
     },
     {
@@ -461,7 +463,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "be65610b047fef60eed94fb555b5be1f498ad159a2e00b25630570c88b90ca7f",
-      "conflicts": 27688,
+      "conflicts": 476,
       "status": "UNKNOWN"
     },
     {
@@ -471,7 +473,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "62e0373ef1c96f9045f251cacf281f33e29ccc2e05443e991e1eff814f87876b",
-      "conflicts": 27849,
+      "conflicts": 476,
       "status": "UNKNOWN"
     },
     {
@@ -481,7 +483,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "15c417feafce7aab88d00ad5fbdac64934cf993e3569edc0f1ef646ac4c0a629",
-      "conflicts": 28761,
+      "conflicts": 476,
       "status": "UNKNOWN"
     },
     {
@@ -491,7 +493,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "4ecbeef224c696c5b84f086b4b6ba8c3f044174ed79490ad894e434b1fb31538",
-      "conflicts": 29895,
+      "conflicts": 476,
       "status": "UNKNOWN"
     },
     {
@@ -501,7 +503,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "96f1a939e337585b1b8fb687620f75514f6cdbd34a0563d77c83fe47bed7545c",
-      "conflicts": 30317,
+      "conflicts": 476,
       "status": "UNKNOWN"
     },
     {
@@ -511,7 +513,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "0e7f1ecf9800e56212a250b09e45e17b1f3ed8ad7bf1ea81707b05f3a100e542",
-      "conflicts": 29118,
+      "conflicts": 476,
       "status": "UNKNOWN"
     },
     {
@@ -521,7 +523,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "099bb3007f3e5122216431925874c6620e4baf9b8121a61d8121f3f9cd0b8adb",
-      "conflicts": 28084,
+      "conflicts": 476,
       "status": "UNKNOWN"
     },
     {
@@ -531,7 +533,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "9708a887367857eadc4a8fd13898329d8c2d7d22e9e0d664f15d8fac98019fbb",
-      "conflicts": 28582,
+      "conflicts": 540,
       "status": "UNKNOWN"
     },
     {
@@ -541,7 +543,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "376b339a32a7a3512e29e2bc2c4576a68940c467c4653af6e413dda9763ebe94",
-      "conflicts": 29303,
+      "conflicts": 540,
       "status": "UNKNOWN"
     },
     {
@@ -551,7 +553,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "49e49b7276923f56e464e6041f53ef055a0660f3dc9b3edc4c0b211abd3a3ed5",
-      "conflicts": 28757,
+      "conflicts": 540,
       "status": "UNKNOWN"
     },
     {
@@ -561,7 +563,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "3fd12cfc6825d967635656f0fe817c9494baf67c76deb07c88390399830d93a7",
-      "conflicts": 27184,
+      "conflicts": 540,
       "status": "UNKNOWN"
     },
     {
@@ -571,7 +573,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "5918cc36836bc028a06af4476404b0fdb3e20aa4b0568c42a542318f8bb474c0",
-      "conflicts": 27851,
+      "conflicts": 540,
       "status": "UNKNOWN"
     },
     {
@@ -581,7 +583,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "8af8318366b3064be5fede7a3de3e07cfa539ca429b1486c22694bff3a0ecf06",
-      "conflicts": 27655,
+      "conflicts": 540,
       "status": "UNKNOWN"
     },
     {
@@ -591,7 +593,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "2368358c2ebf3be1849ba254d7188cb43c042e3d959fee547dd30f0df13beafd",
-      "conflicts": 28786,
+      "conflicts": 540,
       "status": "UNKNOWN"
     },
     {
@@ -601,7 +603,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "550d78a494fca287074d9dc2776348cd12ce78d7561d2760630dcfdad546c137",
-      "conflicts": 27655,
+      "conflicts": 540,
       "status": "UNKNOWN"
     },
     {
@@ -611,7 +613,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "5a8259ebdbd5a4c3b9af43c43d06867efc1e93f07a308e06918df5daccb08f9f",
-      "conflicts": 27635,
+      "conflicts": 540,
       "status": "UNKNOWN"
     },
     {
@@ -621,7 +623,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "d3672aad35d3c7d2d717e721a251ee776a825f1182ea3fde76be30aab93891e8",
-      "conflicts": 29565,
+      "conflicts": 465,
       "status": "UNKNOWN"
     },
     {
@@ -631,7 +633,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "6b6746615ba224af690765cd324265040ce211e622ae0c3c576ba1b283c95f62",
-      "conflicts": 27659,
+      "conflicts": 445,
       "status": "UNKNOWN"
     },
     {
@@ -641,7 +643,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "89160b4f3efc9863665b0872a933ff0f446975034043ac88918734e541188b09",
-      "conflicts": 28671,
+      "conflicts": 445,
       "status": "UNKNOWN"
     },
     {
@@ -651,7 +653,7 @@
       "variables": 5716,
       "clauses": 38622,
       "cnf_sha256": "ae348cbf1e867aaec17acdf9df149480f9a8370dd5162ea94193264288c46c03",
-      "conflicts": 28970,
+      "conflicts": 453,
       "status": "UNKNOWN"
     },
     {
@@ -661,7 +663,7 @@
       "variables": 34976,
       "clauses": 269475,
       "cnf_sha256": "c81e89228b5a862f6ebdb7fa2c20eab41f68c09d2e07d54c316f74d80141ea4e",
-      "conflicts": 20192,
+      "conflicts": 466,
       "status": "UNKNOWN"
     },
     {
@@ -671,7 +673,7 @@
       "variables": 34976,
       "clauses": 269475,
       "cnf_sha256": "467bc49a5bb03ef3771ef4094bc838e32dde48251f2663412c2550ac182d5257",
-      "conflicts": 26698,
+      "conflicts": 1315,
       "status": "UNKNOWN"
     },
     {
@@ -681,7 +683,7 @@
       "variables": 34976,
       "clauses": 269475,
       "cnf_sha256": "82e56cfeca78dc0e9c759ae535953f71c9fe804cc53fa3e120cd892e2ec62196",
-      "conflicts": 28477,
+      "conflicts": 1083,
       "status": "UNKNOWN"
     }
   ]

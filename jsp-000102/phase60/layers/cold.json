@@ -1,0 +1,35 @@
+{
+ "files": {
+  "cube.py": "ed5b18194d3ae8e09960bd72bfaddda22b7852540c5d7121f9256dcb569c79ba",
+  "replay.py": "9ed53b2b7e07cde15ca1451f9e23b4fc7d81b9d300f6a92c27d1924919e71105",
+  "trim.py": "4906926b25b3939ea7ea415f543c95d7bc96ad6139909dfae42aa975b94dff9d",
+  "audit.py": "5d7258d920b1ec774b2d50eebd25ae6fefc6bd034a3d475cca6503a33daf2e87",
+  "spins.cpp": "9690d9eaf272842492b48d81f0c83222023e01259d4ba588facfaf161be4bb4d",
+  "scan.cpp": "a7e8a827333f24bc5178f032698bfd2151f9ea2f7ff7d9736bb39b67595d64ee",
+  "trim.cpp": "cb328002c7bedbd5c839e2a2c0fdddb4b17cbb8e292b21484155776ecf9b4720",
+  "audit.cpp": "46fb47c1f4aca1498d78cbb000b3e4eb217d10e1f0a371a471b5132f29563aef",
+  "source/one-square.edges": "00ba0454a85c3db7ecf4a76d76468ac9d2e4eb73c4fac189740272ff8cd4b6b4",
+  "source/facet-0.json": "e2c9e8bcdb57bc64a4505a175a9d698b9139ef4c7b564797e9fcb7fd978e147d",
+  "source/facet-1.json": "240de8e00b64137a2370f772c1c388210ae4191d9e828d93e0a88c59ba6249aa",
+  "scan.json": "4050825a638b389e0316c91ff29ca09358380864f523b5f953fc759ea6b1750e",
+  "trim.json": "30682e1377bb9645d0e1610fd6c7e03da4f3e8a5e421a69261ccc8b62aa71917",
+  "audit.json": "80aa46cf8708cb7c1c1fa89ab21d6f8afcd48a6d1178417129b4d1540afc48d5",
+  "603-horizontal.edges": "52d7853196cddd036bcd30e3ef6f53f4e7b2c21edafb8e7cd8baf60b7ae29e96",
+  "300-298.edges": "151c56436da5fa332be1eb543d462a56a2c7d59cdc56bc27a9c2bdef3ef400ce",
+  "301-297.edges": "f2c94d477340391bb0d0c6be57b8e14a403124a592a6df6c4881aae55852e11e"
+ },
+ "commands": [
+  "replay.py",
+  "trim.py",
+  "audit.py"
+ ],
+ "status": "all passed in otherwise empty directory",
+ "last_lines": [
+  "84510720 2300928 2497536 Counter({54: 67, 55: 34, 53: 30}) Counter({65: 65, 55: 48, 54: 9, 56: 7, 53: 1, 57: 1}) {'cpu': 4.114, 'wall': 5.844, 'peak_KiB': 110164}",
+  "[678, 674, 674] {'cpu': 1.525, 'wall': 2.009, 'peak_KiB': 117464}",
+  "[84510720, 2300928, 2497536, 865, 911, 212135, 3519613] {'cpu': 2.596, 'wall': 3.324, 'peak_KiB': 122632}"
+ ],
+ "cpu": 8.32,
+ "wall": 12.203,
+ "peak_KiB": 122632
+}

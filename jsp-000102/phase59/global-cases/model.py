@@ -4,6 +4,7 @@ from functools import lru_cache
 import gzip
 import hashlib
 import json
+import platform
 from pathlib import Path
 import runpy
 import sys
@@ -58,8 +59,9 @@ def model(group,idx):
 def serialize(n,clauses):
     return (f"p cnf {n} {len(clauses)}\n").encode()+base["body"](clauses)
 def survey():
-    sys.path.insert(0,str(J.parent/"proof/.deps"))
+    if sys.platform=="win32":sys.path.insert(0,str(J.parent/"proof/.deps"))
     from pysat.solvers import Glucose4
+    import pysat
     groups=json.loads((HERE/"branches.json").read_bytes())
     records=[]
     cpu=time.process_time()
@@ -67,7 +69,7 @@ def survey():
         for i,item in enumerate(items):
             n,cls=model(g,i)
             dat=serialize(n,cls)
-            with Glucose4(bootstrap_with=cls,with_proof=True) as s:
+            with Glucose4(bootstrap_with=cls) as s:
                 s.conf_budget(100)
                 timer=Timer(0.30,s.interrupt)
                 timer.start()
@@ -79,7 +81,9 @@ def survey():
                        cnf_sha256=hashlib.sha256(dat).hexdigest(),conflicts=s.accum_stats()["conflicts"],
                        status={None:"UNKNOWN",False:"UNSAT",True:"SAT"}[val])
                 if val is False:
-                    (HERE/f"{g}-{i}.drat.gz").write_bytes(gzip.compress(("\n".join(s.get_proof())+"\n").encode(),mtime=0))
+                    with Glucose4(bootstrap_with=cls,with_proof=True) as prover:
+                        assert prover.solve() is False
+                        (HERE/f"{g}-{i}.drat.gz").write_bytes(gzip.compress(("\n".join(prover.get_proof())+"\n").encode(),mtime=0))
                 if val is True:
                     es=base["cube"](8)[0];sol=s.get_model()
                     ed=[list(pair) for k,pair in enumerate(es) if sol[k]==k+1]
@@ -89,7 +93,7 @@ def survey():
                 records.append(r)
                 if (i+1)%16==0 or g=="regular":print(g,i,r["status"],round(time.process_time()-cpu,2),flush=True)
     elapsed=round(time.process_time()-cpu,3)
-    (HERE/"probes.json").write_text(json.dumps(dict(solver="Glucose4",conflict_budget=100,wall_timer_seconds_per_search=0.30,cpu_seconds=elapsed,rows=records),indent=2)+"\n")
+    (HERE/"probes.json").write_text(json.dumps(dict(solver="Glucose4",python_sat=pysat.__version__,system=platform.system(),conflict_budget=100,wall_timer_seconds_per_search=0.30,cpu_seconds=elapsed,rows=records),indent=2)+"\n")
     from collections import Counter
     print(Counter(r["status"] for r in records),elapsed)
 def main():

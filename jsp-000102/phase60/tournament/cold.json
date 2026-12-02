@@ -1,0 +1,77 @@
+{
+  "verified": {
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "lf_source_sha256": {
+      "Dense59": "5ca29d161e75cf2576de4092f5028759e2967ff9563239c5494d3fab5efd6dcc",
+      "Triangle59": "ce0f32254364b02195a3b70cce390c21f1aa8565f1d86a5bdad897c4b253f827",
+      "DenseTriangle59": "e670b570f094dabcd7e80c7b897c49a2689e55c09206df7feb195e1470476232",
+      "TournamentSlots59": "83d1bca711bd66be18513dee2c3b18139c55194b7c302eb847d2c833044335ac",
+      "Tournament59": "9fb396fc6a61fff2002360be23c4473a777e0488bf92aaba02e0f8746226d051",
+      "Global59": "d62802ab8f763e216d373225150640353a979391b7d68d8013eff9532c9f63ef",
+      "Unique59": "e490193c03e209d618e194532268174750da99fb80c274bd7ec91fd6d1ba9448",
+      "Tournament60": "0c534e2c2cdd880694604f11885a6aa05f8a587432fa3e136c46573a3d66df2e",
+      "Facet60": "fe6d6042672d5019afb1748d227970ae4ff93e5580911ef3d0ee7832151a33f2"
+    },
+    "remaining_axioms": {
+      "Tournament60": "'Tournament60.twenty' does not depend on any axioms\n'Tournament60.physicalTables' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tournament60.codeUnique' depends on axioms: [propext, Quot.sound]\n'Tournament60.cellBounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tournament60.facetUpper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Tournament60.at129' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "Facet60": "'Facet60.physicalRows' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "modules": {
+    "Dense59": {
+      "wall_seconds": 1.0381,
+      "cpu_seconds": 1.0469,
+      "peak_rss_bytes": 283824128
+    },
+    "Triangle59": {
+      "wall_seconds": 1.6054,
+      "cpu_seconds": 1.6094,
+      "peak_rss_bytes": 364072960
+    },
+    "DenseTriangle59": {
+      "wall_seconds": 0.9009,
+      "cpu_seconds": 0.9375,
+      "peak_rss_bytes": 289845248
+    },
+    "TournamentSlots59": {
+      "wall_seconds": 4.6151,
+      "cpu_seconds": 4.5781,
+      "peak_rss_bytes": 680386560
+    },
+    "Tournament59": {
+      "wall_seconds": 0.9491,
+      "cpu_seconds": 0.9844,
+      "peak_rss_bytes": 295497728
+    },
+    "Global59": {
+      "wall_seconds": 3.0996,
+      "cpu_seconds": 3.0938,
+      "peak_rss_bytes": 521981952
+    },
+    "Unique59": {
+      "wall_seconds": 1.5613,
+      "cpu_seconds": 1.5625,
+      "peak_rss_bytes": 349298688
+    },
+    "Tournament60": {
+      "wall_seconds": 3.4845,
+      "cpu_seconds": 3.4062,
+      "peak_rss_bytes": 381669376
+    },
+    "Facet60": {
+      "wall_seconds": 0.8285,
+      "cpu_seconds": 0.7344,
+      "peak_rss_bytes": 286994432
+    }
+  },
+  "physical": {
+    "sieve": {
+      "wall_seconds": 0.528,
+      "stdout": "{'bank': 8254, 'weight': 8161, 'three_hit': 2539, 'three_hit_roles': 8986, 'twenty': 761, 'twenty_roles': 1820} 0.39062"
+    },
+    "audit": {
+      "wall_seconds": 0.2772,
+      "stdout": "Physical seven-cubes 8254 coordinate squares each 672 retained classes 761 heavy-axis roles 1820 tight classes 0 CPU 0.1719"
+    }
+  }
+}
