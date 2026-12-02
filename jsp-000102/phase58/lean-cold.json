@@ -1,0 +1,292 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "targets": [
+    "GeneralRoots",
+    "ManifestCoverage"
+  ],
+  "modules": {
+    "Wedge": {
+      "wall_s": 39.3,
+      "output": "'Wedge56.bound' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 39.438,
+      "peak_bytes": 2561798144,
+      "sha256": "8b291b0e5624328b0ecccbe3a3e8cc5233745a8303a257064d6a05430c064816"
+    },
+    "TargetWedge": {
+      "wall_s": 4.038,
+      "output": "'Target56.targetIdentity' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 4.0,
+      "peak_bytes": 602337280,
+      "sha256": "8f76b5c629d8bf9f9be30e473dc8ec49cce24ff6cac9675f50c9a75a3c78e6fb"
+    },
+    "Balance": {
+      "wall_s": 3.867,
+      "output": "'Physical57.masterIdentity' depends on axioms: [propext, Quot.sound]\n'Physical57.unionBalance' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 3.766,
+      "peak_bytes": 592351232,
+      "sha256": "c8f5ebf2633c7b50d8355778f916ef9bd5eb28744d50d8f21cec827ca662984d"
+    },
+    "Projection": {
+      "wall_s": 1.063,
+      "output": "'Physical57.project' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 1.062,
+      "peak_bytes": 320528384,
+      "sha256": "c258e8cf14fd582478c008643e240af4fc1dc5ae7ea78c4a4c8f8e9b33782a8f"
+    },
+    "GeneralRoots": {
+      "wall_s": 1.021,
+      "output": "'Physical58.project' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 0.984,
+      "peak_bytes": 299458560,
+      "sha256": "70b566a120a2201e5938e819210a447d778cc6e44321d64da1714169a756a415"
+    },
+    "PlaneParity": {
+      "wall_s": 3.284,
+      "output": "'Q8PlaneParity.plane_eq' depends on axioms: [propext, Quot.sound]\n'Q8PlaneParity.seven_odd_planes' depends on axioms: [propext, Quot.sound]\n'Q8PlaneParity.plane_count_from_colors' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 3.391,
+      "peak_bytes": 718512128,
+      "sha256": "99c242e3acf1361d8b005de6b0b972caba80916e387168ac32f586064baf3c93"
+    },
+    "Physical": {
+      "wall_s": 17.81,
+      "output": "",
+      "cpu_s": 17.594,
+      "peak_bytes": 2928906240,
+      "sha256": "62fc414fc3d4adc66f0b75a33b35fc4d634482c00bd8db321ff563fa55c37bfd"
+    },
+    "FirstRow": {
+      "wall_s": 16.526,
+      "output": "'Q8ProfileCertificate.no_A_from_families' depends on axioms: [propext, Quot.sound]\n'Q8ProfileCertificate.row353_fifteen' depends on axioms: [propext]\n'Q8ProfileCertificate.row353_no_A' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 16.391,
+      "peak_bytes": 2941136896,
+      "sha256": "cf2989aa78d7d2ac95a939c69b0897f3892dc130d402c6a05741f04dc79b3e65"
+    },
+    "Batch": {
+      "wall_s": 12.499,
+      "output": "'Q8Batch.col_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Q8Batch.row_excludes_A' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 12.391,
+      "peak_bytes": 2019082240,
+      "sha256": "0ea534f98f0bb9a716f7238d8d6deb799bbc7d3500c0a4c7173f1725842652d2"
+    },
+    "BatchData00": {
+      "wall_s": 8.026,
+      "output": "",
+      "cpu_s": 7.953,
+      "peak_bytes": 845754368,
+      "sha256": "db8bc55c4cf56c76d2dbb0fe08da98f4c7b6e220a9ee1e9a9eb5c6a1cac2623b"
+    },
+    "BatchData01": {
+      "wall_s": 7.624,
+      "output": "",
+      "cpu_s": 7.547,
+      "peak_bytes": 845230080,
+      "sha256": "b8aa02569759f7ab6beb61e87e62d1a04523e4a17d45cf7ba47279f195ca3de3"
+    },
+    "BatchData02": {
+      "wall_s": 7.885,
+      "output": "",
+      "cpu_s": 7.859,
+      "peak_bytes": 845836288,
+      "sha256": "d647baf6c502483f5222ec61e13d4ffb266a37ea9b43646e2373f3d8c8d676f5"
+    },
+    "BatchData03": {
+      "wall_s": 8.047,
+      "output": "",
+      "cpu_s": 8.031,
+      "peak_bytes": 845230080,
+      "sha256": "7806d13850fa4669a0aa77bcf74d02b062aad0c52759394977366876451a236c"
+    },
+    "BatchData04": {
+      "wall_s": 8.249,
+      "output": "",
+      "cpu_s": 8.141,
+      "peak_bytes": 854859776,
+      "sha256": "dd8553d3a6bcd8f780131e916071316db33577ef71a18bebeffce931f8e5ceab"
+    },
+    "BatchData05": {
+      "wall_s": 7.733,
+      "output": "",
+      "cpu_s": 7.734,
+      "peak_bytes": 845828096,
+      "sha256": "fe9130b65d3d9b9b4eb80aae3636e0c7deb44928f0be3793d5cb8e5371bde579"
+    },
+    "BatchData06": {
+      "wall_s": 7.835,
+      "output": "",
+      "cpu_s": 7.781,
+      "peak_bytes": 845611008,
+      "sha256": "fe340beaf78d76087ba726f3dbe4ec94177296d14b84e537acad1e90147db2a4"
+    },
+    "BatchData07": {
+      "wall_s": 8.609,
+      "output": "",
+      "cpu_s": 8.656,
+      "peak_bytes": 845688832,
+      "sha256": "b2117fb3e274efd94be6e2b939bf9af234c66f5951c961069e97eb5a5ce53df1"
+    },
+    "BatchData08": {
+      "wall_s": 8.221,
+      "output": "",
+      "cpu_s": 8.062,
+      "peak_bytes": 845815808,
+      "sha256": "8474449652c928ea35f7162fc5504f212ad1cb8a7de733185e29676c6d6cb848"
+    },
+    "BatchData09": {
+      "wall_s": 7.677,
+      "output": "",
+      "cpu_s": 7.609,
+      "peak_bytes": 846069760,
+      "sha256": "848de682765f8eb45095f782ebe1368f0bb88aef3a422f24a3298a14db146b9e"
+    },
+    "BatchData10": {
+      "wall_s": 7.837,
+      "output": "",
+      "cpu_s": 7.781,
+      "peak_bytes": 845131776,
+      "sha256": "5322854985e90aa95ccb686d0a45aa3350e478862e6149ec3d1cb06a1bdddd76"
+    },
+    "BatchData11": {
+      "wall_s": 7.943,
+      "output": "",
+      "cpu_s": 7.844,
+      "peak_bytes": 845623296,
+      "sha256": "2c45482859a78b2bcb4d04cfc0fb1a7604b834d2217a678bacdd3490f62cae2b"
+    },
+    "BatchData12": {
+      "wall_s": 8.019,
+      "output": "",
+      "cpu_s": 7.891,
+      "peak_bytes": 845881344,
+      "sha256": "4531ae7b2f76fef72762eaf3cd50291ff782d7442bc0e053a5dcb5b846e3eb56"
+    },
+    "BatchData13": {
+      "wall_s": 6.339,
+      "output": "",
+      "cpu_s": 6.25,
+      "peak_bytes": 691916800,
+      "sha256": "2ad18bb1528797015e77126ae201d688f21de82c74ef841fdf103c11f5bcbe35"
+    },
+    "BatchCatalogue": {
+      "wall_s": 0.823,
+      "output": "'Q8Batch.ledger_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Q8Batch.rejected_count' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 0.781,
+      "peak_bytes": 284332032,
+      "sha256": "fb087a0d0c0909e0a29c79e6b3992db55bccb25580f76ad23fd665108831659c"
+    },
+    "ManifestEntry": {
+      "wall_s": 0.634,
+      "output": "",
+      "cpu_s": 0.609,
+      "peak_bytes": 269905920,
+      "sha256": "794fb55189b438fdfb036f341bfe90046ebb26ef0c26f523cc1108daf3782d41"
+    },
+    "Manifest00": {
+      "wall_s": 1.505,
+      "output": "",
+      "cpu_s": 1.562,
+      "peak_bytes": 411160576,
+      "sha256": "0b6e5c3ea15fc038164b60d0da7a453c6b7f0b23f787cd1325a24bf02941b504"
+    },
+    "Manifest01": {
+      "wall_s": 1.491,
+      "output": "",
+      "cpu_s": 1.438,
+      "peak_bytes": 411287552,
+      "sha256": "3fb6f49117e96d711286e77d9f5f5458d1abba0643e65e35e0012bb87570ef40"
+    },
+    "Manifest02": {
+      "wall_s": 1.423,
+      "output": "",
+      "cpu_s": 1.453,
+      "peak_bytes": 410812416,
+      "sha256": "ad836715a290b1b90bac67c52b3c14e15c2893952a7607c23f08ceecf51fc7a5"
+    },
+    "Manifest03": {
+      "wall_s": 1.619,
+      "output": "",
+      "cpu_s": 1.703,
+      "peak_bytes": 409862144,
+      "sha256": "e105616652ea0c618e0d3759b88116cf76131d2210e2f3ae4cc344a25b19705a"
+    },
+    "Manifest04": {
+      "wall_s": 1.579,
+      "output": "",
+      "cpu_s": 1.578,
+      "peak_bytes": 411529216,
+      "sha256": "f1549d4f90cf68f2678374fb832f8449cdceb711ada3dc48d0bb1b3fdd6c712f"
+    },
+    "Manifest05": {
+      "wall_s": 1.561,
+      "output": "",
+      "cpu_s": 1.531,
+      "peak_bytes": 410906624,
+      "sha256": "e86ae837e90c306f0c3d401797bf5ebac1268c45abefe40be264d351af632f6d"
+    },
+    "Manifest06": {
+      "wall_s": 1.6,
+      "output": "",
+      "cpu_s": 1.562,
+      "peak_bytes": 412434432,
+      "sha256": "c8e9ca8893d211779a1dfa0cf2fb17447914ca743c57d8fbda82582cd1777b95"
+    },
+    "Manifest07": {
+      "wall_s": 1.528,
+      "output": "",
+      "cpu_s": 1.562,
+      "peak_bytes": 409763840,
+      "sha256": "08804dd648e48738921d4acbe47735529793c5c0f386a52f5aa2581bbd7ac92d"
+    },
+    "Manifest08": {
+      "wall_s": 1.552,
+      "output": "",
+      "cpu_s": 1.516,
+      "peak_bytes": 409354240,
+      "sha256": "fe2f8fceb0d62acc0a4a864506f0dedc821c359cd5cd7191483e8a1fc29a3739"
+    },
+    "Manifest09": {
+      "wall_s": 1.482,
+      "output": "",
+      "cpu_s": 1.5,
+      "peak_bytes": 410374144,
+      "sha256": "60d84f577f84b29976958c964b3be063fcf91e8562fe90f56b60fa26fc1af0f0"
+    },
+    "Manifest10": {
+      "wall_s": 1.552,
+      "output": "",
+      "cpu_s": 1.547,
+      "peak_bytes": 410787840,
+      "sha256": "7d59cb361dca2c7deeb9173393a701ff6cb88d9bbce068706868dfb713a5b381"
+    },
+    "Manifest11": {
+      "wall_s": 1.443,
+      "output": "",
+      "cpu_s": 1.453,
+      "peak_bytes": 410284032,
+      "sha256": "c2e9dccb9894e76bf2ac58b9668d8dc71246a524c95cc025b254317e5a7a7d0f"
+    },
+    "Manifest12": {
+      "wall_s": 1.443,
+      "output": "",
+      "cpu_s": 1.453,
+      "peak_bytes": 409960448,
+      "sha256": "32c7cc7eeb9a4f024083a19330de5322fff68492adea69641f41416e1abac5da"
+    },
+    "Manifest13": {
+      "wall_s": 1.312,
+      "output": "",
+      "cpu_s": 1.266,
+      "peak_bytes": 375418880,
+      "sha256": "16c46fe18d5798fa59448cecde6b65b065ddf78fd64a71406ee4d3269f2b3fa3"
+    },
+    "ManifestCoverage": {
+      "wall_s": 1.467,
+      "output": "'Manifest58.coverage' depends on axioms: [propext]\n'Manifest58.routes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 1.406,
+      "peak_bytes": 423305216,
+      "sha256": "85036100fdc6f9f8bf1f89220649168074812e2a1487b5edba080adc4a7aa943"
+    }
+  },
+  "wall_s": 234.054,
+  "cpu_s": 232.076,
+  "peak_single_bytes": 2941136896
+}

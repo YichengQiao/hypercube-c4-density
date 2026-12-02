@@ -1,0 +1,111 @@
+% Rebuild with Python and pdfLaTeX. No shell escape or external figures.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=22mm,bottom=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tabularx,array}
+\usepackage[hidelinks,pdfauthor={yicheng qiao},pdftitle={One direction of size 88 and seven of size 85 exclude 3521 specified distance-two square syndromes in the eight-cube}]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\newtheorem{thm}{Theorem}
+\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\result}[1]{\par\medskip\noindent\textbf{Computational result #1.}\ }
+\newcommand{\dirA}{(88,85^7)}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{2pt}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Direction profile \(\dirA\) excludes 3,521 specified\\[3pt]
+distance-two square syndromes in the eight-cube\par}
+\medskip
+{\large yicheng qiao}\par
+\smallskip 3 December 2026
+\end{center}
+\begin{abstract}
+We exclude every member of a catalogue of 3,521 prescribed square-parity patterns for square-free subgraphs of \(Q_8\) with direction profile \(\dirA\). Here \(85^7\) denotes seven directions of size 85. A previous direction-parity calculation excluded 2,961 entries. We close the last 349 of the other 560 by charging vertex degrees at all corners of possible empty squares. Every one of the 349 Boolean formulas has an independently checked DRAT refutation. Further refutations for 27 previously excluded cases remove a dependence on an earlier transversal bound. We give a Lean theorem projecting a physical graph onto two local inequalities, and a separate integer proof for one row using just one inequality. The existence of a square-free 683-edge subgraph of \(Q_8\), including one with this profile outside the specified family, remains open.
+\end{abstract}
+
+\section{The finite family}
+Vertices are eight-bit words. Each edge flips one bit. A closed walk of length four flips each bit an even number of times. In a simple cycle consecutive flips differ, so exactly two bits alternate. Thus every four-cycle is a coordinate square. There are \(8\cdot2^7=1,024\) edges and \(\binom82 2^6=1,792\) squares. For the unrestricted existence question, deleting edges reduces a target of at least 683 to exactly 683. Within a specified syndrome we work directly with the given graph, since deletion can change its syndrome. Minamoto supplies a 682-edge graph~\cite{minamoto}. Zhou et al.\ give the upper bound 683~\cite{zhou}.
+
+The \emph{syndrome} of \(G\) is the set of squares containing an even number of its edges. A switch set \(T\) represents it when a square belongs to it precisely when it meets \(T\) oddly. Then \(G\mathbin{\triangle}T\) has one or three edges on each square. Our zero-based catalogue records 3,521 physical syndromes up to cube isometry, each with 53 even squares and a 15-edge repair. The minimum number of even squares involving a direction is nine. At the specified cut, 16 and 28 even squares lie in the two facets, and nine cross the cut. The repair has four and nine horizontal edges on the two sides, and its two vertical edges have lower endpoints at Hamming distance two. More precisely, we use the difference of the recorded catalogues with minimum vertical-pair distances two and three~\cite{ledger}.
+
+For two distinct axes \(i,j\), the 64 squares using them partition all edges in those directions. Modulo two, the number of even squares in the partition equals the number of odd squares, hence equals the sum of the two directional edge counts. Under profile \(\dirA\) this is odd for exactly the seven pairs containing the 88-edge direction. The earlier direction-parity check rejects 2,961 catalogue rows on this necessary condition alone. The remaining rows require information about how selected edges meet at vertices and within squares.
+
+\begin{thm}[Catalogue routing, \lean{Manifest58.coverage}, \lean{Manifest58.routes}]
+Filtering the recorded ledger by its direction-parity predicate gives precisely the ordered list of repairs in the 560-entry manifest. If a physical graph has profile \(\dirA\) and its plane-family data match a recorded repair, that repair occurs in the manifest.
+\end{thm}
+\noindent
+Lean also checks the five group sizes in Table~\ref{tab:coverage} (\lean{Manifest58.methodCounts}). The geometry generating the original ledger and the native checks of the individual DRAT refutations are separate steps.
+
+\newpage
+\section{Projecting physical graphs onto two inequalities}
+For an edge set \(X\), let \(Z(X),F(X),O(X)\) count empty squares, full squares, and squares with exactly two opposite edges. Write \(d_X(v)\) for a vertex degree. Set
+\[
+q(d)=\tfrac12(d-5)(d-6),\qquad Q_R(X)=\sum_{v\in R}q(d_X(v)).
+\]
+Every integer-degree charge is nonnegative. Fix \(T\), let \(U=G\cup T\), and put \(r=|T\setminus G|\). Write \(E_T\) for the squares meeting \(T\) oddly, \(J_T\) for those meeting it at least twice, and \(I_T\) for those meeting it at least once. A square count with a subscript is restricted to that list.
+
+\begin{thm}[Physical projection, \lean{Physical58.project}]
+Suppose \(G\subseteq Q_8\) is square-free, \(|G|\ge683\), and \(T\) represents its syndrome. For any set \(R\) of vertices,
+\begin{align*}
+1+3r+Q_R(U)+O_{I_T}(U)&\le F_{J_T}(U),\\
+1+Q_R(G)+O_{E_T}(G)&\le Z_{E_T}(G).
+\end{align*}
+\end{thm}
+\begin{proof}
+Count unordered pairs of incident selected edges at their common vertex and on their unique square. A square of occupancy \(j\) contributes \(j-1+\mathbf1_{\rm empty}+\mathbf1_{\rm full}-\mathbf1_{\rm opposite}\) pairs. Summing, using seven squares per edge and two vertices per edge, gives
+\[
+Q_{V(Q_8)}(X)+O(X)+3|X|-2048=Z(X)+F(X).
+\]
+The graph \(G\mathbin{\triangle}T\) meets each square oddly and lies in \(U\), so \(Z(U)=0\). A full square of \(U\) contains a switch missing from \(G\), since \(G\) is square-free. It also contains a switch present in \(G\), since \(G\mathbin{\triangle}T\) has no full square. Hence all full union squares belong to \(J_T\). Untouched squares are odd, so all opposite pairs of \(U\) belong to \(I_T\). Empty squares and opposite pairs of \(G\) belong to \(E_T\). Use \(F(G)=0\), \(|U|=|G|+r\), and \(3\cdot683-2048=1\), then drop charges outside \(R\).
+\end{proof}
+
+An earlier test used switch endpoints for \(R\). We enlarge \(R\) to include all four corners of every square in \(E_T\), giving 72 to 81 charged vertices per row. All incident edges at each charged vertex count toward its degree. Each touched square receives target-parity clauses, and each possibly even target square receives a clause forbidding all four edges. The formula then enforces the two inequalities. All 15 switch roles are free and the eight directional counts are unrestricted.
+
+Every qualifying graph supplies the physical edge bits. Its Boolean gate values and partial-sum thresholds extend these to a satisfying assignment. This is the implication required for a propositional refutation. Lean verifies the projection. The per-row encodings and their DRAT traces have native checks. A cube isometry transports a graph and its incident squares together, extending each exclusion to all relabelings of the row.
+
+\newpage
+\section{The catalogue exclusion}
+\result{1} A square-free graph on 683 edges with direction profile \(\dirA\), up to permuting axes, has none of the 3,521 specified syndromes. Table~\ref{tab:coverage} partitions the catalogue. Every row after the first line is excluded even with the direction counts free.
+\begin{table}[h]\centering\small
+\begin{tabularx}{\linewidth}{@{}rX@{}}\toprule
+Rows & Evidence for the exclusion\\\midrule
+2,961 & Direction-parity obstruction to profile \(\dirA\). Lean declarations \lean{Q8Batch.ledger_excludes} and \lean{Q8Batch.rejected_count}.\\
+1 & Row 401 has a full graph-to-score and score-to-exclusion proof in the Lean kernel, including its isometric copies (\lean{Physical57.Row401.canonical_orbit_excludes}).\\
+183 & Earlier endpoint-only propositional refutations checked in C.\\
+349 & New corner-charge propositional refutations for the outstanding rows.\\
+26 & New corner-charge refutations for previously covered rows.\\
+1 & Row 2061, with additional odd-parity clauses on existing physical edge bits.\\\bottomrule
+\end{tabularx}
+\caption{Disjoint coverage. The 2,961-row exclusion uses the specified profile.}\label{tab:coverage}
+\end{table}
+
+All 349 outstanding endpoint-only formulas had satisfying local assignments. Enlarging \(R\) suffices to refute them all. The requested Glucose4 budget was 20,000 conflicts per row. Actual counts range from 2,951 to 10,328. The offline archive occupies 91,999,893 bytes. Discovery and its first per-instance checks took 382.01 CPU seconds. The independent standalone verifier regenerated the instances and checked all 349 traces in 118.41 CPU seconds.
+
+The final 27 rows of the table had previously been excluded by a four-edge transversal argument~\cite{previous}. The corner model refutes 26 directly. For row 2061 it admits a local assignment. On 277 additional squares disjoint from \(T\), every boundary edge already has a variable. All these squares must be odd. Adding their 2,216 parity clauses gives a refutation in 8,349 conflicts. The two standalone verifiers took 12.73 and 1.14 CPU seconds respectively. Thus the catalogue exclusion can be replayed without the prior transversal bound.
+
+For the first eight rows (\(8,13,22,24,26,28,29,30\)), we also replaced the raw edge bits by vertex spins realizing the entire syndrome. Endpoint charges admitted assignments in both encodings. Enlarging \(R\) refuted all eight in both. The verifier also reconstructs a square-free 543-edge graph of row 8. Its actual edge assignment passes the local encoding at threshold 630 and fails at 631.
+
+\result{2} Row 8 has a second proof from the union inequality alone. Of its 78 touched squares, 52 meet one switch, 25 meet two and one meets three. Keep all 26 possible full-union indicators, all 15 missing-switch penalties, 10 opposite-pair penalties, four high-degree charges and five low-degree charges. Penalize each violation of 38 specified parity conditions and five square-free conditions by 27. The sum is at least one on a qualifying graph. Its 103 integer tables depend on 104 physical edge bits. Successive maximization over each bit preserves the maximum. The largest remaining neighborhood has 13 bits; 90,686 local extensions give maximum zero. A maximizing assignment has three missing switches and nine full union squares. A separate 563-edge square-free physical graph realizes this syndrome. The row-specific table evaluation is a native integer check.
+
+\newpage
+\section{Remaining cases and reproducibility}
+The catalogue fixes a cut and a repair geometry. Other syndromes can have direction profile \(\dirA\), and other direction profiles are possible at 683 edges. The unrestricted extremal number remains between 682 and 683. For the upper endpoint we cite Zhou et al.\ v2~\cite{zhou}. Our replays cover only part of the upstream materials for that unrestricted bound.
+
+A separate search fixed a 299-edge square-free seven-dimensional facet, leaving all 448 edges of its opposite facet and all 128 transverse edges free. It required 85 transverse edges and tried all seven choices of the 88-edge horizontal direction. Testing two fixed facets gave 14 formulas. A 682-edge control assignment tested the same clauses and counters with 84 transverse edges. Every timed 683-edge probe returned \textsc{unknown}. None closed a case. The earlier fixed-connector bounds on 88 cases and the 129 previously added facet types are described in~\cite{previous}.
+
+From the project root run \texttt{cd jsp-000102/phase58}. To rebuild this paper with pdfLaTeX, run \texttt{python3 -B build\_paper.py}. The 349-row proof archive is self-contained.
+\begin{itemize}
+\item In a public checkout, run \texttt{python3 -B closure/restore\_archive.py} to verify the four distributed parts and reproduce \texttt{closure/corner-certificates.zip} byte for byte. Unpack that archive in an empty directory and run \texttt{python3 -B verify.py} on Linux or WSL with GCC. The verifier regenerates each CNF, checks its digest, independently reconstructs the four-edge clauses from physical squares and checks every DRAT refutation. The manifest lists the row indices and proof digests.
+\item Extract \texttt{cover27/cover27.zip} and \texttt{cover27/last2061.zip} in separate empty directories, then run \texttt{python3 -B verify.py} in each. The first checks 26 refutations and the initial local model for row 2061. The second checks the strengthened formula and final trace for row 2061.
+\item In \texttt{row8/}, run \texttt{python -B tables.py --solve} and \texttt{python -B control.py}. The Python standard library suffices, together with the stage-56 and stage-57 inputs identified in its README.
+\item Run \texttt{python -B replay\_lean.py --lean /path/to/lean} with Lean 4.19.0. The file \texttt{lean-cold.json} records CPU time and peak memory for each module in the clean build. The projection and catalogue routing use only standard Lean axioms. The earlier row-401 proof is in the \texttt{physical} and \texttt{spins} directories of stage 57.
+\end{itemize}
+
+\begin{thebibliography}{4}\small
+\bibitem{minamoto} M. Minamoto, \emph{\(C_4\)-Free Subgraphs of the Hypercubes \(Q_6,Q_7,\) and \(Q_8\): Odd Squares, Fully Frustrated Models, and Computational Structure}, v5, 28 August 2026. \href{https://arxiv.org/abs/2603.29127v5}{arXiv:2603.29127v5}. \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{Pinned 682-edge certificate}.
+\bibitem{zhou} Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li, \emph{The Extremal Number \(\mathrm{ex}(Q_7,C_4)\) and Further Bounds for \(C_4\)-Free Hypercube Subgraphs}, v2, 29 November 2026. \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}.
+\bibitem{ledger} Project archive, \emph{A physical four-edge cover for one of the 3,521 open ledger types}, catalogue definition and geometric provenance, \texttt{phase56/ledger/README.md}.
+\bibitem{previous} yicheng qiao, \emph{Square syndromes and facet matchings in the eight-cube}, 3 December 2026. Project archive, \texttt{phase57/paper.pdf}.
+\end{thebibliography}
+\end{document}

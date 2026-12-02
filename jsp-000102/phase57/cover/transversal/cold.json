@@ -1,0 +1,24 @@
+{
+  "size": 503653,
+  "sha256": "4abbca8651c3ab0f0ce29b5a24272e2461e444b1cd2e72ea119e61150ec7a9b5",
+  "manifest_sha256": "a59ee0ce83e9155f503c5f0b708ea73da7846c8db2846420f52fce8d41cf11cd",
+  "payload_files": 14,
+  "wall_s": 31.33,
+  "child_cpu_s": 29.856,
+  "child_peak_kib": 149488,
+  "jobs": [
+    {
+      "argv": [
+        "check_files.py"
+      ],
+      "stdout": "verified 14 payload hashes"
+    },
+    {
+      "argv": [
+        "replay.py",
+        "--historical"
+      ],
+      "stdout": "historical {'normal': [4797143, 5625, 1341974, 0, 5625, 51792, 334094, 667271, 283192], 'higher': [920009, 0, 0, 0, 0, 0, 0, 0, 0]}\nverified {'mass': [13143, 45545029376], 'capacity': {'upper_Z': 14, 'loads_at_14': [3, 3, 4, 4], 'coordinate_load_bound': 5}, 'scan': [15364007, 36310, 4993129, 252, 36310, 171823, 969598, 2240580, 1574818], 'total_terminals': 252, 'distinct_labelled': 108, 'six_sets_sha256': '741344a3e4c6ee6332e6c091921a89d2c409ade3ff9eeaf9eff3325cbff3b150', 'terminal': [{'representative': [[0, 17], [0, 33], [2, 17], [2, 33], [4, 3], [8, 3]], 'labelled_sets': 18, 'cnf_sha256': 'eaecfc987a5feb6a1b1356568cbbfebe0685c3ad0e830d842108d09d7c04f59a', 'lrat_sha256': 'aee0e9af69510626dfc26605273e70479da3ba06f7dfa87e361d648af340b77f', 'verification': {'original_clauses': 26989, 'last_derived_id': 27054, 'LRUP_additions': 60, 'deleted_clause_ids': 26506, 'ordered_propagation_hints': 46306, 'RAT_steps': 0}}, {'representative': [[0, 17], [0, 33], [2, 17], [2, 65], [4, 3], [8, 3]], 'labelled_sets': 72, 'cnf_sha256': 'cf8f1c20ba995bb0578470a977544ccfeedfe3ab6879fc54e839142474ffb01e', 'lrat_sha256': '0e2538a0bd350e5cf64117bf4370e1f97b4ef11077afd7d6cb802eb8d0bc36d3', 'verification': {'original_clauses': 27143, 'last_derived_id': 27208, 'LRUP_additions': 60, 'deleted_clause_ids': 26655, 'ordered_propagation_hints': 46634, 'RAT_steps': 0}}, {'representative': [[0, 17], [0, 33], [2, 65], [2, 129], [4, 3], [8, 3]], 'labelled_sets': 18, 'cnf_sha256': '0b3ba9fb95e17c3c2dc3ffe34ce9a8fc4745be60c251d5b4b477d96f3c587dd4', 'lrat_sha256': '768d89c3fbb920f18b3a0734293430ef7e8199b531281e3c1fc2c5c8aa8351c6', 'verification': {'original_clauses': 27297, 'last_derived_id': 27536, 'LRUP_additions': 211, 'deleted_clause_ids': 26499, 'ordered_propagation_hints': 190998, 'RAT_steps': 0}}]} cost 29.829 31.213 149488"
+    }
+  ]
+}

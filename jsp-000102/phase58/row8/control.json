@@ -1,0 +1,29 @@
+{
+  "toggle_physical_vertices": [
+    34,
+    16,
+    18,
+    112
+  ],
+  "before": {
+    "edges": 577,
+    "face_histogram": [
+      4,
+      650,
+      37,
+      1089,
+      12
+    ]
+  },
+  "after": {
+    "edges": 563,
+    "face_histogram": [
+      11,
+      680,
+      42,
+      1059,
+      0
+    ]
+  },
+  "score": -41
+}

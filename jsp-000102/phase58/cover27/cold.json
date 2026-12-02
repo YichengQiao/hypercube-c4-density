@@ -1,0 +1,1 @@
+{"status_counts":{"UNSAT":26,"SAT":1},"unprocessed":[],"distinct_canonical_orbits":560,"disjoint_counts":[27,1,183,349],"local_models":[[2061,279,683]],"cpu_seconds":12.7309,"wall_seconds":13.1719,"max_rss_kib":76144,"total_cpu_seconds":12.8017,"total_wall_seconds":13.4908,"archive_sha256":"d62cfb70193c94f0cdf4551b25fe8a657c180e18a8742e08a69c175b52283f2b"}

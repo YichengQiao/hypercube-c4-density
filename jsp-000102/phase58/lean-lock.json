@@ -1,0 +1,162 @@
+{
+  "Wedge": {
+    "source": "phase56/ledger/Wedge.lean",
+    "sha256": "8b291b0e5624328b0ecccbe3a3e8cc5233745a8303a257064d6a05430c064816"
+  },
+  "TargetWedge": {
+    "source": "phase56/ledger/TargetWedge.lean",
+    "sha256": "8f76b5c629d8bf9f9be30e473dc8ec49cce24ff6cac9675f50c9a75a3c78e6fb"
+  },
+  "Balance": {
+    "source": "phase57/physical/Balance.lean",
+    "sha256": "c8f5ebf2633c7b50d8355778f916ef9bd5eb28744d50d8f21cec827ca662984d"
+  },
+  "Projection": {
+    "source": "phase57/physical/Projection.lean",
+    "sha256": "c258e8cf14fd582478c008643e240af4fc1dc5ae7ea78c4a4c8f8e9b33782a8f"
+  },
+  "GeneralRoots": {
+    "source": "phase58/geometry/GeneralRoots.lean",
+    "sha256": "70b566a120a2201e5938e819210a447d778cc6e44321d64da1714169a756a415"
+  },
+  "PlaneParity": {
+    "source": "phase56/profile/PlaneParity.lean",
+    "sha256": "99c242e3acf1361d8b005de6b0b972caba80916e387168ac32f586064baf3c93"
+  },
+  "Physical": {
+    "source": "phase56/ledger/Physical.lean",
+    "sha256": "62fc414fc3d4adc66f0b75a33b35fc4d634482c00bd8db321ff563fa55c37bfd"
+  },
+  "FirstRow": {
+    "source": "phase56/profile/FirstRow.lean",
+    "sha256": "cf2989aa78d7d2ac95a939c69b0897f3892dc130d402c6a05741f04dc79b3e65"
+  },
+  "Batch": {
+    "source": "phase56/profile/Batch.lean",
+    "sha256": "0ea534f98f0bb9a716f7238d8d6deb799bbc7d3500c0a4c7173f1725842652d2"
+  },
+  "BatchData00": {
+    "source": "phase56/profile/BatchData00.lean",
+    "sha256": "db8bc55c4cf56c76d2dbb0fe08da98f4c7b6e220a9ee1e9a9eb5c6a1cac2623b"
+  },
+  "BatchData01": {
+    "source": "phase56/profile/BatchData01.lean",
+    "sha256": "b8aa02569759f7ab6beb61e87e62d1a04523e4a17d45cf7ba47279f195ca3de3"
+  },
+  "BatchData02": {
+    "source": "phase56/profile/BatchData02.lean",
+    "sha256": "d647baf6c502483f5222ec61e13d4ffb266a37ea9b43646e2373f3d8c8d676f5"
+  },
+  "BatchData03": {
+    "source": "phase56/profile/BatchData03.lean",
+    "sha256": "7806d13850fa4669a0aa77bcf74d02b062aad0c52759394977366876451a236c"
+  },
+  "BatchData04": {
+    "source": "phase56/profile/BatchData04.lean",
+    "sha256": "dd8553d3a6bcd8f780131e916071316db33577ef71a18bebeffce931f8e5ceab"
+  },
+  "BatchData05": {
+    "source": "phase56/profile/BatchData05.lean",
+    "sha256": "fe9130b65d3d9b9b4eb80aae3636e0c7deb44928f0be3793d5cb8e5371bde579"
+  },
+  "BatchData06": {
+    "source": "phase56/profile/BatchData06.lean",
+    "sha256": "fe340beaf78d76087ba726f3dbe4ec94177296d14b84e537acad1e90147db2a4"
+  },
+  "BatchData07": {
+    "source": "phase56/profile/BatchData07.lean",
+    "sha256": "b2117fb3e274efd94be6e2b939bf9af234c66f5951c961069e97eb5a5ce53df1"
+  },
+  "BatchData08": {
+    "source": "phase56/profile/BatchData08.lean",
+    "sha256": "8474449652c928ea35f7162fc5504f212ad1cb8a7de733185e29676c6d6cb848"
+  },
+  "BatchData09": {
+    "source": "phase56/profile/BatchData09.lean",
+    "sha256": "848de682765f8eb45095f782ebe1368f0bb88aef3a422f24a3298a14db146b9e"
+  },
+  "BatchData10": {
+    "source": "phase56/profile/BatchData10.lean",
+    "sha256": "5322854985e90aa95ccb686d0a45aa3350e478862e6149ec3d1cb06a1bdddd76"
+  },
+  "BatchData11": {
+    "source": "phase56/profile/BatchData11.lean",
+    "sha256": "2c45482859a78b2bcb4d04cfc0fb1a7604b834d2217a678bacdd3490f62cae2b"
+  },
+  "BatchData12": {
+    "source": "phase56/profile/BatchData12.lean",
+    "sha256": "4531ae7b2f76fef72762eaf3cd50291ff782d7442bc0e053a5dcb5b846e3eb56"
+  },
+  "BatchData13": {
+    "source": "phase56/profile/BatchData13.lean",
+    "sha256": "2ad18bb1528797015e77126ae201d688f21de82c74ef841fdf103c11f5bcbe35"
+  },
+  "BatchCatalogue": {
+    "source": "phase56/profile/BatchCatalogue.lean",
+    "sha256": "fb087a0d0c0909e0a29c79e6b3992db55bccb25580f76ad23fd665108831659c"
+  },
+  "ManifestEntry": {
+    "source": "phase58/catalogue/ManifestEntry.lean",
+    "sha256": "794fb55189b438fdfb036f341bfe90046ebb26ef0c26f523cc1108daf3782d41"
+  },
+  "Manifest00": {
+    "source": "phase58/catalogue/Manifest00.lean",
+    "sha256": "0b6e5c3ea15fc038164b60d0da7a453c6b7f0b23f787cd1325a24bf02941b504"
+  },
+  "Manifest01": {
+    "source": "phase58/catalogue/Manifest01.lean",
+    "sha256": "3fb6f49117e96d711286e77d9f5f5458d1abba0643e65e35e0012bb87570ef40"
+  },
+  "Manifest02": {
+    "source": "phase58/catalogue/Manifest02.lean",
+    "sha256": "ad836715a290b1b90bac67c52b3c14e15c2893952a7607c23f08ceecf51fc7a5"
+  },
+  "Manifest03": {
+    "source": "phase58/catalogue/Manifest03.lean",
+    "sha256": "e105616652ea0c618e0d3759b88116cf76131d2210e2f3ae4cc344a25b19705a"
+  },
+  "Manifest04": {
+    "source": "phase58/catalogue/Manifest04.lean",
+    "sha256": "f1549d4f90cf68f2678374fb832f8449cdceb711ada3dc48d0bb1b3fdd6c712f"
+  },
+  "Manifest05": {
+    "source": "phase58/catalogue/Manifest05.lean",
+    "sha256": "e86ae837e90c306f0c3d401797bf5ebac1268c45abefe40be264d351af632f6d"
+  },
+  "Manifest06": {
+    "source": "phase58/catalogue/Manifest06.lean",
+    "sha256": "c8e9ca8893d211779a1dfa0cf2fb17447914ca743c57d8fbda82582cd1777b95"
+  },
+  "Manifest07": {
+    "source": "phase58/catalogue/Manifest07.lean",
+    "sha256": "08804dd648e48738921d4acbe47735529793c5c0f386a52f5aa2581bbd7ac92d"
+  },
+  "Manifest08": {
+    "source": "phase58/catalogue/Manifest08.lean",
+    "sha256": "fe2f8fceb0d62acc0a4a864506f0dedc821c359cd5cd7191483e8a1fc29a3739"
+  },
+  "Manifest09": {
+    "source": "phase58/catalogue/Manifest09.lean",
+    "sha256": "60d84f577f84b29976958c964b3be063fcf91e8562fe90f56b60fa26fc1af0f0"
+  },
+  "Manifest10": {
+    "source": "phase58/catalogue/Manifest10.lean",
+    "sha256": "7d59cb361dca2c7deeb9173393a701ff6cb88d9bbce068706868dfb713a5b381"
+  },
+  "Manifest11": {
+    "source": "phase58/catalogue/Manifest11.lean",
+    "sha256": "c2e9dccb9894e76bf2ac58b9668d8dc71246a524c95cc025b254317e5a7a7d0f"
+  },
+  "Manifest12": {
+    "source": "phase58/catalogue/Manifest12.lean",
+    "sha256": "32c7cc7eeb9a4f024083a19330de5322fff68492adea69641f41416e1abac5da"
+  },
+  "Manifest13": {
+    "source": "phase58/catalogue/Manifest13.lean",
+    "sha256": "16c46fe18d5798fa59448cecde6b65b065ddf78fd64a71406ee4d3269f2b3fa3"
+  },
+  "ManifestCoverage": {
+    "source": "phase58/catalogue/ManifestCoverage.lean",
+    "sha256": "85036100fdc6f9f8bf1f89220649168074812e2a1487b5edba080adc4a7aa943"
+  }
+}

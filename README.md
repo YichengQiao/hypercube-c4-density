@@ -3,7 +3,7 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
-**Finite eight-cube result.** Combining three independently replayable calculations with the earlier parity proof excludes the direction profile (88,85,85,85,85,85,85,85) on 3,172 of 3,521 specified square syndromes. One of the new exclusions has a full Lean proof on arbitrary physical graphs and a separate SAT refutation. Another certificate closes 88 fixed-facet and crossing configurations. The general maximum remains 682 or 683. [Paper](jsp-000102/phase57/paper.pdf) · [Proofs, trust boundaries and commands](jsp-000102/phase57/README.md) · [Citation](jsp-000102/phase57/CITATION.cff)
+**Finite eight-cube result.** Profile (88,85,85,85,85,85,85,85) is excluded on all 3,521 square syndromes of the specified distance-two catalogue. The certificate combines the physical Lean parity proof, a full kernel proof for row 401, and 559 independently replayable DRAT exclusions. The unrestricted maximum remains 682 or 683. [Paper](jsp-000102/phase58/paper.pdf) · [Coverage and offline replay](jsp-000102/phase58/README.md) · [Citation](jsp-000102/phase58/CITATION.cff)
 
 How much of a hypercube can survive after deleting enough edges to break every four-cycle? For the maximum number of surviving edges in dimension $n$, write $e_n=\operatorname{ex}(Q_n,C_4)$. The results here give
 

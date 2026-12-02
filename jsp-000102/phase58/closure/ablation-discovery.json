@@ -1,0 +1,14 @@
+{
+  "case_sha256": "ce589b6762c8f5e4d2fc7379f924bbacababaa62be8c478709f50276e7c7b5a4",
+  "status_counts": {
+    "raw_corners": {
+      "UNSAT": 8
+    },
+    "spin_endpoints": {
+      "SAT": 8
+    }
+  },
+  "cpu_seconds": 8.297,
+  "wall_seconds": 10.2903,
+  "max_rss_kib": 90840
+}

@@ -1,0 +1,11 @@
+{
+  "input_manifest_sha256": "359da5f007288494b9065b81d0556c9ec5723bd03bdea93191a02c5e0eec7c07",
+  "casefile_sha256": "76963281e09c476be2e99c070f0821332e66972800a3b9e34c58bc8a611e8b27",
+  "status": {
+    "SAT": 8,
+    "UNSAT": 8
+  },
+  "cpu_seconds": 3.3607,
+  "wall_seconds": 4.8157,
+  "max_rss_kib": 75288
+}

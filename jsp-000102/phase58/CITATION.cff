@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this finite catalogue study together with the original sources for the public bounds."
+type: software
+title: "Excluding direction profile (88,85,85,85,85,85,85,85) on all 3,521 designated distance-two square syndromes of Q8"
+authors:
+  - given-names: "yicheng"
+    family-names: "qiao"
+date-released: "2026-12-03"
+repository-code: "https://github.com/YichengQiao/hypercube-c4-density"
+license: MIT

@@ -1,0 +1,26 @@
+{
+  "bytes": 91999893,
+  "sha256": "62ea0232534c801a197e6a352d290dcf6ea2bd5e3aba939cbc8a05417cdf5c3f",
+  "parts": [
+    {
+      "name": "part-00.bin",
+      "bytes": 24117248,
+      "sha256": "5420943560c3eef90dc5227a6b900865c3f3ef55d83818e959603c6301dcee5b"
+    },
+    {
+      "name": "part-01.bin",
+      "bytes": 24117248,
+      "sha256": "3de0f2bdc9cb95551647677bc3c75d8b2d4fe751042d8f69119e621bb21d90d4"
+    },
+    {
+      "name": "part-02.bin",
+      "bytes": 24117248,
+      "sha256": "b8b9d7c810302bf8f2cc378b96efdd04dc0ce3a90774e3254cb21d472c95cebe"
+    },
+    {
+      "name": "part-03.bin",
+      "bytes": 19648149,
+      "sha256": "c4b248b2579ad12646212cb77e6f438dc33dcd670e958a9b47e38a3cf5ec9c14"
+    }
+  ]
+}

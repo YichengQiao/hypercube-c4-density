@@ -1,0 +1,6 @@
+# A fixed seven-facet and a completely free opposite facet
+
+The two tested 299-edge lower layers are the near example's original layer and a distinct layer obtained by the first nonempty move in the published list for that facet. The latter is outside the earlier 11,115-class library. Each lower layer is checked for all 672 seven-dimensional coordinate squares. All 448 horizontal edges of the upper layer and all 128 crossing edges are variables. A square over a lower-layer edge forbids simultaneous selection of the corresponding upper edge and its two crossing edges. The upper layer has the ordinary seven-cube square clauses. Exact column adders impose 85 crossings and try each of the seven possible 88-edge horizontal directions. The construction reproduces the original 682-edge graph with 84 crossings by assigning even the internal adder variables from its actual edges.
+
+All 14 timed probes returned UNKNOWN. These are 14 distinct formula/parameter combinations. They certify no infeasible chart. An initial uninstrumented run was interrupted after about 155 CPU seconds. The recorded run requested 25,000 conflicts per chart and used a separate three-second solver interrupt. Some calls exceeded the requested conflict count, as recorded in the receipt. [Generator and witness verification](one_layer.py) · [Actual bounded-run costs](receipt.json)
+
