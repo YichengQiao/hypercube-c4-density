@@ -1,0 +1,13 @@
+{
+ "checked": {
+  "original_clauses": 40646,
+  "last_derived_id": 47470,
+  "LRUP_additions": 5379,
+  "deleted_clause_ids": 45598,
+  "ordered_propagation_hints": 461506,
+  "RAT_steps": 0,
+  "cnf_sha256": "d1e3359f1c7366c0163a90542cd087952cfd4e25b5e26000b53a735a49be394b",
+  "lrat_sha256": "07f29762239983607644f1aef2b7418e61ca2af0d6a91a1f6bc781bef95e1ba3"
+ },
+ "cpu_s": 0.40625
+}

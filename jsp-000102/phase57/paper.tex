@@ -1,0 +1,144 @@
+% Rebuild using pdfLaTeX twice. No external figures, bibliography or shell escape.
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm,top=24mm,bottom=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tabularx,array}
+\usepackage[hidelinks,pdfauthor={yicheng qiao},pdftitle={Square syndromes and facet matchings in the eight-cube}]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\newif\ifrowready
+\rowreadytrue % The final physical theorem has been compiled.
+\newif\ifshorekernel
+\shorekerneltrue % Compiled with propext and Quot.sound; both labelled packings check.
+\newtheorem{thm}{Theorem}
+\newcommand{\lean}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\obs}[1]{\par\medskip\noindent\textbf{Computational observation #1.}\ }
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2pt}
+\newcommand{\cube}{Q_8}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Square syndromes and facet matchings\\[3pt] in the eight-cube\par}
+\medskip
+{\large yicheng qiao}\par
+\smallskip
+3 December 2026
+\end{center}
+
+\begin{abstract}
+Could 683 edges of the eight-cube avoid every square? Among the 560 square-parity patterns in a specified catalogue compatible with direction counts \(88,85,\ldots,85\), we exclude 211. For 27 patterns a graph of this size would have four edges meeting every empty square, contradicting an earlier finite transversal result. We exclude a further pattern by integer elimination and 183 others by independently checked propositional refutations. Starting from a 683-edge graph with one square, we also give two independent limitations on changes to its seven-dimensional facets. In particular, fixing the connectors and either original facet gives exact optimum 682. The unrestricted extremal number remains between 682 and 683.
+\end{abstract}
+
+\section{Physical edges and the catalogue}
+The vertices of \(Q_n\) are the binary words of length \(n\). An edge flips one coordinate. On a four-cycle each flipped coordinate occurs an even number of times. A simple cycle cannot immediately reverse a flip, so two coordinates alternate. The cycle is therefore a coordinate square. There are \(8\cdot2^7=1,024\) edges and \(\binom82 2^6=1,792\) squares in \(\cube\). Edge deletion preserves square-freeness, so a search for at least 683 edges may target exactly 683.
+
+Minamoto gives a 682-edge example and proves optimality within the all-odd subclass, in which each square contains one or three edges~\cite{minamoto}. We checked his edge set in Lean (\lean{Q8Certificate.witness_valid}, \lean{Q8Certificate.witness_size}). The unrestricted upper bound of 683 is due to Zhou et al.~\cite{zhou}. We use their result for context. Our local certificates below do not require it.
+
+The \emph{syndrome} of a graph is its set of even-occupancy squares. A switch set \(T\) represents this syndrome if a square of \(G\) is even exactly when it meets \(T\) oddly. Thus \(H=G\mathbin{\triangle}T\) is all-odd. Catalogue row numbers start at zero. The input here has 3,521 distinct geometric types from a particular case with 53 even squares and 15 switches.\footnote{In the source classification the smallest directional incidence of the syndrome is nine. The chosen cut splits horizontal syndrome weights as \(16+28\), with four and nine horizontal repair edges on its two sides; two vertical repair positions have distance two. The records and conventions are in \texttt{phase56/ledger/README.md}.} Profile \(A=(88,85,85,85,85,85,85,85)\) refers to directional edge counts up to coordinate permutation. A previous parity test excludes 2,961 catalogue entries for \(A\) (\lean{Q8Batch.ledger_excludes}, \lean{Q8Batch.rejected_count}). Our finite tests below remove 211 of the other 560 entries. Altogether the combined tests exclude 3,172 of the 3,521 entries and leave 349.
+
+The layer experiment starts with the archived 683-edge graph whose only square visits vertices \(37,39,167,165\). Cutting in its last direction leaves two square-free 299-edge facets. To list all changes with at most eight added edges, process additions in order. Whenever an addition completes a square, branch on which original edge to remove. At least one such choice belongs to any candidate's deletion set, because every earlier addition must survive. Extra deletions may be deferred. The enumeration retains every square-free facet with at least 299 edges in this neighborhood.
+
+\newpage
+\section{Twenty-seven physical four-edge transversals}
+A transversal is a set of physical cube edges meeting the boundary of every empty square. For each row in Table~\ref{tab:rows}, mark a switch if it is the only switch on at least one square. Of the 15 switches, 13 are marked. Exactly 53 squares meet one switch, 26 meet two, and the remaining 1,713 meet none. Join the two switches of each twice-touched square by an edge of an auxiliary graph.
+
+\begin{thm}\label{th:cover}
+For every row in Table~\ref{tab:rows}, a square-free graph on at least 683 edges having the indicated syndrome, after alignment by a cube isometry, has a transversal of size at most four. The Lean declarations are \lean{Cover57.Priced.necessary} and \lean{Cover57.certified_ids}. The consequent exclusion, with the earlier transversal result as a hypothesis, is \lean{Cover57.excludes_listed}.
+\end{thm}
+
+\begin{table}[h]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}r c X@{}}
+\toprule
+Template & Roles with \(L>3r\) & Catalogue rows\\
+\midrule
+353 & 810 & 371, 376, 905, 920, 928, 2058, 2060, 3433\\
+372 & 721 & 372, 2061, 2065, 3436\\
+373 & 783 & 373, 374, 377, 378, 919, 922, 927, 930, 2059, 2062, 2063, 2064, 2066, 3456, 3457\\
+\bottomrule
+\end{tabularx}
+\caption{The three auxiliary marked graphs. Each has \(2^{15}\) possible selections of its switches. Template numbers identify graphs used to bound the cut.}
+\label{tab:rows}
+\end{table}
+
+\begin{proof}
+Let \(U=G\cup T\), \(r=|T\setminus G|\), and let \(k\) be the number of absent marked switches. An empty square of \(G\) meets \(T\) oddly, hence in precisely one switch. The \(k\) absent marked switches therefore form a transversal.
+
+Let \(L\) count auxiliary edges joining a selected switch to an absent one. On a full square of \(U\), some edge is absent in \(G\), hence belongs to \(T\). Some edge is also absent in \(H\), because \(H\) is all-odd. As \(U=G\cup T\) fills the square, the latter edge lies in \(G\cap T\). Thus each full square contributes an auxiliary cut edge. Since \(H\subseteq U\), every square meets \(U\). The physical wedge inequality \lean{Wedge56.bound} gives
+\[
+  L\ \geq\ \#\{\text{full squares in }U\}
+     \ \geq\ 3|U|-2048\ \geq\ 3r+1.
+\]
+For all three marked graphs the certified finite inequality is \(L+2k-3r\leq10\). Fix the two unmarked bits; the remaining three components have at most seven vertices each, so their cut contributions minus their vertex costs can be maximized separately. Kernel-checked tables bound the sum, and direct enumeration independently attains ten in every row. Combining the two inequalities gives \(2k\leq9\).
+\end{proof}
+
+The earlier native transversal proof rules out a four-edge transversal for any square-free 683-edge target. Its independent replay is in \texttt{phase38/four-audit}; Lean retains the named premise \lean{Row353.NoSmallEmptyCover}. Theorem~\ref{th:cover} and the parity test together leave 533 of the 3,521 rows for profile \(A\).
+
+\paragraph{Companion files.}
+Run \texttt{cover/independent.py} and \texttt{cover/replay.py} (Lean 4.19.0) for Table~\ref{tab:rows}. Row 401 uses \texttt{physical/Excludes401.lean} and \texttt{spins/lrat\_check.py}. Run \texttt{layers/standalone.py} to rebuild all 133 local facets and their 6,807,552 profile-compatible placements offline. With the hash-locked earlier library the two larger scans take 21.79 and 11.12 CPU seconds (see \texttt{layers/README.md}). The antecedent transversal exclusion has a separate native replay.
+
+\newpage
+\section{Row 401 by integer elimination}
+For a graph \(X\), let \(Z(X),O(X),F(X)\) count empty squares, squares with exactly two opposite edges, and full squares. Put \(q(d)=(d-5)(d-6)/2\). A double count of adjacent pairs at vertices and squares gives the exact identity \lean{Physical57.masterIdentity},
+\[
+ 3|X|+\sum_v q(d_X(v))+O(X)=2048+Z(X)+F(X).
+\]
+At a vertex, \(\binom d2=q(d)+5d-15\). On a square containing \(j\) edges, the number of selected corners is \(j-1+\mathbf1_{\rm empty}+\mathbf1_{\rm full}-\mathbf1_{\rm opposite}\). Summing uses seven squares per edge and two endpoints per edge.
+
+The support in row 401, using \(8x+i\) for the edge with lower endpoint \(x\) and direction \(i\), is
+\[
+ 1,15,35,65,66,68,71,74,76,79,101,102,1027,1093,1094 .
+\]
+For a 683-edge candidate \(G\) with this syndrome, every square meets \(U=G\cup T\) and \(|U|=683+r\). Every full square of \(U\) meets \(T\) at least twice, by the same two absent-edge arguments as before. Thus
+\[
+ F(U)-3r-O(U)-\sum_v q(d_U(v))=1 .
+\]
+Keep all 26 possibly full squares, 14 opposite-square indicators and four vertex terms. At the four vertices use the charge \(1\) at degree seven, \(3\) at degree eight and zero otherwise. This underestimates \(q\). Penalize a full target square on three specified faces and a parity failure on 37 specified faces by 27 each. Those penalties vanish on a valid graph. The resulting integer score is therefore at least one on a valid target.
+
+\ifrowready
+\begin{thm}\label{th:401}
+No square-free graph with at least 683 edges has the physical syndrome of row 401. The Lean declarations are \lean{Physical57.Row401.excludes_atLeast} and, for exactly 683 edges, \lean{Physical57.Row401.excludes}.
+\end{thm}
+\else
+\obs{1} No square-free graph with exactly 683 edges has the physical syndrome of row 401. The integer calculation below is complete. The final Lean implication is tracked under \lean{Physical57.Row401.excludes}.
+\fi
+The relaxed score is a sum of 99 integer tables on 81 actual edge bits. To eliminate a bit, collect all tables involving it, sum them, and maximize over the bit for each assignment of the remaining arguments. This preserves the global maximum. The computation eliminates 81 bits; its largest remaining scope has 11 bits, and it evaluates 22,118 assignments in total. The maximum is zero. For more than 683 edges the physical lower bound on the score increases by three per additional edge. The physical exclusion was compiled in the Lean kernel with only \lean{propext}, \lean{Classical.choice} and \lean{Quot.sound}. Its statement on the full relabelled 683-edge orbit is \lean{Physical57.Row401.canonical_orbit_excludes}. It has no transversal premise.
+
+A separate Boolean encoding on 161 physical edge bits uses 20,739 variables including auxiliaries and 40,646 clauses. Its checked DRAT refutation yields an LRAT trace and a 2,635-clause core. An independent checker verifies all 5,379 additions and 461,506 ordered hints through the final empty clause. A 659-edge square-free graph with this syndrome supplies a positive control at lower density.
+
+\obs{1} Applying the physical relaxation to all 532 remaining rows excludes 183 further syndromes. A separate C checker verifies each DRAT refutation against its regenerated formula. All 349 other formulas have checked local satisfying assignments; their completion to full square-free graphs remains undetermined. The 32-row pilot (13 refutations) is included once. Exact row IDs are in \texttt{extension/full-manifest.json}; the proof archive \texttt{extension/certificates.zip} supplies a standalone checker. The full workspace replay used 52.65 CPU seconds.
+
+\newpage
+\section{A necessary condition on seven-dimensional facets}
+\obs{2}
+On every 85-edge cut of an \(A\)-profile square-free candidate, at least one facet would require nine or more additions relative to every isometric copy of either facet of the specified single-square example. Deletions are unrestricted.
+
+The two searches described in Section~1 give 46 lower-facet and 87 upper-facet graphs, each with exactly 299 edges. Of the 133 distinct isometry types, 129 are new to the previous library of 11,115.
+
+For layers with horizontal edge sets \(E_0,E_1\), their common graph \(C=(V(Q_7),E_0\cap E_1)\) controls vertical squares. A set of connectors at \(I\subseteq V(Q_7)\) creates precisely \(|E(C[I])|\) vertical squares. By K\H{o}nig's theorem the largest square-free choice has \(128-\nu(C)\) connectors, where \(\nu\) is the matching number. A cut with 85 connectors must have 598 horizontal edges. Two facets with at most eight additions each have at most 299 edges apiece, so both must have exactly 299. The pair enumeration for this weight split is
+\begin{center}
+\small\begin{tabular}{@{}rrr r@{}}\toprule
+New classes in pair & Relative placements & Min.\ \(\nu(C)\) & Max.\ total edges\\
+\midrule
+0 & 222,025,216 & 44 & 682\\
+1 & 133,307,648 & 45 & 681\\
+2 & 6,187,008 & 46 & 680\\
+\bottomrule\end{tabular}
+\end{center}
+The counts include every relative signed coordinate permutation giving the required profile. Only one placement has \(\nu(C)=44\). Of its 192 common edges, only \((37,39)\) reduces \(\nu\) to 43 upon deletion. The resulting minimum cover is unique, so the 85 connectors inducing one square are unique. Including the earlier other weight splits gives 655,139,840 placements.
+
+\ifshorekernel
+\begin{thm}Fix all connector bits of the one-square example and the entire edge set of either original facet. With the opposite facet unrestricted, the exact square-free optimum is 682. The Lean declaration is \lean{Shore57.exact}.\end{thm}
+\else
+\obs{3} Fix all connector bits of the one-square example and the entire edge set of either original facet. With the opposite facet unrestricted, the exact square-free optimum is 682.
+\fi
+Indeed, 91 of the 448 opposite edges would create a vertical square. Among the 357 allowed edges the two packing certificates each exhibit 59 edge-disjoint squares. A square-free facet therefore has at most \(357-59=298\) edges. Deleting \((165,167)\) with the lower facet fixed, or \((37,39)\) with the upper fixed, attains \(299+85+298=682\). The 59-square lists are in \texttt{fixed-shore/}.
+
+Remove connector 39 from the original 85 and then add any one of the 44 absent connectors. With either original facet fixed, all \(2\cdot44=88\) choices satisfy the same upper bound of 682 (\lean{ShoreBatch57.Fast.all_upper}). Edge-disjoint packings give free-facet bounds 294 through 298 on 2, 7, 21, 26 and 32 cases respectively. Each packing is checked independently on cube edges in \texttt{shore-batch/verify.py}. The fast Lean verification uses \lean{Lean.ofReduceBool} on these 88 finite tables. Attainment has been shown above for the two original choices.
+
+\begin{thebibliography}{2}\small
+\bibitem{minamoto} M. Minamoto, \emph{\(C_4\)-Free Subgraphs of the Hypercubes \(Q_6,Q_7,\) and \(Q_8\): Odd Squares, Fully Frustrated Models, and Computational Structure}, version 5, 28 August 2026. \href{https://arxiv.org/abs/2603.29127v5}{arXiv:2603.29127v5}. \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{Pinned 682-edge certificate}.
+\bibitem{zhou} Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li, \emph{The Extremal Number \(\mathrm{ex}(Q_7,C_4)\) and Further Bounds for \(C_4\)-Free Hypercube Subgraphs}, version 2, 29 November 2026. \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}.
+\end{thebibliography}
+\end{document}

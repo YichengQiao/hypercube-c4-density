@@ -1,0 +1,24 @@
+
+private def val (v : Nat → Int) (l : List Nat) : Int := (l.map v).sum
+private theorem vappend (v : Nat → Int) (as bs : List Nat) : val v (as++bs)=val v as+val v bs := by
+  induction as with
+  | nil => exact (Int.zero_add _).symm
+  | cons x t ih =>
+    change v x + val v (t++bs) = (v x + val v t)+val v bs
+    rw [ih,Int.add_assoc]
+private theorem merge (v : Nat → Int) {as bs : List Nat} {a b : Int}
+    (ha : val v as ≤ a) (hb : val v bs ≤ b) : val v (as++bs) ≤ a+b := by
+  rw [vappend];exact Int.add_le_add ha hb
+private theorem baseLeaf (v : Nat → Int) (i : Nat) : val v [i] ≤ v i := by
+  change v i + 0 ≤ v i
+  rw [Int.add_zero];exact Int.le_refl _
+private theorem emptyLeaf (v : Nat → Int) : val v [] ≤ 0 := Int.le_refl 0
+private theorem valPerm (v : Nat → Int) {as bs : List Nat} (p : as.Perm bs) : val v as=val v bs := by
+  induction p with
+  | nil => rfl
+  | cons a h ih => exact congrArg (v a + ·) ih
+  | swap a b t =>
+    change v b + (v a + val v t) = v a + (v b + val v t)
+    omega
+  | trans _ _ h k => exact h.trans k
+

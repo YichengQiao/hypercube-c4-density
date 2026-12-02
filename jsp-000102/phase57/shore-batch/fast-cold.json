@@ -1,0 +1,58 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "target": "BatchFast",
+  "modules": {
+    "Wedge": {
+      "wall_s": 43.26,
+      "output": "'Wedge56.bound' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 43.219,
+      "peak_bytes": 2534473728,
+      "source_sha256": "8b291b0e5624328b0ecccbe3a3e8cc5233745a8303a257064d6a05430c064816"
+    },
+    "TargetWedge": {
+      "wall_s": 4.208,
+      "output": "'Target56.targetIdentity' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 4.172,
+      "peak_bytes": 602136576,
+      "source_sha256": "8f76b5c629d8bf9f9be30e473dc8ec49cce24ff6cac9675f50c9a75a3c78e6fb"
+    },
+    "ShoreData": {
+      "wall_s": 0.65,
+      "output": "",
+      "cpu_s": 0.641,
+      "peak_bytes": 260554752,
+      "source_sha256": "2f257bbcd2d47fb32a872f449eb0668e08a00c61df25169ae7424021375f038f"
+    },
+    "BatchCore": {
+      "wall_s": 3.186,
+      "output": "",
+      "cpu_s": 3.062,
+      "peak_bytes": 445063168,
+      "source_sha256": "546eaadfac165dc8315e4a3b692cb4726e7530902b70156157eba20e5a08569a"
+    },
+    "BatchData": {
+      "wall_s": 1.64,
+      "output": "",
+      "cpu_s": 1.594,
+      "peak_bytes": 289828864,
+      "source_sha256": "045247087c7206da1a93296a9fe233ddccc251aa46b16595600c44b81ebdf218"
+    },
+    "BatchBase": {
+      "wall_s": 0.634,
+      "output": "",
+      "cpu_s": 0.609,
+      "peak_bytes": 265342976,
+      "source_sha256": "5e298bbc7457402b2f863527ee8019f15ff020c185e47fe878ba0105783f4456"
+    },
+    "BatchFast": {
+      "wall_s": 1.886,
+      "output": "'ShoreBatch57.Fast.all_upper' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "cpu_s": 1.875,
+      "peak_bytes": 266727424,
+      "source_sha256": "72ad300ac94789da043765fd925bd215a4f177125c22163836bc59a5bb03d6ce"
+    }
+  },
+  "wall_s": 55.496,
+  "cpu_s": 55.172,
+  "max_process_bytes": 2534473728
+}

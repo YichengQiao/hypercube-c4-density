@@ -1,0 +1,118 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "instance": {
+    "original_clause_count": 40646,
+    "core_clause_count": 2635,
+    "variables": 20739,
+    "learned": 5379,
+    "hint_references": 461506,
+    "original_cnf_sha256": "d1e3359f1c7366c0163a90542cd087952cfd4e25b5e26000b53a735a49be394b",
+    "original_lrat_sha256": "07f29762239983607644f1aef2b7418e61ca2af0d6a91a1f6bc781bef95e1ba3",
+    "sha256": {
+      "core.txt": "c157d00ef0ac087179f0bc6cc2e09ef8a3161b0f87298ee69a592cd287e2a5c7",
+      "core.ids": "28fd426fd3ef4da0e1ce8155d75224c229606cb9ebfe0d3842cd4d9628466c05",
+      "dense.lrat": "c0a80593a34a128ce2096d09594f8bc1c4c59613db03e75de0a9be7b9ffd34bc",
+      "full.txt": "9691a5397b1ad390be6d529edf407edc5a1fe21335ccded3e199845f19b0bc8b"
+    }
+  },
+  "modules": {
+    "RUP401": {
+      "wall_seconds": 1.8083,
+      "output": "'RUP57.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'RUP57.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "cpu_seconds": 1.7031,
+      "peak_bytes": 636289024,
+      "sha256": "9e7c610aa08219597df8164ee86ef3a5ca13f2f33707948e8a4eeb9a01571f92"
+    },
+    "KernelRUP": {
+      "wall_seconds": 0.97,
+      "output": "'KernelRUP57.entail' depends on axioms: [propext, Classical.choice, Quot.sound]\n'KernelRUP57.first_entails' depends on axioms: [propext, Classical.choice, Quot.sound]\n'KernelRUP57.incomplete' depends on axioms: [propext]",
+      "cpu_seconds": 0.9844,
+      "peak_bytes": 291958784,
+      "sha256": "5fa908ff7ef8ecc57d50ef5cc0be1273201e5d5f394a7ef5a00fc54166a5e39f"
+    },
+    "TraceSamples": {
+      "wall_seconds": 47.6265,
+      "output": "'TraceSamples57.result40666' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result40670' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result40674' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result40677' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result40678' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result40679' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result40680' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result40685' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result40687' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result40688' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result40689' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result40693' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result46723' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TraceSamples57.result47470' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_seconds": 47.1719,
+      "peak_bytes": 442310656,
+      "sha256": "009282e3bed1c3a6bf4380962e0fa1f14aa81b9beccb1daa5073d07c599e0878"
+    }
+  },
+  "sample_rows": {
+    "sample_records": [
+      [
+        40666,
+        3,
+        2
+      ],
+      [
+        40670,
+        3,
+        3
+      ],
+      [
+        40674,
+        3,
+        3
+      ],
+      [
+        40677,
+        3,
+        3
+      ],
+      [
+        40678,
+        3,
+        3
+      ],
+      [
+        40679,
+        4,
+        2
+      ],
+      [
+        40680,
+        3,
+        3
+      ],
+      [
+        40685,
+        3,
+        3
+      ],
+      [
+        40687,
+        3,
+        3
+      ],
+      [
+        40688,
+        3,
+        3
+      ],
+      [
+        40689,
+        3,
+        3
+      ],
+      [
+        40693,
+        6,
+        12
+      ],
+      [
+        46723,
+        10,
+        650
+      ],
+      [
+        47470,
+        0,
+        425
+      ]
+    ],
+    "source_bytes": 18743,
+    "sha256": "009282e3bed1c3a6bf4380962e0fa1f14aa81b9beccb1daa5073d07c599e0878"
+  },
+  "total_wall_seconds": 50.9117
+}

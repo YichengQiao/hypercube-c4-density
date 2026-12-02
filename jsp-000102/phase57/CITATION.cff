@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this finite study and the sources of the public bounds."
+type: software
+title: "Direction profile (88,85,85,85,85,85,85,85) on 3,172 square syndromes of the eight-cube"
+authors:
+  - given-names: "yicheng"
+    family-names: "qiao"
+date-released: "2026-12-03"
+repository-code: "https://github.com/YichengQiao/hypercube-c4-density"
+license: MIT

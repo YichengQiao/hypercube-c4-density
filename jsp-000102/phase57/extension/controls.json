@@ -1,0 +1,252 @@
+{
+  "satisfied": {
+    "8": {
+      "r": 5,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 77,
+      "all_square_hist": [
+        1470,
+        144,
+        139,
+        39,
+        0
+      ]
+    },
+    "13": {
+      "r": 6,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 82,
+      "all_square_hist": [
+        1441,
+        165,
+        149,
+        37,
+        0
+      ]
+    },
+    "22": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 75,
+      "all_square_hist": [
+        1472,
+        153,
+        129,
+        38,
+        0
+      ]
+    },
+    "24": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 78,
+      "all_square_hist": [
+        1457,
+        165,
+        130,
+        39,
+        1
+      ]
+    },
+    "26": {
+      "r": 3,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 75,
+      "all_square_hist": [
+        1476,
+        144,
+        135,
+        37,
+        0
+      ]
+    },
+    "28": {
+      "r": 2,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 75,
+      "all_square_hist": [
+        1483,
+        136,
+        130,
+        43,
+        0
+      ]
+    },
+    "29": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 76,
+      "all_square_hist": [
+        1471,
+        148,
+        135,
+        38,
+        0
+      ]
+    },
+    "30": {
+      "r": 5,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 79,
+      "all_square_hist": [
+        1454,
+        164,
+        133,
+        41,
+        0
+      ]
+    },
+    "54": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 82,
+      "all_square_hist": [
+        1444,
+        167,
+        136,
+        45,
+        0
+      ]
+    },
+    "58": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 74,
+      "all_square_hist": [
+        1474,
+        154,
+        128,
+        36,
+        0
+      ]
+    },
+    "73": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 84,
+      "all_square_hist": [
+        1444,
+        153,
+        150,
+        45,
+        0
+      ]
+    },
+    "75": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 82,
+      "all_square_hist": [
+        1451,
+        155,
+        140,
+        45,
+        1
+      ]
+    },
+    "81": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 80,
+      "all_square_hist": [
+        1446,
+        171,
+        138,
+        35,
+        2
+      ]
+    },
+    "86": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 78,
+      "all_square_hist": [
+        1454,
+        168,
+        132,
+        38,
+        0
+      ]
+    },
+    "92": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 73,
+      "all_square_hist": [
+        1480,
+        148,
+        129,
+        35,
+        0
+      ]
+    },
+    "106": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 80,
+      "all_square_hist": [
+        1450,
+        161,
+        144,
+        37,
+        0
+      ]
+    },
+    "109": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 83,
+      "all_square_hist": [
+        1437,
+        176,
+        133,
+        45,
+        1
+      ]
+    },
+    "155": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 76,
+      "all_square_hist": [
+        1464,
+        163,
+        128,
+        35,
+        2
+      ]
+    },
+    "162": {
+      "r": 4,
+      "union_slack": 0,
+      "target_slack": 0,
+      "selected_edges": 84,
+      "all_square_hist": [
+        1432,
+        175,
+        142,
+        43,
+        0
+      ]
+    }
+  },
+  "empty_proof_control": "row 0, direct empty clause, s NOT VERIFIED"
+}

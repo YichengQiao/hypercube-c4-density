@@ -1,0 +1,143 @@
+{
+  "checked": [
+    [
+      0,
+      "drat-trim VERIFIED"
+    ],
+    [
+      1,
+      "drat-trim VERIFIED"
+    ],
+    [
+      2,
+      "drat-trim VERIFIED"
+    ],
+    [
+      3,
+      "drat-trim VERIFIED"
+    ],
+    [
+      8,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      12,
+      "drat-trim VERIFIED"
+    ],
+    [
+      13,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      14,
+      "drat-trim VERIFIED"
+    ],
+    [
+      16,
+      "drat-trim VERIFIED"
+    ],
+    [
+      22,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      23,
+      "drat-trim VERIFIED"
+    ],
+    [
+      24,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      26,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      28,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      29,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      30,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      50,
+      "drat-trim VERIFIED"
+    ],
+    [
+      54,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      58,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      73,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      75,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      81,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      86,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      92,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      106,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      109,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      151,
+      "drat-trim VERIFIED"
+    ],
+    [
+      152,
+      "drat-trim VERIFIED"
+    ],
+    [
+      155,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      156,
+      "drat-trim VERIFIED"
+    ],
+    [
+      161,
+      "drat-trim VERIFIED"
+    ],
+    [
+      162,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ]
+  ],
+  "status_counts": {
+    "UNSAT": 13,
+    "SAT": 19
+  },
+  "input_ledger_sha256": "64245902dd5dba6ec401d49833d9fbfee626b59f5197e1ff3f0369a6105771ea",
+  "mother_generator_sha256": "e2d7ba1a0d92bccd25ae4814fe2c8996d3dc4a0d872109c9794e53004fd19c62",
+  "checker_source_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "case_file_sha256": "de578b01b6f5eabd104123ff2e8b47301f493c1a151c1a0fa843a3be7c7e0f7c",
+  "cpu_seconds": 7.2098,
+  "wall_seconds": 9.2059,
+  "max_rss_kib": 66012
+}

@@ -1,0 +1,213 @@
+{
+  "checked": {
+    "input_sha256": "00ba0454a85c3db7ecf4a76d76468ac9d2e4eb73c4fac189740272ff8cd4b6b4",
+    "facets": [
+      {
+        "side": 0,
+        "search_nodes": 113990701,
+        "pruned": 113226343,
+        "gains_by_additions": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            8,
+            27
+          ]
+        ],
+        "states": 46,
+        "log_sha256": "70317d6c9973aee47024b8777f0fb24944878ebb0e0e5df598af62c375568184"
+      },
+      {
+        "side": 1,
+        "search_nodes": 122113631,
+        "pruned": 121500526,
+        "gains_by_additions": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            6,
+            18
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            8,
+            65
+          ]
+        ],
+        "states": 87,
+        "log_sha256": "18dfdb489f0e7971102b4406840e40da46b82269e63df05eefa6d3daf45a77df"
+      }
+    ],
+    "unaltered_coordinates": {
+      "all": [
+        [
+          676,
+          1283
+        ],
+        [
+          677,
+          1514
+        ],
+        [
+          678,
+          751
+        ],
+        [
+          679,
+          329
+        ],
+        [
+          680,
+          117
+        ],
+        [
+          681,
+          3
+        ],
+        [
+          682,
+          5
+        ]
+      ],
+      "A": [
+        [
+          676,
+          11
+        ],
+        [
+          677,
+          2
+        ],
+        [
+          678,
+          21
+        ],
+        [
+          679,
+          6
+        ],
+        [
+          680,
+          12
+        ],
+        [
+          681,
+          1
+        ],
+        [
+          682,
+          1
+        ]
+      ]
+    },
+    "orbit_comparison": {
+      "known": 11115,
+      "known_weight299": 2659,
+      "by_facet": [
+        {
+          "total": 46,
+          "outside_old_8254": 45,
+          "outside_pool_11115": 45
+        },
+        {
+          "total": 87,
+          "outside_old_8254": 86,
+          "outside_pool_11115": 84
+        }
+      ],
+      "distinct_new": 129,
+      "original_hashes": {
+        "words.json": "cb7ac53e2321255edd72b6cf657e89f8885f1285b13751fb67c6d83ca7fa72d5",
+        "representatives.txt.gz": "50e66f81e90e15a9150c1a493b9849a8f748229985dbff7720741ef417bfda9b",
+        "stage54-new.json": "370174589fd76719d78dcaad55ea7d927fcd912ae6b08243ff4adbf03f90f779"
+      },
+      "extra_sha256": "0758dde68dfe3a78d7330535b6a336a917701c43b53e14fd0282085b155fce0f"
+    },
+    "permuted": {
+      "pools": [
+        2659,
+        129
+      ],
+      "strata": [
+        {
+          "new_layers": 0,
+          "marked_pairs": 62179,
+          "alignments": 222025216,
+          "minimum_matching": 44,
+          "maximum": 682
+        },
+        {
+          "new_layers": 1,
+          "marked_pairs": 25214,
+          "alignments": 133307648,
+          "minimum_matching": 45,
+          "maximum": 681
+        },
+        {
+          "new_layers": 2,
+          "marked_pairs": 1343,
+          "alignments": 6187008,
+          "minimum_matching": 46,
+          "maximum": 680
+        }
+      ],
+      "matching44_placements": 1,
+      "one_square_D": [
+        [
+          7,
+          1
+        ]
+      ],
+      "max_D": 7,
+      "one_square_witness": [
+        2494,
+        2575,
+        1,
+        [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5,
+          6
+        ],
+        103,
+        [
+          0,
+          295,
+          6,
+          1490,
+          1
+        ]
+      ],
+      "witness_sha256": "00ba0454a85c3db7ecf4a76d76468ac9d2e4eb73c4fac189740272ff8cd4b6b4"
+    },
+    "combined_with_stage56": {
+      "classes": 11244,
+      "placements": 655139840,
+      "old_pool_receipt_sha256": "b414a60945fed092cf0faa1cbd99418e906520e2abd0a936a22bbc9710c22ea9",
+      "one_square_count_in_representative_positions": 1
+    }
+  },
+  "cost": {
+    "cpu_s": 21.785998,
+    "wall_s": 23.812202500004787,
+    "peak_rss_kib": 343080
+  }
+}

@@ -3,7 +3,7 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
-**New finite-dimensional paper.** For a hypothetical square-free 683-edge graph, the direction profile with one 88 and seven 85s is excluded on 2,961 of the 3,521 specified square-parity types. The formal result gives no decision for the remaining 560 types or for the full profile. The new study includes Lean 4.19.0 proofs, the physical SAT formula, and labelled positive and negative controls. [Finite study and clean build](jsp-000102/phase56/README.md) · [Finite paper PDF](jsp-000102/phase56/paper.pdf) · [Finite study citation](jsp-000102/phase56/CITATION.cff)
+**Finite eight-cube result.** Combining three independently replayable calculations with the earlier parity proof excludes the direction profile (88,85,85,85,85,85,85,85) on 3,172 of 3,521 specified square syndromes. One of the new exclusions has a full Lean proof on arbitrary physical graphs and a separate SAT refutation. Another certificate closes 88 fixed-facet and crossing configurations. The general maximum remains 682 or 683. [Paper](jsp-000102/phase57/paper.pdf) · [Proofs, trust boundaries and commands](jsp-000102/phase57/README.md) · [Citation](jsp-000102/phase57/CITATION.cff)
 
 How much of a hypercube can survive after deleting enough edges to break every four-cycle? For the maximum number of surviving edges in dimension $n$, write $e_n=\operatorname{ex}(Q_n,C_4)$. The results here give
 

@@ -1,0 +1,95 @@
+{
+  "checked": {
+    "physical_input_sha256": "00ba0454a85c3db7ecf4a76d76468ac9d2e4eb73c4fac189740272ff8cd4b6b4",
+    "search_status": "COMPLETE 5723991 415149",
+    "depths": [
+      {
+        "t": 0,
+        "nodes": 1,
+        "smallest_deletion_count": 0,
+        "eligible_visits": 1,
+        "best": 682,
+        "add": [],
+        "remove": []
+      },
+      {
+        "t": 1,
+        "nodes": 25668,
+        "smallest_deletion_count": 2,
+        "eligible_visits": 0,
+        "best": null,
+        "add": [],
+        "remove": []
+      },
+      {
+        "t": 2,
+        "nodes": 5182224,
+        "smallest_deletion_count": 3,
+        "eligible_visits": 0,
+        "best": null,
+        "add": [],
+        "remove": []
+      },
+      {
+        "t": 3,
+        "nodes": 494033,
+        "smallest_deletion_count": 3,
+        "eligible_visits": 2,
+        "best": 682,
+        "add": [
+          1085,
+          1306,
+          1340
+        ],
+        "remove": [
+          1328,
+          1339,
+          1342
+        ]
+      },
+      {
+        "t": 4,
+        "nodes": 21632,
+        "smallest_deletion_count": 5,
+        "eligible_visits": 0,
+        "best": null,
+        "add": [],
+        "remove": []
+      },
+      {
+        "t": 5,
+        "nodes": 397,
+        "smallest_deletion_count": 6,
+        "eligible_visits": 0,
+        "best": null,
+        "add": [],
+        "remove": []
+      },
+      {
+        "t": 6,
+        "nodes": 36,
+        "smallest_deletion_count": 6,
+        "eligible_visits": 36,
+        "best": 681,
+        "add": [
+          45,
+          109,
+          266,
+          300,
+          364,
+          366
+        ],
+        "remove": [
+          288,
+          297,
+          302,
+          352,
+          361,
+          330
+        ]
+      }
+    ]
+  },
+  "cpu_s": 2.520385,
+  "wall_s": 3.307202227995731
+}

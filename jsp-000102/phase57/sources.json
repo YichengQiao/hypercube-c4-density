@@ -1,0 +1,9 @@
+{
+  "observed_at": "2026-12-03T03:27:00+08:00",
+  "scope": "Finite ex(Q8,C4). No exact 682/683 decision was located in the following public sources.",
+  "arxiv": {"id":"2611.27284","version":"v2","v1_utc":"2026-11-20","v2_utc":"2026-11-29","url":"https://arxiv.org/abs/2611.27284v2","reported_interval":[682,683]},
+  "authors_repository": {"url":"https://github.com/zhelizhou/hypercube-c4","head":"47fa353234ddb9adeab83dd91abbae16e649a52b"},
+  "math_rsi": {"url":"https://github.com/lisresearchgroup/math-rsi/tree/v6/plugins/hypercube-extremal/archive/q8-683","head":"8db0fda3c6357d7e6d132e1a67956b36a8d7ba2d","v6_annotated_tag":"336ded93ce01b328fc604f67d8fe67e6aa94bd77","v6_commit":"6171bf703c008e99ca4cb6e9f856a44fde6c3214"},
+  "minamoto": {"url":"https://github.com/minamominamoto/c4free-hypercube","head":"b94577fd5e06e62e1c6895b7e4d2b0abeaea411b","input_commit":"918025df85b509c4311675e0d1ba65f26f23d98d","input_sha256":"edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d","verified_squares":1792,"verified_four_cycles":0},
+  "upper_bound": "The value 683 as a general upper bound is cited from Zhou et al. v2. Previous local work replayed the exact final arithmetic and its Q4 input enumeration. Discovery arrays and a complete formal bridge from cube graphs to all publisher inequalities are outside the current Lean build."
+}

@@ -1,0 +1,83 @@
+{
+  "version": {
+    "wall_s": 0.069,
+    "output": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "cpu_s": 0.062,
+    "peak_bytes": 37380096
+  },
+  "modules": {
+    "Physical": {
+      "wall_s": 18.734,
+      "output": "",
+      "cpu_s": 18.562,
+      "peak_bytes": 2929180672,
+      "sha256": "62fc414fc3d4adc66f0b75a33b35fc4d634482c00bd8db321ff563fa55c37bfd"
+    },
+    "Cut": {
+      "wall_s": 17.029,
+      "output": "'Row353.physicalDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 16.859,
+      "peak_bytes": 2826276864,
+      "sha256": "53ca1af50800113a7242d19692c432302449536739d6644b0a220e28cd5c3186"
+    },
+    "Bridge": {
+      "wall_s": 3.934,
+      "output": "'Row353.source_odd_iff' depends on axioms: [propext]\n'Row353.union_count' depends on axioms: [propext, Quot.sound]\n'Row353.relabel_clean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 3.844,
+      "peak_bytes": 676298752,
+      "sha256": "720fa42481893d0bb062ea3e0190f8a3ef0540084bc33906dcc8403724261d95"
+    },
+    "Wedge": {
+      "wall_s": 40.82,
+      "output": "'Wedge56.bound' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 40.734,
+      "peak_bytes": 2562174976,
+      "sha256": "8b291b0e5624328b0ecccbe3a3e8cc5233745a8303a257064d6a05430c064816"
+    },
+    "Density": {
+      "wall_s": 2.811,
+      "output": "'Row353.smallCover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Row353.chart_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 2.734,
+      "peak_bytes": 502816768,
+      "sha256": "fa848676d35d2fc149798f5a7474a72ea9a9c610960384e14623de8306788413"
+    },
+    "Generic": {
+      "wall_s": 2.575,
+      "output": "'Cover57.smallCover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 2.594,
+      "peak_bytes": 318312448,
+      "sha256": "11cad6b9bfd85688101d9b0064ce18e13947c5ca24dca5a6e83e245e886c4594"
+    },
+    "Templates": {
+      "wall_s": 5.182,
+      "output": "",
+      "cpu_s": 5.516,
+      "peak_bytes": 455471104,
+      "sha256": "2dc927f3aefa8ac97b6f9dd90720785071f91199c552db0d851d0b4ab05604e1"
+    },
+    "Hypergraph": {
+      "wall_s": 2.05,
+      "output": "'Cover57.Hyper.strict_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.Hyper.arbitraryCover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.Hyper.from_sublists' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 2.062,
+      "peak_bytes": 298496000,
+      "sha256": "e223d5c6cf0e855dda918d5bfaceee268e33e2f2686fe1f75e667afe61d47175"
+    },
+    "Row371": {
+      "wall_s": 7.003,
+      "output": "'Cover57.cover371' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes371' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.906,
+      "peak_bytes": 1174220800,
+      "sha256": "75bb9b12bd155177493ba27a09717201310b97fe362c1c0c59d4369a172d5753"
+    }
+  },
+  "native_independent": {
+    "wall_s": 0.438,
+    "output": "27 884736 481 [18, 960, 35, 779, 0] 11 2 0.281",
+    "cpu_s": 0.359,
+    "peak_bytes": 20082688
+  },
+  "wall_s": 100.744,
+  "sum_module_cpu_s": 99.811,
+  "max_single_module_bytes": 2929180672,
+  "jobs": 1
+}

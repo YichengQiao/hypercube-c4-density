@@ -1,0 +1,47 @@
+{
+  "checked": [
+    [
+      0,
+      "drat-trim VERIFIED"
+    ],
+    [
+      1,
+      "drat-trim VERIFIED"
+    ],
+    [
+      2,
+      "drat-trim VERIFIED"
+    ],
+    [
+      3,
+      "drat-trim VERIFIED"
+    ],
+    [
+      8,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      12,
+      "drat-trim VERIFIED"
+    ],
+    [
+      13,
+      "all DIMACS clauses checked after extending the stored physical bits"
+    ],
+    [
+      14,
+      "drat-trim VERIFIED"
+    ]
+  ],
+  "status_counts": {
+    "UNSAT": 6,
+    "SAT": 2
+  },
+  "input_ledger_sha256": "64245902dd5dba6ec401d49833d9fbfee626b59f5197e1ff3f0369a6105771ea",
+  "mother_generator_sha256": "e2d7ba1a0d92bccd25ae4814fe2c8996d3dc4a0d872109c9794e53004fd19c62",
+  "checker_source_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "case_file_sha256": "b42dc56c65219f77b47ee117087f54aa40d6b0cf22e0075537db5d495832f180",
+  "cpu_seconds": 3.0264,
+  "wall_seconds": 4.5566,
+  "max_rss_kib": 65852
+}

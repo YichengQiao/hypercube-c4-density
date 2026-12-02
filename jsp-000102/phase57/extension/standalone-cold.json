@@ -1,0 +1,12 @@
+{
+  "cases": 532,
+  "statuses": {
+    "UNSAT": 183,
+    "SAT": 349
+  },
+  "remaining_ids": [],
+  "wall_seconds": 50.682,
+  "cpu_seconds": 50.014,
+  "peak_rss_kib": 66336,
+  "archive_sha256": "f02c32b4f02b0c752fb480ca389f19ed8d9ea18e93e602b8a5ae2411bdcf5bfc"
+}

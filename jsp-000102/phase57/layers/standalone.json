@@ -1,0 +1,78 @@
+{
+  "checked": {
+    "source_sha256": "00ba0454a85c3db7ecf4a76d76468ac9d2e4eb73c4fac189740272ff8cd4b6b4",
+    "nodes_pruned_outputs": [
+      [
+        113990701,
+        113226343,
+        46
+      ],
+      [
+        122113631,
+        121500526,
+        87
+      ]
+    ],
+    "local_log_sha256": [
+      "70317d6c9973aee47024b8777f0fb24944878ebb0e0e5df598af62c375568184",
+      "18dfdb489f0e7971102b4406840e40da46b82269e63df05eefa6d3daf45a77df"
+    ],
+    "distinct_local_orbits": 133,
+    "threshold_counts": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        6807552,
+        16,
+        1,
+        1
+      ]
+    ],
+    "critical": [
+      0,
+      46,
+      1,
+      0,
+      44,
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    ],
+    "critical_edge": [
+      37,
+      39
+    ],
+    "connector_choices": 1,
+    "critical_histogram": [
+      0,
+      295,
+      6,
+      1490,
+      1
+    ]
+  },
+  "cost": {
+    "cpu_s": 13.998159000000001,
+    "wall_s": 15.757649031002074,
+    "peak_rss_kib": 132684
+  }
+}

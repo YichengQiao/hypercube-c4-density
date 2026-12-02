@@ -1,0 +1,8 @@
+{
+  "wall_seconds": 51.4954,
+  "output": "'Physical57.Row401.Atlas.checkedRelabel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Physical57.Row401.Atlas.canonicalPull' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Physical57.Row401.canonical_excludes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Physical57.Row401.canonical_orbit_excludes' depends on axioms: [propext,\n Classical.choice,\n Lean.ofReduceBool,\n Quot.sound]",
+  "cpu_seconds": 51.0156,
+  "peak_bytes": 4812853248,
+  "source_sha256": "327fd588940685307bd2ae25cfdbfd0b03390064aa3274b608023f7651e71f15",
+  "excludes_olean_sha256": "3e4ba60c93f3405001023eaf9000b02a57db2f11414e13cc17cb25e66faba916"
+}

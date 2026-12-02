@@ -1,0 +1,452 @@
+import SpinInput
+import SpinCompact
+import SpinRanges
+
+namespace Spin401
+open SpinFactors
+set_option maxRecDepth 60000
+set_option maxHeartbeats 5000000
+
+open SpinCompact
+def c0 := 0x807d
+theorem same0 (g : Nat → Bool) : eval f000 g = atWord c0 (word f000.scope g) := smallTable _ _ _ (by decide +kernel)
+def c1 := 0x807d
+theorem same1 (g : Nat → Bool) : eval f001 g = atWord c1 (word f001.scope g) := smallTable _ _ _ (by decide +kernel)
+def c2 := 0x807d
+theorem same2 (g : Nat → Bool) : eval f002 g = atWord c2 (word f002.scope g) := smallTable _ _ _ (by decide +kernel)
+def c3 := 0x807d
+theorem same3 (g : Nat → Bool) : eval f003 g = atWord c3 (word f003.scope g) := smallTable _ _ _ (by decide +kernel)
+def c4 := 0x807d
+theorem same4 (g : Nat → Bool) : eval f004 g = atWord c4 (word f004.scope g) := smallTable _ _ _ (by decide +kernel)
+def c5 := 0x807d
+theorem same5 (g : Nat → Bool) : eval f005 g = atWord c5 (word f005.scope g) := smallTable _ _ _ (by decide +kernel)
+def c6 := 0x807d
+theorem same6 (g : Nat → Bool) : eval f006 g = atWord c6 (word f006.scope g) := smallTable _ _ _ (by decide +kernel)
+def c7 := 0x807d
+theorem same7 (g : Nat → Bool) : eval f007 g = atWord c7 (word f007.scope g) := smallTable _ _ _ (by decide +kernel)
+def c8 := 0x807d
+theorem same8 (g : Nat → Bool) : eval f008 g = atWord c8 (word f008.scope g) := smallTable _ _ _ (by decide +kernel)
+def c9 := 0x807d
+theorem same9 (g : Nat → Bool) : eval f009 g = atWord c9 (word f009.scope g) := smallTable _ _ _ (by decide +kernel)
+def c10 := 0x807d
+theorem same10 (g : Nat → Bool) : eval f010 g = atWord c10 (word f010.scope g) := smallTable _ _ _ (by decide +kernel)
+def c11 := 0x807d
+theorem same11 (g : Nat → Bool) : eval f011 g = atWord c11 (word f011.scope g) := smallTable _ _ _ (by decide +kernel)
+def c12 := 0x807d
+theorem same12 (g : Nat → Bool) : eval f012 g = atWord c12 (word f012.scope g) := smallTable _ _ _ (by decide +kernel)
+def c13 := 0x807d
+theorem same13 (g : Nat → Bool) : eval f013 g = atWord c13 (word f013.scope g) := smallTable _ _ _ (by decide +kernel)
+def c14 := 0x807d
+theorem same14 (g : Nat → Bool) : eval f014 g = atWord c14 (word f014.scope g) := smallTable _ _ _ (by decide +kernel)
+def c15 := 0x80808080807f8080
+theorem same15 (g : Nat → Bool) : eval f015 g = atWord c15 (word f015.scope g) := smallTable _ _ _ (by decide +kernel)
+def c16 := 0x65808080808080808080808080808080
+theorem same16 (g : Nat → Bool) : eval f016 g = atWord c16 (word f016.scope g) := smallTable _ _ _ (by decide +kernel)
+def c17 := 0x80656580658080656580806580656580
+theorem same17 (g : Nat → Bool) : eval f017 g = atWord c17 (word f017.scope g) := smallTable _ _ _ (by decide +kernel)
+def c18 := 0x65808080808080808080808080808080
+theorem same18 (g : Nat → Bool) : eval f018 g = atWord c18 (word f018.scope g) := smallTable _ _ _ (by decide +kernel)
+def c19 := 0x80656580658080656580806580656580
+theorem same19 (g : Nat → Bool) : eval f019 g = atWord c19 (word f019.scope g) := smallTable _ _ _ (by decide +kernel)
+def c20 := 0x81808080
+theorem same20 (g : Nat → Bool) : eval f020 g = atWord c20 (word f020.scope g) := smallTable _ _ _ (by decide +kernel)
+def c21 := 0x65808065806565808065658065808065
+theorem same21 (g : Nat → Bool) : eval f021 g = atWord c21 (word f021.scope g) := smallTable _ _ _ (by decide +kernel)
+def c22 := 0x81808080
+theorem same22 (g : Nat → Bool) : eval f022 g = atWord c22 (word f022.scope g) := smallTable _ _ _ (by decide +kernel)
+def c23 := 0x65808065806565808065658065808065
+theorem same23 (g : Nat → Bool) : eval f023 g = atWord c23 (word f023.scope g) := smallTable _ _ _ (by decide +kernel)
+def c24 := 0x81808080
+theorem same24 (g : Nat → Bool) : eval f024 g = atWord c24 (word f024.scope g) := smallTable _ _ _ (by decide +kernel)
+def c25 := 0x65808065806565808065658065808065
+theorem same25 (g : Nat → Bool) : eval f025 g = atWord c25 (word f025.scope g) := smallTable _ _ _ (by decide +kernel)
+def c26 := 0x81808080
+theorem same26 (g : Nat → Bool) : eval f026 g = atWord c26 (word f026.scope g) := smallTable _ _ _ (by decide +kernel)
+def c27 := 0x8080807f
+theorem same27 (g : Nat → Bool) : eval f027 g = atWord c27 (word f027.scope g) := smallTable _ _ _ (by decide +kernel)
+def c28 := 0x80808080807f8080
+theorem same28 (g : Nat → Bool) : eval f028 g = atWord c28 (word f028.scope g) := smallTable _ _ _ (by decide +kernel)
+def c29 := 0x80656580658080656580806580656580
+theorem same29 (g : Nat → Bool) : eval f029 g = atWord c29 (word f029.scope g) := smallTable _ _ _ (by decide +kernel)
+def c30 := 0x81808080
+theorem same30 (g : Nat → Bool) : eval f030 g = atWord c30 (word f030.scope g) := smallTable _ _ _ (by decide +kernel)
+def c31 := 0x65808065806565808065658065808065
+theorem same31 (g : Nat → Bool) : eval f031 g = atWord c31 (word f031.scope g) := smallTable _ _ _ (by decide +kernel)
+def c32 := 0x81808080
+theorem same32 (g : Nat → Bool) : eval f032 g = atWord c32 (word f032.scope g) := smallTable _ _ _ (by decide +kernel)
+def c33 := 0x65808065806565808065658065808065
+theorem same33 (g : Nat → Bool) : eval f033 g = atWord c33 (word f033.scope g) := smallTable _ _ _ (by decide +kernel)
+def c34 := 0x81808080
+theorem same34 (g : Nat → Bool) : eval f034 g = atWord c34 (word f034.scope g) := smallTable _ _ _ (by decide +kernel)
+def c35 := 0x8080807f
+theorem same35 (g : Nat → Bool) : eval f035 g = atWord c35 (word f035.scope g) := smallTable _ _ _ (by decide +kernel)
+def c36 := 0x65808065806565808065658065808065
+theorem same36 (g : Nat → Bool) : eval f036 g = atWord c36 (word f036.scope g) := smallTable _ _ _ (by decide +kernel)
+def c37 := 0x81808080
+theorem same37 (g : Nat → Bool) : eval f037 g = atWord c37 (word f037.scope g) := smallTable _ _ _ (by decide +kernel)
+def c38 := 0x65808065806565808065658065808065
+theorem same38 (g : Nat → Bool) : eval f038 g = atWord c38 (word f038.scope g) := smallTable _ _ _ (by decide +kernel)
+def c39 := 0x81808080
+theorem same39 (g : Nat → Bool) : eval f039 g = atWord c39 (word f039.scope g) := smallTable _ _ _ (by decide +kernel)
+def c40 := 0x8080807f
+theorem same40 (g : Nat → Bool) : eval f040 g = atWord c40 (word f040.scope g) := smallTable _ _ _ (by decide +kernel)
+def c41 := 0x65808065806565808065658065808065
+theorem same41 (g : Nat → Bool) : eval f041 g = atWord c41 (word f041.scope g) := smallTable _ _ _ (by decide +kernel)
+def c42 := 0x81808080
+theorem same42 (g : Nat → Bool) : eval f042 g = atWord c42 (word f042.scope g) := smallTable _ _ _ (by decide +kernel)
+def c43 := 0x65808065806565808065658065808065
+theorem same43 (g : Nat → Bool) : eval f043 g = atWord c43 (word f043.scope g) := smallTable _ _ _ (by decide +kernel)
+def c44 := 0x81808080
+theorem same44 (g : Nat → Bool) : eval f044 g = atWord c44 (word f044.scope g) := smallTable _ _ _ (by decide +kernel)
+def c45 := 0x65808065806565808065658065808065
+theorem same45 (g : Nat → Bool) : eval f045 g = atWord c45 (word f045.scope g) := smallTable _ _ _ (by decide +kernel)
+def c46 := 0x81808080
+theorem same46 (g : Nat → Bool) : eval f046 g = atWord c46 (word f046.scope g) := smallTable _ _ _ (by decide +kernel)
+def c47 := 0x65808065806565808065658065808065
+theorem same47 (g : Nat → Bool) : eval f047 g = atWord c47 (word f047.scope g) := smallTable _ _ _ (by decide +kernel)
+def c48 := 0x81808080
+theorem same48 (g : Nat → Bool) : eval f048 g = atWord c48 (word f048.scope g) := smallTable _ _ _ (by decide +kernel)
+def c49 := 0x65808065806565808065658065808065
+theorem same49 (g : Nat → Bool) : eval f049 g = atWord c49 (word f049.scope g) := smallTable _ _ _ (by decide +kernel)
+def c50 := 0x81808080
+theorem same50 (g : Nat → Bool) : eval f050 g = atWord c50 (word f050.scope g) := smallTable _ _ _ (by decide +kernel)
+def c51 := 0x65808065806565808065658065808065
+theorem same51 (g : Nat → Bool) : eval f051 g = atWord c51 (word f051.scope g) := smallTable _ _ _ (by decide +kernel)
+def c52 := 0x81808080
+theorem same52 (g : Nat → Bool) : eval f052 g = atWord c52 (word f052.scope g) := smallTable _ _ _ (by decide +kernel)
+def c53 := 0x65808065806565808065658065808065
+theorem same53 (g : Nat → Bool) : eval f053 g = atWord c53 (word f053.scope g) := smallTable _ _ _ (by decide +kernel)
+def c54 := 0x81808080
+theorem same54 (g : Nat → Bool) : eval f054 g = atWord c54 (word f054.scope g) := smallTable _ _ _ (by decide +kernel)
+def c55 := 0x65808065806565808065658065808065
+theorem same55 (g : Nat → Bool) : eval f055 g = atWord c55 (word f055.scope g) := smallTable _ _ _ (by decide +kernel)
+def c56 := 0x81808080
+theorem same56 (g : Nat → Bool) : eval f056 g = atWord c56 (word f056.scope g) := smallTable _ _ _ (by decide +kernel)
+def c57 := 0x65808065806565808065658065808065
+theorem same57 (g : Nat → Bool) : eval f057 g = atWord c57 (word f057.scope g) := smallTable _ _ _ (by decide +kernel)
+def c58 := 0x81808080
+theorem same58 (g : Nat → Bool) : eval f058 g = atWord c58 (word f058.scope g) := smallTable _ _ _ (by decide +kernel)
+def c59 := 0x65808065806565808065658065808065
+theorem same59 (g : Nat → Bool) : eval f059 g = atWord c59 (word f059.scope g) := smallTable _ _ _ (by decide +kernel)
+def c60 := 0x81808080
+theorem same60 (g : Nat → Bool) : eval f060 g = atWord c60 (word f060.scope g) := smallTable _ _ _ (by decide +kernel)
+def c61 := 0x65808065806565808065658065808065
+theorem same61 (g : Nat → Bool) : eval f061 g = atWord c61 (word f061.scope g) := smallTable _ _ _ (by decide +kernel)
+def c62 := 0x81808080
+theorem same62 (g : Nat → Bool) : eval f062 g = atWord c62 (word f062.scope g) := smallTable _ _ _ (by decide +kernel)
+def c63 := 0x65808065806565808065658065808065
+theorem same63 (g : Nat → Bool) : eval f063 g = atWord c63 (word f063.scope g) := smallTable _ _ _ (by decide +kernel)
+def c64 := 0x8080807f80808080
+theorem same64 (g : Nat → Bool) : eval f064 g = atWord c64 (word f064.scope g) := smallTable _ _ _ (by decide +kernel)
+def c65 := 0x80656580658080656580806580656580
+theorem same65 (g : Nat → Bool) : eval f065 g = atWord c65 (word f065.scope g) := smallTable _ _ _ (by decide +kernel)
+def c66 := 0x8080807f80808080
+theorem same66 (g : Nat → Bool) : eval f066 g = atWord c66 (word f066.scope g) := smallTable _ _ _ (by decide +kernel)
+def c67 := 0x80656580658080656580806580656580
+theorem same67 (g : Nat → Bool) : eval f067 g = atWord c67 (word f067.scope g) := smallTable _ _ _ (by decide +kernel)
+def c68 := 0x81808080
+theorem same68 (g : Nat → Bool) : eval f068 g = atWord c68 (word f068.scope g) := smallTable _ _ _ (by decide +kernel)
+def c69 := 0x65808065806565808065658065808065
+theorem same69 (g : Nat → Bool) : eval f069 g = atWord c69 (word f069.scope g) := smallTable _ _ _ (by decide +kernel)
+def c70 := 0x81808080
+theorem same70 (g : Nat → Bool) : eval f070 g = atWord c70 (word f070.scope g) := smallTable _ _ _ (by decide +kernel)
+def c71 := 0x65808065806565808065658065808065
+theorem same71 (g : Nat → Bool) : eval f071 g = atWord c71 (word f071.scope g) := smallTable _ _ _ (by decide +kernel)
+def c72 := 0x80808080807f8080
+theorem same72 (g : Nat → Bool) : eval f072 g = atWord c72 (word f072.scope g) := smallTable _ _ _ (by decide +kernel)
+def c73 := 0x80656580658080656580806580656580
+theorem same73 (g : Nat → Bool) : eval f073 g = atWord c73 (word f073.scope g) := smallTable _ _ _ (by decide +kernel)
+def c74 := 0x80808080807f8080
+theorem same74 (g : Nat → Bool) : eval f074 g = atWord c74 (word f074.scope g) := smallTable _ _ _ (by decide +kernel)
+def c75 := 0x80656580658080656580806580656580
+theorem same75 (g : Nat → Bool) : eval f075 g = atWord c75 (word f075.scope g) := smallTable _ _ _ (by decide +kernel)
+def c76 := 0x80808080807f8080
+theorem same76 (g : Nat → Bool) : eval f076 g = atWord c76 (word f076.scope g) := smallTable _ _ _ (by decide +kernel)
+def c77 := 0x80656580658080656580806580656580
+theorem same77 (g : Nat → Bool) : eval f077 g = atWord c77 (word f077.scope g) := smallTable _ _ _ (by decide +kernel)
+def c78 := 0x80808080807f8080
+theorem same78 (g : Nat → Bool) : eval f078 g = atWord c78 (word f078.scope g) := smallTable _ _ _ (by decide +kernel)
+def c79 := 0x80656580658080656580806580656580
+theorem same79 (g : Nat → Bool) : eval f079 g = atWord c79 (word f079.scope g) := smallTable _ _ _ (by decide +kernel)
+def c80 := 0x81808080
+theorem same80 (g : Nat → Bool) : eval f080 g = atWord c80 (word f080.scope g) := smallTable _ _ _ (by decide +kernel)
+def c81 := 0x65808065806565808065658065808065
+theorem same81 (g : Nat → Bool) : eval f081 g = atWord c81 (word f081.scope g) := smallTable _ _ _ (by decide +kernel)
+def c82 := 0x80808080807f8080
+theorem same82 (g : Nat → Bool) : eval f082 g = atWord c82 (word f082.scope g) := smallTable _ _ _ (by decide +kernel)
+def c83 := 0x65808080808080808080808080808080
+theorem same83 (g : Nat → Bool) : eval f083 g = atWord c83 (word f083.scope g) := smallTable _ _ _ (by decide +kernel)
+def c84 := 0x80656580658080656580806580656580
+theorem same84 (g : Nat → Bool) : eval f084 g = atWord c84 (word f084.scope g) := smallTable _ _ _ (by decide +kernel)
+def c85 := 0x81808080
+theorem same85 (g : Nat → Bool) : eval f085 g = atWord c85 (word f085.scope g) := smallTable _ _ _ (by decide +kernel)
+def c86 := 0x65808065806565808065658065808065
+theorem same86 (g : Nat → Bool) : eval f086 g = atWord c86 (word f086.scope g) := smallTable _ _ _ (by decide +kernel)
+def c87 := 0x81808080
+theorem same87 (g : Nat → Bool) : eval f087 g = atWord c87 (word f087.scope g) := smallTable _ _ _ (by decide +kernel)
+def c88 := 0x65808065806565808065658065808065
+theorem same88 (g : Nat → Bool) : eval f088 g = atWord c88 (word f088.scope g) := smallTable _ _ _ (by decide +kernel)
+def c89 := 0x80808080807f8080
+theorem same89 (g : Nat → Bool) : eval f089 g = atWord c89 (word f089.scope g) := smallTable _ _ _ (by decide +kernel)
+def c90 := 0x80656580658080656580806580656580
+theorem same90 (g : Nat → Bool) : eval f090 g = atWord c90 (word f090.scope g) := smallTable _ _ _ (by decide +kernel)
+def c91 := 0x80808080807f8080
+theorem same91 (g : Nat → Bool) : eval f091 g = atWord c91 (word f091.scope g) := smallTable _ _ _ (by decide +kernel)
+def c92 := 0x80656580658080656580806580656580
+theorem same92 (g : Nat → Bool) : eval f092 g = atWord c92 (word f092.scope g) := smallTable _ _ _ (by decide +kernel)
+def c93 := 0x81808080
+theorem same93 (g : Nat → Bool) : eval f093 g = atWord c93 (word f093.scope g) := smallTable _ _ _ (by decide +kernel)
+def c94 := 0x65808065806565808065658065808065
+theorem same94 (g : Nat → Bool) : eval f094 g = atWord c94 (word f094.scope g) := smallTable _ _ _ (by decide +kernel)
+def c95 := 0x7d7f7f807f8080807f80808080808080
+theorem same95 (g : Nat → Bool) : eval f095 g = atWord c95 (word f095.scope g) := smallTable _ _ _ (by decide +kernel)
+def c96 := 0x7d7f7f807f8080807f808080808080807f808080808080808080808080808080
+theorem same96 (g : Nat → Bool) : eval f096 g = atWord c96 (word f096.scope g) := smallTable _ _ _ (by decide +kernel)
+def c97 := 0x7d7f7f807f8080807f80808080808080
+theorem same97 (g : Nat → Bool) : eval f097 g = atWord c97 (word f097.scope g) := smallTable _ _ _ (by decide +kernel)
+def c98 := 0x7d7f7f807f8080807f80808080808080
+theorem same98 (g : Nat → Bool) : eval f098 g = atWord c98 (word f098.scope g) := smallTable _ _ _ (by decide +kernel)
+def c99 := 0x658080807f808080
+def f099 : Factor := expand [7,15,1024] c99
+theorem same99 (g : Nat → Bool) : eval f099 g = atWord c99 (word f099.scope g) := expanded _ _ _
+def c100 := 0x7d807f80
+def f100 : Factor := expand [7,1024] c100
+theorem same100 (g : Nat → Bool) : eval f100 g = atWord c100 (word f100.scope g) := expanded _ _ _
+def c101 := 0x6580808080808080
+def f101 : Factor := expand [1,2,33] c101
+theorem same101 (g : Nat → Bool) : eval f101 g = atWord c101 (word f101.scope g) := expanded _ _ _
+def c102 := 0x8081808081808080
+def f102 : Factor := expand [1,3,65] c102
+theorem same102 (g : Nat → Bool) : eval f102 g = atWord c102 (word f102.scope g) := expanded _ _ _
+def c103 := 0x8081818080808080
+def f103 : Factor := expand [35,101,291] c103
+theorem same103 (g : Nat → Bool) : eval f103 g = atWord c103 (word f103.scope g) := expanded _ _ _
+def c104 := 0x80818180
+def f104 : Factor := expand [35,101] c104
+theorem same104 (g : Nat → Bool) : eval f104 g = atWord c104 (word f104.scope g) := expanded _ _ _
+def c105 := 0x8081818080808080
+def f105 : Factor := expand [35,102,547] c105
+theorem same105 (g : Nat → Bool) : eval f105 g = atWord c105 (word f105.scope g) := expanded _ _ _
+def c106 := 0x80818180
+def f106 : Factor := expand [35,102] c106
+theorem same106 (g : Nat → Bool) : eval f106 g = atWord c106 (word f106.scope g) := expanded _ _ _
+def c107 := 0x80808080807f8080
+def f107 : Factor := expand [33,35,97] c107
+theorem same107 (g : Nat → Bool) : eval f107 g = atWord c107 (word f107.scope g) := expanded _ _ _
+def c108 := 0x8081818080808080
+def f108 : Factor := expand [65,66,97] c108
+theorem same108 (g : Nat → Bool) : eval f108 g = atWord c108 (word f108.scope g) := expanded _ _ _
+def c109 := 0x8081818080808080
+def f109 : Factor := expand [65,68,193] c109
+theorem same109 (g : Nat → Bool) : eval f109 g = atWord c109 (word f109.scope g) := expanded _ _ _
+def c110 := 0x80818180
+def f110 : Factor := expand [65,68] c110
+theorem same110 (g : Nat → Bool) : eval f110 g = atWord c110 (word f110.scope g) := expanded _ _ _
+def c111 := 0x8081818080808080
+def f111 : Factor := expand [65,71,1089] c111
+theorem same111 (g : Nat → Bool) : eval f111 g = atWord c111 (word f111.scope g) := expanded _ _ _
+def c112 := 0x8081818080808080
+def f112 : Factor := expand [74,76,202] c112
+theorem same112 (g : Nat → Bool) : eval f112 g = atWord c112 (word f112.scope g) := expanded _ _ _
+def c113 := 0x80818180
+def f113 : Factor := expand [74,76] c113
+theorem same113 (g : Nat → Bool) : eval f113 g = atWord c113 (word f113.scope g) := expanded _ _ _
+def c114 := 0x8081818080808080
+def f114 : Factor := expand [74,79,1098] c114
+theorem same114 (g : Nat → Bool) : eval f114 g = atWord c114 (word f114.scope g) := expanded _ _ _
+def c115 := 0x80818180
+def f115 : Factor := expand [74,79] c115
+theorem same115 (g : Nat → Bool) : eval f115 g = atWord c115 (word f115.scope g) := expanded _ _ _
+def c116 := 0x8080818081808080
+def f116 : Factor := expand [64,68,76] c116
+theorem same116 (g : Nat → Bool) : eval f116 g = atWord c116 (word f116.scope g) := expanded _ _ _
+def c117 := 0x8081818080808080
+def f117 : Factor := expand [66,68,100] c117
+theorem same117 (g : Nat → Bool) : eval f117 g = atWord c117 (word f117.scope g) := expanded _ _ _
+def c118 := 0x8081818080808080
+def f118 : Factor := expand [68,71,1092] c118
+theorem same118 (g : Nat → Bool) : eval f118 g = atWord c118 (word f118.scope g) := expanded _ _ _
+def c119 := 0x8081818080808080
+def f119 : Factor := expand [76,79,1100] c119
+theorem same119 (g : Nat → Bool) : eval f119 g = atWord c119 (word f119.scope g) := expanded _ _ _
+def c120 := 0x80818180
+def f120 : Factor := expand [76,79] c120
+theorem same120 (g : Nat → Bool) : eval f120 g = atWord c120 (word f120.scope g) := expanded _ _ _
+def c121 := 0x8081808081808080
+def f121 : Factor := expand [66,69,101] c121
+theorem same121 (g : Nat → Bool) : eval f121 g = atWord c121 (word f121.scope g) := expanded _ _ _
+def c122 := 0x8080818081808080
+def f122 : Factor := expand [69,71,1093] c122
+theorem same122 (g : Nat → Bool) : eval f122 g = atWord c122 (word f122.scope g) := expanded _ _ _
+def c123 := 0x8080808080807f80
+def f123 : Factor := expand [74,77,109] c123
+theorem same123 (g : Nat → Bool) : eval f123 g = atWord c123 (word f123.scope g) := expanded _ _ _
+def c124 := 0x80808080807f8080
+def f124 : Factor := expand [77,79,1101] c124
+theorem same124 (g : Nat → Bool) : eval f124 g = atWord c124 (word f124.scope g) := expanded _ _ _
+def c125 := 0x807f808080808080
+def f125 : Factor := expand [96,101,109] c125
+theorem same125 (g : Nat → Bool) : eval f125 g = atWord c125 (word f125.scope g) := expanded _ _ _
+def c126 := 0x8081818080808080
+def f126 : Factor := expand [101,102,613] c126
+theorem same126 (g : Nat → Bool) : eval f126 g = atWord c126 (word f126.scope g) := expanded _ _ _
+def c127 := 0x80818180
+def f127 : Factor := expand [101,102] c127
+theorem same127 (g : Nat → Bool) : eval f127 g = atWord c127 (word f127.scope g) := expanded _ _ _
+def c128 := 0x8081808081808080
+def f128 : Factor := expand [66,70,102] c128
+theorem same128 (g : Nat → Bool) : eval f128 g = atWord c128 (word f128.scope g) := expanded _ _ _
+def c129 := 0x8080818081808080
+def f129 : Factor := expand [70,71,1094] c129
+theorem same129 (g : Nat → Bool) : eval f129 g = atWord c129 (word f129.scope g) := expanded _ _ _
+def c130 := 0x8080808080807f80
+def f130 : Factor := expand [74,78,110] c130
+theorem same130 (g : Nat → Bool) : eval f130 g = atWord c130 (word f130.scope g) := expanded _ _ _
+def c131 := 0x80808080807f8080
+def f131 : Factor := expand [78,79,1102] c131
+theorem same131 (g : Nat → Bool) : eval f131 g = atWord c131 (word f131.scope g) := expanded _ _ _
+def c132 := 0x807f808080808080
+def f132 : Factor := expand [96,102,110] c132
+theorem same132 (g : Nat → Bool) : eval f132 g = atWord c132 (word f132.scope g) := expanded _ _ _
+def c133 := 0x8081818080808080
+def f133 : Factor := expand [1027,1093,1283] c133
+theorem same133 (g : Nat → Bool) : eval f133 g = atWord c133 (word f133.scope g) := expanded _ _ _
+def c134 := 0x80818180
+def f134 : Factor := expand [1027,1093] c134
+theorem same134 (g : Nat → Bool) : eval f134 g = atWord c134 (word f134.scope g) := expanded _ _ _
+def c135 := 0x8081818080808080
+def f135 : Factor := expand [1027,1094,1539] c135
+theorem same135 (g : Nat → Bool) : eval f135 g = atWord c135 (word f135.scope g) := expanded _ _ _
+def c136 := 0x80818180
+def f136 : Factor := expand [1027,1094] c136
+theorem same136 (g : Nat → Bool) : eval f136 g = atWord c136 (word f136.scope g) := expanded _ _ _
+def c137 := 0x807f808080808080
+def f137 : Factor := expand [1088,1093,1101] c137
+theorem same137 (g : Nat → Bool) : eval f137 g = atWord c137 (word f137.scope g) := expanded _ _ _
+def c138 := 0x8081818080808080
+def f138 : Factor := expand [1093,1094,1605] c138
+theorem same138 (g : Nat → Bool) : eval f138 g = atWord c138 (word f138.scope g) := expanded _ _ _
+def c139 := 0x80818180
+def f139 : Factor := expand [1093,1094] c139
+theorem same139 (g : Nat → Bool) : eval f139 g = atWord c139 (word f139.scope g) := expanded _ _ _
+def c140 := 0x807f808080808080
+def f140 : Factor := expand [1088,1094,1102] c140
+theorem same140 (g : Nat → Bool) : eval f140 g = atWord c140 (word f140.scope g) := expanded _ _ _
+def c141 := 0x7f808080808080808080808080808080
+def f141 : Factor := expand [11,64,77,78] c141
+theorem same141 (g : Nat → Bool) : eval f141 g = atWord c141 (word f141.scope g) := expanded _ _ _
+def c142 := 0x807d7e80807f80807e80807d8080807f
+def f142 : Factor := expand [3,71,1024,1027] c142
+theorem same142 (g : Nat → Bool) : eval f142 g = atWord c142 (word f142.scope g) := expanded _ _ _
+def c143 := 0x80808180818182818181828182828382
+def f143 : Factor := expand [64,68,74,79] c143
+theorem same143 (g : Nat → Bool) : eval f143 g = atWord c143 (word f143.scope g) := expanded _ _ _
+def c144 := 0x7e807d80808080807d817d8081818080
+def f144 : Factor := expand [2,3,33,65] c144
+theorem same144 (g : Nat → Bool) : eval f144 g = atWord c144 (word f144.scope g) := expanded _ _ _
+def c145 := 0x807d80807f808180817d81807e8082807f808180807d80807e808280817d8180
+def f145 : Factor := expand [3,33,35,65,66] c145
+theorem same145 (g : Nat → Bool) : eval f145 g = atWord c145 (word f145.scope g) := expanded _ _ _
+def c146 := 0x80808180818082808180808082808180807f8180817f82808080808081808180
+def f146 : Factor := expand [3,35,65,66,97] c146
+theorem same146 (g : Nat → Bool) : eval f146 g = atWord c146 (word f146.scope g) := expanded _ _ _
+def c147 := 0x80818181818181817f80808080808080
+def f147 : Factor := expand [64,77,78,1035] c147
+theorem same147 (g : Nat → Bool) : eval f147 g = atWord c147 (word f147.scope g) := expanded _ _ _
+def c148 := 0x8080808080807f808080808080808080
+def f148 : Factor := expand [74,77,96,101] c148
+theorem same148 (g : Nat → Bool) : eval f148 g = atWord c148 (word f148.scope g) := expanded _ _ _
+def c149 := 0x8080808080807f808080808080808080
+def f149 : Factor := expand [74,78,96,102] c149
+theorem same149 (g : Nat → Bool) : eval f149 g = atWord c149 (word f149.scope g) := expanded _ _ _
+def c150 := 0x80808080807f80808080808080808080
+def f150 : Factor := expand [77,79,1088,1093] c150
+theorem same150 (g : Nat → Bool) : eval f150 g = atWord c150 (word f150.scope g) := expanded _ _ _
+def c151 := 0x80808080807f80808080808080808080
+def f151 : Factor := expand [78,79,1088,1094] c151
+theorem same151 (g : Nat → Bool) : eval f151 g = atWord c151 (word f151.scope g) := expanded _ _ _
+def c152 := 0x7f7f7f7f80808080808080808081818080808080808181808081818080818180
+def f152 : Factor := expand [66,68,96,97,103] c152
+theorem same152 (g : Nat → Bool) : eval f152 g = atWord c152 (word f152.scope g) := expanded _ _ _
+def c153 := 0x656465658080807f807f80807e80807d7f7e7f7f7e80807d807d7e808080807f
+def f153 : Factor := expand [3,71,1027,1035,1088] c153
+theorem same153 (g : Nat → Bool) : eval f153 g = atWord c153 (word f153.scope g) := expanded _ _ _
+def c154 := 0x7f7f7f7f80808080808080808081818080808080808181808081818080818180
+def f154 : Factor := expand [65,71,1088,1090,1092] c154
+theorem same154 (g : Nat → Bool) : eval f154 g = atWord c154 (word f154.scope g) := expanded _ _ _
+def c155 := 0x8080808080808080808181818181818080818181818181808081818282818180
+def f155 : Factor := expand [65,68,71,1088,1090] c155
+theorem same155 (g : Nat → Bool) : eval f155 g = atWord c155 (word f155.scope g) := expanded _ _ _
+def c156 := 0x80818181818181818181818181818180808080818080818181818080818080808081818281828282828282818281818080818081818181828281818181808180
+def f156 : Factor := expand [65,66,68,71,103,1088] c156
+theorem same156 (g : Nat → Bool) : eval f156 g = atWord c156 (word f156.scope g) := expanded _ _ _
+def c157 := 0x7f7f7f7e807f80807f7f7f7f807f7f807e7e7e7d81808181807f8080817e7f817e7e7e7d81808181807f8080817e7f817d7d7d7c8281828281808181827f8082
+def f157 : Factor := expand [3,71,1035,1088,1093,1094] c157
+theorem same157 (g : Nat → Bool) : eval f157 g = atWord c157 (word f157.scope g) := expanded _ _ _
+def c158 := 0x8080808180808181818180808180808080818182818181818181818182818180808181828181818181818181828181808081828282828181818182828282818080818081818181828281818181808180808181828282828282828282828181808081818282828282828282828281818080818283828382828282838283828180
+def f158 : Factor := expand [65,66,68,71,96,97,1088] c158
+theorem same158 (g : Nat → Bool) : eval f158 g = atWord c158 (word f158.scope g) := expanded _ _ _
+def c159 := 0x8080818081808280807f817f80808180818182818281838181808280818182818181828182818381818082808181828182828382838284828281838182828382
+def f159 : Factor := expand [3,65,66,97,101,102] c159
+theorem same159 (g : Nat → Bool) : eval f159 g = atWord c159 (word f159.scope g) := expanded _ _ _
+def c160 := 0x7f8080807f80808180808080808181817f8080817f81818280818181818282827f8080817f80808080818181808080807f8181827f80808181828282808181817f8080817f81818280818181818282827f8080807f80808180808080808181817f8181827f80808181828282808181817f8080817f8080808081818180808080
+def f160 : Factor := expand [3,64,66,70,71,101,1093] c160
+theorem same160 (g : Nat → Bool) : eval f160 g = atWord c160 (word f160.scope g) := expanded _ _ _
+def c161 := 0x80808080808181828081818281838384808181818081818181828283818282838081818180818181818282838182828380818182808080808183838480818182808181818182828380818181818282838182828280818182808181828182828280818182818282828182828280818182818282838081818181828283808181818081818181828283808181818182828380818182818282828182828280818182818282828081818280818182818282828182828380818181818282838081818180818182818383848080808080818182818282838182828380818181808181818182828381828283808181818081818181838384808181828081818280808080
+def f161 : Factor := expand [3,64,66,71,101,102,1093,1094] c161
+theorem same161 (g : Nat → Bool) : eval f161 g = atWord c161 (word f161.scope g) := expanded _ _ _
+def c162 := 0x7f7f80807f7f80808080808080808080808080808080808080808080808080807f7f80807f7f8080808080808080808080808080808080808080808080808080807f818080808181818081808181818181808180818181818180818081818181807f818080808181818081808181818181808180818181818180818081818181807f818080808181818081808181818181808180818181818180818081818181807f81808080818181808180818181818180818081818181818081808181818181808281818182828281828182828282828182818282828282818281828282828180828181818282828182818282828282818281828282828281828182828282
+def f162 : Factor := expand [3,64,71,77,78,1088,1093,1094] c162
+theorem same162 (g : Nat → Bool) : eval f162 g = atWord c162 (word f162.scope g) := expanded _ _ _
+def c163 := 0x8080828181818483818182818282838281808382828284838181838283838483807f8181828182828180818183828282807f82828382828281808282838282828181838282828584828283828383848382818483838385848282848384848584818082828382838382818282848383838180838384838383828183838483838381818382828285848282838283838483828184838383858482828483848485848180828283828383828182828483838381808383848383838281838384838383828284838383868583838483848485848382858484848685838385848585868582818383848384848382838385848484828184848584848483828484858484848180828182828483828283828282848381808382838385848282848383838483807f8181838283838281828283828282807f8282838283838281838384838282828183828383858483838483838385848281848384848685838385848484858481808282848384848382838384838383818083838483848483828484858483838281838283838584838384838383858482818483848486858383858484848584818082828483848483828383848383838180838384838484838284848584838383828483848486858484858484848685838285848585878684848685858586858281838385848585848384848584848482818484858485858483858586858484
+def f163 : Factor := expand [3,66,68,71,96,97,101,102,1088] c163
+theorem same163 (g : Nat → Bool) : eval f163 g = atWord c163 (word f163.scope g) := expanded _ _ _
+def c164 := 0x80808281828184838181828183828382818083828382848381818382838384838181838283828584828283828483848382818483848385848282848384848584818183828382858482828382848384838281848384838584828284838484858482828483848386858383848385848584838285848584868583838584858586858180828183828483828283828382848381808382838385848282848384838483828183828483858483838483848385848281848384848685838385848584858482818382848385848383848384838584828184838484868583838584858485848382848385848685848485848584868583828584858587868484868586858685
+def f164 : Factor := expand [3,66,68,71,96,101,102,1088] c164
+theorem same164 (g : Nat → Bool) : eval f164 g = atWord c164 (word f164.scope g) := expanded _ _ _
+def c165 := 0x7f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f807f817f7f808080827f837f7f8280827f7f807f7f7f807f817f827f7f8180817f7f807f7f7f807f817f827f7f8180817e7f7f7f7f7e807e807f817f7f8080807f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f807f817f7f808080827f837f7f828082807f817f7f808080827f837f7f8280827f7f807f7f7f807f817f827f7f8180817f7f807f7f7f807f817f827f7f8180817f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f807f817f7f808080827f837f7f8280827f7f807f7f7f807f817f827f7f818081807f817f7f808080827f837f7f8280827f7f807f7f7f807f817f827f7f8180817f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f7f808080807f817f7f828082827f837f807f817f7f808080827f837f7f828082807f817f7f808080827f837f7f828082807f817f7f808080827f837f7f828082807f817f7f808080827f837f7f828082
+def f165 : Factor := expand [64,68,71,74,77,78,1088,1093,1094] c165
+theorem same165 (g : Nat → Bool) : eval f165 g = atWord c165 (word f165.scope g) := expanded _ _ _
+def c166 := 0x7f7f80808181828180818283818284848080808082818282818282828383838381808181838282828182838383848484808081808181838281828283828384858080828282828483818184858282868681828180838383828384828285858383828282818484838283848383858684848181838282828584828284858383868780808282828284838181848582828686818281808383838283848282858583838282828184848382838483838586848481818382828285848282848583838687818083848382858581818687828288888283818084848382848682828687838383838281858583828486838386888484828184848382868682828687838388897f7f81808181838281828384828384848180808083828282828383838383848481808181838383838283848484848484808081808282838382838384828385858080838282828584828285868383868682828180848483828485838385858484828282818485848384858484868684848181838283838585838385868383878780808382828285848282858683838686828281808484838284858383858584848282828184858483848584848686848481818382838385858383858683838787818084848382868682828788838388888383818085858382858783838687848483838281858684838587848487888484828184848483868783838788838389898080818182828382808082828181848380818181828283838182818183838282818182828383838381828282838483838181828182828483818182828282848480808383828285848181838482828585828381818484838382838281848483828383828285858383828383828485848381818483828286858282838483838586818182838383848480808484818186858182828183838483838481818585828282828382848484838384828285868383828283838383858581818484828286868181848583838686818185868282878783848281858584838485828186868382848483828686848384858382868784838282858583838787828285868383878880808281828284838181838382828483818181818383838382838282838383838181828283848484828383838484838381818281838384848282838382828584808084838282868582828485838385858383818185858383838483828484848383838282858684848384848385858483818184838383868683838485838386868181838383838585818185858282868582828281848484838485828285858383828283828485858484858383868683838282838384848586828285858282878681818585838387878282868783838787848482818686848385868382868684838484838286878584858684838787848382828585848487888383868783838888808081818282838280808282818184838081818182828383818281818383828281818282838383838182828283848383818182818282848381818282828284848181828383838484808084848181868581828281838384838384818185858282828283828484848383848282858683838282838383838585818184848282868680808383828285848181838482828585828381818484838382838281848483828383828285858383828383828485848381818483828286858282838483838586818184858383868681818586828287878384828185858483848582818686838284848382868684838485838286878483828285858383878782828586838387888080828182828483818183838282848381818181838383838283828283838383818182828384848482838383848483838181828183838484828283838282858481818383838385858181858582828685828282818484848384858282858583838282838284858584848583838686838382828383848485868282858582828786808084838282868582828485838385858383818185858383838483828484848383838282858684848384848385858483818184838383868683838485838386868181858583838787828286878383878784848281868684838586838286868483848483828687858485868483878784838282858584848788838386878383888880818182828383837f7f81818080838280818282828284848181808083828181818183838383848481818181838382828182828282838484808081818181838381818384838385858080838381818584828382828484848482838180848482818383838385858484828382818485838282828484838386868181838382828585818183848383858580808383818185848283828284848484828381808484828183838383858584848283828184858382828284848383868681818383828285858181858683838787818084858281868683858282858684848384818085858281848583838687848483848281858683828282868683838888828184858382868780818282828384848080828281818382818182828383848482828181838282828181838383848585828282828483828281828282838484858181828281818483818184848383868681818484828285848383828285858484838482818484838283838383858685858384838285858382828284848484868782828484828286858181848483838686818184848282858483838282858584848384828184848382838383838586858583848382858583828282848484848687828284848282868581818686838388888281858683828686848582828687848484858281858583828485838386888585848583828686838282828686848488898382858683828787
+def f166 : Factor := expand [3,64,68,71,74,96,101,102,1088,1093,1094] c166
+theorem same166 (g : Nat → Bool) : eval f166 g = atWord c166 (word f166.scope g) := expanded _ _ _
+def c167 := 0x7f7f80808080808080807f7f81817f7f7f7f82828080828282827f7f83837f7f7f7f80808080808080807f7f81817f7f7f7f82828080828282827f7f83837f7f7e7e80807f7f80807f7f7f7f80807f7f7f7f82828080828282827f7f83837f7f7f7f80808080808080807f7f81817f7f7f7f82828080828282827f7f83837f7f7f7f80808080808080807f7f81817f7f7f7f82828080828282827f7f83837f7f7f7f80808080808080807f7f81817f7f7f7f82828080828282827f7f83837f7f7f7f80808080808080807f7f81817f7f7f7f82828080828282827f7f83837f7f7f7f80808080808080807f7f81817f7f7f7f82828080828282827f7f83837f7f7f7f7f7f80807f7f7f7f80808080808081817f7f82827f7f7f7f8282808082827f7f7f7f80807f7f7f7f7f7f80807f7f81817f7f82827f7f7f7f8181808081817f7f7f7f80807f7f7e7e80807f7f808081817f7f82827f7f7f7f8282808082827f7f7f7f80807f7f7f7f7f7f80807f7f81817f7f82827f7f7f7f8181808081817f7f7f7f80807f7f7f7f80808080808081817f7f82827f7f7f7f8282808082827f7f7f7f80807f7f7f7f7f7f80807f7f81817f7f82827f7f7f7f8181808081817f7f7f7f80807f7f7f7f80808080808081817f7f82827f7f7f7f8282808082827f7f7f7f80807f7f7f7f7f7f80807f7f81817f7f82827f7f7f7f818180808181807f8180818081808181808082828080807f8382818083828383808084848080807f8180818081808181808082828080807f83828180838283838080848480807f7e8180807f81808080808081818080807f8382818083828383808084848080807f8180818081808181808082828080807f8382818083828383808084848080807f8180818081808181808082828080807f8382818083828383808084848080807f8180818081808181808082828080807f8382818083828383808084848080807f8180818081808181808082828080807f8382818083828383808084848080807f8180818081808181808082828080807f83828180838283838080848480808180807f8281807f80808181818181818382807f8483807f8080838381818383807f807f8180807f80808080818180808281807f8382807f8080828281818282807f807f8180807f7f7f8181808081818382807f8483807f8080838381818383807f807f8180807f80808080818180808281807f8382807f80808282818182828180807f8281807f80808181818181818382807f8483807f8080838381818383807f807f8180807f80808080818180808281807f8382807f80808282818182828180807f8281807f80808181818181818382807f8483807f8080838381818383807f807f8180807f80808080818180808281807f8382807f8080828281818282807f8180818081808181808082828080807f8382818083828383808084848080807f8180818081808181808082828080807f83828180838283838080848480807f7e8180807f81808080808081818080807f8382818083828383808084848080807f8180818081808181808082828080807f8382818083828383808084848080807f8180818081808181808082828080807f8382818083828383808084848080807f8180818081808181808082828080807f8382818083828383808084848080807f8180818081808181808082828080807f8382818083828383808084848080807f8180818081808181808082828080807f8382818083828383808084848080807f807f8180807f80808181818181818281807f8382807f80808383818183838180807f8281807f80808181818181818382807f8483807f8080838381818383807f807f8180807f7f7f8181808081818281807f8382807f80808383818183838180807f8281807f80808181818181818382807f8483807f8080838381818383807f807f8180807f80808181818181818281807f8382807f80808383818183838180807f8281807f80808181818181818382807f8483807f8080838381818383807f807f8180807f80808181818181818281807f8382807f80808383818183838180807f8281807f80808181818181818382807f8483807f808083838181838381808281828182818282818183838181818084838281848384848181858581818180828182818281828281818383818181808483828184838484818185858181807f8281818082818181818182828181818084838281848384848181858581818180828182818281828281818383818181808483828184838484818185858181818082818281828182828181838381818180848382818483848481818585818181808281828182818282818183838181818084838281848384848181858581818180828182818281828281818383818181808483828184838484818185858181818082818281828182828181838381818180848382818483848481818585818182818180838281808181828282828282848381808584818081818484828284848281818083828180818182828282828284838180858481808181848482828484818081808281818080808282818182828483818085848180818184848282848482818180838281808181828282828282848381808584818081818484828284848281818083828180818182828282828284838180858481808181848482828484828181808382818081818282828282828483818085848180818184848282848482818180838281808181828282828282848381808584818081818484828284848281818083828180818182828282828284838180858481808181848482828484
+def f167 : Factor := expand [3,64,68,71,74,78,96,101,1088,1093,1094] c167
+theorem same167 (g : Nat → Bool) : eval f167 g = atWord c167 (word f167.scope g) := expanded _ _ _
+def c168 := 0x7e808182818283837f828284848186827e808182818283837f828284848186827f818282818284837f8381858482868480818382828285837f838185848286847f8282848184838581838385868188827f82828481848385818383858681888281828483848287838085828784848686818284838482878380858287848486867f8282848184838581838385868188827f828284818483858183838586818882808283838382868380858287848486868182848384828783808582878484868680848385818683878283848588818a8280848385818683878283848588818a8282828583868289838186838884868688828285838682898381868388848686887e80818281848384827f8581828583867e80818281838383827f85818284838580808382818483848180848282868387808083828283848381808482828583867f8282848186838683808682848585867f82828481858385838086828484858581818583848486848282858482888389818185838483868382828584828783887f8282848186838683808682848585867f82828481858385838086828484858581818583838485848282858482888389818185838483868382828584828783888083838581888388848087828685878680838385818783878480878286848785828186838684888483838686828a838b8281868386838883838386868289838a80828384818283848084838685818782808283848182838480848386858187828083838482828583818583878482868481838484838286838185838784828684808483868284848582848586868288838084838682848485828485868682888383838684848387848187838985848786838386848483878481878389858487868183848581848386818584878781898281838485818483868185848787818982818484858482878382868488848486868284858585828883828684888484868681858487828684878385868788828a8381858487828684878385868788828a8384848785868389848288848a8586878884848785868389848288848a85868788818284848184838584818783838584868082838481838384838186838384848581828484828484848482878482868388818284848383858383828684828583878184848682868486868189838486858780848386828584858581888384858586848287848485868584848786838884898382868484848684838486868387848882838585818683878582888485858686818384858185838684828784858486858283858584848684858388858288838a82838585858387838483878582878389828585878288848887828a848686878781858487828784878682898486858786858388858685888585858887838a848b8483878586848884848587878389848a80828384818283848084838685818782808283848182838480848386858187828083838482828583818583878482868481838484838286838185838784828684818384858184838681858487878189828183848581848386818584878781898282848585858288838286848884848686828485858582888382868488848486868084838682848485828485868682888380848386828484858284858686828883828385848383868481878389858487868383868484838784818783898584878681858487828684878385868788828a8381858487828684878385868788828a8384848785868389848288848a8586878884848785868389848288848a858687888082838481848385838186838385848681828484818483858481878383858486818284848284848483828684828683888282858483848584848287848286838881838485818683878482878485858686828385858186838785828884858586868283858585848784848387858288838a8383868585848784858388858288838a8084838682868486858188838486858781848486828684868681898384868587838286848385858583848686838884898482878484858685848487868388848981858487828884888682898486868787828585878288848887828a8486868787848387858685888584858787838a848b858388858685888585858887838a848b81838485818283848186848885818882818384858182838481868488858188828185848682828583828684888482868482858586838286838286848884828684828585878284848683868688878289838285858782848486838686888782898384858786858388848388858a8584878684858786858388848388858a85848786828585878284848683868688878289838285858782848486838686888782898383858686848387848388858a8584878684858786858388848388858a8584878682878589838685878586878888828a8382878589838685878586878888828a838585888686838984838a858c868688888585888686838984838a858c8686888882838585818483858583888583858586828385858184838585838885838585868284858682848584858388858286838883848686838486848583888582868388838586878286848787838a8585868687838586878286848787838a85858686878584888685858785868589878388848a8584888685858785868589878388848a838586878286848787838a8585868687838586878286848787838a85858686878484878684858685868589878388848a8584888685858785868589878388848a838786898388858888838b8586868787838786898388858888838b858686878786848a868685888586878989848a858b86848a868685888586878989848a858b
+def f168 : Factor := expand [64,68,71,74,78,96,101,102,1088,1093,1094] c168
+theorem same168 (g : Nat → Bool) : eval f168 g = atWord c168 (word f168.scope g) := expanded _ _ _
+def c169 := 0x8083838582848688808383858284868880838285828485878184838682848587828484858385888a828484858385888a82858588848685878285858884868587828484858385888a828484858385888a818484878486858782858588848685878485868784868a8c8485868784868a8c8386878a858785878386878a858785877f828384838684857f82828483868384808382838184848580838284818483848183858584878586818384848487858681858486828586878185848682858586818385858487858681838484848785868185838582858687818584868285858682848787858887888284868685888788828686888386888982868688838687888285838584868789828583858486878982848386848685878285848784868587848684868487888a848684868487888a84878588868886888487858886888688838684868587898b838684868587898b838585888587858783868689858785878587868785888a8c8587868785888a8c8588878a878986888588878a87898688828583848588848581848284848784858184828484878486818483858386838583858585878a8586838584858689858684878486848786878386848683868586838685868689868782858485858886878285848685888688828585878487858784868787888b878884868686878a8788858886888588888984878688848787888285838584868789828583858486878982848386848685878285848784868587838684868587898b838684868587898b83868689858785878386868985878587848684868487888a848684868487888a838684878688868884878588868886888587868785888a8c8587868785888a8c8588878a878986888588878a8789868881848384848784858285838485888485818482848386848682858385848784868285858685888687838685868689868782858587848786888386858785888688838585858689858683858585878a85868386838583868687848784868487868784868787878a878884868787888b878884878688848788898588868885888889838683858688878a838683858688878a84858386858785878486848785878587858784868688898b858784868688898b85888689878986888588868987898688858784868688898b858784868688898b848785888789868885888689878986888789868787898a8c8789868787898a8c8689878a898b87898689878a898b8789838683848689848683868384868984868285828585888486838683868588848684878586888b868784878586888b86878588858786898688858885878689868884878586888b868784878586888b86878487848686898688858885878689868886888787898c878886888787898c8788868a868886898889868a868886898889
+def f169 : Factor := expand [68,71,74,78,96,101,102,1088,1093,1094] c169
+theorem same169 (g : Nat → Bool) : eval f169 g = atWord c169 (word f169.scope g) := expanded _ _ _
+def c170 := 0x8083828680838286808282858183828582848388828483888285848582858485828483888284838881848485828584858486848a8486848a83878585838785857f8383847f82838380828184808281838185848581848485828482868284828581858485818484858283828682848285828785878286858783868388838683878283848782838487828384858284848584848488848484888485868684858686838485898384858983858585838685858586858a8586858a8587878685878786828385848182848481828484818383838385878583848685848484868384838583858686828485868284858682858485848788878486878785868588848684878283848782838487828384858284848583848589838485898386858583868585848484888484848883848686848586868586858a8586858a8587878685878786818384848283858481828384828384848285858683858686828584868385858683858685838587858383838684848486848787878487888784868488858685888383868783838687848385858484858585848689858486898586878685868786858486898584868984858786858687868786878a8786878a868789878687898783838684838386848282858483838584848588868485888685858686858586868485888684858886848486868585868686878987868789878786868887868688
+def f170 : Factor := expand [71,74,78,96,101,102,1088,1093,1094] c170
+theorem same170 (g : Nat → Bool) : eval f170 g = atWord c170 (word f170.scope g) := expanded _ _ _
+def c171 := 0x808380838082818282858285828482848285828581848284848784878485848580837f8380818081828481848283828282848184828382828485838583858384828482848284828484858485848684868386838683858385858785878587858782858184818481838387838684848383838682858285828484888487858584848284828482848284838683868385838584858485838684868587858785878587818482858183828482858386828483858386838783838484848784888485858583868386848584858586858685878587858685868487858787878787868986898386838682858385848884888586858684888488848685868689868987868786
+def f171 : Factor := expand [74,78,96,101,102,1088,1093,1094] c171
+theorem same171 (g : Nat → Bool) : eval f171 g = atWord c171 (word f171.scope g) := expanded _ _ _
+def c172 := 0x808080808282828182828182848484848080807f828182818281828284838383828282818484848383838383858585858281818084838482838282828584858482828281838383828484838485858585818281818283828283848384848584858383848385858584858584858787868683838282858585848585848586868787
+def f172 : Factor := expand [78,96,101,102,1088,1093,1094] c172
+theorem same172 (g : Nat → Bool) : eval f172 g = atWord c172 (word f172.scope g) := expanded _ _ _
+def c173 := 0x80808282828284848080828282828483828284848383858582818484838285858282838384848585828183828484858583848585858587868382858585858687
+def f173 : Factor := expand [96,101,102,1088,1093,1094] c173
+theorem same173 (g : Nat → Bool) : eval f173 g = atWord c173 (word f173.scope g) := expanded _ _ _
+def c174 := 0x8082828480828284828483858284838582838485828384858485858783858587
+def f174 : Factor := expand [101,102,1088,1093,1094] c174
+theorem same174 (g : Nat → Bool) : eval f174 g = atWord c174 (word f174.scope g) := expanded _ _ _
+def c175 := 0x80838083828482848285828584868386
+def f175 : Factor := expand [102,1088,1093,1094] c175
+theorem same175 (g : Nat → Bool) : eval f175 g = atWord c175 (word f175.scope g) := expanded _ _ _
+def c176 := 0x8080828282828483
+def f176 : Factor := expand [1088,1093,1094] c176
+theorem same176 (g : Nat → Bool) : eval f176 g = atWord c176 (word f176.scope g) := expanded _ _ _
+def c177 := 0x80828284
+def f177 : Factor := expand [1093,1094] c177
+theorem same177 (g : Nat → Bool) : eval f177 g = atWord c177 (word f177.scope g) := expanded _ _ _
+def c178 := 0x8083
+def f178 : Factor := expand [1094] c178
+theorem same178 (g : Nat → Bool) : eval f178 g = atWord c178 (word f178.scope g) := expanded _ _ _
+def c179 := 0x80
+def f179 : Factor := expand [] c179
+theorem same179 (g : Nat → Bool) : eval f179 g = atWord c179 (word f179.scope g) := expanded _ _ _
+end Spin401

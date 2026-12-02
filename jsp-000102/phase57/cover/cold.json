@@ -1,0 +1,265 @@
+{
+  "version": {
+    "wall_s": 0.076,
+    "output": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "cpu_s": 0.078,
+    "peak_bytes": 37371904
+  },
+  "modules": {
+    "Physical": {
+      "wall_s": 16.687,
+      "output": "",
+      "cpu_s": 16.406,
+      "peak_bytes": 2929152000,
+      "sha256": "62fc414fc3d4adc66f0b75a33b35fc4d634482c00bd8db321ff563fa55c37bfd"
+    },
+    "Cut": {
+      "wall_s": 15.092,
+      "output": "'Row353.physicalDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 14.969,
+      "peak_bytes": 2826235904,
+      "sha256": "53ca1af50800113a7242d19692c432302449536739d6644b0a220e28cd5c3186"
+    },
+    "Bridge": {
+      "wall_s": 3.544,
+      "output": "'Row353.source_odd_iff' depends on axioms: [propext]\n'Row353.union_count' depends on axioms: [propext, Quot.sound]\n'Row353.relabel_clean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 3.469,
+      "peak_bytes": 676376576,
+      "sha256": "720fa42481893d0bb062ea3e0190f8a3ef0540084bc33906dcc8403724261d95"
+    },
+    "Wedge": {
+      "wall_s": 36.228,
+      "output": "'Wedge56.bound' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 36.406,
+      "peak_bytes": 2533572608,
+      "sha256": "8b291b0e5624328b0ecccbe3a3e8cc5233745a8303a257064d6a05430c064816"
+    },
+    "Density": {
+      "wall_s": 2.564,
+      "output": "'Row353.smallCover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Row353.chart_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 2.578,
+      "peak_bytes": 504872960,
+      "sha256": "fa848676d35d2fc149798f5a7474a72ea9a9c610960384e14623de8306788413"
+    },
+    "Generic": {
+      "wall_s": 2.263,
+      "output": "'Cover57.smallCover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 2.188,
+      "peak_bytes": 318361600,
+      "sha256": "11cad6b9bfd85688101d9b0064ce18e13947c5ca24dca5a6e83e245e886c4594"
+    },
+    "Templates": {
+      "wall_s": 4.487,
+      "output": "",
+      "cpu_s": 4.5,
+      "peak_bytes": 438362112,
+      "sha256": "2dc927f3aefa8ac97b6f9dd90720785071f91199c552db0d851d0b4ab05604e1"
+    },
+    "Row371": {
+      "wall_s": 6.531,
+      "output": "'Cover57.cover371' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes371' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.422,
+      "peak_bytes": 1174224896,
+      "sha256": "75bb9b12bd155177493ba27a09717201310b97fe362c1c0c59d4369a172d5753"
+    },
+    "Row372": {
+      "wall_s": 6.589,
+      "output": "'Cover57.cover372' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes372' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.422,
+      "peak_bytes": 1186463744,
+      "sha256": "9d8c64ca3b60efae78830b0b9c7760adac7d12b2e362871d0d368095dad9fb66"
+    },
+    "Row373": {
+      "wall_s": 6.62,
+      "output": "'Cover57.cover373' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes373' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.531,
+      "peak_bytes": 1189502976,
+      "sha256": "54deec57df1bcbdfef9c2bc836749a62c747d1f87e0aaaa33959dc7067fb9d01"
+    },
+    "Row374": {
+      "wall_s": 6.674,
+      "output": "'Cover57.cover374' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes374' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.641,
+      "peak_bytes": 1195417600,
+      "sha256": "541f369e96fdeb6e00b82458cc801a282d376c83323ddbeb9edab5133d86ccc8"
+    },
+    "Row376": {
+      "wall_s": 6.452,
+      "output": "'Cover57.cover376' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes376' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.375,
+      "peak_bytes": 1170542592,
+      "sha256": "c1983304a2fdc9ce0fb8bb3aeea41dc1ebdfd4b8a7ddc8af04431c05879ffaec"
+    },
+    "Row377": {
+      "wall_s": 6.584,
+      "output": "'Cover57.cover377' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes377' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.469,
+      "peak_bytes": 1188462592,
+      "sha256": "45a5e6d30df1f4253cd38485b35bdd2621163d4345279f81a19d0dbb1dbf55d0"
+    },
+    "Row378": {
+      "wall_s": 6.559,
+      "output": "'Cover57.cover378' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes378' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.469,
+      "peak_bytes": 1194737664,
+      "sha256": "5bdb9ef0fc76270832596c8a5a141f5447d3e8d520aa712d6d702b5569fa6ea5"
+    },
+    "Row905": {
+      "wall_s": 6.429,
+      "output": "'Cover57.cover905' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes905' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.281,
+      "peak_bytes": 1182150656,
+      "sha256": "e97e670f71b0ccf8752449ad5da0bc306d783c6d4e270cfe73605798a4317a0e"
+    },
+    "Row919": {
+      "wall_s": 6.51,
+      "output": "'Cover57.cover919' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes919' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.469,
+      "peak_bytes": 1186746368,
+      "sha256": "b813098b887c58cabc35bf13ff34d9a86d55c69c4e6b3c47b6b867f8b483fc05"
+    },
+    "Row920": {
+      "wall_s": 6.493,
+      "output": "'Cover57.cover920' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes920' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.344,
+      "peak_bytes": 1173221376,
+      "sha256": "211d75ee9fbcb997335d00fda934a60fa1bec01bcf635d8343c63b6040d17f48"
+    },
+    "Row922": {
+      "wall_s": 6.545,
+      "output": "'Cover57.cover922' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes922' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.453,
+      "peak_bytes": 1170862080,
+      "sha256": "5d37eb8d76c8f3ef71639d611c36016f9fb90d5aed676888ba30baa5b3f4428e"
+    },
+    "Row927": {
+      "wall_s": 6.639,
+      "output": "'Cover57.cover927' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes927' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.453,
+      "peak_bytes": 1183682560,
+      "sha256": "9f3db89361b57e3d8c906eb7b443d4231f0fa3eeca39f5249f81da50a94f5b84"
+    },
+    "Row928": {
+      "wall_s": 6.74,
+      "output": "'Cover57.cover928' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes928' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.594,
+      "peak_bytes": 1178808320,
+      "sha256": "f831ca9fde8b350b139fb67fc9cad75431a486ed8120019f49a1d3607027f5f9"
+    },
+    "Row930": {
+      "wall_s": 6.677,
+      "output": "'Cover57.cover930' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes930' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.562,
+      "peak_bytes": 1171513344,
+      "sha256": "e84afa015d2d11580445fa3e2d6903efea78f032bf7c5285f62ebe7cddf586d9"
+    },
+    "Row2058": {
+      "wall_s": 6.711,
+      "output": "'Cover57.cover2058' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes2058' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.609,
+      "peak_bytes": 1169522688,
+      "sha256": "304656130a79f0436183336411fe4b1cb1836ba966a5aabf75820cfe49f2b1e4"
+    },
+    "Row2059": {
+      "wall_s": 6.737,
+      "output": "'Cover57.cover2059' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes2059' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.719,
+      "peak_bytes": 1174327296,
+      "sha256": "41eef5c4a6338dc3f0d5470885a8327edd32fd85bf3dd257d35ea7e3d9224299"
+    },
+    "Row2060": {
+      "wall_s": 6.481,
+      "output": "'Cover57.cover2060' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes2060' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.422,
+      "peak_bytes": 1176653824,
+      "sha256": "dfdcafcf5e4da6be1809df818a99129d9d2e2853c34c3bcc29814998ade610bc"
+    },
+    "Row2061": {
+      "wall_s": 6.511,
+      "output": "'Cover57.cover2061' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes2061' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.438,
+      "peak_bytes": 1178005504,
+      "sha256": "67dc73cc572598808e1dec1efd8cc6d85305f31bfcf4257f6ad4f8db3972b7c1"
+    },
+    "Row2062": {
+      "wall_s": 6.658,
+      "output": "'Cover57.cover2062' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes2062' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.516,
+      "peak_bytes": 1175801856,
+      "sha256": "e4a9c28be0c19f55ce5cae1b614c08ab7b9a6eedf87bfeb4124f780cae908e65"
+    },
+    "Row2063": {
+      "wall_s": 6.638,
+      "output": "'Cover57.cover2063' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes2063' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.578,
+      "peak_bytes": 1178681344,
+      "sha256": "0acc9b95582ab2ccf2d2e1ef8dcc32d64a3cc6f34c47c7a7592a0de7b3019e0b"
+    },
+    "Row2064": {
+      "wall_s": 6.553,
+      "output": "'Cover57.cover2064' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes2064' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.5,
+      "peak_bytes": 1179353088,
+      "sha256": "ae716012611c6d7178c034f4a8d08d1f10a2380298b371d01947026c40832864"
+    },
+    "Row2065": {
+      "wall_s": 6.546,
+      "output": "'Cover57.cover2065' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes2065' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.422,
+      "peak_bytes": 1185955840,
+      "sha256": "a851685237e56632b73fd12495fc65f5db207c2766b89ec6025bb272f0213d0d"
+    },
+    "Row2066": {
+      "wall_s": 6.544,
+      "output": "'Cover57.cover2066' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes2066' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.469,
+      "peak_bytes": 1172742144,
+      "sha256": "e3f97bda409e4bcfc6d61937e755fa0e0338447eaf469e7bcbe90c5c76cf2702"
+    },
+    "Row3433": {
+      "wall_s": 6.556,
+      "output": "'Cover57.cover3433' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes3433' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.469,
+      "peak_bytes": 1172799488,
+      "sha256": "bf277bda41a7c1e06b2be3c8bfab4686d8ab2b2e043cc0a939e800c974d9a519"
+    },
+    "Row3436": {
+      "wall_s": 6.834,
+      "output": "'Cover57.cover3436' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes3436' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.75,
+      "peak_bytes": 1185177600,
+      "sha256": "d5fa92ce645578199f563d7b5e067b9b863fdf16881b608e2069ccd7ef4086dd"
+    },
+    "Row3456": {
+      "wall_s": 6.46,
+      "output": "'Cover57.cover3456' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes3456' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.391,
+      "peak_bytes": 1179746304,
+      "sha256": "91553e9ed85daa344a59c826c419721d75786b150b34d09883285472d38aaa77"
+    },
+    "Row3457": {
+      "wall_s": 6.178,
+      "output": "'Cover57.cover3457' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes3457' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 6.047,
+      "peak_bytes": 1199198208,
+      "sha256": "141cba05f756841b1fa671a342c83849ec416a41b530da17969589356a5ae63e"
+    },
+    "Collection": {
+      "wall_s": 0.729,
+      "output": "'Cover57.certified_ids' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Cover57.excludes_listed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 0.703,
+      "peak_bytes": 280289280,
+      "sha256": "372ff09f718470f1664073c17a951e7e7d59ae128b333dbca6fc134a96777bfc"
+    }
+  },
+  "native_independent": {
+    "wall_s": 0.346,
+    "output": "27 884736 481 [18, 960, 35, 779, 0] 11 2 0.25",
+    "cpu_s": 0.297,
+    "peak_bytes": 20094976
+  },
+  "wall_s": 173.842,
+  "sum_module_cpu_s": 256.034,
+  "max_single_module_bytes": 2929152000,
+  "jobs": 2
+}

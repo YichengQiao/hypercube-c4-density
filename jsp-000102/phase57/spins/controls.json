@@ -1,0 +1,27 @@
+{
+ "checked": {
+  "graph": {
+   "edges": 659,
+   "empty": 10,
+   "opposite": 10,
+   "full": 0,
+   "q": 71
+  },
+  "union": {
+   "edges": 673,
+   "empty": 0,
+   "opposite": 2,
+   "full": 3,
+   "q": 30
+  },
+  "local_q_G": 52,
+  "local_q_U": 11,
+  "support_role": 32255,
+  "even_square_count": 53,
+  "forced_full_negative_star": 0,
+  "negative_full_square_count": 2,
+  "positive_edge_list_sha256": "845f79b0d92f446bab6099e3bf37a1eadfde1f8ffcec0a33e65391a76d01bc37",
+  "weighted_threshold_truth_tests": 480
+ },
+ "cpu_s": 0.0625
+}
