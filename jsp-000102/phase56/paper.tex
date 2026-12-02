@@ -1,0 +1,112 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm,top=22mm,bottom=23mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,booktabs,array,tabularx,hyperref}
+\setmainfont{Latin Modern Roman}
+\setmonofont[Scale=MatchLowercase]{Latin Modern Mono}
+\usepackage{xcolor}
+\definecolor{linkcol}{HTML}{184D66}
+\hypersetup{colorlinks=true,urlcolor=linkcol,linkcolor=linkcol,pdfauthor={yicheng qiao},
+pdftitle={Excluding direction profile (88,85,85,85,85,85,85,85) for 2961 square-parity types of the eight-cube}}
+\newcommand{\lean}[1]{\texttt{\small\detokenize{#1}}}
+\newcommand{\cA}{(88,85^7)}
+\newcommand{\cube}{Q_8}
+\newcommand{\theo}[2]{\par\medskip\noindent\textbf{#1.} #2\par}
+\urlstyle{same}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Excluding direction profile \(\boldsymbol{(88,85^7)}\) for 2,961 square-parity types of the eight-cube\par}
+\medskip
+{\large yicheng qiao\par}
+\smallskip 3 December 2026
+\end{center}
+\noindent\textbf{Abstract.}
+A square-free subgraph of the eight-cube with 683 edges and at least 85 edges in every direction has three possible nonincreasing direction profiles. We examine the profile with one direction of size 88 and seven of size 85. Exactly seven of its 28 direction pairs must contain an odd number of even-occupancy squares. This excludes the profile for 2,961 of 3,521 specified square-parity types in a previously computed catalogue. The catalogue concerns 53 even squares with a minimum directional incidence of nine, a \(16+28\) horizontal split, repair parameters \((9,2)\), and two vertical positions at distance two. The parity test leaves 560 catalogue entries. Separately, exhaustive layer matching in a finite library gives at most 84 cross edges when 85 are required. For an explicit labelled pair of layers, a matching of size 44 gives the upper bound and a physical graph attains 84. The full profile remains undecided, as does the choice between 682 and 683 for the unrestricted extremal number.
+
+\section{Physical graphs and the three profiles}
+A vertex is an eight-bit string. An edge changes one bit. In a simple four-cycle every changed bit occurs an even number of times and no consecutive steps can change the same bit. Hence the steps alternate between two coordinates, giving a coordinate square. The graph has \(8\cdot 128=1,024\) possible edges and \(\binom82 2^6=1,792\) squares. Removing edges preserves square-freeness. A graph with at least 683 edges therefore gives one with exactly 683.
+
+Write \(n_i\) for the number of selected edges in direction \(i\). Coordinates are numbered from zero at the least significant bit. In a profile, an exponent denotes the multiplicity of an entry. The minimum-direction question asks whether every square-free 683-edge graph has some \(n_i\le84\).
+
+\theo{Theorem 1}{If such a graph violates the proposed minimum-direction bound, its decreasing profile is precisely one of
+\[
+       A=(88,85^7),\qquad B=(87,86,85^6),\qquad C=(86^3,85^5).
+\]
+For a fixed square-free 683-edge graph, being outside all three profiles is equivalent to having a direction of size at most 84.}
+
+Each physical edge changes a unique coordinate. The eight counts sum to 683. Subtracting 85 from each leaves nonnegative entries summing to three. The partitions are \(3,\ 2+1,\ 1+1+1\). The kernel proof starts with distinct symmetric adjacency lists of true cube edges, counts increasing edges, and sorts the resulting counts.
+\par\noindent\lean{Q8Directions.counterexample_profile}\quad\lean{Q8Directions.small_iff_no_profiles}.
+
+\section{A parity obstruction for \(A\)}
+A square is a \emph{defect} if it has even occupancy. For a square-free graph the two possibilities are zero or two edges. Let \(D_{ij}\) count the defects among the 64 squares in directions \(i,j\). Each such family covers all edges in direction \(i\) or \(j\) exactly once. Summing their boundary occupancies modulo two gives
+\[
+                 D_{ij}\equiv n_i+n_j\pmod 2.
+\]
+Indeed, the counts of odd and even occupancies in a family have the same parity because there are 64 squares. This argument applies to every physical edge set.
+
+\theo{Theorem 2}{If a graph has profile \(A\), exactly seven of its 28 values \(D_{ij}\) are odd. A family of defect patterns with fifteen odd values is disjoint from \(A\), even if the directions are relabelled or vertices translated.}
+
+The odd pairs connect directions of opposite edge-count parity. For \(A\) these pairs form the seven edges of a star. In general a split into \(k\) odd directions and \(8-k\) even directions gives \(k(8-k)\) such pairs. The count is invariant under every cube symmetry. The formal calculation pairs the two increasing edges in each direction with their two positions in each square. It checks the lists of integer addresses and proves the identity for an arbitrary Boolean assignment.
+\par\noindent\lean{Q8PlaneParity.plane_eq}\quad\lean{Q8PlaneParity.seven_odd_planes}.
+
+\subsection*{From a repair to a physical exclusion}
+A repair \(W\) is a set of physical edges whose toggling leaves every square of the resulting graph odd. For a target graph with this syndrome, the even squares are exactly the squares meeting \(W\) oddly. Let \(w_i\) count the repair edges in direction \(i\). Double counting in the same 64-square family gives \(D_{ij}\equiv w_i+w_j\pmod2\). Thus the repair determines the directional parity split up to interchanging its two parts.
+
+\theo{Theorem 3}{Within the supplied 3,521-entry distance-two catalogue, profile \(A\) is excluded for 2,961 types. At row 353, indexed from zero, the repair gives a \(3+5\) split and fifteen odd plane families.}
+
+The fifteen sparse edge codes \(8x+i\), where \(x_i=0\), in this row are
+\[
+  6,14,38,515,516,521,523,524,543,586,589,591,650,653,655.
+\]
+The repair has odd counts in directions 1, 6 and 7. Its physical exclusion also allows arbitrary permutations of the 28 square families and arbitrary reorderings within each family. Matching family occupancies is a weaker condition than a cube isometry taking one syndrome to another. The row is populated at lower edge counts. A supplied physical graph has 667 edges, 53 defects, four empty squares and no full square. Toggling the fifteen specified edges makes every square odd.
+\par\noindent\lean{Q8ProfileCertificate.row353_no_A}\quad\lean{Q8LedgerProfile.actual_row353_no_A}\par
+\noindent\lean{Row353Control.physical_control}.
+
+\begin{center}
+\begin{tabular}{lrrr}\toprule
+Odd direction counts in repair & Types & Odd families & Pass \(A\) parity test\\\midrule
+1 & 421 & 7 & yes\\
+3 & 1,541 & 15 & no\\
+5 & 1,420 & 15 & no\\
+7 & 139 & 7 & yes\\\bottomrule
+\end{tabular}
+\end{center}
+The archive first takes the difference of two catalogues using their complete canonical 53-square signatures. The independent audit constructs every physical square from its pair of opposite vertices and recounts \(D_{ij}\) on 6,309,632 row--square pairs. The 560 remaining indices are available as data. Membership in that list gives a necessary parity condition. Neither realizability at 683 nor completeness outside this catalogue follows from it.
+\par\noindent\textit{Kernel record for the batch.} \input{batch-names.tex}
+
+\section{Fixing two seven-dimensional layers}
+Cut along an 85-edge direction. The two horizontal layers then contain \(683-85=598\) edges in total. Identify corresponding vertices of the two seven-cubes. Two vertical edges over adjacent vertices complete a square precisely when the horizontal edge between the vertices is present in both layers. For square-free layers, the allowed vertical positions therefore form an independent set in the intersection graph. This graph is bipartite by Hamming-weight parity. A matching of size \(m\) rules out more than \(128-m\) vertical edges. A vertex cover of equal size gives the matching lower construction on its complement.
+
+\theo{Theorem 4}{For the explicit \(299+299\) pair of labelled layers supplied with the paper, the exact maximum number of vertical edges is 84.}
+A certificate lists 44 disjoint edges belonging to both layers. At least one endpoint of each must lack a vertical edge. The 682-edge adjacency table attains the resulting upper bound and has no four-cycle. The argument applies to any graph retaining this common matching, even with other horizontal edges changed.
+\par\noindent\lean{Q8Slices.horizontal_total_598}\quad\lean{Q8Slices.matching_bound}\par
+\noindent\lean{Q8FixedPair.at_most_84}\quad\lean{Q8FixedPair.exact_vertical_optimum}.
+
+Adding the vertical edge \(39\)--\(167\) gives precisely profile \(A\) at 683 edges. Its sole full square is \(37,39,167,165,37\). This assignment satisfies all eight prescribed counts and violates exactly one of the 1,792 square clauses. The positive control and the complete face enumeration can be run separately.
+\par\noindent\lean{Q8SingleSquare.size_and_profile}\quad\lean{Q8SingleSquare.unique_full}\quad\lean{Q8SingleSquare.has_cycle}.
+
+The native search aligned pairs from 11,115 layer types. Of these 2,861 arose from additional seeds beyond the previous 8,254 types. Across 515,645,184 spectrum-compatible positions the greatest possible vertical count was 84. When at least one layer was among the additional 2,861, the maximum was 79. Hence on each of the seven required 85-edge cuts of an \(A\)-candidate at least one layer would have to lie outside this pool. Two more searches used all the published 304-edge representatives as one layer, or allowed a single deletion from one of them. With 294- and 295-edge partners from the earlier 8,254-type pool, the corresponding cross-edge maxima were 72 and 76. These enumerations concern the named layer pools. The single-pair kernel proof above has its own coverage.
+
+\section{Full-model probes and remaining cases}
+The standalone formula has one variable per physical edge, a four-literal negative clause per square, and eight exact direction counts implemented by Boolean adders. Relabel the unique 88-edge direction to coordinate zero. The seven other directions remain unrestricted among their labels. Relabelling is a graph isomorphism preserving all square clauses. Conversely, reading the first 1,024 variables of a satisfying assignment returns an actual graph of profile \(A\). The rest of the variables evaluate the adder gates. The standalone model has 3,056 variables and 17,664 clauses. Its uncompressed SHA-256 is given in the model receipt.
+
+The phase-43 extension reuses its sorted direction counters. An additional version adds the direction-pair parity identities. The independent controls include every one of the 4,096 edge assignments in \(Q_3\), the published 682-edge witness, and the five squares produced by adding its missing edge \(0\)--\(8\). Two 60-second single-thread probes returned UNKNOWN. Glucose4 on the standalone instance recorded 3,116,079 conflicts and used 85,827,584 bytes peak working set. MiniSat22 on the parity-strengthened formula recorded 544,986 conflicts and used 285,577,216 bytes. Neither run closed a full-model branch. These measurements supply no estimate of the resources required for a global refutation.
+
+In a separate calculation for row 353, a 683-edge square-free graph of that syndrome would have at most four edges meeting all its empty squares. For a graph \(U\) meeting every square one has
+\[
+                    3|U|\ \le\ 2048+\#\{\text{full squares of }U\}.
+\]
+Count occupied wedges at both their vertices and their squares. At a vertex of degree \(d\), \(\binom d2\ge5d-15\). In a nonempty square with \(j\) edges there are at most \(j-1+\mathbf1_{j=4}\) occupied wedges. Summing gives the inequality. Applied to the union of the target with its odd source, this and a finite cut argument yield the four-edge cover. The earlier independent native four-transversal proof was replayed through 13,143 orbits and 1,341,974 terminal-search nodes. The all-direction Lean refutation of that single row takes the previous transversal theorem as an explicit hypothesis. The \(A\)-specific exclusion in Theorem 3 has no such hypothesis.
+\par\noindent\lean{Wedge56.bound}\quad\lean{Row353.smallCover}\quad\lean{Row353.canonical_orbit_exclusion}.
+
+A preliminary native sweep of the 3,521 rows returned no surviving role after depth 22, using inherited filters. For the other 3,520 rows, a kernel refutation permitting arbitrary direction counts is still missing. The 560-row remainder in Theorem 3 applies specifically to the profile-A parity test. The catalogue's upstream classification and the previously published \(e_8\le683\) theorem are separate dependencies. The unrestricted \(A\) case, the other two profiles, and the original extremal number \(e_8\) remain open. The other two profiles have not been submitted to a full-model solver in this study.
+
+\section*{Reproduction and sources}
+The proof archive includes the Lean 4.19.0 toolchain pin, all imported project source, SHA-256 manifests, and a log from compilation in a fresh directory. Run \lean{python replay_lean.py --lean /path/to/lean --log build.log} in the study directory. The native bundle has its own manifest and replay instructions. Costs for formal and native checks are recorded separately.
+
+\begin{itemize}
+\item Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li, \emph{The Extremal Number \(\mathrm{ex}(Q_7,C_4)\) and Further Bounds for \(C_4\)-Free Hypercube Subgraphs}, v2, 29 November 2026. The public eight-dimensional bounds used here are \(682\le e_8\le683\). \href{https://arxiv.org/abs/2611.27284v2}{Versioned preprint}.
+\item M. Minamoto, \emph{\(C_4\)-Free Subgraphs of the Hypercubes \(Q_6,Q_7,\) and \(Q_8\)}, v5, 28 August 2026. The certificate provides the independent 682-edge baseline. \href{https://arxiv.org/abs/2603.29127v5}{Versioned preprint}.
+\item yicheng qiao, \emph{Local restrictions and edge density in square-free hypercubes}, v1.0.0, 3 December 2026. \href{https://github.com/YichengQiao/hypercube-c4-density/releases/tag/v1.0.0}{Open research release}.
+\end{itemize}
+\end{document}

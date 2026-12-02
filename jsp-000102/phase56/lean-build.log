@@ -1,0 +1,105 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+58 pinned files verified (SHA-256).
+Clean checkout; library search path contains only freshly compiled project modules and the standard distribution.
+PASS formal/CubeGeometry.lean (0.69 wall seconds)
+PASS decision-a/FacetParity.lean (0.72 wall seconds)
+'TypeAFacetParity.one_square' does not depend on any axioms
+'TypeAFacetParity.grouped' does not depend on any axioms
+'TypeAFacetParity.even_group' does not depend on any axioms
+PASS ledger/Physical.lean (17.05 wall seconds)
+PASS ledger-control/ControlData.lean (0.51 wall seconds)
+PASS ledger-control/Control.lean (16.82 wall seconds)
+'Row353Control.physical_control' depends on axioms: [propext]
+PASS ledger/Cut.lean (14.98 wall seconds)
+'Row353.physicalDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ledger/Bridge.lean (3.32 wall seconds)
+'Row353.source_odd_iff' depends on axioms: [propext]
+'Row353.union_count' depends on axioms: [propext, Quot.sound]
+'Row353.relabel_clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ledger/Orbit.lean (43.38 wall seconds)
+'Row353.Orbit.checkedRelabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row353.Orbit.canonicalPull' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ledger/OrbitInverse.lean (7.40 wall seconds)
+'Row353.Orbit.canonical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS profile/PlaneParity.lean (2.95 wall seconds)
+'Q8PlaneParity.plane_eq' depends on axioms: [propext, Quot.sound]
+'Q8PlaneParity.seven_odd_planes' depends on axioms: [propext, Quot.sound]
+'Q8PlaneParity.plane_count_from_colors' depends on axioms: [propext, Quot.sound]
+PASS profile/FirstRow.lean (15.24 wall seconds)
+'Q8ProfileCertificate.no_A_from_families' depends on axioms: [propext, Quot.sound]
+'Q8ProfileCertificate.row353_fifteen' depends on axioms: [propext]
+'Q8ProfileCertificate.row353_no_A' depends on axioms: [propext, Quot.sound]
+PASS profile/Batch.lean (11.70 wall seconds)
+'Q8Batch.col_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q8Batch.row_excludes_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS profile/BatchData00.lean (7.24 wall seconds)
+PASS profile/BatchData01.lean (7.01 wall seconds)
+PASS profile/BatchData02.lean (7.35 wall seconds)
+PASS profile/BatchData03.lean (7.22 wall seconds)
+PASS profile/BatchData04.lean (7.46 wall seconds)
+PASS profile/BatchData05.lean (7.30 wall seconds)
+PASS profile/BatchData06.lean (7.26 wall seconds)
+PASS profile/BatchData07.lean (7.56 wall seconds)
+PASS profile/BatchData08.lean (7.23 wall seconds)
+PASS profile/BatchData09.lean (7.06 wall seconds)
+PASS profile/BatchData10.lean (7.27 wall seconds)
+PASS profile/BatchData11.lean (7.26 wall seconds)
+PASS profile/BatchData12.lean (7.19 wall seconds)
+PASS profile/BatchData13.lean (5.67 wall seconds)
+PASS profile/BatchCatalogue.lean (0.71 wall seconds)
+'Q8Batch.ledger_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q8Batch.rejected_count' depends on axioms: [propext, Quot.sound]
+PASS profile/PhysicalProfile.lean (0.64 wall seconds)
+'Q8LedgerProfile.actual_row353_no_A' depends on axioms: [propext, Quot.sound]
+PASS ledger/ProfileLink.lean (38.43 wall seconds)
+'Row353.Profile.canonical_no_A' depends on axioms: [propext, Quot.sound]
+'Row353.Profile.representative_no_A' depends on axioms: [propext, Quot.sound]
+PASS ledger/Wedge.lean (36.18 wall seconds)
+'Wedge56.bound' depends on axioms: [propext, Quot.sound]
+PASS ledger/Density.lean (2.54 wall seconds)
+'Row353.smallCover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row353.chart_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ledger/Canonical.lean (0.65 wall seconds)
+'Row353.canonical_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row353.canonical_orbit_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS ledger/TargetWedge.lean (3.59 wall seconds)
+'Target56.targetIdentity' depends on axioms: [propext, Quot.sound]
+PASS ledger/OnePetal.lean (21.54 wall seconds)
+'Petal56.normalized_no_common_edge' depends on axioms: [propext, Quot.sound]
+PASS formal/WitnessData.lean (1.28 wall seconds)
+PASS formal/Certificate.lean (35.92 wall seconds)
+'Q8Certificate.atLeast682' depends on axioms: [propext, Quot.sound]
+'Q8Certificate.plus08_hasCycle' depends on axioms: [propext]
+PASS formal/BitBridge.lean (7.44 wall seconds)
+PASS formal/DirectionProfile.lean (2.20 wall seconds)
+'Q8Directions.axis_spec' depends on axioms: [propext, Quot.sound]
+'Q8Directions.classify_counts' depends on axioms: [propext, Quot.sound]
+'Q8Directions.counterexample_profile' depends on axioms: [propext, Quot.sound]
+'Q8Directions.small_iff_no_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS formal/Thinning.lean (0.74 wall seconds)
+'Q8Certificate.question683_iff_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS formal/LayerSlice.lean (1.53 wall seconds)
+'Q8Slices.horizontal_same_bit' depends on axioms: [propext, Quot.sound]
+'Q8Slices.horizontal_total_598' depends on axioms: [propext, Quot.sound]
+'Q8Slices.no_adjacent_verticals' depends on axioms: [propext, Quot.sound]
+'Q8Slices.matching_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q8Slices.axis_seven_le_verticals' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS formal/PairData.lean (1.35 wall seconds)
+PASS formal/FixedPair.lean (21.74 wall seconds)
+'Q8FixedPair.witness_valid' depends on axioms: [propext, Quot.sound]
+'Q8FixedPair.witness_counts' depends on axioms: [propext]
+'Q8FixedPair.at_most_84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q8FixedPair.exact_vertical_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS profile/RowsProfile.lean (1.96 wall seconds)
+'Q8RowsProfile.same_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q8RowsProfile.from_profile_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q8RowsProfile.rows_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS profile/FiniteSummary.lean (0.59 wall seconds)
+'Q8Finite.labelled_batch_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q8Directions.counterexample_profile' depends on axioms: [propext, Quot.sound]
+PASS formal/SingleSquare.lean (26.77 wall seconds)
+'Q8SingleSquare.near_valid' depends on axioms: [propext, Quot.sound]
+'Q8SingleSquare.size_and_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Q8SingleSquare.unique_full' depends on axioms: [propext]
+'Q8SingleSquare.has_cycle' depends on axioms: [propext]
+PASS all 45 modules. Total wall time 440.75 seconds.

@@ -1,0 +1,430 @@
+{
+  "input_sha256": {
+    "words.json": "cb7ac53e2321255edd72b6cf657e89f8885f1285b13751fb67c6d83ca7fa72d5",
+    "representatives.txt.gz": "50e66f81e90e15a9150c1a493b9849a8f748229985dbff7720741ef417bfda9b",
+    "new.json": "370174589fd76719d78dcaad55ea7d927fcd912ae6b08243ff4adbf03f90f779"
+  },
+  "n_old": 8254,
+  "n_phase54": 4509,
+  "n_new": 2861,
+  "groups": [
+    {
+      "weight": 299,
+      "new_layers": 0,
+      "marked_pairs": 47006,
+      "placements": 163787776,
+      "matching": 44,
+      "connectors": 84,
+      "total": 682,
+      "upper": {
+        "old_id": 7672
+      },
+      "lower": {
+        "old_id": 7989
+      },
+      "perm": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        5,
+        6
+      ],
+      "shift": 103,
+      "heavy": 1,
+      "spectrum": [
+        85,
+        88,
+        85,
+        85,
+        85,
+        85,
+        85,
+        84
+      ],
+      "squares": [
+        0,
+        295,
+        12,
+        1485,
+        0
+      ],
+      "edge_sha256": "971ef59ed01404e435c44c0b47cf110f7ba0742dbcac94f9538b1c20615fa0b9"
+    },
+    {
+      "weight": 299,
+      "new_layers": 1,
+      "marked_pairs": 10795,
+      "placements": 58237440,
+      "matching": 49,
+      "connectors": 79,
+      "total": 677,
+      "upper": {
+        "old_id": 1034
+      },
+      "lower": {
+        "phase54_parent_cut_side": [
+          255,
+          4,
+          0
+        ],
+        "new_id": 65
+      },
+      "perm": [
+        4,
+        0,
+        3,
+        6,
+        2,
+        5,
+        1
+      ],
+      "shift": 0,
+      "heavy": 3,
+      "spectrum": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        79
+      ],
+      "squares": [
+        0,
+        315,
+        7,
+        1470,
+        0
+      ]
+    },
+    {
+      "weight": 300,
+      "new_layers": 0,
+      "marked_pairs": 57468,
+      "placements": 182844416,
+      "matching": 49,
+      "connectors": 79,
+      "total": 677,
+      "upper": {
+        "old_id": 5298
+      },
+      "lower": {
+        "old_id": 4459
+      },
+      "perm": [
+        3,
+        4,
+        2,
+        6,
+        0,
+        1,
+        5
+      ],
+      "shift": 19,
+      "heavy": 1,
+      "spectrum": [
+        85,
+        88,
+        85,
+        85,
+        85,
+        85,
+        85,
+        79
+      ],
+      "squares": [
+        0,
+        315,
+        7,
+        1470,
+        0
+      ]
+    },
+    {
+      "weight": 300,
+      "new_layers": 1,
+      "marked_pairs": 21865,
+      "placements": 72237568,
+      "matching": 49,
+      "connectors": 79,
+      "total": 677,
+      "upper": {
+        "old_id": 5565
+      },
+      "lower": {
+        "phase54_parent_cut_side": [
+          305,
+          4,
+          0
+        ],
+        "new_id": 510
+      },
+      "perm": [
+        1,
+        4,
+        5,
+        2,
+        3,
+        6,
+        0
+      ],
+      "shift": 118,
+      "heavy": 3,
+      "spectrum": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        79
+      ],
+      "squares": [
+        0,
+        315,
+        7,
+        1470,
+        0
+      ]
+    },
+    {
+      "weight": 301,
+      "new_layers": 0,
+      "marked_pairs": 7348,
+      "placements": 21159424,
+      "matching": 49,
+      "connectors": 79,
+      "total": 677,
+      "upper": {
+        "old_id": 5448
+      },
+      "lower": {
+        "old_id": 2317
+      },
+      "perm": [
+        2,
+        5,
+        4,
+        3,
+        0,
+        6,
+        1
+      ],
+      "shift": 0,
+      "heavy": 1,
+      "spectrum": [
+        85,
+        88,
+        85,
+        85,
+        85,
+        85,
+        85,
+        79
+      ],
+      "squares": [
+        0,
+        315,
+        7,
+        1470,
+        0
+      ]
+    },
+    {
+      "weight": 301,
+      "new_layers": 1,
+      "marked_pairs": 5031,
+      "placements": 13282048,
+      "matching": 51,
+      "connectors": 77,
+      "total": 675,
+      "upper": {
+        "phase54_parent_cut_side": [
+          313,
+          3,
+          0
+        ],
+        "new_id": 169
+      },
+      "lower": {
+        "old_id": 1090
+      },
+      "perm": [
+        2,
+        0,
+        6,
+        5,
+        4,
+        1,
+        3
+      ],
+      "shift": 50,
+      "heavy": 0,
+      "spectrum": [
+        88,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        77
+      ],
+      "squares": [
+        0,
+        322,
+        7,
+        1463,
+        0
+      ]
+    },
+    {
+      "weight": 302,
+      "new_layers": 0,
+      "marked_pairs": 868,
+      "placements": 2420736,
+      "matching": 51,
+      "connectors": 77,
+      "total": 675,
+      "upper": {
+        "old_id": 3965
+      },
+      "lower": {
+        "old_id": 3029
+      },
+      "perm": [
+        2,
+        4,
+        0,
+        6,
+        5,
+        1,
+        3
+      ],
+      "shift": 111,
+      "heavy": 0,
+      "spectrum": [
+        88,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        77
+      ],
+      "squares": [
+        0,
+        322,
+        7,
+        1463,
+        0
+      ]
+    },
+    {
+      "weight": 302,
+      "new_layers": 1,
+      "marked_pairs": 696,
+      "placements": 1622016,
+      "matching": 50,
+      "connectors": 78,
+      "total": 676,
+      "upper": {
+        "old_id": 7508
+      },
+      "lower": {
+        "phase54_parent_cut_side": [
+          159,
+          7,
+          0
+        ],
+        "new_id": 638
+      },
+      "perm": [
+        1,
+        0,
+        6,
+        4,
+        2,
+        5,
+        3
+      ],
+      "shift": 103,
+      "heavy": 6,
+      "spectrum": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        78
+      ],
+      "squares": [
+        1,
+        315,
+        11,
+        1465,
+        0
+      ]
+    },
+    {
+      "weight": 303,
+      "new_layers": 1,
+      "marked_pairs": 27,
+      "placements": 53760,
+      "matching": 53,
+      "connectors": 75,
+      "total": 673,
+      "upper": {
+        "phase54_parent_cut_side": [
+          37,
+          3,
+          0
+        ],
+        "new_id": 1153
+      },
+      "lower": {
+        "old_id": 1873
+      },
+      "perm": [
+        0,
+        1,
+        6,
+        5,
+        4,
+        2,
+        3
+      ],
+      "shift": 101,
+      "heavy": 4,
+      "spectrum": [
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        75
+      ],
+      "squares": [
+        0,
+        329,
+        7,
+        1456,
+        0
+      ]
+    }
+  ],
+  "resources": {
+    "cpu_seconds": 11.662612000000001,
+    "elapsed_seconds": 13.99998791096732,
+    "max_rss_kib": 343324
+  }
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "file": "best-304.edges",
+    "sha256": "0fc2ad8e73693d8ae319a464d547c10b80a0f39da2fbfea42d98da873720fdc3",
+    "E": 670,
+    "matching_and_cover": 56,
+    "axes": [
+      85,
+      85,
+      85,
+      88,
+      85,
+      85,
+      85,
+      72
+    ],
+    "faces": [
+      2,
+      323,
+      34,
+      1433,
+      0
+    ],
+    "common_neighbor_cycles": 0,
+    "planted_cycles": 13
+  },
+  {
+    "file": "best-303.edges",
+    "sha256": "cea0838a4b8b097e3e9d4469f0204925c79ef2e46bf5e3fa50d960e89d81a8af",
+    "E": 674,
+    "matching_and_cover": 52,
+    "axes": [
+      85,
+      85,
+      85,
+      88,
+      85,
+      85,
+      85,
+      76
+    ],
+    "faces": [
+      0,
+      323,
+      12,
+      1457,
+      0
+    ],
+    "common_neighbor_cycles": 0,
+    "planted_cycles": 11
+  },
+  {
+    "file": "pool-299-0.edges",
+    "sha256": "971ef59ed01404e435c44c0b47cf110f7ba0742dbcac94f9538b1c20615fa0b9",
+    "E": 682,
+    "matching_and_cover": 44,
+    "axes": [
+      85,
+      88,
+      85,
+      85,
+      85,
+      85,
+      85,
+      84
+    ],
+    "faces": [
+      0,
+      295,
+      12,
+      1485,
+      0
+    ],
+    "common_neighbor_cycles": 0,
+    "planted_cycles": 5
+  }
+]

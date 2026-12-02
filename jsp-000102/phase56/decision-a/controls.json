@@ -1,0 +1,42 @@
+{
+  "checked": {
+    "exact_physical_faces": 1792,
+    "exact_physical_edges": 1024,
+    "type_A": [
+      88,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85
+    ],
+    "physical_hash": "edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d",
+    "seed_edges": 682,
+    "seed_profile": [
+      82,
+      86,
+      82,
+      86,
+      88,
+      84,
+      86,
+      88
+    ],
+    "seed_full_squares": 0,
+    "extra_edge": [
+      0,
+      8
+    ],
+    "planted_square_count": 5,
+    "exact_A_counter_control_full_squares": 940,
+    "Q3": {
+      "complete_E_inputs": 4096,
+      "with_and_without_flips": 6998,
+      "all_profiles": 125,
+      "feasible_profiles": 91
+    }
+  },
+  "cpu_s": 0.09375
+}

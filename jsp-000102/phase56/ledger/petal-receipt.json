@@ -1,0 +1,29 @@
+{
+ "measured": {
+  "Wedge": {
+   "wall_s": 35.6203,
+   "cpu_s": 38.9219,
+   "peak_resident_bytes": 2563866624
+  },
+  "TargetWedge": {
+   "wall_s": 3.4166,
+   "cpu_s": 3.5312,
+   "peak_resident_bytes": 550268928
+  },
+  "OnePetal": {
+   "wall_s": 21.7066,
+   "cpu_s": 22.0156,
+   "peak_resident_bytes": 774762496
+  }
+ },
+ "reused_Wedge": false,
+ "sha256": {
+  "Wedge": "8b291b0e5624328b0ecccbe3a3e8cc5233745a8303a257064d6a05430c064816",
+  "TargetWedge": "8f76b5c629d8bf9f9be30e473dc8ec49cce24ff6cac9675f50c9a75a3c78e6fb",
+  "OnePetal": "84f0b110e62e0ca1a944eb687face9ee3ae863a0f3e975dd50bd5dfd56dc2308"
+ },
+ "theorems": [
+  "Target56.targetIdentity",
+  "Petal56.normalized_no_common_edge"
+ ]
+}

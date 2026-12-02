@@ -1,0 +1,29 @@
+[
+ {
+  "model": "parity43",
+  "solver": "Minisat22",
+  "sha256": "ccf4f390b14ad1396a0b69ede3cb40da8f000b6325a2471f23a451264a44243e",
+  "requested_conflicts": 20000000,
+  "wall_limit_for_search_s": 60.0,
+  "answer": "UNKNOWN",
+  "search_cpu_s": 59.4219,
+  "search_wall_s": 60.0129,
+  "stats": {
+   "restarts": 1145,
+   "conflicts": 544986,
+   "decisions": 1676009,
+   "propagations": 773699055
+  },
+  "before_search": {
+   "restarts": 0,
+   "conflicts": 0,
+   "decisions": 0,
+   "propagations": 295
+  },
+  "total_cpu_s": 60.3125,
+  "total_wall_s": 60.9073,
+  "raw_dimacs_bytes": 23469325,
+  "max_resident_bytes": 285577216,
+  "full_type_A_branches_certified_unsat": 0
+ }
+]

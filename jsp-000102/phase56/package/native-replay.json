@@ -1,0 +1,288 @@
+{
+  "members": 163,
+  "files": 162,
+  "uncompressed_bytes": 5781730,
+  "manifest_sha256": "d95e2844aeb384fc846ccb4284bab9d2614278b5ea651e4ac2fe4f297c1359ff",
+  "archive_bytes": 3591127,
+  "archive_sha256": "37e1dfb3dfd1c2e869d55a13567d65d3bcb2ddc279fae0eb7d58ae3077eeaf0c",
+  "cold": {
+    "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "pysat": "1.9.dev25",
+    "gcc": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "parallel": 2,
+    "files_hashed": 162,
+    "wall_s": 29.607,
+    "job_cpu_s": 59.195,
+    "max_individual_job_rss_kib": 342976,
+    "jobs": [
+      {
+        "job": "three-cover-all-sizes",
+        "script": "jsp-000102/phase34/transversal/all.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 15.312,
+        "cpu_s": 15.264,
+        "max_rss_kib": 140128,
+        "output_sha256": "49836c2c5fa17fe6f2f5b24352f5733ed62ef682b412b28686cabe2379f6d312",
+        "output": "replay.py [[3931966, 6554184, 9178110, 10833566], [23101776, 39949116, 57020652, 67614066], [3504355, 6175166, 8912183, 10685115], [2990111, 3358283, 4085350, 0], [1823786, 1538691, 763325, 0], [9, 0, 0, 0]] 7.386 7.439 140128\nhigher.py [282808, 822991, 1972712, 3931966, 6554184, 9178110, 10833566] [0, 0, 0, 0, 0, 0, 0] 2.879\nhigher.py --all-sizes [2556, 16846, 78448, 282808, 822991, 1972712, 3931966, 6554184, 9178110, 10833566] [0, 0, 73, 707, 116, 43, 9, 0, 0, 0] 3.231\nsmall.py Counter({5: 14, 6: 11, 4: 9, 3: 3, 7: 3}) Counter({4: 3, 5: 3}) 0.6859339609999999\nsmall_cnf.py 6 verified 0.917\n15.238 15.286 140128\n"
+      },
+      {
+        "job": "cover-capacity",
+        "script": "jsp-000102/phase38/cover/profile.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.093,
+        "cpu_s": 0.092,
+        "max_rss_kib": 22408,
+        "output_sha256": "6a01a8b998445a0eb25796ae5c26c0c759f0a4c26ed776845cebbacdadfc637b",
+        "output": "[{'cover_size': 3, 'source': None, 'petal_charges': False, 'max_empty': 10, 'top_loads': [[4, 3, 3]]}, {'cover_size': 4, 'source': None, 'petal_charges': False, 'max_empty': 14, 'top_loads': [[4, 4, 3, 3]]}, {'cover_size': 5, 'source': None, 'petal_charges': False, 'max_empty': 18, 'top_loads': [[4, 4, 4, 3, 3]]}, {'cover_size': 3, 'source': None, 'petal_charges': True, 'max_empty': 10, 'top_loads': [[4, 3, 3]]}, {'cover_size': 4, 'source': None, 'petal_charges': True, 'max_empty': 14, 'top_loads': [[4, 4, 3, 3]]}, {'cover_size': 5, 'source': None, 'petal_charges': True, 'max_empty': 18, 'top_loads': [[4, 4, 4, 3, 3]]}, {'cover_size': 4, 'source': 678, 'petal_charges': True, 'max_empty': 14, 'top_loads': [[4, 4, 3, 3]]}, {'cover_size': 5, 'source': 680, 'petal_charges': True, 'max_empty': 18, 'top_loads': [[4, 4, 4, 3, 3]]}] 0.07\n"
+      },
+      {
+        "job": "cover-extreme",
+        "script": "jsp-000102/phase38/cover/extreme.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.059,
+        "cpu_s": 0.059,
+        "max_rss_kib": 22408,
+        "output_sha256": "11eb8fe62f303d0c2c875bc3c5b24551afade7ca9e71233454b5ca89128b64f4",
+        "output": "[{'loads': [4, 4, 3, 3], 'counts': {'partition_pairs': 5, 'embeddings': 17, 'degree_assignments': 17, 'first_survivors': 1}, 'survivors': [{'edges': [[0, 1], [3, 2], [0, 2], [3, 1]], 'points': [0, 3, 1, 2], 'missing': [5, 5, 5, 5], 'remaining': 1, 'offered': [7, 7, 7, 7], 'passes_last': False}]}, {'loads': [4, 4, 4, 3, 3], 'counts': {'partition_pairs': 6, 'embeddings': 54, 'degree_assignments': 54}, 'survivors': []}]\n"
+      },
+      {
+        "job": "cover-extreme-independent",
+        "script": "jsp-000102/phase38/cover/audit.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.428,
+        "cpu_s": 0.428,
+        "max_rss_kib": 22408,
+        "output_sha256": "96669a4ff275cece734ed4f52b73d92db33a063b646fc21ca4ad6d21fb25da6a",
+        "output": "4 {'ordered_partition_pairs': 10, 'physical_degrees': 2702, 'first_pass': 14, 'loads': [(4, 4, 3, 3)]}\n5 {'ordered_partition_pairs': 12, 'physical_degrees': 24192, 'first_pass': 0, 'loads': [(4, 4, 4, 3, 3)]}\nCPU seconds 0.413\n"
+      },
+      {
+        "job": "historical-ledger",
+        "script": "jsp-000102/phase53/finite/replay.py",
+        "args": [
+          "--ledger"
+        ],
+        "exit": 0,
+        "wall_s": 2.329,
+        "cpu_s": 2.329,
+        "max_rss_kib": 32568,
+        "output_sha256": "356c8b3ded66866f09819072da24f930eb992af1d0a92462d1e9fbcc2b4023a9",
+        "output": "new 1638 remaining distance >=2 3521 recorded CPU 84.966\n"
+      },
+      {
+        "job": "ordered-extract",
+        "script": "jsp-000102/phase56/ledger/extract.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 3.818,
+        "cpu_s": 3.817,
+        "max_rss_kib": 33296,
+        "output_sha256": "66ad2456338381d4c46995733305709c8d2706dc0983f4f869036c9c4e48a338",
+        "output": "3521 64245902dd5dba6ec401d49833d9fbfee626b59f5197e1ff3f0369a6105771ea\n"
+      },
+      {
+        "job": "four-cover-orbits",
+        "script": "jsp-000102/phase38/four-audit/orbits.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.343,
+        "cpu_s": 0.343,
+        "max_rss_kib": 22408,
+        "output_sha256": "70276c92d77223ffe0efd15b64726924b34c10b8a00bd28df8451ec70096c789",
+        "output": "13143 45545029376 0.317\n"
+      },
+      {
+        "job": "four-cover-terminal",
+        "script": "jsp-000102/phase38/four-audit/audit.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 7.017,
+        "cpu_s": 7.046,
+        "max_rss_kib": 148412,
+        "output_sha256": "27c71927e42126d45a7035c792c881f7431069f82421a3c647d2f3829ed97a60",
+        "output": "{'higher_edges_low_empties': {'tested': 920009, 'retained': 0, 'refinement_nodes': 0, 'final': 0}, 'physical_control': {'graph_edges': 678, 'empty': [93, 103, 111, 165, 219, 303, 520, 588, 788], 'opposite': 14, 'charge': 9, 'source_sha256': '7c41e069e0c30d875c424234f2f879812dfec62d2d2977044e741d79d97245b9', 'output': 'accepted 1 terminal 1 visited 5'}, 'shape_range': [0, 13143], 'tested_loads': 4797143, 'retained': 5625, 'refinement_nodes': 1341974, 'terminal_families': 0, 'by_depth': [5625, 51792, 334094, 667271, 283192], 'data_sha256': '9a1da2f8bd85a6aa40395f1ab35e015ca740d37f3e1e9920a1816dfa9331389c', 'retained_sha256': 'f196842a51c626a201a18d8616d033bf480ff73b21b8396fe20b482845b32177'} {'cpu_s': 7.015, 'wall_s': 6.985, 'child_peak_kib': 148412}\n"
+      },
+      {
+        "job": "role-sets-353",
+        "script": "jsp-000102/phase56/ledger/witness.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.032,
+        "cpu_s": 0.032,
+        "max_rss_kib": 22408,
+        "output_sha256": "d239fbfc150c68a740bb79a1a77e33f41ab2f14481b1cf6ffb4b4861aa5c0286",
+        "output": "[6, 14, 38, 515, 516, 521, 523, 524, 543, 586, 589, 591, 650, 653, 655] 79 810 810 {}\n"
+      },
+      {
+        "job": "seeded-role-control",
+        "script": "jsp-000102/phase56/ledger/control.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.03,
+        "cpu_s": 0.029,
+        "max_rss_kib": 22408,
+        "output_sha256": "a24ce03b647abeb6d46869f96556a80b8d44b1b1b426b09cd25a6363dc0880ee",
+        "output": "{'seed': 353, 'trial': 16, 'spin_hex': '0x63ab79847091232ed7a4b88445120581136739b7e1d1f777ee3fac1f438a6f93', 'edge_count': 501, 'occupancies': [5, 903, 48, 836, 0], 'mutation': 0, 'mutation_full': 1, 'syndrome_size': 53, 'changed_faces': 7}\n"
+      },
+      {
+        "job": "physical-role-expressions",
+        "script": "jsp-000102/phase56/ledger/cut.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.033,
+        "cpu_s": 0.033,
+        "max_rss_kib": 22408,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "output": ""
+      },
+      {
+        "job": "forced-roles",
+        "script": "jsp-000102/phase56/ledger/forced.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 1.709,
+        "cpu_s": 1.703,
+        "max_rss_kib": 22408,
+        "output_sha256": "943242337e8b590a6e14c809f9a5765a87f26e18c3e2a29d584a3402dbf3423f",
+        "output": "{\"353\": {\"first\": {\"roles_open\": 128, \"degree\": 74774}, \"full_patterns\": 76701, \"first_remaining_patterns\": 1927, \"fiber\": {\"open\": 933, \"G_degree\": 94, \"extra_full\": 900}, \"remaining_roles\": 125}} 1.673 CPU seconds\n"
+      },
+      {
+        "job": "physical-control-353",
+        "script": "jsp-000102/phase56/ledger-control/control.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.076,
+        "cpu_s": 0.075,
+        "max_rss_kib": 22408,
+        "output_sha256": "e5b35d76d09d69074a6cc08aeabe1a7268787d04939e7327a8eccf585f9d0804",
+        "output": "{\"edges\": 667, \"histogram\": [4, 323, 49, 1416, 0], \"crossing_lower_upper_by_axis\": [[9, 16, 28], [13, 34, 6], [13, 34, 6], [9, 32, 12], [9, 32, 12], [15, 38, 0], [19, 0, 34], [19, 34, 0]], \"support_codes\": [6, 14, 38, 515, 516, 521, 523, 524, 543, 586, 589, 591, 650, 653, 655]}\n"
+      },
+      {
+        "job": "profile-physical",
+        "script": "jsp-000102/phase56/profile-audit/check.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.649,
+        "cpu_s": 0.649,
+        "max_rss_kib": 22408,
+        "output_sha256": "339ef78b3bb0858b971fd405abd1416f65a9e5db1c2c6264cfbad6d5b9dd3d4e",
+        "output": "{'1': 560, '3': 2961} {'7': 139, '1': 421, '5': 1420, '3': 1541} row 353: [0, 1, 0, 0, 0, 0, 1, 1] 0.621 CPU seconds\n"
+      },
+      {
+        "job": "A-ordered-and-standalone",
+        "script": "jsp-000102/phase56/decision-a/model.py",
+        "args": [
+          "--phase43"
+        ],
+        "exit": 0,
+        "wall_s": 0.154,
+        "cpu_s": 0.154,
+        "max_rss_kib": 114416,
+        "output_sha256": "e978934d033b9cd4c2e5827b613bb9d3460c847ffc56b243f43d45921251f5cb",
+        "output": "3056 17664 de710b7818c3f7ea4876b4dc5640dcdeea4b965ad5e161cc5037ce61d9e8767f\n"
+      },
+      {
+        "job": "A-parity-overlay",
+        "script": "jsp-000102/phase56/decision-a/parity_overlay.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.324,
+        "cpu_s": 0.324,
+        "max_rss_kib": 129824,
+        "output_sha256": "812f376b5984bd742b9018cc73683d9c9dcf21d6ec9de1cc32af82d5b101f915",
+        "output": "154149 811800 ccf4f390b14ad1396a0b69ede3cb40da8f000b6325a2471f23a451264a44243e\n"
+      },
+      {
+        "job": "A-directions",
+        "script": "jsp-000102/phase56/decision-a/directions.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.052,
+        "cpu_s": 0.052,
+        "max_rss_kib": 22408,
+        "output_sha256": "fcd56e0e86de3b49ef93a4322e041284805dd26f21213ba954985a2be1e2b39f",
+        "output": "checked 12288 pair parities and three physical repairs\n"
+      },
+      {
+        "job": "A-physical-and-solver-controls",
+        "script": "jsp-000102/phase56/decision-a/audit.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.127,
+        "cpu_s": 0.125,
+        "max_rss_kib": 31968,
+        "output_sha256": "05d7caee7021856e4eabbbf30159ba51963522ab9cca34256b410b1057d63528",
+        "output": "{\"exact_physical_faces\": 1792, \"exact_physical_edges\": 1024, \"type_A\": [88, 85, 85, 85, 85, 85, 85, 85], \"physical_hash\": \"edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d\", \"seed_edges\": 682, \"seed_profile\": [82, 86, 82, 86, 88, 84, 86, 88], \"seed_full_squares\": 0, \"extra_edge\": [0, 8], \"planted_square_count\": 5, \"exact_A_counter_control_full_squares\": 940, \"Q3\": {\"complete_E_inputs\": 4096, \"with_and_without_flips\": 6998, \"all_profiles\": 125, \"feasible_profiles\": 91}}\n"
+      },
+      {
+        "job": "matching-edge-lists",
+        "script": "jsp-000102/phase56/layers-a/audit.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 0.056,
+        "cpu_s": 0.056,
+        "max_rss_kib": 22408,
+        "output_sha256": "e47ff5b9dfcf8271d76aec65b59917bb2c213b0bdec604af52c0a50b4dd2fbb0",
+        "output": "[{\"file\": \"best-304.edges\", \"sha256\": \"0fc2ad8e73693d8ae319a464d547c10b80a0f39da2fbfea42d98da873720fdc3\", \"E\": 670, \"matching_and_cover\": 56, \"axes\": [85, 85, 85, 88, 85, 85, 85, 72], \"faces\": [2, 323, 34, 1433, 0], \"common_neighbor_cycles\": 0, \"planted_cycles\": 13}, {\"file\": \"best-303.edges\", \"sha256\": \"cea0838a4b8b097e3e9d4469f0204925c79ef2e46bf5e3fa50d960e89d81a8af\", \"E\": 674, \"matching_and_cover\": 52, \"axes\": [85, 85, 85, 88, 85, 85, 85, 76], \"faces\": [0, 323, 12, 1457, 0], \"common_neighbor_cycles\": 0, \"planted_cycles\": 11}, {\"file\": \"pool-299-0.edges\", \"sha256\": \"971ef59ed01404e435c44c0b47cf110f7ba0742dbcac94f9538b1c20615fa0b9\", \"E\": 682, \"matching_and_cover\": 44, \"axes\": [85, 88, 85, 85, 85, 85, 85, 84], \"faces\": [0, 295, 12, 1485, 0], \"common_neighbor_cycles\": 0, \"planted_cycles\": 5}]\n"
+      },
+      {
+        "job": "one-deletion-gluing",
+        "script": "jsp-000102/phase56/layers-a/replay.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 1.676,
+        "cpu_s": 1.677,
+        "max_rss_kib": 117136,
+        "output_sha256": "1ffb6600f311e088c91e5476e16fda9923c9be7f19568f6cf8f9e5ff6b61c830",
+        "output": "{\"inputs\": {\"words.json\": \"cb7ac53e2321255edd72b6cf657e89f8885f1285b13751fb67c6d83ca7fa72d5\", \"representatives.txt.gz\": \"50e66f81e90e15a9150c1a493b9849a8f748229985dbff7720741ef417bfda9b\"}, \"groups\": [{\"horizontal\": [304, 294], \"high_id\": 34, \"low_id\": 1794, \"heavy\": 3, \"drop_axis\": -1, \"drop_even_low6\": -1, \"permutation\": [4, 1, 0, 5, 2, 6, 3], \"shift\": 1, \"placements\": 33792, \"physical_marked_alignments\": 33792, \"record_contenders\": 4, \"matching\": 56, \"connectors\": 72, \"edges\": 670, \"spectrum\": [85, 85, 85, 88, 85, 85, 85, 72], \"squares\": [2, 323, 34, 1433, 0], \"edge_sha256\": \"0fc2ad8e73693d8ae319a464d547c10b80a0f39da2fbfea42d98da873720fdc3\"}, {\"horizontal\": [303, 295], \"high_id\": 71, \"low_id\": 6640, \"heavy\": 3, \"drop_axis\": 3, \"drop_even_low6\": 17, \"permutation\": [5, 0, 3, 4, 6, 2, 1], \"shift\": 101, \"placements\": 12905472, \"physical_marked_alignments\": 562851840, \"record_contenders\": 46, \"matching\": 52, \"connectors\": 76, \"edges\": 674, \"spectrum\": [85, 85, 85, 88, 85, 85, 85, 76], \"squares\": [0, 323, 12, 1457, 0], \"edge_sha256\": \"cea0838a4b8b097e3e9d4469f0204925c79ef2e46bf5e3fa50d960e89d81a8af\"}], \"control\": [{\"seed\": 353, \"cut\": 1, \"sizes\": [299, 299], \"matching\": 44, \"total\": 682, \"squares\": [0, 295, 12, 1485, 0]}, {\"seed\": 354, \"cut\": 1, \"sizes\": [299, 299], \"matching\": 44, \"total\": 682, \"squares\": [0, 295, 12, 1485, 0]}]}\n"
+      },
+      {
+        "job": "all-pooled-gluings",
+        "script": "jsp-000102/phase56/layers-a/pool.py",
+        "args": [],
+        "exit": 0,
+        "wall_s": 13.228,
+        "cpu_s": 13.257,
+        "max_rss_kib": 342976,
+        "output_sha256": "01cdaea58120eedf6e1f97c1bb3f31da7c1a031c48aadff1d52d70b56ec2b0e8",
+        "output": "In file included from /tmp/q8-native56-80l38lox/extract/jsp-000102/phase56/layers-a/canonical.cpp:2:\n/tmp/q8-native56-80l38lox/extract/jsp-000102/phase56/layers-a/../../phase52/permutation/facets.cpp: In function ‘int previous_facet_main()’:\n/tmp/q8-native56-80l38lox/extract/jsp-000102/phase56/layers-a/../../phase52/permutation/facets.cpp:116:1: warning: control reaches end of non-void function [-Wreturn-type]\n  116 | }\n      | ^\n[(299, 0, 163787776, 682), (299, 1, 58237440, 677), (300, 0, 182844416, 677), (300, 1, 72237568, 677), (301, 0, 21159424, 677), (301, 1, 13282048, 675), (302, 0, 2420736, 675), (302, 1, 1622016, 676), (303, 1, 53760, 673)]\n"
+      },
+      {
+        "job": "exploratory-full-depth10",
+        "script": "jsp-000102/phase56/ledger/shard.py",
+        "args": [
+          "--depth",
+          "10"
+        ],
+        "exit": 0,
+        "wall_s": 10.33,
+        "cpu_s": 10.53,
+        "max_rss_kib": 142508,
+        "output_sha256": "bd212b62d22eb23332820ad3085d050da36c7fcf83e4b9ffc187542dd17c560c",
+        "output": "remaining-shard-0-3521-d10 [('coarse', 3467, 446237, 0), ('fields', 3452, 206416, 0), ('local', 38, 59, 2552988)] {'cpu': 10.489, 'wall': 10.288, 'rss_kib': 142508, 'stage_cpu': {'coarse': 2.0032, 'fields': 2.3059, 'local': 6.1727}}\n"
+      },
+      {
+        "job": "exploratory-full-depth22",
+        "script": "jsp-000102/phase56/ledger/shard.py",
+        "args": [
+          "--depth",
+          "22",
+          "--previous",
+          "10"
+        ],
+        "exit": 0,
+        "wall_s": 1.119,
+        "cpu_s": 1.121,
+        "max_rss_kib": 124720,
+        "output_sha256": "703dbbc3c22296dd4347cbf1748ace082a93ed8e16582958c05b50ee7f75ddf2",
+        "output": "remaining-shard-0-3521-d22 [('local', 0, 0, 7201)] {'cpu': 1.087, 'wall': 1.085, 'rss_kib': 124720, 'stage_cpu': {'local': 1.0795}}\n"
+      }
+    ]
+  },
+  "cold_with_extraction_wall_s": 29.971,
+  "scope": "ZIP only for project inputs; Linux Python, python-sat and GNU toolchains supplied externally"
+}

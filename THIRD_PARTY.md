@@ -21,6 +21,8 @@ Five distinct old labelled Q8 graphs were explicitly identified within the inter
 
 ## Reproduction
 
+The finite eight-cube follow-up reuses the attributed Minamoto table in its self-contained Lean source. The 3,521 repair words and the 299+299 layer-matching certificate are outputs of the local research computations. The finite manuscript uses the upstream eight-dimensional bound with attribution. Its local native replay bundle also needs historical research inputs. The GitHub release ships the kernel proof data and the standalone physical SAT model. [Finite study](jsp-000102/phase56/README.md) · [Data notice in the proof package](jsp-000102/phase56/formal/Minamoto-LICENSE.txt)
+
 Run from the public repository root with Python 3.11 or later. The manifest specifies each destination relative to this root, an immutable Git revision or hash-verified release asset, its length and SHA-256. The utility verifies existing files, streams downloads into temporary files, checks the expected length and digest, and publishes validated bytes without overwriting a divergent file. The external inputs are individually ignored by Git; the licensed Minamoto edge list is included for the offline witness demonstration. [Download manifest](third_party/sources.json) · [Fetcher](third_party/fetch.py)
 
 ~~~sh

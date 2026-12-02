@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this finite eight-cube study and its upstream sources."
+type: software
+title: "Excluding direction profile (88,85,85,85,85,85,85,85) for 2,961 square-parity types of the eight-cube"
+authors:
+  - given-names: "yicheng"
+    family-names: "qiao"
+version: "1.0.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/YichengQiao/hypercube-c4-density"
+url: "https://github.com/YichengQiao/hypercube-c4-density/releases/tag/q8-profile-a-v1"

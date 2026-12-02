@@ -1,0 +1,139 @@
+{
+  "inputs": {
+    "words.json": "cb7ac53e2321255edd72b6cf657e89f8885f1285b13751fb67c6d83ca7fa72d5",
+    "representatives.txt.gz": "50e66f81e90e15a9150c1a493b9849a8f748229985dbff7720741ef417bfda9b"
+  },
+  "groups": [
+    {
+      "horizontal": [
+        304,
+        294
+      ],
+      "high_id": 34,
+      "low_id": 1794,
+      "heavy": 3,
+      "drop_axis": -1,
+      "drop_even_low6": -1,
+      "permutation": [
+        4,
+        1,
+        0,
+        5,
+        2,
+        6,
+        3
+      ],
+      "shift": 1,
+      "placements": 33792,
+      "physical_marked_alignments": 33792,
+      "record_contenders": 4,
+      "matching": 56,
+      "connectors": 72,
+      "edges": 670,
+      "spectrum": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        72
+      ],
+      "squares": [
+        2,
+        323,
+        34,
+        1433,
+        0
+      ],
+      "edge_sha256": "0fc2ad8e73693d8ae319a464d547c10b80a0f39da2fbfea42d98da873720fdc3"
+    },
+    {
+      "horizontal": [
+        303,
+        295
+      ],
+      "high_id": 71,
+      "low_id": 6640,
+      "heavy": 3,
+      "drop_axis": 3,
+      "drop_even_low6": 17,
+      "permutation": [
+        5,
+        0,
+        3,
+        4,
+        6,
+        2,
+        1
+      ],
+      "shift": 101,
+      "placements": 12905472,
+      "physical_marked_alignments": 562851840,
+      "record_contenders": 46,
+      "matching": 52,
+      "connectors": 76,
+      "edges": 674,
+      "spectrum": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        76
+      ],
+      "squares": [
+        0,
+        323,
+        12,
+        1457,
+        0
+      ],
+      "edge_sha256": "cea0838a4b8b097e3e9d4469f0204925c79ef2e46bf5e3fa50d960e89d81a8af"
+    }
+  ],
+  "control": [
+    {
+      "seed": 353,
+      "cut": 1,
+      "sizes": [
+        299,
+        299
+      ],
+      "matching": 44,
+      "total": 682,
+      "squares": [
+        0,
+        295,
+        12,
+        1485,
+        0
+      ]
+    },
+    {
+      "seed": 354,
+      "cut": 1,
+      "sizes": [
+        299,
+        299
+      ],
+      "matching": 44,
+      "total": 682,
+      "squares": [
+        0,
+        295,
+        12,
+        1485,
+        0
+      ]
+    }
+  ],
+  "resources": {
+    "elapsed_seconds": 2.814984020020347,
+    "cpu_seconds": 1.719475,
+    "max_rss_kib": 117020
+  }
+}

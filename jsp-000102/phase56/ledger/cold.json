@@ -1,0 +1,101 @@
+{
+  "prior_ledger": {
+    "wall_seconds": 3.747,
+    "output": "new 1638 remaining distance >=2 3521 recorded CPU 84.966"
+  },
+  "extract_3521": {
+    "wall_seconds": 5.06,
+    "output": "3521 64245902dd5dba6ec401d49833d9fbfee626b59f5197e1ff3f0369a6105771ea"
+  },
+  "cover_orbits": {
+    "wall_seconds": 1.489,
+    "output": "13143 45545029376 0.263"
+  },
+  "cover_terminal": {
+    "wall_seconds": 9.476,
+    "output": "{'higher_edges_low_empties': {'tested': 920009, 'retained': 0, 'refinement_nodes': 0, 'final': 0}, 'physical_control': {'graph_edges': 678, 'empty': [93, 103, 111, 165, 219, 303, 520, 588, 788], 'opposite': 14, 'charge': 9, 'source_sha256': '7c41e069e0c30d875c424234f2f879812dfec62d2d2977044e741d79d97245b9', 'output': 'accepted 1 terminal 1 visited 5'}, 'shape_range': [0, 13143], 'tested_loads': 4797143, 'retained': 5625, 'refinement_nodes': 1341974, 'terminal_families': 0, 'by_depth': [5625, 51792, 334094, 667271, 283192], 'data_sha256': '9a1da2f8bd85a6aa40395f1ab35e015ca740d37f3e1e9920a1816dfa9331389c', 'retained_sha256': 'f196842a51c626a201a18d8616d033bf480ff73b21b8396fe20b482845b32177'} {'cpu_s': 7.287, 'wall_s': 8.253, 'child_peak_kib': 148556}"
+  },
+  "witness": {
+    "wall_seconds": 1.198,
+    "output": "[6, 14, 38, 515, 516, 521, 523, 524, 543, 586, 589, 591, 650, 653, 655] 79 810 810 {}"
+  },
+  "positive_and_negative": {
+    "wall_seconds": 1.218,
+    "output": "{'seed': 353, 'trial': 16, 'spin_hex': '0x63ab79847091232ed7a4b88445120581136739b7e1d1f777ee3fac1f438a6f93', 'edge_count': 501, 'occupancies': [5, 903, 48, 836, 0], 'mutation': 0, 'mutation_full': 1, 'syndrome_size': 53, 'changed_faces': 7}"
+  },
+  "generated_expressions": {
+    "wall_seconds": 1.233,
+    "output": ""
+  },
+  "version": {
+    "wall_seconds": 0.066,
+    "output": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "cpu_seconds": 0.062
+  },
+  "Physical": {
+    "wall_seconds": 18.385,
+    "output": "",
+    "cpu_seconds": 18.266,
+    "sha256": "62fc414fc3d4adc66f0b75a33b35fc4d634482c00bd8db321ff563fa55c37bfd"
+  },
+  "Cut": {
+    "wall_seconds": 15.405,
+    "output": "'Row353.physicalDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_seconds": 15.234,
+    "sha256": "53ca1af50800113a7242d19692c432302449536739d6644b0a220e28cd5c3186"
+  },
+  "Bridge": {
+    "wall_seconds": 3.476,
+    "output": "'Row353.source_odd_iff' depends on axioms: [propext]\n'Row353.union_count' depends on axioms: [propext, Quot.sound]\n'Row353.relabel_clean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_seconds": 3.328,
+    "sha256": "720fa42481893d0bb062ea3e0190f8a3ef0540084bc33906dcc8403724261d95"
+  },
+  "Orbit": {
+    "wall_seconds": 46.756,
+    "output": "'Row353.Orbit.checkedRelabel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Row353.Orbit.canonicalPull' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_seconds": 46.484,
+    "sha256": "65b767a29ad2f7697a0010912413f4d7c1a65d6da28aeee5a29844e2e64a2e6b"
+  },
+  "OrbitInverse": {
+    "wall_seconds": 8.026,
+    "output": "'Row353.Orbit.canonical_iff' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_seconds": 7.906,
+    "sha256": "ebd0a50c8b20da344b566c0802e222ebf1dab16ec7187224d703b377596184fc"
+  },
+  "Wedge": {
+    "wall_seconds": 40.296,
+    "output": "'Wedge56.bound' depends on axioms: [propext, Quot.sound]",
+    "cpu_seconds": 40.891,
+    "sha256": "8b291b0e5624328b0ecccbe3a3e8cc5233745a8303a257064d6a05430c064816"
+  },
+  "Density": {
+    "wall_seconds": 2.705,
+    "output": "'Row353.smallCover' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Row353.chart_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_seconds": 2.641,
+    "sha256": "fa848676d35d2fc149798f5a7474a72ea9a9c610960384e14623de8306788413"
+  },
+  "Canonical": {
+    "wall_seconds": 0.591,
+    "output": "'Row353.canonical_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Row353.canonical_orbit_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_seconds": 0.516,
+    "sha256": "25f54854b1da7782912a6f32536f98322416111e84e51032f3487fdff4198ba5"
+  },
+  "PlaneParity": {
+    "wall_seconds": 3.163,
+    "output": "'Q8PlaneParity.plane_eq' depends on axioms: [propext, Quot.sound]\n'Q8PlaneParity.seven_odd_planes' depends on axioms: [propext, Quot.sound]\n'Q8PlaneParity.plane_count_from_colors' depends on axioms: [propext, Quot.sound]",
+    "cpu_seconds": 3.188,
+    "sha256": "99c242e3acf1361d8b005de6b0b972caba80916e387168ac32f586064baf3c93"
+  },
+  "FirstRow": {
+    "wall_seconds": 16.527,
+    "output": "'Q8ProfileCertificate.no_A_from_families' depends on axioms: [propext, Quot.sound]\n'Q8ProfileCertificate.row353_fifteen' depends on axioms: [propext]\n'Q8ProfileCertificate.row353_no_A' depends on axioms: [propext, Quot.sound]",
+    "cpu_seconds": 16.328,
+    "sha256": "cf2989aa78d7d2ac95a939c69b0897f3892dc130d402c6a05741f04dc79b3e65"
+  },
+  "ProfileLink": {
+    "wall_seconds": 41.454,
+    "output": "'Row353.Profile.canonical_no_A' depends on axioms: [propext, Quot.sound]\n'Row353.Profile.representative_no_A' depends on axioms: [propext, Quot.sound]",
+    "cpu_seconds": 40.969,
+    "sha256": "875027d9184c010400768d743021a93cdcb9117959fa127e459d1b8be51468c7"
+  }
+}

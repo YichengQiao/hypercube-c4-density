@@ -1,0 +1,14 @@
+{
+ "checked": {
+  "variables": 154149,
+  "clauses": 811800,
+  "suffix_clauses": 7084,
+  "suffix_new_variables": 1764,
+  "physical_pairs": 28,
+  "raw_bytes": 23469325,
+  "source": "de710b7818c3f7ea4876b4dc5640dcdeea4b965ad5e161cc5037ce61d9e8767f",
+  "sha256": "ccf4f390b14ad1396a0b69ede3cb40da8f000b6325a2471f23a451264a44243e",
+  "suffix_sha256": "4a66ba2beefb33930b1effefeca239809ef7c9f82a062dfeddbe02346ab1cb6b"
+ },
+ "cpu_s": 0.3125
+}

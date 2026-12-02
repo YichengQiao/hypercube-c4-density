@@ -1,0 +1,19 @@
+{
+ "checked": {
+  "353": {
+   "first": {
+    "roles_open": 128,
+    "degree": 74774
+   },
+   "full_patterns": 76701,
+   "first_remaining_patterns": 1927,
+   "fiber": {
+    "open": 933,
+    "G_degree": 94,
+    "extra_full": 900
+   },
+   "remaining_roles": 125
+  }
+ },
+ "initial_cpu_s": 2.09375
+}

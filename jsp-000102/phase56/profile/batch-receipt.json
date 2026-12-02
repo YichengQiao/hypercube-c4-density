@@ -1,0 +1,125 @@
+{
+ "checked_module_source_sha256": {
+  "PlaneParity": "99c242e3acf1361d8b005de6b0b972caba80916e387168ac32f586064baf3c93",
+  "Physical": "62fc414fc3d4adc66f0b75a33b35fc4d634482c00bd8db321ff563fa55c37bfd",
+  "FirstRow": "cf2989aa78d7d2ac95a939c69b0897f3892dc130d402c6a05741f04dc79b3e65",
+  "Batch": "0ea534f98f0bb9a716f7238d8d6deb799bbc7d3500c0a4c7173f1725842652d2",
+  "BatchData00": "db8bc55c4cf56c76d2dbb0fe08da98f4c7b6e220a9ee1e9a9eb5c6a1cac2623b",
+  "BatchData01": "b8aa02569759f7ab6beb61e87e62d1a04523e4a17d45cf7ba47279f195ca3de3",
+  "BatchData02": "d647baf6c502483f5222ec61e13d4ffb266a37ea9b43646e2373f3d8c8d676f5",
+  "BatchData03": "7806d13850fa4669a0aa77bcf74d02b062aad0c52759394977366876451a236c",
+  "BatchData04": "dd8553d3a6bcd8f780131e916071316db33577ef71a18bebeffce931f8e5ceab",
+  "BatchData05": "fe9130b65d3d9b9b4eb80aae3636e0c7deb44928f0be3793d5cb8e5371bde579",
+  "BatchData06": "fe340beaf78d76087ba726f3dbe4ec94177296d14b84e537acad1e90147db2a4",
+  "BatchData07": "b2117fb3e274efd94be6e2b939bf9af234c66f5951c961069e97eb5a5ce53df1",
+  "BatchData08": "8474449652c928ea35f7162fc5504f212ad1cb8a7de733185e29676c6d6cb848",
+  "BatchData09": "848de682765f8eb45095f782ebe1368f0bb88aef3a422f24a3298a14db146b9e",
+  "BatchData10": "5322854985e90aa95ccb686d0a45aa3350e478862e6149ec3d1cb06a1bdddd76",
+  "BatchData11": "2c45482859a78b2bcb4d04cfc0fb1a7604b834d2217a678bacdd3490f62cae2b",
+  "BatchData12": "4531ae7b2f76fef72762eaf3cd50291ff782d7442bc0e053a5dcb5b846e3eb56",
+  "BatchData13": "2ad18bb1528797015e77126ae201d688f21de82c74ef841fdf103c11f5bcbe35",
+  "BatchCatalogue": "fb087a0d0c0909e0a29c79e6b3992db55bccb25580f76ad23fd665108831659c"
+ },
+ "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "using_precompiled_ancestors": false,
+ "cost": {
+  "PlaneParity": {
+   "wall_s": 3.0411,
+   "cpu_s": 3.3125,
+   "peak_resident_bytes": 714493952
+  },
+  "Physical": {
+   "wall_s": 17.6526,
+   "cpu_s": 17.875,
+   "peak_resident_bytes": 2963623936
+  },
+  "FirstRow": {
+   "wall_s": 16.5345,
+   "cpu_s": 16.5312,
+   "peak_resident_bytes": 2939719680
+  },
+  "Batch": {
+   "wall_s": 12.4381,
+   "cpu_s": 12.6406,
+   "peak_resident_bytes": 2018680832
+  },
+  "BatchData00": {
+   "wall_s": 7.589,
+   "cpu_s": 7.6875,
+   "peak_resident_bytes": 812847104
+  },
+  "BatchData01": {
+   "wall_s": 7.5791,
+   "cpu_s": 7.7031,
+   "peak_resident_bytes": 889257984
+  },
+  "BatchData02": {
+   "wall_s": 8.0741,
+   "cpu_s": 8.25,
+   "peak_resident_bytes": 955957248
+  },
+  "BatchData03": {
+   "wall_s": 7.8678,
+   "cpu_s": 8.0,
+   "peak_resident_bytes": 855633920
+  },
+  "BatchData04": {
+   "wall_s": 8.5749,
+   "cpu_s": 8.75,
+   "peak_resident_bytes": 922832896
+  },
+  "BatchData05": {
+   "wall_s": 7.5012,
+   "cpu_s": 7.5469,
+   "peak_resident_bytes": 845680640
+  },
+  "BatchData06": {
+   "wall_s": 7.638,
+   "cpu_s": 7.6562,
+   "peak_resident_bytes": 855867392
+  },
+  "BatchData07": {
+   "wall_s": 8.1581,
+   "cpu_s": 8.1875,
+   "peak_resident_bytes": 930136064
+  },
+  "BatchData08": {
+   "wall_s": 7.77,
+   "cpu_s": 7.9219,
+   "peak_resident_bytes": 998617088
+  },
+  "BatchData09": {
+   "wall_s": 7.579,
+   "cpu_s": 7.9531,
+   "peak_resident_bytes": 922877952
+  },
+  "BatchData10": {
+   "wall_s": 7.7735,
+   "cpu_s": 7.8594,
+   "peak_resident_bytes": 888954880
+  },
+  "BatchData11": {
+   "wall_s": 7.7661,
+   "cpu_s": 7.8906,
+   "peak_resident_bytes": 922140672
+  },
+  "BatchData12": {
+   "wall_s": 7.7918,
+   "cpu_s": 7.9844,
+   "peak_resident_bytes": 887623680
+  },
+  "BatchData13": {
+   "wall_s": 6.0793,
+   "cpu_s": 6.25,
+   "peak_resident_bytes": 835178496
+  },
+  "BatchCatalogue": {
+   "wall_s": 0.6987,
+   "cpu_s": 0.75,
+   "peak_resident_bytes": 286527488
+  }
+ },
+ "total_compile_wall_s": 158.107,
+ "total_compile_cpu_s": 160.75,
+ "largest_process_peak_resident_bytes": 2963623936
+}

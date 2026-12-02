@@ -1,0 +1,1 @@
+Copyright © 2026 yicheng qiao. The manuscript in paper.tex, batch-names.tex and paper.pdf is licensed under the Creative Commons Attribution 4.0 International license. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
