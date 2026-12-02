@@ -11,7 +11,7 @@ If a square-free 683-edge graph has direction counts (88,85,85,85,85,85,85,85), 
 |---|---|
 | Any counterexample to the 84-direction conjecture is A, B or C | Cold-rebuilt Lean `Q8Directions.counterexample_profile` uses the eight physical direction counts. The public 682-edge witness and a 683-edge one-square negative control were independently replayed on all 1,792 squares. [Sources](../phase56/formal/DirectionProfile.lean) · [Control details](../phase59/controls.json) |
 | No A mask with three independent periods | All 2,619 mask orbits (51,590,448 labels) are exhausted. Native coverage, 2,610 parallel-face failures, eight signed integer contradictions, and one sharp five-cube test. [Coverage, transfer and Lean boundaries](transfer/README.md) · [End-to-end Lean theorem for the final Q8 chart](transfer/EXCEPTIONAL-LEAN.md) |
-| Two-dimensional period space | Of 542,123 isometry classes after the short-period obstruction, 3,731 remain (547,205,120 labelled masks). For fixed five axes, mixing 91,440 excluded five-cube masks independently across four cells also rules out 69,910,896,214,056,960,000 labelled crossing masks, without a period hypothesis on Q7. [Open types and signed-combination checks](rank2/DUAL.md) |
+| Two-dimensional period space | Of 542,123 isometry classes after the short-period obstruction, 3,258 remain (476,403,200 labelled masks). Six fixed-heavy-mask problems also have complete physical-model refutations with both horizontal layers free. For fixed five axes, mixing 91,440 excluded five-cube masks independently across four cells rules out 69,910,896,214,056,960,000 labelled crossing masks, without a period hypothesis on Q7. [Open types and latest refutations](nextfaces/FINAL.md) · [Earlier integer certificates](rank2/DUAL.md) |
 | Sharp local maximum of 106 | Two independent exhaustive procedures agree, with an attaining witness. There is a single physical local SAT formula for 107, with 160 edge variables and a separate compact refutation. [Independent computation](global/audit107.json) · [Local formal and propositional checks](localproof/README.md) |
 | Three full vertices on one parity shore | Two degree spectra remain; if a degree-four vertex occurs, the three full vertices are pairwise at distance four. The Lean conclusion uses the published six-face affine inequality as an explicit input. [Theorems, original numerical input and logs](global/README.md) |
 | 484 prescribed square syndromes | In the 53-defect, minimum-nine, 16+28 branch with (8,3) repairs, all recorded A-compatible types with mutual vertical distances (1,3,4) have individual full-formula Lean refutations. There are 470 new rows and 14 overlaps. The original 3,521 residual types from stage 53 had already been processed for profile A. [New geometric routing and replay](shore/README.md) · [Archived original ledger](../phase59/upstream/README.md) · [Earlier closure](../phase59/README.md) |
@@ -25,6 +25,9 @@ Use the complete repository checkout. Python 3.10+ and a C++20 compiler suffice 
 
 ```sh
 cd jsp-000102/phase63
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r nextfaces/fullpilot/requirements.txt
 python3 -B ../phase59/controls.py
 python3 -B ../phase59/upstream/replay.py --core
 python3 -B transfer/periods.py
@@ -40,6 +43,10 @@ python3 -B rank2/front.py
 python3 -B rank2/five.py --integer
 python3 -B rank2/localcheck.py --all-cpp
 python3 -B rank2/dual_check.py
+python3 -B nextfaces/replay.py
+python3 -B nextfaces/weighted_check.py
+python3 -B nextfaces/fullpilot/verify.py --lean /absolute/path/to/lean-4.19.0/bin/lean
+python3 -B nextfaces/union.py
 python3 -B replay_lean.py --lean /absolute/path/to/lean-4.19.0/bin/lean --receipt /tmp/q8-period-lean.json
 python3 -B transfer/replay_matrices.py --lean /absolute/path/to/lean-4.19.0/bin/lean
 python3 -B localproof/bridge107.py --lean /absolute/path/to/lean-4.19.0/bin/lean

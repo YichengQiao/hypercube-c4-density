@@ -1,0 +1,9 @@
+{
+  "checked": {
+    "input": 3302,
+    "refuted": 41,
+    "remaining": 3261,
+    "remaining_labels": 476645120
+  },
+  "cpu_s": 1.266
+}

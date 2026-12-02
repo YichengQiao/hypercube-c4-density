@@ -1,0 +1,23 @@
+{
+ "checked": {
+  "catalogue_sha256": "def1d2f039be2c4856d1c76175e4583e60a48e7311364971ddd0a87958250a78",
+  "prior_full_receipt_sha256": "603376db33d96343f0003add18964aca1b0b0d957423d8b8f273838e54da4191",
+  "anchors": [
+   4651,
+   7752,
+   1859,
+   557
+  ],
+  "orbits": [
+   546,
+   11
+  ],
+  "labelled": [
+   1908352,
+   10160
+  ]
+ },
+ "cpu": 1.819,
+ "wall": 2.552,
+ "peak_KiB": 173616
+}

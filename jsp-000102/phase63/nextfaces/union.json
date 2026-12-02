@@ -1,0 +1,30 @@
+{
+  "full_chart_proofs": 6,
+  "already_excluded": [
+    [
+      6,
+      "0x10a26e1"
+    ],
+    [
+      6,
+      "0x10b3449"
+    ],
+    [
+      6,
+      "0x10c26e1"
+    ]
+  ],
+  "new_after_prices": 3,
+  "remaining_orbits": 3258,
+  "remaining_labels": 476403200,
+  "remaining_by_group": [
+    219,
+    68,
+    1537,
+    139,
+    380,
+    190,
+    30,
+    695
+  ]
+}

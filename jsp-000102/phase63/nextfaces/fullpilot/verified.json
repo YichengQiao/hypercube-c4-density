@@ -1,0 +1,451 @@
+{
+ "closed": [
+  2,
+  3,
+  9,
+  10,
+  13,
+  27
+ ],
+ "tested": [
+  2,
+  3,
+  6,
+  9,
+  10,
+  13,
+  23,
+  26,
+  27,
+  35,
+  37
+ ],
+ "unclosed": [
+  6,
+  23,
+  26,
+  35,
+  37
+ ],
+ "checker_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+ "rows": {
+  "2": {
+   "dimacs": "ddb747e8faab4ea60dd53345248495121537603c8403a976b9c0ad5fcc86c63e",
+   "projected_squares": 1544,
+   "controls": {
+    "same_holes_positive": [
+     312,
+     [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      88
+     ],
+     0
+    ],
+    "exact_A_negative": [
+     683,
+     [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88
+     ],
+     835
+    ]
+   },
+   "archive_sha256": "c44ad8455cd9ca82b012eee182d8e42a3e9f32425c97d28d971da7fe83a96b80",
+   "archive_bytes": 524578,
+   "proof_sha256": "57581ebb9d250e274e054498f874eab3a6cd07e77e1b4d1d012df3268c790416",
+   "lrat_sha256": "98a47e697c1436134f49524a27db30f2dbbe4920c03368de2b73d3bd9bd3fe8e",
+   "output": "'FullPilot63.Mask02.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'FullPilot63.Mask02.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+   "lean_s": 1.734375,
+   "peak_KiB": 648628
+  },
+  "3": {
+   "dimacs": "32e2cc247e8967efb6626eb1af30bf466e3fa8897bfd10047f374ee8dd6615ce",
+   "projected_squares": 1532,
+   "controls": {
+    "same_holes_positive": [
+     312,
+     [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      88
+     ],
+     0
+    ],
+    "exact_A_negative": [
+     683,
+     [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88
+     ],
+     830
+    ]
+   },
+   "archive_sha256": "6127d25f891a030dbedd80e37a23464a08c6bae01e4947d930e033059e098dee",
+   "archive_bytes": 829465,
+   "proof_sha256": "b9e2bc6b236b5cd249d087d2961dc6d3b6d81ac15ac81d0e0e4ba214d7157c79",
+   "lrat_sha256": "28e0eb7dc42bb278624ac62531639256ff8b1c486933425868282cc064f3b044",
+   "output": "'FullPilot63.Mask03.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'FullPilot63.Mask03.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+   "lean_s": 1.921875,
+   "peak_KiB": 698624
+  },
+  "6": {
+   "dimacs": "253738fcdd17e513acfa6a944ff8a535b19badf645f9256710c239679d1f2468",
+   "projected_squares": 1552,
+   "controls": {
+    "same_holes_positive": [
+     312,
+     [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      88
+     ],
+     0
+    ],
+    "exact_A_negative": [
+     683,
+     [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88
+     ],
+     839
+    ]
+   }
+  },
+  "9": {
+   "dimacs": "21aa9cbc9131b44af54c7e2b6d5f3b01cdc27644059e34250814284d73b3e41a",
+   "projected_squares": 1544,
+   "controls": {
+    "same_holes_positive": [
+     312,
+     [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      88
+     ],
+     0
+    ],
+    "exact_A_negative": [
+     683,
+     [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88
+     ],
+     839
+    ]
+   },
+   "archive_sha256": "e764967049d650d47b5f522d3b52771eabc0b0d324ab53fc12822f7953669ded",
+   "archive_bytes": 484191,
+   "proof_sha256": "1c3f047921340a63442df3320729df3336f726b2b044b3a706b39e45d2513326",
+   "lrat_sha256": "ce6bcb0e0c560a63a8a0bcd5e4194d0c21ccca79a832b40e80f1c3cf21d235b9",
+   "output": "'FullPilot63.Mask09.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'FullPilot63.Mask09.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+   "lean_s": 1.78125,
+   "peak_KiB": 655756
+  },
+  "10": {
+   "dimacs": "aab9c5f8178e8a6f3557b6a6f7b9757522abb9ae9462b56ecd7dd18f134ffdfd",
+   "projected_squares": 1544,
+   "controls": {
+    "same_holes_positive": [
+     312,
+     [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      88
+     ],
+     0
+    ],
+    "exact_A_negative": [
+     683,
+     [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88
+     ],
+     835
+    ]
+   },
+   "archive_sha256": "f45357cff5d3adb42544f911e4820194a5d6ba46265306415e86cab219a1af99",
+   "archive_bytes": 2587605,
+   "proof_sha256": "5c95a35963da7201f29a6a1d7d9c436dd77b0f62788d79d2fae877a57f3d46b6",
+   "lrat_sha256": "590bc8863ed1e090ad11e02702c2415f9987a7a1b2881e6134c5b49f6d197df4",
+   "output": "'FullPilot63.Mask10.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'FullPilot63.Mask10.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+   "lean_s": 4.390625,
+   "peak_KiB": 1088384
+  },
+  "13": {
+   "dimacs": "1a5b71e7f2e35e33c9abde429ee003171886744475d8f8a929fb232982c9ebd2",
+   "projected_squares": 1560,
+   "controls": {
+    "same_holes_positive": [
+     312,
+     [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      88
+     ],
+     0
+    ],
+    "exact_A_negative": [
+     683,
+     [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88
+     ],
+     844
+    ]
+   },
+   "archive_sha256": "75609c2a9eab435c425ca2d1d71ec0c4e4a7e14742244de184c1bf8c372e04fc",
+   "archive_bytes": 415596,
+   "proof_sha256": "a89a8c53aaa5cf02884abf0de1c827c2f7d014f36f2dd98c787b003b7ffdda74",
+   "lrat_sha256": "126dc0d5e758e2aee1bb377079ac39c0ed37792d1c86c7344d869a1a93d4c568",
+   "output": "'FullPilot63.Mask13.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'FullPilot63.Mask13.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+   "lean_s": 1.671875,
+   "peak_KiB": 639800
+  },
+  "23": {
+   "dimacs": "76e9686be6390760c25af402d6bfde1b322c38b66e08c439e395a4082936a0a9",
+   "projected_squares": 1548,
+   "controls": {
+    "same_holes_positive": [
+     312,
+     [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      88
+     ],
+     0
+    ],
+    "exact_A_negative": [
+     683,
+     [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88
+     ],
+     845
+    ]
+   }
+  },
+  "26": {
+   "dimacs": "720bebb55e3788dca965ef806684849c65dbe6f5753692cc8c020bacd34faf54",
+   "projected_squares": 1548,
+   "controls": {
+    "same_holes_positive": [
+     312,
+     [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      88
+     ],
+     0
+    ],
+    "exact_A_negative": [
+     683,
+     [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88
+     ],
+     837
+    ]
+   }
+  },
+  "27": {
+   "dimacs": "01668838adb5d04cbb35fad5784476d5e750038b52f59d8cc1548d9abc0c90a9",
+   "projected_squares": 1544,
+   "controls": {
+    "same_holes_positive": [
+     312,
+     [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      88
+     ],
+     0
+    ],
+    "exact_A_negative": [
+     683,
+     [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88
+     ],
+     839
+    ]
+   },
+   "archive_sha256": "968924d07b959b9c8c0c06242c0b0ec075c19355fc4813f3fb25492574917bf5",
+   "archive_bytes": 452183,
+   "proof_sha256": "883fbe35188f525d88f85a412f06f01bfbdc42e0fbf83bb3eacb8399fc49d709",
+   "lrat_sha256": "17340915fcb618173808849bcf63c06fce9caaf5d914aba661b3302f16774f45",
+   "output": "'FullPilot63.Mask27.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'FullPilot63.Mask27.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+   "lean_s": 1.59375,
+   "peak_KiB": 649308
+  },
+  "35": {
+   "dimacs": "5ec40bab66957e00124c0093548dac48ea44c7e7fea235711bdb9c27810611b0",
+   "projected_squares": 1532,
+   "controls": {
+    "same_holes_positive": [
+     312,
+     [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      88
+     ],
+     0
+    ],
+    "exact_A_negative": [
+     683,
+     [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88
+     ],
+     841
+    ]
+   }
+  },
+  "37": {
+   "dimacs": "4f85e5a6932986d92d1dbcfbae73ecb248149461593afb64cec445a49d915664",
+   "projected_squares": 1512,
+   "controls": {
+    "same_holes_positive": [
+     312,
+     [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      88
+     ],
+     0
+    ],
+    "exact_A_negative": [
+     683,
+     [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88
+     ],
+     828
+    ]
+   }
+  }
+ },
+ "cpu_verify": 34.26056,
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+}

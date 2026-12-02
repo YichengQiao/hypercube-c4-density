@@ -1,0 +1,40 @@
+{
+ "own": [
+  "nextfaces/README.md",
+  "nextfaces/replay.py",
+  "nextfaces/catalogue.py",
+  "nextfaces/catalogue.cpp",
+  "nextfaces/catalogue.json",
+  "nextfaces/high-five.json",
+  "nextfaces/chart.cpp",
+  "nextfaces/extract.py",
+  "nextfaces/extraction.json",
+  "nextfaces/charts.json.gz",
+  "nextfaces/ranked.json.gz",
+  "nextfaces/test.py",
+  "nextfaces/tested.json",
+  "nextfaces/both.cpp",
+  "nextfaces/both.py",
+  "nextfaces/both.json",
+  "nextfaces/slots.py",
+  "nextfaces/combine.py",
+  "nextfaces/combined.json",
+  "nextfaces/combined-open.json.gz",
+  "nextfaces/dense.json",
+  "nextfaces/dense-open.json.gz",
+  "nextfaces/release-files.json",
+  "nextfaces/cold.json"
+ ],
+ "public_stage63_inputs": [
+  "global/layers107.cpp",
+  "transfer/caps.txt",
+  "transfer/dense5.cpp",
+  "rank2/count.json",
+  "rank2/dual-open.json.gz",
+  "rank2/price10-0-12.json",
+  "rank2/price10-12-179.json",
+  "rank2/five.cpp",
+  "rank2/front.cpp",
+  "rank2/sections.cpp"
+ ]
+}

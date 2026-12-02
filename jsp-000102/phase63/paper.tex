@@ -134,8 +134,18 @@ That period is unique since $4\nmid10$. Orbit counting on the rest gives 542,123
 78,861,619,200 labels. Parallel cells of dimensions at most four retain 56,588 classes. Five-dimensional
 capacity tests retain 26,093. Summing the local inequalities over the four actual translates gives
 112 slot-orbit variables, with bounds zero to four or eight. Exact signed combinations reject another
-22,362 classes. The 3,731 remaining classes have 547,205,120 labels. The paper's accompanying code
-checks each of these rank-two certificates with integer arithmetic. They do not decide the survivors.
+22,362 classes. We enumerated the 5,295 local shapes occurring in these 3,731 classes. A targeted
+batch of 88 local tests gave 53 improved upper bounds, with explicit graphs for the other tests.
+Direct four-cell sums retain 3,302 classes; integer certificates for weighted sums retain 3,261.
+
+For eleven masks whose nonzero periods have weights $(4,4,6)$, we also tested the full two-layer
+problem. All 896 horizontal edges remain free. We enforce the seven exact direction counts and the
+physical square conditions. When the sum of cell capacities is exactly the required direction sum,
+each of those cell bounds must be attained; the corresponding counting constraints are valid cuts.
+Six formulas have checked refutations \code{FullPilot63.MaskNN.full\_unsat}; five runs stopped
+at their budgets. After overlap removal, 3,258 rank-two mask classes remain, with 476,403,200 labels.
+The full-formula Lean theorems verify the signed inputs. The physical encoding and cut validity are
+checked by the source and the local capacity results. The other two period ranks remain unrestricted.
 
 \section{Other finite consequences and verification scope}
 For a 683-edge graph let $n_d$ count degree-$d$ vertices on one parity shore. Let $O$ count
@@ -176,6 +186,6 @@ No endpoint of the eight-dimensional interval is claimed here.
 \emph{The extremal number $\mathrm{ex}(Q_7,C_4)$ and further bounds for $C_4$-free hypercube subgraphs},
 \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}, 29 November 2026.
 \bibitem{min} M.~Minamoto, \href{https://github.com/minamominamoto/c4free-hypercube}{Square-free hypercube constructions}, public 682-edge witness.
-\bibitem{data} yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-crossing-periods-v1/jsp-000102/phase63}{Source, certificates, and replay logs for this paper}.
+\bibitem{data} yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-crossing-periods-v2/jsp-000102/phase63}{Source, certificates, and replay logs for this paper}.
 \end{thebibliography}
 \end{document}
