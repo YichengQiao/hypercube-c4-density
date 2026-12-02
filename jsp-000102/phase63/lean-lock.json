@@ -1,0 +1,16 @@
+{
+  "phase56/formal/WitnessData.lean": "623b243740c155e59a93a7487c43b8c07c4e143f728ca06956a0239551c26194",
+  "phase56/formal/Certificate.lean": "692a036a1dede5bb2ea30f24913345fc2ee46a691d7f75a369e05453f3bb9a6e",
+  "phase56/formal/DirectionProfile.lean": "3c005f23ab893c81e58b5888a9fd99282c8e9ce0cd6cdcd270929c8c55ee6a3f",
+  "phase63/transfer/Transfer63.lean": "e5935aeb89aa37be76f2b0b1d78d2a20ddde1eb682f11733248bf8847c4aa4be",
+  "phase63/transfer/Parallel63.lean": "01a9e99bc6e5d6f9533bbefaa324e12fe818cfa55332e579736d3a8283fe553b",
+  "phase63/transfer/Short63.lean": "86074fc9815f79215d8873d5de0cb494d081565e333be36bf7274325b52d20e5",
+  "phase63/localproof/LocalCaps63.lean": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+  "phase63/localproof/Axioms63.lean": "f542d472edfdeb72e075b53ff1f400ecdf4bce47c179d483f11353759cf830a8",
+  "phase62/global/Full62.lean": "14986dd247416cbf51505a02927ffc40bc67819a315e13aed2fe62503f926edb",
+  "phase62/global/Lift62.lean": "a23582840d0e90fe03ced2394e429609e6c0c27b26642bf9dd5167af50bab0f1",
+  "phase63/global/Parity63.lean": "82504bc8b142e1c9b2ea9bed5efd3b241d6979b952e63d239c83de4c327f62e8",
+  "phase63/global/Triple63.lean": "633a6a7a0c7e661e2301f8e4711872f60dbd1db621b1442a4ffb0cfae906c992",
+  "phase63/transfer/charts.txt": "a5e9a25d43f161e082f5677f8f88a4bb42bee7b0a25a35716cd8976d66a415ad",
+  "phase63/transfer/caps.txt": "b6429abc60ae9e8d72cae126a2191ed8436fa2e4add2ce7015ccf70a4f0f888b"
+}

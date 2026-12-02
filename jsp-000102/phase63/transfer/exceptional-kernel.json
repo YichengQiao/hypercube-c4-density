@@ -1,0 +1,61 @@
+{
+ "checked": {
+  "source_sha256": {
+   "phase62/global/Full62.lean": "14986dd247416cbf51505a02927ffc40bc67819a315e13aed2fe62503f926edb",
+   "phase63/transfer/Transfer63.lean": "e5935aeb89aa37be76f2b0b1d78d2a20ddde1eb682f11733248bf8847c4aa4be",
+   "phase63/transfer/Exceptional63.lean": "decd4baebc14fbe816a83c6a6ca317e88f8a238749c3e933a1e0f654631d806b",
+   "phase63/localproof/LocalCaps63.lean": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+   "phase63/localproof/MaskBridge63.lean": "9b6b24d5f8f7f281960698cd650a3bd0d5e268db06d6e05008bc71bda4beedf7",
+   "phase63/localproof/bridge107.py": "fb3946f94bd043200b781c7fb1c4482b95b5f1de0a241257cf43eb722c8c4d7d",
+   "phase63/localproof/encoder107.py": "a059a934e10296cdbbefab29bc4d199f659932994bd94ccd96aa47a510381e5a",
+   "phase63/localproof/labels107.py": "5adc22082ee187daa34a36470066076303f20dd460d89ee7cefa6896da869c49",
+   "phase63/localproof/refute107.py": "5ce1603c3a676f239bfb8cd78421f55a069037ee15f8255bc78bfc73450c2f06",
+   "phase63/localproof/mask107.drat.gz": "e367bd9586f8a1e0db8cf6e7fa40375ce5b2618a0604914f68d1fb606be18ed6",
+   "phase61/shore/ProofRow.lean": "9d4d3ba87069e496a9a283640720c7c399fdecee5459b4486a788837f8ea9e02",
+   "phase61/shore/compact.py": "bf868cdeeb982b331ee70047f07bb9b6e205851cc49b56ba7712dbf6bf8d8591",
+   "phase63/shore/run.py": "b51a902fbc39da8352eb4b257e276e4eb48b75961330bbdb8788813b434b35f7",
+   "phase63/transfer/dense107.json": "596b31a6e680c2d09d19487c0d6899937f868bbb643f213b4a8f5ca648b085eb"
+  },
+  "exported_sha256": {
+   "Mask107.lean": "b0ac255a9fd43df4a3f73d928d4c28c8ed50185a58c39c58dcd387b4fddf5dbf",
+   "vars.txt": "9c47cc1dcfa169e88a60a10b21137fb2b48e83f3e6f0cf557dc314766b0ca68f",
+   "rules.txt": "9633f99a8a11279f007eb48a0a152a2352993e1c49514d370f93a35defe2b290",
+   "full.txt": "403f8e380bf97b4eaca067890f15264ac9e9b4481f61d0b3cd6aab51ffb5c63e",
+   "core.txt": "fda530aa73b235547cf5fcfc9fdbac4d0868ad62846f1d056957b0be8cf56d66",
+   "core.ids": "d13d83157334bd5afc42446adb121d12e97ddba2e4245a8ab5cf97ae3514a53e",
+   "dense.lrat": "f1323c9d72238ba8274438b6c91c5d62331e1fd707cfdfde3f3447be001a4ba8"
+  },
+  "axioms": {
+   "Full62": "'Full62.full_iff_degree_eight' depends on axioms: [propext, Quot.sound]\n'Full62.disjointCharge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Full62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Full62.neighborBudget' depends on axioms: [propext, Quot.sound]\n'Full62.one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "Transfer63": "'Transfer63.orbitPrice' depends on axioms: [propext, Quot.sound]\n'Transfer63.physicalSplit' depends on axioms: [propext, Quot.sound]\n'Transfer63.requiredCell' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "Exceptional63": "'Exceptional63.countCell' depends on axioms: [propext, Quot.sound]\n'Exceptional63.gluedFree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Exceptional63.cellCap' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Exceptional63.excludes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+  }
+ },
+ "cost": {
+  "new_compilations": {
+   "Full62": {
+    "output": "'Full62.full_iff_degree_eight' depends on axioms: [propext, Quot.sound]\n'Full62.disjointCharge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Full62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Full62.neighborBudget' depends on axioms: [propext, Quot.sound]\n'Full62.one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu": 51.328,
+    "wall": 51.567,
+    "max_rss_kib": null
+   },
+   "Transfer63": {
+    "output": "'Transfer63.orbitPrice' depends on axioms: [propext, Quot.sound]\n'Transfer63.physicalSplit' depends on axioms: [propext, Quot.sound]\n'Transfer63.requiredCell' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu": 1.156,
+    "wall": 1.178,
+    "max_rss_kib": null
+   },
+   "Exceptional63": {
+    "output": "'Exceptional63.countCell' depends on axioms: [propext, Quot.sound]\n'Exceptional63.gluedFree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Exceptional63.cellCap' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Exceptional63.excludes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "cpu": 13.391,
+    "wall": 13.642,
+    "max_rss_kib": null
+   }
+  },
+  "wall_s": 81.058,
+  "upstream_wall_s": 14.103,
+  "total_linux_child_cpu": 1.16,
+  "linux_child_max_rss_kib": 76564,
+  "separate_windows_lean_cpu": true
+ }
+}

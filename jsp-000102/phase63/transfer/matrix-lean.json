@@ -1,0 +1,71 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "charts": {
+    "2443": {
+      "axioms": "'PeriodCase2443.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "digests": {
+        "groups.txt": "19ac21ce63df4961356c48d56a7676964ba9ed68a80036a5471173d3a7a12807",
+        "PeriodCase2443.lean": "8c4c83b5c69dae38d01eda4eb7484539f8e0dede43f5fcd39ea34bf03c0a87ca",
+        "rows.txt": "024fecc6494d5dc469656dafd87a51ed30386acfaa85f8d128b38c59d3f27492"
+      }
+    },
+    "2447": {
+      "axioms": "'PeriodCase2447.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "digests": {
+        "groups.txt": "85fd1ee7f8e6e0b05d35709ef0b5d176fe1835625059bc6400d2574c4d27f0de",
+        "PeriodCase2447.lean": "22115e442d298f90c856527d377a2f75dd29fe4a7e1a8a18e1dff0cc7908411e",
+        "rows.txt": "024fecc6494d5dc469656dafd87a51ed30386acfaa85f8d128b38c59d3f27492"
+      }
+    },
+    "2448": {
+      "axioms": "'PeriodCase2448.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "digests": {
+        "groups.txt": "aa9dc7743bd4fdd02c77efcb75b7b9237b16f64f91a001ae0b8294ccb3e4d94a",
+        "PeriodCase2448.lean": "0d4fc7c764cfc32a4be7531ffbfde0f2f1981366a1329b08a79403fdd5d45962",
+        "rows.txt": "024fecc6494d5dc469656dafd87a51ed30386acfaa85f8d128b38c59d3f27492"
+      }
+    },
+    "2509": {
+      "axioms": "'PeriodCase2509.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "digests": {
+        "groups.txt": "e74e463a9ecfb1b15a6480d636134ad921090063813d9af5a917df5994aad79b",
+        "PeriodCase2509.lean": "ff83c592b131d779eb3eeaa86db27c6b9ff2e033ba62bf2e8a207824628963a2",
+        "rows.txt": "453c4c12b1948278e6fdb5389f0ec0010b9b25b386914c4f988f8b4ea35e2646"
+      }
+    },
+    "2525": {
+      "axioms": "'PeriodCase2525.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "digests": {
+        "groups.txt": "67a4b0eb323a2662a5ab2dae6a7cf16881a57c4c796011130244c2b8cacb3269",
+        "PeriodCase2525.lean": "4fd0ba7e6e3b2f4db949ede06746afc86222d9af1b537a3a177775e8872da06b",
+        "rows.txt": "8305ba33b976ca0afe8f551788921148439cc3239982a87d07080db48351e47e"
+      }
+    },
+    "2532": {
+      "axioms": "'PeriodCase2532.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "digests": {
+        "groups.txt": "7c7a04a27aaacd1370e9f3af511d03dc998c2ed2c33deea1537add6b05994381",
+        "PeriodCase2532.lean": "6d2f08984de98871491135cb96db71684f8aa5306ffe8e9878857039ab601c07",
+        "rows.txt": "2494219613afea4e4179629991d5bbdf1667c5bd7d8eac74a9bcb088a7d196b6"
+      }
+    },
+    "2548": {
+      "axioms": "'PeriodCase2548.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "digests": {
+        "groups.txt": "022e969952aa3aeec5a1b48b0b00e13c206fbd8da08bfb22cb8d4dd04d1e05de",
+        "PeriodCase2548.lean": "45d04a5671463fbef3cc5bf5930f36be01a788b6e4792662b603138bc4c047b3",
+        "rows.txt": "453c4c12b1948278e6fdb5389f0ec0010b9b25b386914c4f988f8b4ea35e2646"
+      }
+    },
+    "2552": {
+      "axioms": "'PeriodCase2552.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "digests": {
+        "groups.txt": "e34ffe678cf8ed2e34a597e3a704f81821faa55a346299627e75bb2bc07d8285",
+        "PeriodCase2552.lean": "41c3bcfe75090c1080b842f7d5d17cdc6c3ecfe001a40d8fc75897d9e7e7a73e",
+        "rows.txt": "453c4c12b1948278e6fdb5389f0ec0010b9b25b386914c4f988f8b4ea35e2646"
+      }
+    }
+  },
+  "generic": "'Farkas62.refute' depends on axioms: [propext, Quot.sound]",
+  "wall_s": 12.35
+}

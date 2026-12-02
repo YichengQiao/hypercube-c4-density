@@ -1,0 +1,575 @@
+{
+ "checked": {
+  "one": {
+   "edges": 683,
+   "hist": [
+    0,
+    295,
+    6,
+    1490,
+    1
+   ],
+   "D": 7,
+   "Z": 0,
+   "full_squares": 1,
+   "directions": [
+    85,
+    88,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85
+   ],
+   "proper_faces": {
+    "2": {
+     "min": 1,
+     "max": 4,
+     "bad": 1,
+     "faces": 1792
+    },
+    "3": {
+     "min": 3,
+     "max": 9,
+     "bad": 0,
+     "faces": 1792
+    },
+    "4": {
+     "min": 16,
+     "max": 24,
+     "bad": 0,
+     "faces": 1120
+    },
+    "5": {
+     "min": 48,
+     "max": 56,
+     "bad": 0,
+     "faces": 448
+    },
+    "6": {
+     "min": 126,
+     "max": 132,
+     "bad": 0,
+     "faces": 112
+    },
+    "7": {
+     "min": 297,
+     "max": 301,
+     "bad": 0,
+     "faces": 16
+    }
+   },
+   "full_vertices": [],
+   "full_full": 0,
+   "minimum_closure_excess": 71,
+   "unate": [],
+   "local_Q6_stars": {
+    "tested": 224,
+    "max": 638,
+    "failed": 1
+   }
+  },
+  "eleven": {
+   "edges": 683,
+   "hist": [
+    9,
+    266,
+    47,
+    1459,
+    11
+   ],
+   "D": 67,
+   "Z": 9,
+   "full_squares": 11,
+   "directions": [
+    88,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85
+   ],
+   "proper_faces": {
+    "2": {
+     "min": 0,
+     "max": 4,
+     "bad": 11,
+     "faces": 1792
+    },
+    "3": {
+     "min": 2,
+     "max": 10,
+     "bad": 4,
+     "faces": 1792
+    },
+    "4": {
+     "min": 16,
+     "max": 24,
+     "bad": 0,
+     "faces": 1120
+    },
+    "5": {
+     "min": 48,
+     "max": 57,
+     "bad": 1,
+     "faces": 448
+    },
+    "6": {
+     "min": 124,
+     "max": 131,
+     "bad": 0,
+     "faces": 112
+    },
+    "7": {
+     "min": 295,
+     "max": 301,
+     "bad": 0,
+     "faces": 16
+    }
+   },
+   "full_vertices": [],
+   "full_full": 0,
+   "minimum_closure_excess": 71,
+   "unate": [],
+   "local_Q6_stars": {
+    "tested": 224,
+    "max": 668,
+    "failed": 37
+   }
+  },
+  "twentytwo": {
+   "edges": 683,
+   "hist": [
+    1,
+    274,
+    66,
+    1429,
+    22
+   ],
+   "D": 89,
+   "Z": 1,
+   "full_squares": 22,
+   "directions": [
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    88,
+    85
+   ],
+   "proper_faces": {
+    "2": {
+     "min": 0,
+     "max": 4,
+     "bad": 22,
+     "faces": 1792
+    },
+    "3": {
+     "min": 3,
+     "max": 10,
+     "bad": 15,
+     "faces": 1792
+    },
+    "4": {
+     "min": 16,
+     "max": 25,
+     "bad": 1,
+     "faces": 1120
+    },
+    "5": {
+     "min": 49,
+     "max": 58,
+     "bad": 2,
+     "faces": 448
+    },
+    "6": {
+     "min": 122,
+     "max": 132,
+     "bad": 0,
+     "faces": 112
+    },
+    "7": {
+     "min": 296,
+     "max": 301,
+     "bad": 0,
+     "faces": 16
+    }
+   },
+   "full_vertices": [],
+   "full_full": 0,
+   "minimum_closure_excess": 62,
+   "unate": [],
+   "local_Q6_stars": {
+    "tested": 224,
+    "max": 686,
+    "failed": 47
+   }
+  },
+  "cap18": {
+   "edges": 683,
+   "hist": [
+    9,
+    248,
+    90,
+    1427,
+    18
+   ],
+   "D": 117,
+   "Z": 9,
+   "full_squares": 18,
+   "directions": [
+    85,
+    88,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85
+   ],
+   "proper_faces": {
+    "2": {
+     "min": 0,
+     "max": 4,
+     "bad": 18,
+     "faces": 1792
+    },
+    "3": {
+     "min": 2,
+     "max": 9,
+     "bad": 0,
+     "faces": 1792
+    },
+    "4": {
+     "min": 17,
+     "max": 24,
+     "bad": 0,
+     "faces": 1120
+    },
+    "5": {
+     "min": 47,
+     "max": 56,
+     "bad": 0,
+     "faces": 448
+    },
+    "6": {
+     "min": 125,
+     "max": 132,
+     "bad": 0,
+     "faces": 112
+    },
+    "7": {
+     "min": 296,
+     "max": 301,
+     "bad": 0,
+     "faces": 16
+    }
+   },
+   "full_vertices": [],
+   "full_full": 0,
+   "minimum_closure_excess": 71,
+   "unate": [],
+   "local_Q6_stars": {
+    "tested": 224,
+    "max": 659,
+    "failed": 47
+   }
+  },
+  "steep-star": {
+   "edges": 683,
+   "hist": [
+    9,
+    221,
+    156,
+    1376,
+    30
+   ],
+   "D": 195,
+   "Z": 9,
+   "full_squares": 30,
+   "directions": [
+    88,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    85
+   ],
+   "proper_faces": {
+    "2": {
+     "min": 0,
+     "max": 4,
+     "bad": 30,
+     "faces": 1792
+    },
+    "3": {
+     "min": 2,
+     "max": 9,
+     "bad": 0,
+     "faces": 1792
+    },
+    "4": {
+     "min": 17,
+     "max": 24,
+     "bad": 0,
+     "faces": 1120
+    },
+    "5": {
+     "min": 49,
+     "max": 56,
+     "bad": 0,
+     "faces": 448
+    },
+    "6": {
+     "min": 124,
+     "max": 131,
+     "bad": 0,
+     "faces": 112
+    },
+    "7": {
+     "min": 296,
+     "max": 300,
+     "bad": 0,
+     "faces": 16
+    }
+   },
+   "full_vertices": [],
+   "full_full": 0,
+   "minimum_closure_excess": 71,
+   "unate": [],
+   "local_Q6_stars": {
+    "tested": 224,
+    "max": 656,
+    "failed": 22
+   },
+   "edits_from_eleven_by_axis": [
+    0,
+    0,
+    2,
+    4,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "growth-best": {
+   "edges": 680,
+   "hist": [
+    9,
+    274,
+    49,
+    1452,
+    8
+   ],
+   "D": 66,
+   "Z": 9,
+   "full_squares": 8,
+   "directions": [
+    85,
+    88,
+    85,
+    85,
+    85,
+    85,
+    84,
+    83
+   ],
+   "proper_faces": {
+    "2": {
+     "min": 0,
+     "max": 4,
+     "bad": 8,
+     "faces": 1792
+    },
+    "3": {
+     "min": 3,
+     "max": 9,
+     "bad": 0,
+     "faces": 1792
+    },
+    "4": {
+     "min": 16,
+     "max": 24,
+     "bad": 0,
+     "faces": 1120
+    },
+    "5": {
+     "min": 48,
+     "max": 56,
+     "bad": 0,
+     "faces": 448
+    },
+    "6": {
+     "min": 124,
+     "max": 132,
+     "bad": 0,
+     "faces": 112
+    },
+    "7": {
+     "min": 295,
+     "max": 300,
+     "bad": 0,
+     "faces": 16
+    }
+   },
+   "full_vertices": [],
+   "full_full": 0,
+   "minimum_closure_excess": 68,
+   "unate": [],
+   "local_Q6_stars": {
+    "tested": 224,
+    "max": 632,
+    "failed": 0
+   }
+  },
+  "glued-298-300": {
+   "edges": 674,
+   "hist": [
+    1,
+    307,
+    41,
+    1443,
+    0
+   ],
+   "D": 42,
+   "Z": 1,
+   "full_squares": 0,
+   "directions": [
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    88,
+    76
+   ],
+   "proper_faces": {
+    "2": {
+     "min": 0,
+     "max": 3,
+     "bad": 0,
+     "faces": 1792
+    },
+    "3": {
+     "min": 3,
+     "max": 9,
+     "bad": 0,
+     "faces": 1792
+    },
+    "4": {
+     "min": 15,
+     "max": 24,
+     "bad": 0,
+     "faces": 1120
+    },
+    "5": {
+     "min": 47,
+     "max": 56,
+     "bad": 0,
+     "faces": 448
+    },
+    "6": {
+     "min": 120,
+     "max": 132,
+     "bad": 0,
+     "faces": 112
+    },
+    "7": {
+     "min": 292,
+     "max": 300,
+     "bad": 0,
+     "faces": 16
+    }
+   },
+   "full_vertices": [],
+   "full_full": 0,
+   "minimum_closure_excess": 67,
+   "unate": [],
+   "local_Q6_stars": {
+    "tested": 224,
+    "max": 632,
+    "failed": 0
+   }
+  },
+  "glued-299-299": {
+   "edges": 672,
+   "hist": [
+    3,
+    312,
+    39,
+    1438,
+    0
+   ],
+   "D": 42,
+   "Z": 3,
+   "full_squares": 0,
+   "directions": [
+    85,
+    85,
+    85,
+    85,
+    85,
+    85,
+    88,
+    74
+   ],
+   "proper_faces": {
+    "2": {
+     "min": 0,
+     "max": 3,
+     "bad": 0,
+     "faces": 1792
+    },
+    "3": {
+     "min": 3,
+     "max": 9,
+     "bad": 0,
+     "faces": 1792
+    },
+    "4": {
+     "min": 15,
+     "max": 24,
+     "bad": 0,
+     "faces": 1120
+    },
+    "5": {
+     "min": 46,
+     "max": 56,
+     "bad": 0,
+     "faces": 448
+    },
+    "6": {
+     "min": 121,
+     "max": 130,
+     "bad": 0,
+     "faces": 112
+    },
+    "7": {
+     "min": 291,
+     "max": 299,
+     "bad": 0,
+     "faces": 16
+    }
+   },
+   "full_vertices": [],
+   "full_full": 0,
+   "minimum_closure_excess": 66,
+   "unate": [],
+   "local_Q6_stars": {
+    "tested": 224,
+    "max": 620,
+    "failed": 0
+   }
+  }
+ },
+ "cpu": 0.14
+}

@@ -1,0 +1,20 @@
+{
+ "formula": {
+  "variables": 6382,
+  "clauses": 36605,
+  "units": 128,
+  "missing_hex": "0x1802bd44db20810718e20044002e817",
+  "sha256": "92465ef7eea13b9d62de4e772625ceb5162968cea99b7020ba8babb4ed4b263f"
+ },
+ "status": "UNKNOWN",
+ "conflict_budget": 350000,
+ "wall_limit": 5.0,
+ "stats": {
+  "restarts": 2429,
+  "conflicts": 259555,
+  "decisions": 1063282,
+  "propagations": 16339625
+ },
+ "cpu": 4.9531,
+ "wall": 5.0272
+}

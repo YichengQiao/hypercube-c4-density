@@ -1,0 +1,79 @@
+{
+  "rows": {
+    "UNSAT": 484,
+    "LOCAL_SAT": 0,
+    "UNKNOWN": 0
+  },
+  "new_unsat": 470,
+  "old_unsat": 14,
+  "lean_signed": 484,
+  "cold_C_inputs": 484,
+  "unresolved": {
+    "LOCAL_SAT": [],
+    "UNKNOWN": []
+  },
+  "shards": {
+    "part-000-002.zip": "00435b57dfdbe72e1487c193c7fe0d61917ce69665f86695d5b3df8b538b4d35",
+    "part-003-026.zip": "ffdd007530ce6c8e11cdd225732a3666bab0ea2048d49ae507a873781ec7abc7",
+    "part-027-050.zip": "17832c70909cdda0d2929fbae08ee23ca559f2b0cb6b4ca940d93f88b4a62808",
+    "part-051-074.zip": "07d6bdb32ace912a976064e588506ed69c7d0ea06c75d9f61fd75394cd3d9669",
+    "part-075-098.zip": "88c1a00d4f892e1cfe7904bce984a0b812f574d5135fe79cb802bac16b6cbf29",
+    "part-099-122.zip": "4bec5b801a6a3f149cd0e8ed45541a2af6da3c3e672ae3ea5af2675b5595b38d",
+    "part-123-146.zip": "530021c8c2d96f0b3e83d4325d30fe65fbfd3086c4fa57e990fd569498a6c823",
+    "part-147-170.zip": "0dce79693167fb06f6d023e1eff64490b925a9065edb472bd6ac5eef0f6f4254",
+    "part-171-194.zip": "1ac3b62110a24721bc12ba0c44cbddda66637d33e31a8a7f2aa6af9a0df8e2a3",
+    "part-195-218.zip": "c7ab3d0ae85396b8e1d628c7ad939b496e07daa4e87a9b3342eb11f4d43c3338",
+    "part-219-242.zip": "4f03dac5c37f2a09385811792ba74de56bd40a2203498c47fb56e65260320fa5",
+    "part-243-266.zip": "3145b326325f56ee31ec405840a88c182e1226cf08ca615c2c37e08fe81caf68",
+    "part-267-290.zip": "aaf29a37535c74e29a9baa31f68b7e6719296b074560a6f1ce8e4999d67c3783",
+    "part-291-314.zip": "9cc3e8deeb3812dba85734fcb53432a19ce2b8898e22536ceb27cebc93bffcd4",
+    "part-315-338.zip": "0cdadbac090616691a4b8298da64f262616e3e8d8bc1dc2d67e2cb36554c42a3",
+    "part-339-362.zip": "523f74568cf035175b7a579d90ea145d9adef8f56227c4fbd1a926169bb1f277",
+    "part-363-386.zip": "02583283795d8ed58363798c13e1bfe179a13c8ce1eb2f5207a2063176042fdc",
+    "part-387-410.zip": "56a897016d607645b4c6133ab5b767aeb69b73fa9de7b9cc98584d66aff555a3",
+    "part-411-434.zip": "92375fb3b1807b1180f196ff5274d0bdd3677cab091b892d32e3e5a4a9127322",
+    "part-435-458.zip": "f98eb473b561a91b73becbd97e39d8286e94806535a8bf92ba7b53e77f33d7e8",
+    "part-459-482.zip": "044cfa47993f05cf9eb88dbe0d7f1845ea5310924709424cedadb12ac1ff3003",
+    "part-483-483.zip": "aa306ef48b07204513e99b2f2340e59a501e16ddfc2e95a3c37161f4ac932a02"
+  },
+  "sizes": {
+    "part-000-002.zip": 362955,
+    "part-003-026.zip": 2830760,
+    "part-027-050.zip": 2747430,
+    "part-051-074.zip": 3026726,
+    "part-075-098.zip": 2976913,
+    "part-099-122.zip": 2880174,
+    "part-123-146.zip": 2793556,
+    "part-147-170.zip": 3371992,
+    "part-171-194.zip": 3220919,
+    "part-195-218.zip": 3191928,
+    "part-219-242.zip": 3302524,
+    "part-243-266.zip": 3466484,
+    "part-267-290.zip": 3325443,
+    "part-291-314.zip": 2962096,
+    "part-315-338.zip": 3110251,
+    "part-339-362.zip": 3222086,
+    "part-363-386.zip": 3342949,
+    "part-387-410.zip": 3356726,
+    "part-411-434.zip": 3184224,
+    "part-435-458.zip": 3235513,
+    "part-459-482.zip": 3047120,
+    "part-483-483.zip": 132035
+  },
+  "total_archive_bytes": 63090804,
+  "peak_process_KiB": 650036,
+  "cpu_seconds": {
+    "discover": 737.518,
+    "cold_C": 201.7702,
+    "full_Lean_pipeline": 1263.7179
+  },
+  "proof_stats": {
+    "trimmed_bytes": 166548844,
+    "max_conflicts": 15125,
+    "conflicts": 3940963,
+    "original_bytes": 661796950,
+    "lean_process_wall_total": 913.02288,
+    "lean_process_cpu_total": 862.64062,
+    "total_full_lrat_bytes": 2546834718
+  }
+}

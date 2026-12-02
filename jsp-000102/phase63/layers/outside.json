@@ -1,0 +1,20 @@
+{
+ "checked": {
+  "public_inputs": {
+   "representatives.txt.gz": "50e66f81e90e15a9150c1a493b9849a8f748229985dbff7720741ef417bfda9b",
+   "seedbook.gz": "1743c0c8a45f023b35f9fda4879b2e0682651dc113da3ee8e283028adee5e500",
+   "new.json": "370174589fd76719d78dcaad55ea7d927fcd912ae6b08243ff4adbf03f90f779"
+  },
+  "tested": [
+   8254,
+   5760
+  ],
+  "distinct_sample_signatures": 72,
+  "signature_hits": {
+   "298": [],
+   "299": [],
+   "300": []
+  }
+ },
+ "cpu": 0.672
+}

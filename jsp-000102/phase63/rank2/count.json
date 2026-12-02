@@ -1,0 +1,261 @@
+{
+ "checked": {
+  "quotient_subsets": 64512240,
+  "quotient_higher": 135408,
+  "exact_per_space": 64376832,
+  "total_spaces": 1225,
+  "total_exact_labelled": 78861619200,
+  "total_exact_orbits": 542123,
+  "classes": [
+   {
+    "weights": [
+     3,
+     3,
+     4
+    ],
+    "space": [
+     0,
+     7,
+     25,
+     30
+    ],
+    "physical_axes": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     16
+    ],
+    "spaces": 315,
+    "affine_group": 512,
+    "all_orbits": 138918,
+    "higher_orbits": 924,
+    "exact_orbits": 137994,
+    "burnside_sums": [
+     71126016,
+     473088
+    ]
+   },
+   {
+    "weights": [
+     3,
+     3,
+     6
+    ],
+    "space": [
+     0,
+     7,
+     56,
+     63
+    ],
+    "physical_axes": [
+     1,
+     2,
+     3,
+     4,
+     8,
+     12,
+     16
+    ],
+    "spaces": 70,
+    "affine_group": 2304,
+    "all_orbits": 31534,
+    "higher_orbits": 238,
+    "exact_orbits": 31296,
+    "burnside_sums": [
+     72654336,
+     548352
+    ]
+   },
+   {
+    "weights": [
+     3,
+     4,
+     5
+    ],
+    "space": [
+     0,
+     7,
+     57,
+     62
+    ],
+    "physical_axes": [
+     1,
+     2,
+     3,
+     4,
+     8,
+     13,
+     16
+    ],
+    "spaces": 420,
+    "affine_group": 384,
+    "all_orbits": 179470,
+    "higher_orbits": 1048,
+    "exact_orbits": 178422,
+    "burnside_sums": [
+     68916480,
+     402432
+    ]
+   },
+   {
+    "weights": [
+     3,
+     4,
+     7
+    ],
+    "space": [
+     0,
+     7,
+     120,
+     127
+    ],
+    "physical_axes": [
+     1,
+     2,
+     3,
+     4,
+     8,
+     16,
+     28
+    ],
+    "spaces": 35,
+    "affine_group": 4608,
+    "all_orbits": 17450,
+    "higher_orbits": 181,
+    "exact_orbits": 17269,
+    "burnside_sums": [
+     80409600,
+     834048
+    ]
+   },
+   {
+    "weights": [
+     3,
+     5,
+     6
+    ],
+    "space": [
+     0,
+     7,
+     121,
+     126
+    ],
+    "physical_axes": [
+     1,
+     2,
+     3,
+     4,
+     8,
+     16,
+     29
+    ],
+    "spaces": 105,
+    "affine_group": 1536,
+    "all_orbits": 47641,
+    "higher_orbits": 363,
+    "exact_orbits": 47278,
+    "burnside_sums": [
+     73176576,
+     557568
+    ]
+   },
+   {
+    "weights": [
+     4,
+     4,
+     4
+    ],
+    "space": [
+     0,
+     15,
+     51,
+     60
+    ],
+    "physical_axes": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     11,
+     16
+    ],
+    "spaces": 105,
+    "affine_group": 1536,
+    "all_orbits": 50890,
+    "higher_orbits": 458,
+    "exact_orbits": 50432,
+    "burnside_sums": [
+     78167040,
+     703488
+    ]
+   },
+   {
+    "weights": [
+     4,
+     4,
+     6
+    ],
+    "space": [
+     0,
+     15,
+     113,
+     126
+    ],
+    "physical_axes": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     16,
+     25
+    ],
+    "spaces": 70,
+    "affine_group": 2304,
+    "all_orbits": 31534,
+    "higher_orbits": 238,
+    "exact_orbits": 31296,
+    "burnside_sums": [
+     72654336,
+     548352
+    ]
+   },
+   {
+    "weights": [
+     4,
+     5,
+     5
+    ],
+    "space": [
+     0,
+     15,
+     115,
+     124
+    ],
+    "physical_axes": [
+     1,
+     2,
+     4,
+     7,
+     8,
+     16,
+     27
+    ],
+    "spaces": 105,
+    "affine_group": 1536,
+    "all_orbits": 48529,
+    "higher_orbits": 393,
+    "exact_orbits": 48136,
+    "burnside_sums": [
+     74540544,
+     603648
+    ]
+   }
+  ]
+ },
+ "cpu": 0.297
+}

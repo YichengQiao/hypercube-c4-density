@@ -1,0 +1,30 @@
+{
+  "parent_count": 14,
+  "receipt": [
+    {
+      "script": "parents.py",
+      "wall_s": 0.0319,
+      "output": "frozen parent inputs 14"
+    },
+    {
+      "script": "catalogue.py",
+      "wall_s": 0.2129,
+      "output": "484 distinct physical syndromes, 470 charged to new rows, 14 earlier splits: [49, 52, 53, 54, 57, 58, 59, 62, 63, 64, 67, 68, 69, 71]"
+    },
+    {
+      "script": "run.py",
+      "wall_s": 2.3988,
+      "output": "check 0 3 3 {'cpu_s': 1.6653, 'wall_s': 2.3381, 'peak_KiB': 80792}"
+    },
+    {
+      "script": "export_row.py",
+      "wall_s": 2.2257,
+      "output": "0 2c2b223a9262d5ea8a26f071938f150071daa2e01e60bf01bf5a75e2cf3bd259 c27488976d7960db5610d3ef889671e1e46c4d5a4b9468f25ff30844887d4ffb 12283858 D3Row0000.lean"
+    },
+    {
+      "script": "run.py",
+      "wall_s": 11.8885,
+      "output": "lean 0 3 3 {'cpu_s': 7.7527, 'wall_s': 11.8218, 'peak_KiB': 638176}"
+    }
+  ]
+}

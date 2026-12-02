@@ -1,0 +1,80 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "modules": {
+    "WitnessData": {
+      "wall_s": 1.367,
+      "output": "",
+      "cpu_s": 1.375,
+      "peak_bytes": 297115648
+    },
+    "Certificate": {
+      "wall_s": 37.18,
+      "output": "'Q8Certificate.atLeast682' depends on axioms: [propext, Quot.sound]\n'Q8Certificate.plus08_hasCycle' depends on axioms: [propext]",
+      "cpu_s": 36.734,
+      "peak_bytes": 4882313216
+    },
+    "DirectionProfile": {
+      "wall_s": 2.219,
+      "output": "'Q8Directions.axis_spec' depends on axioms: [propext, Quot.sound]\n'Q8Directions.classify_counts' depends on axioms: [propext, Quot.sound]\n'Q8Directions.counterexample_profile' depends on axioms: [propext, Quot.sound]\n'Q8Directions.small_iff_no_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 2.219,
+      "peak_bytes": 334876672
+    },
+    "Transfer63": {
+      "wall_s": 1.254,
+      "output": "'Transfer63.orbitPrice' depends on axioms: [propext, Quot.sound]\n'Transfer63.physicalSplit' depends on axioms: [propext, Quot.sound]\n'Transfer63.requiredCell' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 1.219,
+      "peak_bytes": 344002560
+    },
+    "Parallel63": {
+      "wall_s": 4.324,
+      "output": "'Parallel63.catalogue' depends on axioms: [propext, Lean.ofReduceBool]\n'Parallel63.physicalPartition' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'Parallel63.excluded' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "cpu_s": 4.172,
+      "peak_bytes": 612200448
+    },
+    "Short63": {
+      "wall_s": 4.552,
+      "output": "'Short63.unitGap' depends on axioms: [propext, Quot.sound]\n'Short63.diagonalGap' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 4.453,
+      "peak_bytes": 855818240
+    },
+    "LocalCaps63": {
+      "wall_s": 1.126,
+      "output": "",
+      "cpu_s": 1.094,
+      "peak_bytes": 303300608
+    },
+    "Axioms63": {
+      "wall_s": 0.576,
+      "output": "'LocalCaps63.physicalCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalCaps63.maximalVectors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalCaps63.deleteCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'LocalCaps63.coverRecurrence' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 0.531,
+      "peak_bytes": 256872448
+    },
+    "Full62": {
+      "wall_s": 51.322,
+      "output": "'Full62.full_iff_degree_eight' depends on axioms: [propext, Quot.sound]\n'Full62.disjointCharge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Full62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Full62.neighborBudget' depends on axioms: [propext, Quot.sound]\n'Full62.one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 50.766,
+      "peak_bytes": 1606078464
+    },
+    "Lift62": {
+      "wall_s": 14.212,
+      "output": "'Lift62.chargeIdentity' depends on axioms: [propext, Quot.sound]\n'Lift62.budget_of_six' depends on axioms: [propext, Quot.sound]\n'Lift62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 14.094,
+      "peak_bytes": 2305953792
+    },
+    "Parity63": {
+      "wall_s": 20.338,
+      "output": "'Parity63.sixPrice' depends on axioms: [propext, Quot.sound]\n'Parity63.graphPrice' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 20.047,
+      "peak_bytes": 2525638656
+    },
+    "Triple63": {
+      "wall_s": 4.645,
+      "output": "'Triple63.oddFormula' depends on axioms: [propext, Quot.sound]\n'Triple63.threeGeometry' depends on axioms: [propext, Quot.sound]\n'Triple63.separated' depends on axioms: [propext, Quot.sound]\n'Triple63.physicalThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Triple63.threeFullCount' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 4.562,
+      "peak_bytes": 586211328
+    }
+  },
+  "cpu_s": 141.266,
+  "wall_s": 143.154,
+  "peak_single_bytes": 4882313216
+}

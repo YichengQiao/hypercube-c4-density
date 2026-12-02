@@ -1,0 +1,73 @@
+{
+ "checked": {
+  "canonical_sources": {
+   "phase62/global/Full62.lean": "14986dd247416cbf51505a02927ffc40bc67819a315e13aed2fe62503f926edb",
+   "phase63/transfer/Transfer63.lean": "e5935aeb89aa37be76f2b0b1d78d2a20ddde1eb682f11733248bf8847c4aa4be",
+   "phase63/transfer/Exceptional63.lean": "decd4baebc14fbe816a83c6a6ca317e88f8a238749c3e933a1e0f654631d806b",
+   "phase63/localproof/LocalCaps63.lean": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+   "phase63/localproof/MaskBridge63.lean": "9b6b24d5f8f7f281960698cd650a3bd0d5e268db06d6e05008bc71bda4beedf7",
+   "phase63/localproof/bridge107.py": "fb3946f94bd043200b781c7fb1c4482b95b5f1de0a241257cf43eb722c8c4d7d",
+   "phase63/localproof/encoder107.py": "a059a934e10296cdbbefab29bc4d199f659932994bd94ccd96aa47a510381e5a",
+   "phase63/localproof/labels107.py": "5adc22082ee187daa34a36470066076303f20dd460d89ee7cefa6896da869c49",
+   "phase63/localproof/refute107.py": "5ce1603c3a676f239bfb8cd78421f55a069037ee15f8255bc78bfc73450c2f06",
+   "phase63/localproof/mask107.drat.gz": "e367bd9586f8a1e0db8cf6e7fa40375ce5b2618a0604914f68d1fb606be18ed6",
+   "phase61/shore/ProofRow.lean": "9d4d3ba87069e496a9a283640720c7c399fdecee5459b4486a788837f8ea9e02",
+   "phase61/shore/compact.py": "bf868cdeeb982b331ee70047f07bb9b6e205851cc49b56ba7712dbf6bf8d8591",
+   "phase63/shore/run.py": "b51a902fbc39da8352eb4b257e276e4eb48b75961330bbdb8788813b434b35f7",
+   "phase63/transfer/dense107.json": "596b31a6e680c2d09d19487c0d6899937f868bbb643f213b4a8f5ca648b085eb"
+  },
+  "orbit_sources": {
+   "Orbit63.lean": "0b22f10e17015deae6df71826420c0781ba188d629c7040e60a66323e32a97ed",
+   "FourOrbits63.lean": "73ff32890ac05fa800feabd23cb177b4da56db70c032fd5bbc14c7365f6c3224",
+   "OrbitSize63.lean": "0d3dfd56d5964792970c85da2bde655b86bf89ed8da218f5295dc6baf421ff27",
+   "orbit_table.py": "c2ad9fdd90ad5017d4268339a2974c1721d4799a6032950740e599c72f32ecaa",
+   "orbit960.txt": "210bb2348b76796c69c8b5c429ad9a4c905a950481bdf6c2ae0fd14244f5f0f1"
+  },
+  "axioms": {
+   "Full62": "'Full62.full_iff_degree_eight' depends on axioms: [propext, Quot.sound]\n'Full62.disjointCharge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Full62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Full62.neighborBudget' depends on axioms: [propext, Quot.sound]\n'Full62.one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "Transfer63": "'Transfer63.orbitPrice' depends on axioms: [propext, Quot.sound]\n'Transfer63.physicalSplit' depends on axioms: [propext, Quot.sound]\n'Transfer63.requiredCell' depends on axioms: [propext, Classical.choice, Quot.sound]",
+   "Exceptional63": "'Exceptional63.countCell' depends on axioms: [propext, Quot.sound]\n'Exceptional63.gluedFree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Exceptional63.cellCap' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Exceptional63.excludes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+   "Orbit63": "'_private.Orbit63.0.Orbit63.transport' depends on axioms: [propext, Quot.sound]\n'Orbit63.cap' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+   "FourOrbits63": "'FourOrbits63.glued' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourOrbits63.fiveDirectionsAtMost424' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'FourOrbits63.excludes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+   "OrbitSize63": "'OrbitSize63.exact' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'OrbitSize63.exactly960' depends on axioms: [propext, Lean.ofReduceBool]\n'OrbitSize63.tenHoles' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'OrbitSize63.separates' depends on axioms: [propext]\n'OrbitSize63.independentPlacements' depends on axioms: [propext, Lean.ofReduceBool]"
+  }
+ },
+ "cost": {
+  "wall_s": 135.897,
+  "compiled": {
+   "Full62": {
+    "output": "'Full62.full_iff_degree_eight' depends on axioms: [propext, Quot.sound]\n'Full62.disjointCharge' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Full62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Full62.neighborBudget' depends on axioms: [propext, Quot.sound]\n'Full62.one' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_s": 54.172,
+    "wall_s": 54.573
+   },
+   "Transfer63": {
+    "output": "'Transfer63.orbitPrice' depends on axioms: [propext, Quot.sound]\n'Transfer63.physicalSplit' depends on axioms: [propext, Quot.sound]\n'Transfer63.requiredCell' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_s": 1.281,
+    "wall_s": 1.33
+   },
+   "Exceptional63": {
+    "output": "'Exceptional63.countCell' depends on axioms: [propext, Quot.sound]\n'Exceptional63.gluedFree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Exceptional63.cellCap' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Exceptional63.excludes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "cpu_s": 14.375,
+    "wall_s": 14.538
+   },
+   "Orbit63": {
+    "output": "'_private.Orbit63.0.Orbit63.transport' depends on axioms: [propext, Quot.sound]\n'Orbit63.cap' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "cpu_s": 36.984,
+    "wall_s": 37.251
+   },
+   "FourOrbits63": {
+    "output": "'FourOrbits63.glued' depends on axioms: [propext, Classical.choice, Quot.sound]\n'FourOrbits63.fiveDirectionsAtMost424' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'FourOrbits63.excludes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "cpu_s": 9.922,
+    "wall_s": 9.959
+   },
+   "OrbitSize63": {
+    "output": "'OrbitSize63.exact' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'OrbitSize63.exactly960' depends on axioms: [propext, Lean.ofReduceBool]\n'OrbitSize63.tenHoles' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'OrbitSize63.separates' depends on axioms: [propext]\n'OrbitSize63.independentPlacements' depends on axioms: [propext, Lean.ofReduceBool]",
+    "cpu_s": 2.594,
+    "wall_s": 2.61
+   }
+  },
+  "linux_child_cpu_s": 1.255,
+  "linux_peak_rss_kib": 76696,
+  "compilation_cpu_separate_on_windows": true
+ }
+}

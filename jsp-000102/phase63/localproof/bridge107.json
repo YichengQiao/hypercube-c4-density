@@ -1,0 +1,31 @@
+{
+  "modules": {
+    "LocalCaps63.lean": {
+      "wall_s": 1.2418,
+      "output": "",
+      "sha256": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+      "cpu_s": 1.21875
+    },
+    "Mask107.lean": {
+      "wall_s": 1.7743,
+      "output": "'Fixed63.Mask107.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Fixed63.Mask107.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "sha256": "b0ac255a9fd43df4a3f73d928d4c28c8ed50185a58c39c58dcd387b4fddf5dbf",
+      "cpu_s": 1.640625
+    },
+    "MaskBridge63.lean": {
+      "wall_s": 5.1092,
+      "output": "'MaskBridge63.graphToFormula' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'MaskBridge63.max106' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'MaskBridge63.sharp106' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "sha256": "9b6b24d5f8f7f281960698cd650a3bd0d5e268db06d6e05008bc71bda4beedf7",
+      "cpu_s": 4.984375
+    }
+  },
+  "data": {
+    "vars.txt": "9c47cc1dcfa169e88a60a10b21137fb2b48e83f3e6f0cf557dc314766b0ca68f",
+    "rules.txt": "9633f99a8a11279f007eb48a0a152a2352993e1c49514d370f93a35defe2b290",
+    "full.txt": "403f8e380bf97b4eaca067890f15264ac9e9b4481f61d0b3cd6aab51ffb5c63e",
+    "core.txt": "fda530aa73b235547cf5fcfc9fdbac4d0868ad62846f1d056957b0be8cf56d66",
+    "core.ids": "d13d83157334bd5afc42446adb121d12e97ddba2e4245a8ab5cf97ae3514a53e",
+    "dense.lrat": "f1323c9d72238ba8274438b6c91c5d62331e1fd707cfdfde3f3447be001a4ba8"
+  },
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+}

@@ -1,0 +1,16 @@
+{
+  "jsp-000102/phase61/shore/refute.py": "e1d4e5230157975932b4975bf4feb62b12a5efebd08a5e17dd6149fd9717716d",
+  "jsp-000102/phase61/shore/compact.py": "bf868cdeeb982b331ee70047f07bb9b6e205851cc49b56ba7712dbf6bf8d8591",
+  "jsp-000102/phase61/shore/ProofRow.lean": "9d4d3ba87069e496a9a283640720c7c399fdecee5459b4486a788837f8ea9e02",
+  "jsp-000102/phase61/shore/d3.txt.gz": "a099e2eabf08b25931e3d2f736c5bf00faa1ba1591054be328e1e52651899e79",
+  "jsp-000102/phase61/shore/d3.json": "eb3c6f2f77391f221b2abcc928820ea9205fad4ad881391e523eca8ecdbae6c0",
+  "jsp-000102/phase61/shore/coverage.json": "684bd45654664612e6ea34878c888120125934023604b78298cca25357241414",
+  "jsp-000102/phase61/shore/residual.txt.gz": "add319b02532b87e93cc1279f36543edb7d5573fabb7d1e814a35e6df3d2ddf4",
+  "jsp-000102/phase59/triads/audit.py": "6f1a825ae384a15bb65439922f36f14bfb9ca47fb62a45f7befedf7c490569e9",
+  "jsp-000102/phase59/triads/decide.py": "8184263d0949c4cf9e1eb0340f55e6b54f928c02f7d6b5236f75a2c05a196e69",
+  "jsp-000102/phase59/triads/independent-words.txt.gz": "bec2b6bc5e37af3fc298472f95c49d4668d6e9dbe2cfc4878f027c7517b91c2a",
+  "jsp-000102/phase59/decision/verify.py": "29861791277cab7672c88be56294e5afd4b4002b52d25f70636aa7822702adee",
+  "jsp-000102/phase57/spins/physical.py": "e2d7ba1a0d92bccd25ae4814fe2c8996d3dc4a0d872109c9794e53004fd19c62",
+  "jsp-000102/phase57/canonical_key.py": "9e6862d22b9055bb1fa1f83f050aae81a0e41d62bea66f917d570c863ffd3b79",
+  "proof/q6_recheck/drat-trim.c": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee"
+}

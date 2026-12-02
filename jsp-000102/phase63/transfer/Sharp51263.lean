@@ -1,0 +1,19 @@
+import Std
+namespace Sharp51263
+set_option maxHeartbeats 16000000
+set_option maxRecDepth 10000
+/-- Physical lower-endpoint/axis encoding; the endpoint address convention is
+    shared by Full62 and Transfer63. -/
+def word : Nat := 7642531985411422877754792699588096460127905282449893470298902456125540050127414616675282867759028762791693972281008121978254070375824547962531923096074169743893271718166190997867696756323896190229725327108080170241583909287102060502684504869876624093751158930577697336793750007212790331628629805245988863189181166591275957735225656035150619855584031357969463249265443246841327169953258811246425646089881263246984491816355964850353132239570492294243383429048064323711058632614060307889791888269097768331946017878872725818032785517901220524402557463059687303397753740845069086260063533925065758220669024541724
+def edge (x k : Nat) : Bool := word.testBit (8*(min x (x ^^^ 2^k))+k)
+def square (x i j : Nat) : Bool :=
+  edge x i && edge x j && edge (x ^^^ 2^i) j && edge (x ^^^ 2^j) i
+def num (k : Nat) := ((List.range 256).filter (fun x=> !x.testBit k && edge x k)).length
+theorem free (x : Fin 256) (i j : Fin 8) (h : i≠j) : square x.val i.val j.val=false := by
+  decide +revert +kernel
+theorem directionCounts : (List.range 8).map num=[88,80,80,88,88,0,0,88] := by decide +kernel
+theorem sum424 : ((List.range 5).map num).sum=424 := by decide +kernel
+#print axioms free
+#print axioms directionCounts
+#print axioms sum424
+end Sharp51263

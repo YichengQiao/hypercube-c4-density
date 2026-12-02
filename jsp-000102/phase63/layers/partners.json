@@ -1,0 +1,65 @@
+{
+ "checked": {
+  "rows": [
+   {
+    "shore_sizes": [
+     298,
+     300
+    ],
+    "sample": [
+     24,
+     24
+    ],
+    "alignments": 2654208,
+    "matching": 52,
+    "cross": 76,
+    "total": 674,
+    "witness": [
+     0,
+     16,
+     20,
+     [
+      4,
+      5,
+      3,
+      0,
+      2,
+      1,
+      6
+     ]
+    ]
+   },
+   {
+    "shore_sizes": [
+     299,
+     299
+    ],
+    "sample": [
+     24,
+     24
+    ],
+    "alignments": 2654208,
+    "matching": 54,
+    "cross": 74,
+    "total": 672,
+    "witness": [
+     0,
+     0,
+     3,
+     [
+      3,
+      4,
+      5,
+      1,
+      2,
+      0,
+      6
+     ]
+    ]
+   }
+  ]
+ },
+ "cpu": 0.664,
+ "wall": 1.773,
+ "peak_KiB": 105756
+}

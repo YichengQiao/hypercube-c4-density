@@ -1,0 +1,100 @@
+{
+ "checked": {
+  "rows": [
+   {
+    "weights": [
+     3,
+     3,
+     4
+    ],
+    "distinct_planes": 17,
+    "passing_with_zero": 3941645,
+    "passing_higher": 29904,
+    "passing_exact_per_space": 12583360
+   },
+   {
+    "weights": [
+     3,
+     3,
+     6
+    ],
+    "distinct_planes": 17,
+    "passing_with_zero": 3688440,
+    "passing_higher": 24192,
+    "passing_exact_per_space": 11778816
+   },
+   {
+    "weights": [
+     3,
+     4,
+     5
+    ],
+    "distinct_planes": 19,
+    "passing_with_zero": 3454180,
+    "passing_higher": 24864,
+    "passing_exact_per_space": 11028512
+   },
+   {
+    "weights": [
+     3,
+     4,
+     7
+    ],
+    "distinct_planes": 19,
+    "passing_with_zero": 3567525,
+    "passing_higher": 25200,
+    "passing_exact_per_space": 11390880
+   },
+   {
+    "weights": [
+     3,
+     5,
+     6
+    ],
+    "distinct_planes": 19,
+    "passing_with_zero": 3205160,
+    "passing_higher": 16128,
+    "passing_exact_per_space": 10240384
+   },
+   {
+    "weights": [
+     4,
+     4,
+     4
+    ],
+    "distinct_planes": 21,
+    "passing_with_zero": 3151895,
+    "passing_higher": 30576,
+    "passing_exact_per_space": 10055488
+   },
+   {
+    "weights": [
+     4,
+     4,
+     6
+    ],
+    "distinct_planes": 21,
+    "passing_with_zero": 2937980,
+    "passing_higher": 24192,
+    "passing_exact_per_space": 9377344
+   },
+   {
+    "weights": [
+     4,
+     5,
+     5
+    ],
+    "distinct_planes": 21,
+    "passing_with_zero": 2988840,
+    "passing_higher": 16800,
+    "passing_exact_per_space": 9547488
+   }
+  ],
+  "passing_exact_labelled": 13608898240
+ },
+ "cost": {
+  "cpu": 2.0674,
+  "elapsed": 2.9578,
+  "peak_KiB": 107412
+ }
+}

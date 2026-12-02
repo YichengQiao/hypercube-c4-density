@@ -1,0 +1,142 @@
+{
+ "checked": {
+  "rounds": 3,
+  "steps": 270,
+  "stages": {
+   "one": {
+    "log": [
+     "dimension 3 templates 4 cumulative 7168",
+     "dimension 4 templates 48 cumulative 60928",
+     "proposed 3658514 accepted 810 best 999 near 54 energy 2063"
+    ],
+    "steps": [
+     [
+      2,
+      182,
+      11,
+      307,
+      55,
+      0,
+      24,
+      282
+     ],
+     [
+      2,
+      183,
+      10,
+      301,
+      54,
+      0,
+      26,
+      261
+     ]
+    ]
+   },
+   "cap18": {
+    "log": [
+     "dimension 3 templates 4 cumulative 7168",
+     "dimension 4 templates 48 cumulative 60928",
+     "proposed 3584159 accepted 810 best 999 near 18 energy 2813"
+    ],
+    "steps": [
+     [
+      0,
+      0,
+      9,
+      117,
+      18,
+      0,
+      47,
+      591
+     ]
+    ]
+   },
+   "eleven": {
+    "log": [
+     "dimension 3 templates 4 cumulative 7168",
+     "dimension 4 templates 48 cumulative 60928",
+     "proposed 3662367 accepted 810 best 999 near 27 energy 1721"
+    ],
+    "steps": [
+     [
+      1,
+      52,
+      9,
+      207,
+      33,
+      0,
+      25,
+      240
+     ],
+     [
+      1,
+      53,
+      9,
+      199,
+      32,
+      0,
+      28,
+      261
+     ],
+     [
+      1,
+      60,
+      9,
+      195,
+      30,
+      0,
+      22,
+      204
+     ],
+     [
+      1,
+      61,
+      9,
+      185,
+      28,
+      0,
+      22,
+      207
+     ],
+     [
+      1,
+      67,
+      9,
+      171,
+      27,
+      0,
+      24,
+      207
+     ]
+    ]
+   }
+  },
+  "best": {
+   "caps": [
+    18,
+    "cap18",
+    0,
+    0,
+    9,
+    117,
+    47,
+    591
+   ],
+   "star": [
+    30,
+    "eleven",
+    1,
+    60,
+    9,
+    195,
+    22,
+    204
+   ]
+  }
+ },
+ "cost": {
+  "cpu": 9.28,
+  "elapsed": 10.191,
+  "peak_KiB": 161580
+ }
+}

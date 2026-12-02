@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-12-03T07:04:00+08:00",
+  "finite_problem": "ex(Q8,C4)",
+  "arxiv": {
+    "url": "https://arxiv.org/abs/2611.27284v2",
+    "version": "v2",
+    "submitted": "2026-11-20",
+    "revised": "2026-11-29",
+    "reported_interval": [
+      682,
+      683
+    ]
+  },
+  "author_archive": {
+    "url": "https://github.com/lisresearchgroup/math-rsi/tree/v6/plugins/hypercube-extremal/archive/q8-683",
+    "version": "v6"
+  },
+  "public_witness": {
+    "url": "https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json",
+    "revision": "918025df85b509c4311675e0d1ba65f26f23d98d",
+    "checked_edges": 682,
+    "checked_squares": 1792,
+    "four_cycles": 0
+  },
+  "status": "No public resolution of the unrestricted finite question was located in the checked sources. The published upper bound is cited. The final bound arithmetic and its Q4 input enumeration were replayed in earlier work; the published discovery arrays and a full physical-to-inequalities Lean proof are not included.",
+  "new_bounds": "Restrictions on heavy crossing masks in A, independent of any periodicity of the horizontal layers. The unrestricted interval remains 682 to 683."
+}

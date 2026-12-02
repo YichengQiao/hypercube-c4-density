@@ -1,0 +1,32 @@
+{
+  "checked": {
+    "variables": 1803,
+    "clauses": 3614,
+    "holes": 18575904,
+    "threshold": 107,
+    "full_sha256": "5a369258fd680ea63a9060ca10c7565e018ac4eb1e253bd9c79c6f37eaca6b18",
+    "proof_sha256": "9fca317846bddc5e631e7feeea21b29319cbc0c5eceaa3f737c206211a2d8093",
+    "compressed_bytes": 202829,
+    "archive_sha256": "e367bd9586f8a1e0db8cf6e7fa40375ce5b2618a0604914f68d1fb606be18ed6",
+    "checker_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+    "lrat_sha256": "f846260dedc6d2b8760ad2ea79dd309f8f241e0ce2d3967af9c5dc8ee684fe72",
+    "packed": {
+      "dense.lrat": "f1323c9d72238ba8274438b6c91c5d62331e1fd707cfdfde3f3447be001a4ba8",
+      "core.ids": "d13d83157334bd5afc42446adb121d12e97ddba2e4245a8ab5cf97ae3514a53e",
+      "core.txt": "fda530aa73b235547cf5fcfc9fdbac4d0868ad62846f1d056957b0be8cf56d66",
+      "full.txt": "403f8e380bf97b4eaca067890f15264ac9e9b4481f61d0b3cd6aab51ffb5c63e"
+    },
+    "theorem": "'Fixed63.Mask107.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Fixed63.Mask107.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "positive_control_holes": 1543780896,
+    "verified_edges": 107
+  },
+  "cpu_s": 2.7859,
+  "lean": {
+    "output": "'Fixed63.Mask107.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Fixed63.Mask107.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "cpu_s": 1.390625,
+    "wall_s": 1.5288902000174858,
+    "peak_KiB": 615180
+  },
+  "lean_version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "discovery_conflicts": 13357
+}

@@ -1,0 +1,33 @@
+{
+ "checked": {
+  "summary": [
+   [
+    3,
+    [
+     2934,
+     2902,
+     1768
+    ],
+    [
+     398680800,
+     395656800,
+     250760160
+    ]
+   ]
+  ],
+  "passing_orbits": [
+   2934,
+   2902,
+   1768
+  ],
+  "passing_labelled": [
+   398680800,
+   395656800,
+   250760160
+  ],
+  "raw_representative_sha256": "5b87cb791d8e826f3fceabcaf8feaedfca6184dc6cb718765c42a834e443a9ed"
+ },
+ "cpu": 1.01,
+ "elapsed": 1.712,
+ "peak_KiB": 131888
+}

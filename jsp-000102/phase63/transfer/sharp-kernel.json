@@ -1,0 +1,8 @@
+{
+  "checked": {
+    "source": "33ec1519e20cc57c62bd34f22cd4d2f285f9e6c210aeeee5c8af1517b8353723",
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "axioms": "'Sharp51263.free' depends on axioms: [propext]\n'Sharp51263.directionCounts' depends on axioms: [propext]\n'Sharp51263.sum424' depends on axioms: [propext]"
+  },
+  "wall_s": 6.002
+}

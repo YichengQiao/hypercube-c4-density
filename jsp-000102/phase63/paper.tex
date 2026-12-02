@@ -1,0 +1,181 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage{amsmath,amssymb,booktabs,microtype,geometry,hyperref}
+\geometry{margin=24mm}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue,pdftitle={Translation periods in direction profile (88,85,85,85,85,85,85,85) of the eight-cube},pdfauthor={yicheng qiao}}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\F}{\mathbb F_2}
+\title{\bfseries Translation periods in direction profile\\
+$(88,85,85,85,85,85,85,85)$ of the eight-cube}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In a square-free eight-cube graph with one direction of size 88 and seven of size 85,
+mark the 40 missing edges of the first direction by their addresses in the seven-cube.
+We exclude every configuration in which these addresses have three independent translation periods.
+The 51,590,448 labelled masks comprise 2,619 cube-isometry classes. The last class
+is eliminated by a sharp local maximum of 106 horizontal edges in two five-cube layers with prescribed crossings.
+It gives 424 edges where five directions require 425. The horizontal layers may be arbitrary and different.
+We also exclude 484 specified square syndromes in the same direction profile, including 470 previously open ones.
+Neither conclusion separates the published alternatives 682 and 683.
+\end{abstract}
+
+\section{Direction counts and short translations}
+Write $e_n=\mathrm{ex}(Q_n,C_4)$. Zhou et al.\ give $682\le e_8\le683$ and $e_7=304$
+\cite{zhou}. Every closed four-edge walk flips each coordinate an even number of times.
+A simple four-cycle therefore alternates two different coordinates and is a coordinate square.
+Deleting edges preserves square-freeness, so the larger endpoint requires a witness of exactly 683 edges.
+We replayed the published 682-edge example through all 1,792 squares:
+301 contain one edge, 1,491 contain three. The negative control with 683 edges contains one complete square.
+
+If all eight directions of a 683-edge graph have at least 85 edges, their excesses above 85 sum to three.
+The partitions $3$, $2+1$, and $1+1+1$ give respectively
+$A=(88,85^7)$, $B=(87,86,85^6)$, and $C=(86^3,85^5)$. Here exponents denote multiplicities.
+This reduction on actual edges is the kernel theorem \code{Q8Directions.counterexample\_profile}.
+We study $A$. Put the heavy coordinate last, and write $M\subset\F^7$ for its absent crossing positions.
+
+\paragraph{Theorem 1.} For a light translation $t$ of Hamming weight one or two,
+$|M\mathbin{\triangle}(M+t)|\ge4$.
+The physical counting inequalities are \code{Short63.unitGap} and \code{Short63.diagonalGap}.
+
+\emph{Proof.} A broken pair under $t$ has exactly one hole. In weight one, let $n$ be the
+number of occupied horizontal copies in a slot, $h$ its number of holes, and $b$ its broken-pair indicator.
+Avoiding the crossing square gives $2n\le2+h+b$.
+Summation over 64 slots yields $170\le128+40+\sum b$.
+In weight two, tile the base by 32 squares. Let $n$ count both layers' edges, $h$ the holes,
+and $b$ the broken diagonal pairs in a tile. With no holes $n\le4$. With at least one hole
+$n\le6$ since both layers omit an edge of their square. If $h=1$ then $b=1$. In all cases
+$n\le4+h+b$. Again $170\le128+40+\sum b$. Each broken pair contributes two points to the symmetric difference. \hfill$\square$
+
+\section{The period group and the last crossing mask}
+\paragraph{Theorem 2.} In profile $A$ the translation period space of $M$ has dimension at most two.
+The finite proof below combines \code{Parallel63.excluded}, \code{Transfer63.orbitPrice},
+the eight \code{PeriodCaseNNNN.impossible} certificates and \code{Exceptional63.excludes}
+with the enumerations specified below. The physical five-cube optimum is \code{MaskBridge63.sharp106}.
+
+\emph{Proof.} Suppose $P$ is a three-dimensional period space. Its eight-point cosets partition $M$.
+A four-dimensional period space would force $16\mid40$, so $P$ is the full period space and $M$ is
+five of its sixteen cosets. There are $127\cdot126\cdot124/(7\cdot6\cdot4)=11,811$ possible $P$.
+Quotient the spaces by the 5,040 coordinate permutations. For each representative use its stabilizing
+coordinate permutations and all quotient translations on the five-subsets. This gives 43 space orbits,
+2,619 mask orbits and $11,811\binom{16}{5}=51,590,448$ labelled masks. A second implementation
+checks the disjoint orbits, their weights and the actual period groups. These are isometries of the cube.
+No symmetry assumption on either horizontal edge set is made.
+
+For $d$ chosen light directions tile the base by parallel $d$-cubes. Write $H_d(S)$ for the maximum
+horizontal size in two such layers with local hole set $S$. Each layer is square-free; a slot cannot be
+used twice if both its crossing edges are present. These conditions describe all local squares. The parallel
+cell capacities must sum to at least $85d$. For $d=3,4$ we computed all 22 and 402 local mask
+classes by two methods. In the combinatorial method, extend the first layer to an inclusion-maximal
+square-free graph and remove an upper copy whenever it conflicts with an added edge. The total
+cannot decrease. For every maximal lower layer, deletion from the remaining upper slots must hit every
+still-full square. Branching on an edge of one such square gives the exact optimum.
+The corresponding general Lean results are \code{LocalCaps63.physicalCriterion},
+\code{LocalCaps63.deleteCriterion} and \code{LocalCaps63.coverRecurrence}.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule First obstruction & Mask orbits & Labelled masks\\\midrule
+One-dimensional parallel cells & 767 & 17,214,288\\
+Two-dimensional parallel cells & 1,753 & 29,976,240\\
+Four-dimensional parallel cells & 90 & 4,141,200\\
+Signed combinations of cell bounds & 8 & 245,280\\
+Five-dimensional cell with specified crossings & 1 & 13,440\\\midrule
+Total & 2,619 & 51,590,448\\\bottomrule
+\end{tabular}
+\end{center}
+
+On each of the nine surviving masks a horizontal slot has an orbit of size eight under $P$.
+Let $U_O$ be the sum of the actual occupancies (zero, one, or two) over its orbit.
+For a face $F$, sum the capacity inequality over all eight translates.
+The coefficient on $U_O$ is $|F\cap O|$, counting slots of $F$. The bound is eight times
+the capacity, even if a translate fixes $F$. Slots with both crossings present have $U_O\le8$,
+the other slots have $U_O\le16$, and the eight variables in each direction sum to 85.
+Two further valid bounds for $d=5,6$ are, respectively, $\min(112,100+|S|)$
+and $\min(264,240+|S|)$. They follow from $e_5=56$, $e_6=132$, and $e_7=304$
+on the layers and the upright cube. Eight systems admit explicit nonnegative integer combinations
+whose right-hand sides are strictly below their minima on the slot boxes.
+The archive includes the inequalities, multipliers and Lean replays.
+
+The remaining orbit has 13,440 labelled masks. In each of four parallel cells on light axes
+$0,\ldots,4$, its hole set is isometric to the ten five-bit vertex addresses
+\[
+ S=\{5,9,12,13,14,16,17,19,20,24\}.
+\]
+Here $H_5(S)=106$. To check the upper bound, 107 horizontal edges would place at least 54 in one
+layer. In its least-used direction there are at most ten crossing edges when its size is 54, or eleven
+at size 55 or 56. Thus its two four-cube facets have at least 44 edges together; the smaller has at least
+20 and the larger at least 22. Choosing the smaller up to isometry and the larger in all labellings,
+then all admissible joining positions, gives 103,483 anchored words of size 54, 1,817 of size 55,
+and 42 of size 56. All 960 placements of $S$ are tested against each anchored word. The remaining
+upper edges must avoid duplicating a slot with both crossings present. Every remaining full square
+must lose an edge. Two programs independently excluded all 101,128,320 placements, one rebuilding
+the initial four-cube catalogue from three-cubes. A third proof is an unsplit Boolean refutation with
+160 physical horizontal variables. An explicit attaining pair of five-cubes has 106 horizontal edges
+and passes a common-neighbour check on the glued six-cube. The Lean proof maps each of the four
+cells to the canonical local instance and pulls back its square constraints. Hence the four cells together allow at most
+$4\cdot106=424$, while their five directions have $5\cdot85=425$ edges. \hfill$\square$
+
+For any fixed five light directions one can independently choose one of the 960 placements of $S$ in each
+of the four cells. This yields $960^4=849,346,560,000$ excluded labelled 40-hole masks by the same
+\code{FourOrbits63.excludes} theorem, closing all four slices on the actual graph.
+These choices require no common period.
+We extended the local test to all ten-hole sets in a five-cube having a translation period.
+Since ten is divisible by two but not four, the period is unique. There are 179 isometry classes
+among the $31\binom{16}{5}=135,408$ labelled masks. Exactly 119 classes, comprising 91,440 masks,
+have $H_5\le106$; each of the other 60 has a physical witness at 107 or above.
+Four independent choices from the 91,440 excluded local masks give
+$91,440^4=69,910,896,214,056,960,000$ excluded labelled heavy masks.
+
+For a full period space of dimension two, Theorem 1 leaves eight space orbits comprising 1,225 spaces.
+Each quotient has 32 points. Of its ten-subsets, $31\binom{16}{5}$ admit a further period.
+That period is unique since $4\nmid10$. Orbit counting on the rest gives 542,123 mask classes, with
+78,861,619,200 labels. Parallel cells of dimensions at most four retain 56,588 classes. Five-dimensional
+capacity tests retain 26,093. Summing the local inequalities over the four actual translates gives
+112 slot-orbit variables, with bounds zero to four or eight. Exact signed combinations reject another
+22,362 classes. The 3,731 remaining classes have 547,205,120 labels. The paper's accompanying code
+checks each of these rank-two certificates with integer arithmetic. They do not decide the survivors.
+
+\section{Other finite consequences and verification scope}
+For a 683-edge graph let $n_d$ count degree-$d$ vertices on one parity shore. Let $O$ count
+the six-faces containing an odd number of vertices from this shore that have degree eight in the full graph.
+Under the one-shore six-face inequality of Zhou et al., the physical Lean theorem
+\code{Parity63.graphPrice} gives
+\[
+ 678n_0+480n_1+282n_2+144n_3+54n_4+90n_7+354n_8+3O\le1278.
+\]
+If the shore contains three full vertices, only two degree spectra remain: three full vertices with
+91 vertices of degree five and 34 of degree six, or three full vertices with one of degree four, 89
+of degree five, and 35 of degree six. In the latter case the full vertices have mutual distance four.
+The geometric and degree exclusions are \code{Triple63.threeFullCount}; the displayed counts also
+use the 128 vertices and 683 incident edges on the shore.
+
+In the 53-even-square, minimum-nine, $16+28$ branch with repair parameters $(8,3)$, we checked
+the 484 recorded profile-$A$-compatible syndromes whose three vertical positions have distances
+$(1,3,4)$. Fourteen had previous refutations. All 484 generated physical formulas have replays
+\code{Shore63.D3RowNNNN.full\_unsat}. The routing from the geometric catalogue to DIMACS uses
+native computations; the Lean theorems concern the complete signed formulas. The earlier $(9,2)$
+distance-two catalogue had 3,521 residual types at the stage-53 checkpoint and was subsequently covered
+for profile $A$ in stages 56--59.
+
+An independent construction chose 72 seven-cube layers outside the comparison library of 11,115
+classes. For 298+300 and 299+299 horizontal edges, all 5,308,416 spectrum-compatible relative
+placements in this sample were checked by matching the intersection graph. Maximum crossing counts
+were 76 and 74. These give actual 674- and 672-edge square-free graphs. The unrestricted profile-$A$
+decision problem and the two other direction profiles remain open.
+
+The repository contains the physical inputs, replay commands, source locks and \code{\#print axioms}
+logs. The period-space orbit cover and the passage from the actual graph to the eight integer matrices
+are independently replayable native arguments. The term \code{Lean.ofReduceBool} appears in the
+finite reflective certificate checks. The published bound $e_8\le683$ remains an upstream input.
+No endpoint of the eight-dimensional interval is claimed here.
+
+\begin{thebibliography}{9}
+\bibitem{zhou} Z.~Zhou, H.~Ma, R.~Yang, T.~Ren, K.~Yang, S.~Li,
+\emph{The extremal number $\mathrm{ex}(Q_7,C_4)$ and further bounds for $C_4$-free hypercube subgraphs},
+\href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}, 29 November 2026.
+\bibitem{min} M.~Minamoto, \href{https://github.com/minamominamoto/c4free-hypercube}{Square-free hypercube constructions}, public 682-edge witness.
+\bibitem{data} yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-crossing-periods-v1/jsp-000102/phase63}{Source, certificates, and replay logs for this paper}.
+\end{thebibliography}
+\end{document}
