@@ -1,0 +1,51 @@
+{
+  "0,1,2,3": {
+    "direction": 7,
+    "edge": 262,
+    "projection": 34,
+    "two_shores_Q2": 42,
+    "two_shores_Q3": 20,
+    "two_shores_Q6": 5
+  },
+  "0,1,2,4": {
+    "direction": 7,
+    "edge": 292,
+    "projection": 7,
+    "two_shores_Q2": 106,
+    "two_shores_Q3": 49,
+    "two_shores_Q6": 7
+  },
+  "0,1,2,5": {
+    "direction": 7,
+    "edge": 282,
+    "projection": 46,
+    "two_shores_Q2": 90,
+    "two_shores_Q3": 39,
+    "two_shores_Q6": 4
+  },
+  "0,1,2,7": {
+    "projection": 64
+  },
+  "0,1,2,12": {
+    "direction": 7,
+    "edge": 270,
+    "projection": 55,
+    "two_shores_Q2": 74,
+    "two_shores_Q3": 34,
+    "two_shores_Q6": 3
+  },
+  "0,1,2,13": {
+    "projection": 64
+  },
+  "0,1,2,28": {
+    "projection": 64
+  },
+  "1,2,4,8": {
+    "direction": 7,
+    "edge": 269,
+    "projection": 55,
+    "two_shores_Q2": 76,
+    "two_shores_Q3": 32,
+    "two_shores_Q6": 3
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "checked": {
+  "trials": 1,
+  "seed": 62007,
+  "stats": {
+   "budget": 1
+  },
+  "events": [],
+  "occupancy": [
+   9,
+   266,
+   47,
+   1459,
+   11
+  ]
+ },
+ "cost": {
+  "cpu": 0.031,
+  "wall": 0.037
+ }
+}

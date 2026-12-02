@@ -1,0 +1,25 @@
+{
+ "files_sha256": {
+  "replay.py": "aad0cdac5af2da6558394609560b99c694e2193c4a95d51cb68147712939537b",
+  "audit.py": "b4faa3dbfa357dec8aab28d4c7b4a30f2fe5400f41cbdc7502868592ee683afd",
+  "verify.py": "f2e85ab0a68dfab0bb1b5c8166f617b2ef243533a3c33206f5ca250c239e384a",
+  "nearby.py": "20807f7d5e323381cab940cdee1c3211b5ab02aa8eb87c10b40f40f99118d089",
+  "audit.json": "072bad869f7434ad3a18d5ab539082986c004c1eaa43199bd1c1d65401b65f3c",
+  "verified.json": "ba9e5d722297cb0764d35409800445e077c8da16c795988d5829acec323eee7a",
+  "nearby.json": "27012935e180f521270102f2d03de01ff7a61c36fc6a28ac176c3cd08566213c",
+  "prices.json.gz": "f765667026efb219a1574b9be98f15a75df8563944651ae1e67a110e062ec764",
+  "allcaps-A.edges": "db774dc93e7493867d1d5421575b534f2deb1d245eeffedca6aa4bc590e5ceb9",
+  "best-z0.edges": "eaec42314fadccfa8e733d3c5d1608c218fdf866dec2d61b22004ab91655c3b3",
+  "best-z9.edges": "aa3b3aca241e9656550c5bff958933f08c813858f800bea9e93d2e4beb91c95a",
+  "capped-A.edges": "3594ae98bd2973d72621bd554fc8be794fc4cb921cb43a358ea6a47675cb354f",
+  "source-legal.edges": "8a767c7f29b2fe2bb80b9d7063629c8d1f0a1776472befebd8de9eb98a3f60b4",
+  "source-one.edges": "00ba0454a85c3db7ecf4a76d76468ac9d2e4eb73c4fac189740272ff8cd4b6b4",
+  "source-twentytwo.edges": "6fbbe279c0cef858a0e4c41b200b52e28bc8ae1547bb8bb7be2dd754c5648c9c"
+ },
+ "command": "python3 -B replay.py",
+ "cost": {
+  "cpu": 0.561,
+  "elapsed": 0.562,
+  "peak_KiB": 23848
+ }
+}

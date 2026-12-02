@@ -1,0 +1,231 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage[hidelinks,pdfauthor={yicheng qiao},pdftitle={Four crossing deletions cannot produce a downset in the eight-cube profile (88,85^7)}]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\newtheorem{thm}{Theorem}
+\newcommand{\lean}[1]{{\small\ttfamily\detokenize{#1}}}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Four crossing deletions cannot produce a downset\\[3pt]
+in the eight-cube profile \((88,85^7)\)}\\[7pt]
+yicheng qiao\\[3pt]3 December 2026
+\end{center}
+\begin{abstract}
+Suppose a square-free subgraph of the eight-cube has one direction
+with 88 edges and seven with 85. After every choice of the transverse
+coordinate signs, the downward closure of its 40 missing crossing
+positions has at least 45 elements. The finite step uses 24 strict
+integer separation certificates, with Lean refutations of the
+translated integer systems. A second argument holds independently of the
+direction counts. A square-free 683-edge graph has at most three
+degree-eight vertices, and three such vertices must be pairwise
+nonadjacent. We also supply 342 local refutations in the
+53-even-square repair catalogue. The exact extremal value remains
+682 or 683.
+\end{abstract}
+
+\section{The unrestricted degree constraint}
+In the cube $Q_8$ let $P,Q$ be the two vertex parity classes, let $h_P,h_Q$
+count their degree-eight vertices, and let $m$ count edges whose two
+ends have degree eight.
+\begin{thm}\label{th:full}
+Every square-free 683-edge subgraph has $h_P+h_Q\le3$.
+If $h_P+h_Q=3$ then $m=0$ and the graph has at most one leaf.
+\end{thm}
+The physical Lean statement is \lean{Lift62.atMostThree}. Its external
+premise is the one-sided six-face star inequality of Zhou et al.~\cite{zhou};
+the aggregation of this premise over the 112 six-faces is in Lean.
+On each parity class the resulting degree budget is at most 1149.
+Its costs at degrees $0$ through $8$ are respectively
+$735,534,333,177,66,0,0,105,345$.
+
+For a degree-eight root, the sum of the degrees of its eight
+neighbours is at most $8+\binom82=36$. At most one continuation
+for each pair of directions can be present. Two such roots in one
+parity class have disjoint neighbourhoods: a common neighbour
+would force the square between the two roots. Thus on $P$ the
+sum of $(5-d)_+$ over its vertices is at least $4h_Q+3m$.
+The extra term counts the three units supplied by each degree-eight
+neighbour when degrees are compared with five.
+The cost at degree eight is 345 and at every other degree it is
+at least $66(5-d)_+$. Consequently
+\[
+ 345h_P+264h_Q+198m\le1149,\qquad
+ 345h_Q+264h_P+198m\le1149 .
+\]
+Their sum gives $609(h_P+h_Q)+396m\le2298$.
+In a $2+1$ split with $m\ge1$, the first or second left side
+is at least $690+264+198=1152$. Three roots on one shore are
+automatically nonadjacent. A degree-one vertex costs 534, exceeding
+$66(5-1)$ by 270. Thus $270$ times the number of leaves can be
+added on the left after summing both budgets. Three full vertices
+leave only $2298-3\cdot609=471$ units, enough for at most one leaf.
+This last implication is \lean{Leaf62.atMostOneLeaf}.
+
+Combining earlier aggregate curvature and degree-spectrum computations
+already implied the numerical ceiling of three. The shore-specific
+argument adds the exclusion of adjacent full vertices in the equality
+case. Checking the sharper lower tails of the neighbouring degrees
+retains 199,361 of the 239,830 ordered spectra in the comparison
+archive, a further reduction of 32,767 from the earlier joint test.
+Among the previously surviving 8,528 spectra with three full vertices,
+850 survive the new tests. These are necessary spectra.
+
+\section{A price for a downward superset}
+Choose a crossing axis with $h$ edges. Write $M\subset Q_7$ for its
+missing positions. A downset $D$ contains every subset of every member
+when vertices are identified with their coordinate supports.
+Take $D\supseteq M$ and put $E=D\setminus M$. The positions in $E$
+are precisely the crossing edges that would be deleted to obtain $D$.
+All signs and orders of coordinates in this section may be chosen
+before forming $D$.
+
+\begin{thm}\label{th:price}
+If $G$ is square-free with $g$ edges, then
+\[
+ 15g+6h+\sum_{v\in D} f(|v|)\ \le\
+ 10920+\sum_{v\in E} q(|v|).
+\]
+The prices $f$ and $q$, in increasing rank, are
+$(21,15,6,-3,-9,-9,0,21)$ and $(21,15,11,9,9,11,15,21)$.
+\end{thm}
+This is \lean{Envelope62.physical_price}, assuming the bounds 56 and
+132 on square-free five- and six-faces. For a pair of transverse axes
+divide the physical cube into four six-faces. Remove the extra
+crossing edges $E$. The remaining graph has downset $D$ as its exact
+hole set. In cell $00$ the two horizontal strata have at most 56
+edges each. In $11$, two occupied copies of a five-cube slot require
+a hole at its lower endpoint; a hole of weight $r$ has $7-r$
+outgoing slots there. Restore the crossings in $E$. Each restored
+edge can add one to the corresponding diagonal face bound; the
+mixed cells retain their original caps of 132. Sum over all 21 pairs.
+The charge per hole is
+$\binom{7-r}{2}+(r-6)\binom{r}{2}$. Each position of $E$ belongs to
+$\binom{7-r}{2}+\binom r2$ diagonal cells. A crossing edge occurs
+21 times and a transverse edge 15 times.
+
+For $g=683$ and all direction counts at least 85, every $11$-cell
+must contain a missing crossing. Otherwise its 32 crossings and at
+most 80 horizontal edges give at most 112, below the lower bound 114
+from the three other six-faces. Hence $D$ contains all 29 vertices
+of ranks zero through two. If $|D|\le44$, a rank-five member would
+force at least $29+16=45$ vertices. For the remaining ranks write
+$n_3,n_4$ for their sizes. We have
+\[
+ \sum_D f=252-3(|D|-29)-6n_4 .
+\]
+Any four distinct four-sets have at least ten triples in their
+joint lower shadow: they supply sixteen incidences, and each of their
+six pairs shares at most one triple. The corresponding lower bounds
+for two and three four-sets are seven and nine.
+For $|D|\le42$ and $|D|\le43$ the price sums are respectively at
+least 195 and 186.
+
+\begin{thm}\label{th:radius}
+In a square-free 683-edge graph whose eight direction counts are at least
+85, a downset containing the crossing holes has at least two extra points
+if $h\ge86$, and at least three if $h\ge88$.
+\end{thm}
+For a contrary example the two size bounds are respectively 43
+and 42. Substitute their prices and $q\le21$ in Theorem~\ref{th:price}.
+The signed, arbitrary-axis result is \lean{Radius62.every_chart};
+\lean{Shadow62.shadow} checks the shadow inequalities on the physical
+three- and four-subsets of seven coordinates.
+
+\section{Four deletions in the heavy direction of profile A}
+In profile A, $h=88$, $|M|=40$ and all transverse counts are 85.
+If some downset covering $M$ used at most four extra positions,
+it could be extended to exactly 44 vertices by adding minimal
+outside points. Now $n_3+n_4=15$, $n_4\le5$, and the price inequality
+requires $\sum_E q\ge60-6n_4$. Fix the family of $n_4$ four-sets.
+Its shadow must be included among the $15-n_4$ triples.
+For $n_4=1,2,3,4,5$, the counts of labelled admissible families
+are 35, 595, 6545, 105 and 21. Permuting the seven transverse
+coordinates reduces these to 16 families in total. For $n_4=0$,
+there are 1246 choices of four exceptions with price at least 60,
+forming eight orbits. These counts are checked by comparison of
+every labelled family with the images of the supplied representatives.
+
+For a cell with $u$ actual holes the six-face edge count $c$ satisfies
+\[
+ c\le132,\qquad c\le144-u,\qquad c\le112+4u.
+\]
+The last inequality starts with 32 crossing positions and 80 horizontal
+slots. Five incident slots per hole can be doubled, and each hole
+removes a crossing. A sharper count subtracts one for every internal
+edge of the holes. A downset bound for any cell is
+$c\le112+\sum_{v\in D_{\rm cell}}(4-r_{\rm free}(v))+|E_{\rm cell}|$,
+where $r_{\rm free}$ counts the five unfixed bits. These physical
+bounds are \lean{Quad62.holeCap}, \lean{Quad62.fiveCap} and
+\lean{Quad62.envelopeCap}. Each pair of transverse axes requires
+its four counts to sum to 513.
+
+In the eight empty-fourth-rank cases we use 448 additional variables
+shared across all cells: the number of occupied horizontal copies of
+each seven-cube slot. The sum along each axis must be 85.
+A slot has capacity one when both crossings are present. Horizontal
+copies inside a $d$-face have total at most twice the square-free
+$d$-cube maximum. Adding the present crossing positions also gives
+a $(d+1)$-face bound. Only bounds at $d=2,3,6$ for the horizontal
+copies carry positive multipliers in the final eight certificates.
+The caps 3 and 9 follow directly by counting squares.
+An explicit four-edit mask with an empty fourth rank meets all 397
+unlinked inequalities of its system. The common slot variables
+exclude it in chart 17.
+
+\begin{thm}\label{th:matrix}
+The 24 exported integer systems in the rank-four and exception
+classification admit no bounded integer assignment.
+\end{thm}
+This is \lean{FourEdits62.all_infeasible}. Each certificate sums
+nonnegatively weighted upper inequalities. The minimum of the
+resulting linear form on the variable box strictly exceeds the
+combined right side. Across all systems there are 2735 nonzero
+multipliers. Two separate programs reconstruct the matrices, and the
+Lean row proofs use native reflection. The physical charge and rank
+lemmas are kernel proofs. The reductions from arbitrary exceptional
+sets to the 24 systems and the shared-slot constraints use the
+documented geometric argument and the independently checked finite
+coverage. Together they give $|\mathord\downarrow M|\ge45$ in
+every orientation.
+
+\section{Physical decisions and construction controls}
+The earlier repair catalogue is rooted at 53 even squares, minimum
+directional defect nine and facet defects 16 and 28. In the minimum
+15-switch case with minimum facet repairs of sizes four and eight,
+three crossing positions at distances $(1,4,5)$ yield 342 filtered
+syndromes. All 342 necessary physical CNFs are unsatisfiable,
+including 331 previously unrefuted types. The complete LRAT proofs
+were replayed in Lean. In the five single-adjacency distance groups,
+4097 new types remain unrefuted, at $(1,3,4)$ and $(1,2,3)$.
+This finite branch requires its stated normalization.
+
+A 683-edge control with the exact A counts contains one square. Keep
+any three whole directions fixed and permit arbitrary changes to the
+other 640 edges at the same labelled counts. In each of the 56 choices
+the minimum square count equals one. A separate 683-edge A control
+passes the tested bounds on every face in dimensions three through seven
+and the defect and empty-square thresholds; it contains 18 squares.
+The full A decision, enhanced by the present necessary conditions, has
+6382 variables and 36477 clauses. A four-second Glucose4 run ended
+with UNKNOWN. After inserting the new conditions in each of the 65
+hot-pair and three regular-tournament charts, all 68 again returned
+UNKNOWN in a survey using 18.703 CPU seconds.
+The zero-square 682-edge certificate is inherited;
+the public upper bound 683 is cited. The endpoint remains open.
+
+\begin{thebibliography}{9}
+\bibitem{zhou} Z. Zhou et al., \emph{The Extremal Number
+$\mathrm{ex}(Q_7,C_4)$ and Further Bounds for $C_4$-Free Hypercube
+Subgraphs}, arXiv:2611.27284v2 (2026).
+\url{https://arxiv.org/abs/2611.27284v2}.
+\bibitem{archive} yicheng qiao, \emph{Eight-cube physical models
+and proof replays}, research repository, earlier snapshot
+\texttt{q8-nonunate-v1} (2026).
+\url{https://github.com/YichengQiao/hypercube-c4-density}.
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,12 @@
+{
+  "closure": "both",
+  "stars": "both",
+  "parent_sha256": "b7db66c75d2ddfea26c6b0ae0c46ffe737e767d74ef21d0ae026477a66c87562",
+  "additional_variables": 3046,
+  "additional_clauses": 14093,
+  "variables": 6382,
+  "clauses": 36477,
+  "bytes": 825864,
+  "sha256": "7b1b113e8a402a5d538a5041ed5e1aaa3d941cccecef3132eb33e0551ad6e9e0",
+  "suffix_sha256": "6c65c92c9e2896a4a94d4fc8ed08e0f8543c0569bb755a0ba6ee533449456404"
+}

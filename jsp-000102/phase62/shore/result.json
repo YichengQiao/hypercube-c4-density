@@ -1,0 +1,67 @@
+{
+  "rows": {
+    "UNSAT": 342,
+    "LOCAL_SAT": 0,
+    "UNKNOWN": 0
+  },
+  "new_unsat": 331,
+  "old_unsat": 11,
+  "lean_signed": 342,
+  "cold_C_inputs": 342,
+  "unresolved": {
+    "LOCAL_SAT": [],
+    "UNKNOWN": []
+  },
+  "shards": {
+    "part-000-002.zip": "791e69c4c8b91f56f6dcd29e48974866860584f821f12ff0ad08f5b0facd5f30",
+    "part-003-026.zip": "f9294aa8e4ea08216c92db147a48d27cf46b73c71d419ef4d4e0e0307bfdd064",
+    "part-027-050.zip": "f54fd7190221dc4e07322305d0de55a703d791d38679f544fc01137a02a2ff3b",
+    "part-051-074.zip": "f758e077b72955f36ed43c3e80da647a548a1fe995343518f5ab37340caf6fc6",
+    "part-075-098.zip": "e84f309c49fcb006462e335dfd8fb60056f11f443ce01c07c78a8be7d5f4533d",
+    "part-099-122.zip": "5caa257d5aa1c913073209bafb8ac155b1a275192c64b6ecc6bc72132a473773",
+    "part-123-146.zip": "a7b9f5533f38f34161405f521cceb7406d742694260768faad75293a02d7512b",
+    "part-147-170.zip": "496603ffa17437801d68948f514e96ebc4ff0b2b7529bbfa36745dcc2f12e8a0",
+    "part-171-194.zip": "246eb6da99f9b14274c84daab90d0d25ee0be01be9c35e780bcf087f1e0dade5",
+    "part-195-218.zip": "b9a843e570092875566695eb6980da9a444ee7092cc87ec3d9a4dd128a730499",
+    "part-219-242.zip": "8e403f8e1c3e4c0bf51c081e1d154208789e0743f29cecd3b43e19403745a9bb",
+    "part-243-266.zip": "d51cd91781de74754224b6a0db3a71f16fa238fedbbf69cc2159e9978b4a713d",
+    "part-267-290.zip": "2f2274ed3468362aec5894d5e4428aa22bc65e1fe0fe8854a4b6d8f866f40f0a",
+    "part-291-314.zip": "234c868dee1b110a7aa0c392b3b786ebef3f9407671bb8c380408bd9d7ca75ad",
+    "part-315-338.zip": "21e24c224634cb131d6bff49c29d67990372eeea2d1d6da5dcffa19a3bf114ad",
+    "part-339-341.zip": "4282e5ed5c1a6bc1696f1562fcf4c90841eb0e903750598102043c230206f20a"
+  },
+  "sizes": {
+    "part-000-002.zip": 310173,
+    "part-003-026.zip": 3095253,
+    "part-027-050.zip": 3033334,
+    "part-051-074.zip": 3466910,
+    "part-075-098.zip": 3266518,
+    "part-099-122.zip": 3191082,
+    "part-123-146.zip": 3672224,
+    "part-147-170.zip": 3356416,
+    "part-171-194.zip": 3501801,
+    "part-195-218.zip": 3482454,
+    "part-219-242.zip": 3415044,
+    "part-243-266.zip": 3548000,
+    "part-267-290.zip": 3485885,
+    "part-291-314.zip": 3413205,
+    "part-315-338.zip": 3430208,
+    "part-339-341.zip": 372319
+  },
+  "total_archive_bytes": 48040826,
+  "peak_process_KiB": 681460,
+  "cpu_seconds": {
+    "discover": 573.1948,
+    "cold_C": 151.5933,
+    "full_Lean_pipeline": 935.4656
+  },
+  "proof_stats": {
+    "trimmed_bytes": 123873998,
+    "max_conflicts": 15477,
+    "conflicts": 2926503,
+    "original_bytes": 495263547,
+    "lean_process_wall_total": 669.55986,
+    "lean_process_cpu_total": 621.03125,
+    "total_full_lrat_bytes": 2170908803
+  }
+}

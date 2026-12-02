@@ -1,0 +1,14 @@
+{
+  "status": "UNKNOWN",
+  "solver": "Glucose4",
+  "seconds": 4.0,
+  "cpu": 3.9844,
+  "elapsed": 4.0346,
+  "sha256": "7b1b113e8a402a5d538a5041ed5e1aaa3d941cccecef3132eb33e0551ad6e9e0",
+  "statistics": {
+    "restarts": 2069,
+    "conflicts": 341295,
+    "decisions": 1496646,
+    "propagations": 24904403
+  }
+}

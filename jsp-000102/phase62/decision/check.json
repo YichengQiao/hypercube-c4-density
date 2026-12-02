@@ -1,0 +1,157 @@
+{
+ "checked": {
+  "Q3": [
+   [
+    "none",
+    "atmost3",
+    3955
+   ],
+   [
+    "none",
+    "three-independent",
+    3832
+   ],
+   [
+    "forward",
+    "none",
+    1024
+   ],
+   [
+    "both",
+    "none",
+    256
+   ],
+   [
+    "both",
+    "both",
+    243
+   ]
+  ],
+  "Q4_columns": [
+   [
+    29,
+    7
+   ],
+   [
+    29,
+    7
+   ],
+   [
+    29,
+    7
+   ],
+   [
+    29,
+    7
+   ]
+  ],
+  "Q8": {
+   "near-A": {
+    "excess": [
+     88,
+     78
+    ],
+    "full_vertices": 0,
+    "full_pairs": 0,
+    "projected": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "pair": {
+    "excess": [
+     1,
+     0
+    ],
+    "full_vertices": 2,
+    "full_pairs": 1,
+    "projected": [
+     false,
+     false,
+     true,
+     true,
+     false
+    ]
+   },
+   "three-adj": {
+    "excess": [
+     2,
+     0
+    ],
+    "full_vertices": 3,
+    "full_pairs": 2,
+    "projected": [
+     false,
+     false,
+     true,
+     false,
+     false
+    ]
+   },
+   "three-independent": {
+    "excess": [
+     3,
+     0
+    ],
+    "full_vertices": 3,
+    "full_pairs": 0,
+    "projected": [
+     false,
+     false,
+     true,
+     true,
+     false
+    ]
+   },
+   "four": {
+    "excess": [
+     4,
+     0
+    ],
+    "full_vertices": 4,
+    "full_pairs": 0,
+    "projected": [
+     false,
+     false,
+     false,
+     true,
+     false
+    ]
+   },
+   "boundary-4": {
+    "excess": [
+     4,
+     88
+    ],
+    "full_vertices": 0,
+    "full_pairs": 0,
+    "projected": [
+     false,
+     false,
+     true,
+     true,
+     false
+    ]
+   },
+   "boundary-5": {
+    "excess": [
+     5,
+     88
+    ],
+    "full_vertices": 0,
+    "full_pairs": 0,
+    "projected": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  }
+ },
+ "cpu": 0.375
+}

@@ -1,0 +1,25 @@
+import Farkas62
+import Lean
+
+namespace CaseName
+private def lines (s : String) : List (List Int) :=
+  ((s.splitOn "\n").filter (fun l => !l.isEmpty)).map fun l=>(l.splitOn " ").map String.toInt!
+private def terms : List Int → List (Nat×Int)
+  | k::c::xs => (k.toNat,c)::terms xs
+  | _ => []
+private def row : List Int → Farkas62.Row
+  | b::w::xs => ⟨terms xs,b,w.toNat⟩
+  | _ => ⟨[],0,0⟩
+private def group : List Int → Farkas62.Group
+  | i::lo::hi::xs => ⟨i.toNat,lo,hi,xs⟩
+  | _ => ⟨0,0,0,[]⟩
+def rows := (lines (include_str "rows.txt")).map row
+def groups := (lines (include_str "groups.txt")).map group
+
+set_option maxRecDepth 100000
+set_option maxHeartbeats 3000000
+theorem verified : Farkas62.check rows groups=true := by native_decide
+theorem impossible (x : Nat→Int) : ¬ Farkas62.Feasible rows groups x :=
+  Farkas62.refute rows groups verified x
+#print axioms impossible
+end CaseName

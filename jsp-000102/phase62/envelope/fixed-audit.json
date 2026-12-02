@@ -1,0 +1,54 @@
+{
+  "checked": {
+    "2": {
+      "orbit_count": 3,
+      "labelled_families": 595,
+      "representatives_with_ideals": 3,
+      "ideals_priced_surviving": [
+        133380,
+        2800980,
+        0
+      ],
+      "labelled_ideals_priced_surviving": [
+        27395550,
+        575306550,
+        0
+      ]
+    },
+    "3": {
+      "orbit_count": 10,
+      "labelled_families": 6545,
+      "representatives_with_ideals": 7,
+      "ideals_priced_surviving": [
+        379,
+        114079,
+        0
+      ],
+      "labelled_ideals_priced_surviving": [
+        106610,
+        32089610,
+        0
+      ]
+    },
+    "4": {
+      "orbit_count": 38,
+      "labelled_families": 52360,
+      "representatives_with_ideals": 1,
+      "ideals_priced_surviving": [
+        1,
+        1631,
+        0
+      ],
+      "labelled_ideals_priced_surviving": [
+        105,
+        171255,
+        0
+      ]
+    }
+  },
+  "cost": {
+    "cpu": 0.601,
+    "elapsed": 1.504,
+    "peak_KiB": 104164
+  }
+}

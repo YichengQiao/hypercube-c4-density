@@ -1,0 +1,11 @@
+{
+  "checker_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "contradiction": {
+    "verified": true,
+    "exit": 0
+  },
+  "satisfiable": {
+    "verified": false,
+    "exit": 1
+  }
+}

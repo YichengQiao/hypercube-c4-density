@@ -1,0 +1,230 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "rows": {
+    "0": {
+      "output": "'EnvelopeCase00.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.373,
+      "sha256": {
+        "EnvelopeCase00.lean": "1d3b1a700df6c64c059e20368d0d738d131e3bb1aae3c1a8dd612192423ec038",
+        "groups.txt": "e0b61740801f89eace2d5e5e1fbabbf51597d43e3b7677d12de676aff48202b9",
+        "rows.txt": "7ee0f5ea62aadd8db9b27eb0814f168e8841a85efff3054d6e8b1c6d6fd5a28d"
+      }
+    },
+    "1": {
+      "output": "'EnvelopeCase01.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.329,
+      "sha256": {
+        "EnvelopeCase01.lean": "8b6026304b56c269235966aa732b9e39104066347717948db23f5d021dc701f5",
+        "groups.txt": "27146786ceec9e18ed0277edae67164698fcb83c810c39a57b9c67606f31ae8f",
+        "rows.txt": "4f7179686792c038d1d94152ac8efe6ce95d954257e8837f89a92ae353467b01"
+      }
+    },
+    "2": {
+      "output": "'EnvelopeCase02.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.233,
+      "sha256": {
+        "EnvelopeCase02.lean": "1ae83763ad0399b1c8ab0f430efeb25097d6ddb5673dca9153f67e79b6a75d74",
+        "groups.txt": "57f5654da39dc38998d9491b15fcd5cb462d33e0e3d0595605df4a7f36862788",
+        "rows.txt": "bb65b4cb3b11a3f7f007060b66a2dc2f112f183cc58276884ac06a9567ce22a5"
+      }
+    },
+    "3": {
+      "output": "'EnvelopeCase03.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.482,
+      "sha256": {
+        "EnvelopeCase03.lean": "4ad4f96f478c71575e5ef589fbab81513bae3155358ec087f099a5814a74a98a",
+        "groups.txt": "2bc831ffa7641e4b484dda74b8382d940588cf961bdaf07f03ad892ccd5e58d7",
+        "rows.txt": "fb24682ae804be1ea9fadbf5ebf6d6cbb65cc800e2e12cac33c513d5bee70ce1"
+      }
+    },
+    "4": {
+      "output": "'EnvelopeCase04.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.245,
+      "sha256": {
+        "EnvelopeCase04.lean": "20f3306e9bce12415dc93fe8dfab9eadecbd7758e739b36393d390dea95d35bb",
+        "groups.txt": "a277641702ec3d846721ef8d9f9a0f3eb978a49bc5df675641b8e5c2f2f5a3b3",
+        "rows.txt": "f7c6d7c6e56c125938d643e6b6403ff0f303618052ede9a66a05cf4f8866e998"
+      }
+    },
+    "5": {
+      "output": "'EnvelopeCase05.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.272,
+      "sha256": {
+        "EnvelopeCase05.lean": "d462683855518a03fd8e49d4897d4b2abfab47806e8a382c55a8b8d49c9c2a68",
+        "groups.txt": "46d7b6779f0d0a7565018ab81995f4066b626f9dc807a775b9155273f80fc33d",
+        "rows.txt": "04a6171680587bcc6aa7c558589c4b71a379a6a7fe502882bb2d390571e5bea1"
+      }
+    },
+    "6": {
+      "output": "'EnvelopeCase06.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.194,
+      "sha256": {
+        "EnvelopeCase06.lean": "173dd877212e90b19f6ab407b07b998d42d15d2db6dc0a3000ba114a73e2a779",
+        "groups.txt": "77b313afe9fea4d3b49a3ff5c990027685e7f76de24d8176906d6c09acd653db",
+        "rows.txt": "9e976085b25a068c1e85dc9f47e9d3699bd01795f464556d93b16c68b3a1c68d"
+      }
+    },
+    "7": {
+      "output": "'EnvelopeCase07.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.093,
+      "sha256": {
+        "EnvelopeCase07.lean": "8c8e516e9394f4d8c226b185a74aae3965fe81aa355e43a7fde4d75933eed9e1",
+        "groups.txt": "d746114ececff276e6520a01e6bb50064bcea7847e7016bb46b3a7401e012687",
+        "rows.txt": "802ee35352cf2c6fd153cca6c5220deb1328fb1586edc5021c254d41f3885ee7"
+      }
+    },
+    "8": {
+      "output": "'EnvelopeCase08.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.212,
+      "sha256": {
+        "EnvelopeCase08.lean": "b5cb84dd8c82bb856626d5c6f927dd5dd033d9c54c815269935f6d920746f8ca",
+        "groups.txt": "adfcae3b21e66568b9289bc94bb9e7a994091f597f60fd8375d22a838e4e6fda",
+        "rows.txt": "9df125cde88abef5882e46d4b10d20678c7cec1615c43f656d1c1875a7322c38"
+      }
+    },
+    "9": {
+      "output": "'EnvelopeCase09.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.315,
+      "sha256": {
+        "EnvelopeCase09.lean": "bcc592c3a652fb3df1a22d9d60a8a8d2bf9aeacd48b51ccbb5a3adcb8e939856",
+        "groups.txt": "7aff719cdeec11127a11bcab276acf731b52670aa9747aa1a9dcb4273ff0e910",
+        "rows.txt": "557a3f0bc7bbe389cac980955a14a634acd572aa7ed69444f5c215035a13ff7d"
+      }
+    },
+    "10": {
+      "output": "'EnvelopeCase10.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.233,
+      "sha256": {
+        "EnvelopeCase10.lean": "31b1baf649209d541dab66758ccdddeca459f573cf62a847c98de358c1f03b37",
+        "groups.txt": "9fb199ea1003d1f9d75895578fea5e816fcb17867551d0d901316ac3b66c08e2",
+        "rows.txt": "276a521925ab8ec95fa221f5d54741dea16adbc8cc558aa8ae9fc6fdcc3e8d61"
+      }
+    },
+    "11": {
+      "output": "'EnvelopeCase11.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.322,
+      "sha256": {
+        "EnvelopeCase11.lean": "69beef276bde989face15aaa575b8e5ec78c82e77071915e9d7ff81e03682f61",
+        "groups.txt": "87b7846270782e493146cce7bdb6dba61ac732e2270190be5a799a02d7760bd2",
+        "rows.txt": "2c434043b3ebb5d7de6a6e62d4be878ce0421b72d980aba22315fd660e760916"
+      }
+    },
+    "12": {
+      "output": "'EnvelopeCase12.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.249,
+      "sha256": {
+        "EnvelopeCase12.lean": "4eaf3fb809b67798ce7d0f93e7207611789f79d0ac7b7035433d2a5d5e0dbd02",
+        "groups.txt": "fa0588609c06564ee97ccc535a96fb80ac9a8c9c93dff24cf836ab1682694fb0",
+        "rows.txt": "4a105d66ba743a179bbb40c24d11c7998c6cceafb7f821adc027714eca320c43"
+      }
+    },
+    "13": {
+      "output": "'EnvelopeCase13.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.235,
+      "sha256": {
+        "EnvelopeCase13.lean": "da2d0aa4461a5702e4870f4b04410b06f17dc6dcc459765c7a85c24b123dd0cb",
+        "groups.txt": "48beaef3a0b78bd500877e0c9bf8baf2b3de8020affe2966ab6b85879d66e796",
+        "rows.txt": "e3adedadeee1bdf1da864a8863f49556f051126cfaa23d542869e4f294790e10"
+      }
+    },
+    "14": {
+      "output": "'EnvelopeCase14.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.189,
+      "sha256": {
+        "EnvelopeCase14.lean": "07eabc3f634e01a128f2ea0ec7b253c6d6719d34d9a11844fcc538fa8cdc98ff",
+        "groups.txt": "b3863fbddf397259cca1df51295097a341cb08dbf1ac45ef4335849060013183",
+        "rows.txt": "a8e2db40e24d5ddca5768af21f4be3157b82532114b345875ec6da5dfebdc385"
+      }
+    },
+    "15": {
+      "output": "'EnvelopeCase15.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.163,
+      "sha256": {
+        "EnvelopeCase15.lean": "3f4d6ba6c88c8bc403545e934ae071bc09ebf00a090e50b800cc9310ab3e2d6f",
+        "groups.txt": "720e115d0855993ccb95a49fe95381d983a40d01335e0eeec650fa79716401fe",
+        "rows.txt": "2a9a22f219fad0983f8b550d94d1490c13d7d5508bfb3aa21104af7c3e9e996a"
+      }
+    },
+    "16": {
+      "output": "'EnvelopeCase16.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.254,
+      "sha256": {
+        "EnvelopeCase16.lean": "fd5944ca81dfe714b9f3570db64e063c157597fdeae2037efa983ed18d9a1e53",
+        "groups.txt": "4c2bf43ca79a202c706d783286ae641a1a772d3d3250790392e63185c98fcb7f",
+        "rows.txt": "123fb1cffd4bfe479a242da3f1570b470841becec5ba4976c1a21792104dd0e2"
+      }
+    },
+    "17": {
+      "output": "'EnvelopeCase17.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.28,
+      "sha256": {
+        "EnvelopeCase17.lean": "c7f5994988b15199c90c1b299c9ed48a4f9b9c39327933a0d735fbfb463d3594",
+        "groups.txt": "010fcb7df52398c65ac77459815477fc80a878bb178e676a26ff0b0c0128ac22",
+        "rows.txt": "c35d91827b6ca6c0d2ed95d3238eab8253a83c0bf16a97b79b7eda3063a7ea25"
+      }
+    },
+    "18": {
+      "output": "'EnvelopeCase18.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.243,
+      "sha256": {
+        "EnvelopeCase18.lean": "23b0636ebc06a93cd12ea0a3deba1c506cc87e42663eb4b95454135f4cbea3b0",
+        "groups.txt": "4d4a020097e6efc32958c826699f4860d954e4b218dd0c302bb8cc16cbf33ed3",
+        "rows.txt": "02a46db1a75ade9baf34020fb4fc29573f5f36235ccc340a306d9b37f64a2f5f"
+      }
+    },
+    "19": {
+      "output": "'EnvelopeCase19.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.224,
+      "sha256": {
+        "EnvelopeCase19.lean": "e2683641a4f93904f6caebb5c41a36bd623bc8977204dc55be345a7824b066c1",
+        "groups.txt": "53d8168f48d8b4dfb029c85bfa63dd87fc9ebe60e2814a665f1cfc73ced4b01f",
+        "rows.txt": "4a3d33c5dbe05ed963b6054eeb9a8714efb5632c86d1bc602ca5d7ce4235029e"
+      }
+    },
+    "20": {
+      "output": "'EnvelopeCase20.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.322,
+      "sha256": {
+        "EnvelopeCase20.lean": "7dc0a2ab27c3f6b7673c898d8bbe00f263216c415b2357b818559b01e7581abb",
+        "groups.txt": "7ef1d5bdd31b35593b1dc415eb3040dc77462dec542a5d94adf7cc1d79868a00",
+        "rows.txt": "e2e8cff4973cdd446a9e237a7543051d251b2fb9f8a39ccf417813fea7630b91"
+      }
+    },
+    "21": {
+      "output": "'EnvelopeCase21.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.318,
+      "sha256": {
+        "EnvelopeCase21.lean": "e59be8579853a277eb8233a76c368b81f4398f548ee9c3bb467f44d676602e9c",
+        "groups.txt": "7777548af55e1ab27d6a080d02123ce21da3928a5303f59b9d718f4ff89e1f44",
+        "rows.txt": "75156470d19020eef54074b905a65dc8bac9d0dfeb089035b946d5adb4e5ea3e"
+      }
+    },
+    "22": {
+      "output": "'EnvelopeCase22.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.151,
+      "sha256": {
+        "EnvelopeCase22.lean": "e68682f578ff03ed0ee1e07e76af8fa3d80ac5a301eb08cf22037edd3177c155",
+        "groups.txt": "a6e8a5bb6687753d2ea85a585ff6488c327f46f5430824cc0f75d9ae01ca5f46",
+        "rows.txt": "07798c1dcea9d6535caf0a2f55d39bde31eb5eeb58101403b272edcb233701a5"
+      }
+    },
+    "23": {
+      "output": "'EnvelopeCase23.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "wall_s": 1.147,
+      "sha256": {
+        "EnvelopeCase23.lean": "4240353e9ec69a8e026277ae5ae92e2fb9e3facbae6ac776561a87d7b39e39df",
+        "groups.txt": "f0fd838c8e9f4244e40fd148ef64eabf1ab0cd11a6e0ea395735678f59134db6",
+        "rows.txt": "a645173bb9b1db444a2e64732c991baa25ad6455da0d56564695934b7d466bdb"
+      }
+    }
+  },
+  "generic": {
+    "output": "'Farkas62.refute' depends on axioms: [propext, Quot.sound]",
+    "wall_s": 0.932
+  },
+  "all_charts": {
+    "output": "'FourEdits62.all_infeasible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "wall_s": 1.321
+  },
+  "wall_s": 32.924
+}

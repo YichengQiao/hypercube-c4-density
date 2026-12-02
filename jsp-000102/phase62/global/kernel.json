@@ -1,0 +1,42 @@
+{
+ "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "rows": [
+  {
+   "module": "Full62",
+   "source_sha256": "14986dd247416cbf51505a02927ffc40bc67819a315e13aed2fe62503f926edb",
+   "axioms": [
+    "'Full62.full_iff_degree_eight' depends on axioms: [propext, Quot.sound]",
+    "'Full62.disjointCharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.neighborBudget' depends on axioms: [propext, Quot.sound]",
+    "'Full62.one' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "cpu_seconds": 53.969,
+   "wall_seconds": 54.592,
+   "max_rss_KiB": null
+  },
+  {
+   "module": "Lift62",
+   "source_sha256": "a23582840d0e90fe03ced2394e429609e6c0c27b26642bf9dd5167af50bab0f1",
+   "axioms": [
+    "'Lift62.chargeIdentity' depends on axioms: [propext, Quot.sound]",
+    "'Lift62.budget_of_six' depends on axioms: [propext, Quot.sound]",
+    "'Lift62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "cpu_seconds": 14.234,
+   "wall_seconds": 14.311,
+   "max_rss_KiB": null
+  },
+  {
+   "module": "Leaf62",
+   "source_sha256": "1eef9fedcfe24e18381f0d0e9ab26da244b137a756f00cc53cc605c20cb541dd",
+   "axioms": [
+    "'Leaf62.side' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Leaf62.atMostOneLeaf' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "cpu_seconds": 0.766,
+   "wall_seconds": 0.837,
+   "max_rss_KiB": null
+  }
+ ]
+}

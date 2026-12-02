@@ -1,0 +1,210 @@
+{
+  "allcaps-A.edges": {
+    "edges": 683,
+    "squares": 18,
+    "directions": [
+      85,
+      88,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85
+    ],
+    "min_extra_by_axis": [
+      66,
+      71,
+      65,
+      68,
+      65,
+      67,
+      69,
+      64
+    ],
+    "full_vertices": 0,
+    "adjacent_full_pairs": 0
+  },
+  "best-z0.edges": {
+    "edges": 683,
+    "squares": 6,
+    "directions": [
+      88,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85
+    ],
+    "min_extra_by_axis": [
+      71,
+      64,
+      65,
+      63,
+      65,
+      68,
+      69,
+      65
+    ],
+    "full_vertices": 0,
+    "adjacent_full_pairs": 0
+  },
+  "best-z9.edges": {
+    "edges": 683,
+    "squares": 11,
+    "directions": [
+      88,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85
+    ],
+    "min_extra_by_axis": [
+      71,
+      64,
+      65,
+      65,
+      65,
+      67,
+      69,
+      64
+    ],
+    "full_vertices": 0,
+    "adjacent_full_pairs": 0
+  },
+  "capped-A.edges": {
+    "edges": 683,
+    "squares": 12,
+    "directions": [
+      88,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85
+    ],
+    "min_extra_by_axis": [
+      71,
+      64,
+      65,
+      65,
+      65,
+      67,
+      69,
+      64
+    ],
+    "full_vertices": 0,
+    "adjacent_full_pairs": 0
+  },
+  "repaired.edges": {
+    "edges": 683,
+    "squares": 11,
+    "directions": [
+      88,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85
+    ],
+    "min_extra_by_axis": [
+      71,
+      64,
+      65,
+      65,
+      65,
+      67,
+      69,
+      64
+    ],
+    "full_vertices": 0,
+    "adjacent_full_pairs": 0
+  },
+  "source-legal.edges": {
+    "edges": 682,
+    "squares": 0,
+    "directions": [
+      86,
+      84,
+      86,
+      86,
+      86,
+      86,
+      84,
+      84
+    ],
+    "min_extra_by_axis": [
+      67,
+      66,
+      67,
+      64,
+      68,
+      65,
+      61,
+      62
+    ],
+    "full_vertices": 0,
+    "adjacent_full_pairs": 0
+  },
+  "source-one.edges": {
+    "edges": 683,
+    "squares": 1,
+    "directions": [
+      85,
+      88,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85
+    ],
+    "min_extra_by_axis": [
+      64,
+      71,
+      65,
+      65,
+      65,
+      67,
+      69,
+      64
+    ],
+    "full_vertices": 0,
+    "adjacent_full_pairs": 0
+  },
+  "source-twentytwo.edges": {
+    "edges": 683,
+    "squares": 22,
+    "directions": [
+      85,
+      85,
+      85,
+      85,
+      85,
+      85,
+      88,
+      85
+    ],
+    "min_extra_by_axis": [
+      65,
+      66,
+      68,
+      67,
+      64,
+      66,
+      62,
+      65
+    ],
+    "full_vertices": 0,
+    "adjacent_full_pairs": 0
+  }
+}
