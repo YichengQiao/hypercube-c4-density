@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this release and the upstream papers used in the result you reference."
+type: software
+title: "Local restrictions and edge density in square-free hypercubes"
+authors:
+  - family-names: "qiao"
+    given-names: "yicheng"
+version: "1.0.0"
+date-released: "2026-12-03"
+repository-code: "https://github.com/YichengQiao/hypercube-c4-density"
+url: "https://github.com/YichengQiao/hypercube-c4-density/releases/tag/v1.0.0"
+keywords:
+  - extremal graph theory
+  - hypercube
+  - four-cycles
+  - Turán density
+  - Lean
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "qiao"
+      given-names: "yicheng"
+  title: "Local restrictions and edge density in square-free hypercubes"
+  year: 2026
+  date-published: "2026-12-03"
+  url: "https://github.com/YichengQiao/hypercube-c4-density/blob/v1.0.0/paper/paper.pdf"

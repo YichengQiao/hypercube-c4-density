@@ -1,0 +1,167 @@
+{
+  "checked": {
+    "35-normal": {
+      "boards": 200256,
+      "terminal_at_first_bound": 173745,
+      "charged_nodes": 428214,
+      "external_options": 0,
+      "immediate_exclusions": 0,
+      "per_seed_sha256": "30bd54bfbc59408d771c999490dbc868eb33ffd71f2f35028ee7ec3d2a9d043b"
+    },
+    "35-spike": {
+      "boards": 200256,
+      "terminal_at_first_bound": 1582009,
+      "charged_nodes": 1641212,
+      "external_options": 34243776,
+      "immediate_exclusions": 32651542,
+      "per_seed_sha256": "150bf216f8602051c906a7e65c2e9689d284d129f20c7274832346e74208fe20"
+    },
+    "35-erase": {
+      "boards": 200256,
+      "terminal_at_first_bound": 55063150,
+      "charged_nodes": 60940988,
+      "external_options": 68287296,
+      "immediate_exclusions": 12247940,
+      "per_seed_sha256": "cc08e961aabde13d51d40ec0a83f30ba56e672a676deaa69817d06b71c746b1b"
+    },
+    "44-normal": {
+      "boards": 125160,
+      "terminal_at_first_bound": 101806,
+      "charged_nodes": 195898,
+      "external_options": 0,
+      "immediate_exclusions": 0,
+      "per_seed_sha256": "1969389070af6dcda6189a2772cdb78bd56914f31738fff1a706331b354eb918"
+    },
+    "44-spike": {
+      "boards": 125160,
+      "terminal_at_first_bound": 575377,
+      "charged_nodes": 576312,
+      "external_options": 21402360,
+      "immediate_exclusions": 20826744,
+      "per_seed_sha256": "4130b3a556ff479a1e30714f5eea7252ac0c8808a843461adbb740ff72377c2e"
+    },
+    "44-erase": {
+      "boards": 125160,
+      "terminal_at_first_bound": 39545854,
+      "charged_nodes": 39719680,
+      "external_options": 42679560,
+      "immediate_exclusions": 3090224,
+      "per_seed_sha256": "5673036061f33adab3eca8f68aa1edc67e86e4109d31417142feb751c0850117"
+    },
+    "scope_boards": 325416,
+    "scope_single_exterior": 166612992,
+    "independent": {
+      "base_boards": 325416,
+      "exterior_trials": 12352,
+      "deletion_trials": 6188,
+      "nodes": 1377176
+    },
+    "controls": {
+      "walk": [
+        [
+          679,
+          21,
+          3,
+          "35",
+          74,
+          [
+            3,
+            298,
+            18,
+            1473,
+            0
+          ]
+        ],
+        [
+          682,
+          0,
+          0,
+          "35",
+          2,
+          [
+            0,
+            301,
+            0,
+            1491,
+            0
+          ]
+        ]
+      ],
+      "final_histogram": [
+        0,
+        301,
+        0,
+        1491,
+        0
+      ],
+      "marked_repair": {
+        "erase": [
+          50,
+          [
+            "35",
+            46,
+            81,
+            2,
+            682,
+            [
+              0,
+              301,
+              0,
+              1491,
+              0
+            ]
+          ]
+        ],
+        "spike": [
+          182,
+          [
+            "35",
+            1,
+            1,
+            0,
+            682,
+            [
+              0,
+              301,
+              0,
+              1491,
+              0
+            ]
+          ]
+        ]
+      },
+      "excluded_edges": [
+        [
+          83,
+          87
+        ],
+        [
+          113,
+          117
+        ]
+      ],
+      "inserted_edge": [
+        81,
+        85
+      ],
+      "repair_seed": 6,
+      "rejects_full_square": true
+    }
+  },
+  "cost": {
+    "main_process_cpu_s": 0.093398571,
+    "child_cpu_this_command_s": 4.232999,
+    "wall_s": 6.4311150159919634,
+    "peak_child_KiB": 152944,
+    "runs_cpu_s": {
+      "35-normal": 0.883424,
+      "35-spike": 3.303862,
+      "35-erase": 19.422746,
+      "44-normal": 0.348666,
+      "44-spike": 1.241315,
+      "44-erase": 6.966493,
+      "independent": 2.07938
+    },
+    "primary_reused_from_separate_full_run": true
+  }
+}

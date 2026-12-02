@@ -1,0 +1,32 @@
+{
+ "checked": {
+  "orbits": [
+   3840,
+   7680,
+   3840
+  ],
+  "labels": 15360,
+  "maximum": 8,
+  "groups": [
+   {
+    "root": "0x966969969669699696696996e77d7ddb7bbebeeddee7e77b",
+    "maximum": 8,
+    "witness": "0xbddbdbe7dbe7e77e6996966996696996699696699669699669969669966969967eebebbde77d7ddbedd7d77b7bbebeedb77e7eeddee7e77b",
+    "nodes": 43
+   },
+   {
+    "root": "0x966969969669699696696996e77d7dde7bbebee7dee7e77d",
+    "maximum": 8,
+    "witness": "0xbddbdbe7dbe7e7bd6996966996696996699696699669699669969669966969967eebebb7e77d7ddeedd7d77e7bbebee7b77e7eebdee7e77d",
+    "nodes": 43
+   },
+   {
+    "root": "0x966969969669699696696996e77d7ddbdeebebb77bbdbdde",
+    "maximum": 8,
+    "witness": "0xdbbdbd7ebd7e7ee76996966996696996699696699669699669969669966969967eebebbde77d7ddbb77d7ddedeebebb7eddbdbb77bbdbdde",
+    "nodes": 44
+   }
+  ]
+ },
+ "cpu_s": 0.433622114
+}

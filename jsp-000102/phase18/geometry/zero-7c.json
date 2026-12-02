@@ -1,0 +1,13 @@
+{
+ "checked": {
+  "stats": {
+   "roots": 18,
+   "nodes": 1122,
+   "partial": 227,
+   "one_per_axis": 5862
+  },
+  "rows": []
+ },
+ "cpu_s": 2.3945653559999998,
+ "wall_s": 2.4089021679828875
+}

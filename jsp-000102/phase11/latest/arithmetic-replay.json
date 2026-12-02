@@ -1,0 +1,11 @@
+{
+  "labelled_c4free_q4": 1226436381,
+  "V5_from_published_incidence": 86291393953281464386203777082,
+  "I_from_U5_and_V5": 86291393953281818071958295771,
+  "integer_coverage_margins": [
+    2197796024680,
+    2364389804371,
+    101888306934
+  ],
+  "cpu_seconds": 0.34375
+}

@@ -1,0 +1,128 @@
+{
+  "archive_sha256": "0b5046244a2231276a2e1dbdefbc81ee9d83ab10d06a95c65b80472440cbd549",
+  "commands": [
+    {
+      "command": "phase55/window/window.py zero",
+      "cpu_s": 17.1,
+      "wall_s": 17.12,
+      "peak_child_kib": 71052,
+      "stdout_sha256": "88d2d0066eb2e3b504b3ef1f51bf168069f328fbd246452449b55c3c7bdcdab0"
+    },
+    {
+      "command": "phase55/window/window.py one",
+      "cpu_s": 6.45,
+      "wall_s": 6.955,
+      "peak_child_kib": 266000,
+      "stdout_sha256": "5e0dd68c907f063bf82dd03a820d16fe63421754a68b85549e6b8e0b3f6df9c9"
+    },
+    {
+      "command": "phase55/window/window.py two",
+      "cpu_s": 10.36,
+      "wall_s": 10.379,
+      "peak_child_kib": 133640,
+      "stdout_sha256": "324e4e4f2c3e292ae8cc2cb06c0b077ebfcb6882d6d5f55dba200bd25a4eb68a"
+    },
+    {
+      "command": "phase55/window/catalogue.py",
+      "cpu_s": 2.13,
+      "wall_s": 2.143,
+      "peak_child_kib": 72264,
+      "stdout_sha256": "93fb8c7051c03857deddd31707c7754e3c4c75dcea1f8a9100a3b1d4202a34a1"
+    },
+    {
+      "command": "phase55/flat/window_audit.py",
+      "cpu_s": 22.9,
+      "wall_s": 22.92,
+      "peak_child_kib": 73852,
+      "stdout_sha256": "d9183140cd22c17127385434d992414e8dd4f10ab04e0371a86eb0e2ec7dba2a"
+    },
+    {
+      "command": "phase55/window/Physical96.lean",
+      "cpu_s": 0.0,
+      "wall_s": 10.562,
+      "peak_child_kib": 848,
+      "stdout_sha256": "7dd0df7233a6a0b7d7051b721b5867cd738e5d7c2c59eca818982a76d02c7733",
+      "axioms": [
+        "'Physical96.gridSize' depends on axioms: [propext]",
+        "'Physical96.edgeCount' depends on axioms: [propext]",
+        "'Physical96.clean' depends on axioms: [propext]",
+        "'Physical96.twelveFacets' depends on axioms: [propext]"
+      ]
+    },
+    {
+      "command": "phase55/flat/flat.py",
+      "cpu_s": 0.37,
+      "wall_s": 0.381,
+      "peak_child_kib": 15976,
+      "stdout_sha256": "ae8ece4380ab3737fd1dbe2e1ca1f7c8a39cf37d29869d9406f622f0a31463a1"
+    },
+    {
+      "command": "phase55/flat/alternative.py",
+      "cpu_s": 0.48,
+      "wall_s": 0.492,
+      "peak_child_kib": 14576,
+      "stdout_sha256": "b11a7820e60e97ac2cdb8f4f1c0b37c6a5a711334542fb33a700e638006fc840"
+    },
+    {
+      "command": "phase55/flat/gap.py",
+      "cpu_s": 8.97,
+      "wall_s": 9.465,
+      "peak_child_kib": 129140,
+      "stdout_sha256": "45e8ca8aa1081468236d286f65d7c6c7febc71382cb67cff7d66800bf0c9e6fc"
+    },
+    {
+      "command": "phase55/flat/mixed.py",
+      "cpu_s": 3.43,
+      "wall_s": 3.962,
+      "peak_child_kib": 121420,
+      "stdout_sha256": "fcb1efa5c166f0fb2ba6e89b3286954478722fd0434f087a702e79092b8639b2"
+    },
+    {
+      "command": "phase55/bound/reprice.py",
+      "cpu_s": 1.34,
+      "wall_s": 1.346,
+      "peak_child_kib": 49752,
+      "stdout_sha256": "734e2c38fd8063fbeb531d2b5677cbdce81c77c6706576bd1461dcb269ab56ac"
+    },
+    {
+      "command": "phase55/bound/floor.py",
+      "cpu_s": 0.06,
+      "wall_s": 0.065,
+      "peak_child_kib": 13008,
+      "stdout_sha256": "0c15e21f5ea68ce28f29697199be020bdd8ce96b6fc6010bed985c461c7041a8"
+    },
+    {
+      "command": "phase55/bound/terminal.py",
+      "cpu_s": 4.87,
+      "wall_s": 5.496,
+      "peak_child_kib": 175648,
+      "stdout_sha256": "41f1634026f1972b39f758bdf49fd53bdf1d4fb2bf6f35b8a0789079da2c45ed"
+    },
+    {
+      "command": "phase55/bound-audit/check.py",
+      "cpu_s": 5.01,
+      "wall_s": 5.653,
+      "peak_child_kib": 176096,
+      "stdout_sha256": "c9eab1e06882151b203a27e4ca6fbf9e96a2302c7e10a1ea001b40bbb21fbe82"
+    },
+    {
+      "command": "phase55/labels/replay.py --four",
+      "cpu_s": 10.79,
+      "wall_s": 11.286,
+      "peak_child_kib": 181068,
+      "stdout_sha256": "9c505cc5bf58b629e7dce2807a6455bca2647bfc24da096296f146fcd97dfbfc"
+    },
+    {
+      "command": "phase55/build/replay.py",
+      "cpu_s": 74.93,
+      "wall_s": 88.001,
+      "peak_child_kib": 153000,
+      "stdout_sha256": "2be5d8ae1ca2315b542664af118a0add85fc52be24abc092003e39c696d58b86"
+    }
+  ],
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "accounting": "WSL CPU and maximum child RSS. Windows Lean contributes wall time only.",
+  "math_cpu_s": 169.19,
+  "wall_s": 216.07,
+  "peak_child_kib": 266000
+}

@@ -1,0 +1,337 @@
+[
+ {
+  "word": "0x2bbdbdd6c66b6bbd6ad6d6bdd4bdbd6bd643bdd6bdd66bbdd6bdbd6bbd6b6b52977ee1177ee9977edbb26ddbb26ddbb67ee9977ee9877ee8",
+  "frontier": [
+   {
+    "lateral_at_least": 0,
+    "eligible": 24,
+    "witness": "0x177e7ee9c997977e95e9e97ee87e7e97e9837ee97ee9977ee97e7e977e9797a16bbdd22bbdd66bbde7719ee7719ee77900000000000000003ffcfcc3c33f3ffcfcc3c03f3ffcfcc0"
+   },
+   {
+    "lateral_at_least": 1,
+    "eligible": 24,
+    "witness": "0x177e7ee9c997977e95e9e97ee87e7e97e9837ee97ee9977ee97e7e977e9797a16bbdd22bbdd66bbde7719ee7719ee77900000000000000003ffcfcc3c33f3ffcfcc3c03f3ffcfcc0"
+   },
+   {
+    "lateral_at_least": 2,
+    "eligible": 24,
+    "witness": "0x177e7ee9c997977e95e9e97ee87e7e97e9837ee97ee9977ee97e7e977e9797a16bbdd22bbdd66bbde7719ee7719ee77900000000000000003ffcfcc3c33f3ffcfcc3c03f3ffcfcc0"
+   }
+  ],
+  "lateral_nodes": [
+   1,
+   14,
+   7
+  ],
+  "eligible_nodes": [
+   16,
+   14,
+   7
+  ]
+ },
+ {
+  "word": "0x69969669a5696996966969966996936c699696699669699669939669933369965996555996696996977f69977fff977ffdd6fffdd669fdd6",
+  "frontier": [
+   {
+    "lateral_at_least": 0,
+    "eligible": 40,
+    "witness": "0x966969964b969669499696699669699696694996699696699669499669939669b6690bb66996966969971669977f69974229144229960229effbfbb64eefeffbfbb6b669fffbfbb6"
+   },
+   {
+    "lateral_at_least": 1,
+    "eligible": 40,
+    "witness": "0x966969964b969669499696699669699696694996699696699669499669939669b6690bb66996966969971669977f69974229144229960229effbfbb64eefeffbfbb6b669fffbfbb6"
+   },
+   {
+    "lateral_at_least": 2,
+    "eligible": 40,
+    "witness": "0x966969964b969669499696699669699696694996699696699669499669939669b6690bb66996966969971669977f69974229144229960229effbfbb64eefeffbfbb6b669fffbfbb6"
+   },
+   {
+    "lateral_at_least": 3,
+    "eligible": 35,
+    "witness": "0x9569699605959669099696699669699656590a56599655599669099669939669006900a66996966969971669977f6997fffd3ffffdd6fffda669599609a6565969969669a6695996"
+   }
+  ],
+  "lateral_nodes": [
+   1,
+   54,
+   125,
+   2
+  ],
+  "eligible_nodes": [
+   8,
+   89,
+   165,
+   37
+  ]
+ },
+ {
+  "word": "0x7ae9e997977e7ee9e997937e977e7ee9b6db5b6ddb6c6d96b66d5bb6dbb66ddad66b6bbd6bbc3dd66ee9977e977ee996975e7ee97ee96997",
+  "frontier": [
+   {
+    "lateral_at_least": 0,
+    "eligible": 29,
+    "witness": "0xa197937e7ae9e996937e32e97ae9e99669b6b2dab2c8da6869dbb269b268daa0a996962a96282aa889876ee96ee88668c996975e96485ec8937e32e97ae9e9977ae9e9966997937e"
+   },
+   {
+    "lateral_at_least": 1,
+    "eligible": 29,
+    "witness": "0xa197937e7ae9e996937e32e97ae9e99669b6b2dab2c8da6869dbb269b268daa0a996962a96282aa889876ee96ee88668c996975e96485ec8937e32e97ae9e9977ae9e9966997937e"
+   },
+   {
+    "lateral_at_least": 2,
+    "eligible": 29,
+    "witness": "0xa197937e7ae9e996937e32e97ae9e99669b6b2dab2c8da6869dbb269b268daa0a996962a96282aa889876ee96ee88668c996975e96485ec8937e32e97ae9e9977ae9e9966997937e"
+   }
+  ],
+  "lateral_nodes": [
+   1,
+   26,
+   32
+  ],
+  "eligible_nodes": [
+   132,
+   67,
+   61
+  ]
+ },
+ {
+  "word": "0x97686897689797d79768689768979768bf686897689797689768689769979768966666696669699c966666696669699cf88e8eef8eefeff6",
+  "frontier": [
+   {
+    "lateral_at_least": 0,
+    "eligible": 36,
+    "witness": "0x689797d797d768006997976897686800689797689768680068979768976868006669699c699c9cc06669699c699c9cc08eefeff6eff6f66097686897689797d7689797689768d700"
+   },
+   {
+    "lateral_at_least": 1,
+    "eligible": 36,
+    "witness": "0x689797d797d768006997976897686800689797689768680068979768976868006669699c699c9cc06669699c699c9cc08eefeff6eff6f66097686897689797d7689797689768d700"
+   },
+   {
+    "lateral_at_least": 2,
+    "eligible": 36,
+    "witness": "0x689797d797d768006997976897686800689797689768680068979768976868006669699c699c9cc06669699c699c9cc08eefeff6eff6f66097686897689797d7689797689768d700"
+   },
+   {
+    "lateral_at_least": 3,
+    "eligible": 36,
+    "witness": "0x689797d797d768006997976897686800689797689768680068979768976868006669699c699c9cc06669699c699c9cc08eefeff6eff6f66097686897689797d7689797689768d700"
+   }
+  ],
+  "lateral_nodes": [
+   1,
+   40,
+   175,
+   218
+  ],
+  "eligible_nodes": [
+   33,
+   489,
+   993,
+   681
+  ]
+ },
+ {
+  "word": "0x977f69977fff977f68809669977f6996966869976997966869969669966969966996966996b969966956966956d56956e9fe96e9febfe9fe",
+  "frontier": [
+   {
+    "lateral_at_least": 0,
+    "eligible": 39,
+    "witness": "0x69971669977f6997966869966997166969969669166969969669699669169669966969966946966956556956d55d56d5fe7fe9febf3bfebf9669199669969669b99616b99669b996"
+   },
+   {
+    "lateral_at_least": 1,
+    "eligible": 39,
+    "witness": "0x69971669977f6997966869966997166969969669166969969669699669169669966969966946966956556956d55d56d5fe7fe9febf3bfebf9669199669969669b99616b99669b996"
+   },
+   {
+    "lateral_at_least": 2,
+    "eligible": 39,
+    "witness": "0x69971669977f6997966869966997166969969669166969969669699669169669966969966946966956556956d55d56d5fe7fe9febf3bfebf9669199669969669b99616b99669b996"
+   },
+   {
+    "lateral_at_least": 3,
+    "eligible": 35,
+    "witness": "0x7fff977ffffc7fff970069966800966969809668967f6994976800806897fc7f9669689669969469966968966956946996e96896e9fe96e969969669807c6897966969967f809768"
+   }
+  ],
+  "lateral_nodes": [
+   1,
+   47,
+   74,
+   1
+  ],
+  "eligible_nodes": [
+   6,
+   47,
+   113,
+   36
+  ]
+ },
+ {
+  "word": "0xbd4242bd42bdbd42bd4242bd42bdbd42bdfd42bd42bdbd4242bdbdbdbdbdbd427ae7e77ee77e7ee4e37e7ee77ee7e774b5dbdbbddbbdbdd8",
+  "frontier": [
+   {
+    "lateral_at_least": 0,
+    "eligible": 36,
+    "witness": "0xbdbd42bd4242bd00bdbdfdbd4242bd0002bdfdbdfd42bd004242bd42bdbdbd037a7ae77ae7e77e0ae3e37ee37e7ee703b5b5dbb5dbdbbd00bdbd42bd4242bdbd4242bd42bdbd42"
+   },
+   {
+    "lateral_at_least": 1,
+    "eligible": 36,
+    "witness": "0xbdbd42bd4242bd00bdbdfdbd4242bd0002bdfdbdfd42bd004242bd42bdbdbd037a7ae77ae7e77e0ae3e37ee37e7ee703b5b5dbb5dbdbbd00bdbd42bd4242bdbd4242bd42bdbd42"
+   },
+   {
+    "lateral_at_least": 2,
+    "eligible": 36,
+    "witness": "0xbdbd42bd4242bd00bdbdfdbd4242bd0002bdfdbdfd42bd004242bd42bdbdbd037a7ae77ae7e77e0ae3e37ee37e7ee703b5b5dbb5dbdbbd00bdbd42bd4242bdbd4242bd42bdbd42"
+   },
+   {
+    "lateral_at_least": 3,
+    "eligible": 36,
+    "witness": "0xbdbd42bd4242bd00bdbdfdbd4242bd0002bdfdbdfd42bd004242bd42bdbdbd037a7ae77ae7e77e0ae3e37ee37e7ee703b5b5dbb5dbdbbd00bdbd42bd4242bdbd4242bd42bdbd42"
+   }
+  ],
+  "lateral_nodes": [
+   1,
+   97,
+   138,
+   27
+  ],
+  "eligible_nodes": [
+   1,
+   128,
+   138,
+   63
+  ]
+ },
+ {
+  "word": "0xbd4242bd42bdbd42bd4242bd42bdbd96bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7eeeee7e7ee77ee7e777bbdbdbbddbbdbddd",
+  "frontier": [
+   {
+    "lateral_at_least": 0,
+    "eligible": 35,
+    "witness": "0x2bdbd42bd4242bd02bdbd42bd4242bd02bdbd42bd4242bdbd4242bd42bdbdbda37a7ae77ae7e77e3ae3e37ee37e7ee753b5b5dbb5dbdbbdbd02bdfdbdfd42bdbdfd42bd42bdbd42"
+   },
+   {
+    "lateral_at_least": 1,
+    "eligible": 35,
+    "witness": "0x2bdbd42bd4242bd02bdbd42bd4242bd02bdbd42bd4242bdbd4242bd42bdbdbda37a7ae77ae7e77e3ae3e37ee37e7ee753b5b5dbb5dbdbbdbd02bdfdbdfd42bdbdfd42bd42bdbd42"
+   },
+   {
+    "lateral_at_least": 2,
+    "eligible": 35,
+    "witness": "0x2bdbd42bd4242bd02bdbd42bd4242bd02bdbd42bd4242bdbd4242bd42bdbdbda37a7ae77ae7e77e3ae3e37ee37e7ee753b5b5dbb5dbdbbdbd02bdfdbdfd42bdbdfd42bd42bdbd42"
+   }
+  ],
+  "lateral_nodes": [
+   1,
+   127,
+   327
+  ],
+  "eligible_nodes": [
+   41,
+   185,
+   417
+  ]
+ },
+ {
+  "word": "0xbd4242bd42bdbdbfbd4242bd42bdbd42bd6942bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7ee5ee7e7ee77ee7e77cbbdbdbbddbbdbdda",
+  "frontier": [
+   {
+    "lateral_at_least": 0,
+    "eligible": 35,
+    "witness": "0x42bdbdbfbdbfbd4042bdbd42bd4240bd42bdbd42bd4240bdbdbdbd42bd4242bde77e7eee7ee5e55c7ee7e777e77c7cc5dbbdbdddbddadaacbd4242bd42bdbd6942bdbd42bd4240bd"
+   },
+   {
+    "lateral_at_least": 1,
+    "eligible": 35,
+    "witness": "0x42bdbdbfbdbfbd4042bdbd42bd4240bd42bdbd42bd4240bdbdbdbd42bd4242bde77e7eee7ee5e55c7ee7e777e77c7cc5dbbdbdddbddadaacbd4242bd42bdbd6942bdbd42bd4240bd"
+   },
+   {
+    "lateral_at_least": 2,
+    "eligible": 35,
+    "witness": "0x42bdbdbfbdbfbd4042bdbd42bd4240bd42bdbd42bd4240bdbdbdbd42bd4242bde77e7eee7ee5e55c7ee7e777e77c7cc5dbbdbdddbddadaacbd4242bd42bdbd6942bdbd42bd4240bd"
+   }
+  ],
+  "lateral_nodes": [
+   1,
+   115,
+   195
+  ],
+  "eligible_nodes": [
+   9,
+   142,
+   317
+  ]
+ },
+ {
+  "word": "0xbd4242bd42bdbdffbd4242bd42bdbd42bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7ee1ee7e7ee77ee7e778bbdbdbbddbbdbdd2",
+  "frontier": [
+   {
+    "lateral_at_least": 0,
+    "eligible": 29,
+    "witness": "0x42bdbd42bd4200bd42bdbd42bd4200bd42bdbd42bd4200bdbdbdbd42bd424200e77e7ee37ee3e30a7ee7e77ae77a7a03dbbdbdd3bdd3d305bd4242bd42bdbdfd42bdbdfdbdfd0002"
+   },
+   {
+    "lateral_at_least": 1,
+    "eligible": 29,
+    "witness": "0x42bdbd42bd4200bd42bdbd42bd4200bd42bdbd42bd4200bdbdbdbd42bd424200e77e7ee37ee3e30a7ee7e77ae77a7a03dbbdbdd3bdd3d305bd4242bd42bdbdfd42bdbdfdbdfd0002"
+   },
+   {
+    "lateral_at_least": 2,
+    "eligible": 29,
+    "witness": "0x42bdbd42bd4200bd42bdbd42bd4200bd42bdbd42bd4200bdbdbdbd42bd424200e77e7ee37ee3e30a7ee7e77ae77a7a03dbbdbdd3bdd3d305bd4242bd42bdbdfd42bdbdfdbdfd0002"
+   }
+  ],
+  "lateral_nodes": [
+   1,
+   118,
+   226
+  ],
+  "eligible_nodes": [
+   27,
+   152,
+   281
+  ]
+ },
+ {
+  "word": "0xf66f6fff799f9fff6999999799969668e11e788f1ee18770791e968f1ee18f70e99ef66f9ee16ff095566aa95669a99695566aa95669a996",
+  "frontier": [
+   {
+    "lateral_at_least": 0,
+    "eligible": 33,
+    "witness": "0xe88e8eeef66f6fff86666668666868868668e11e68861ee1e668791e68861ee18668e99e68869ee12aaa9556a88056692aaa9557a880566886666668699999966668688699969669"
+   },
+   {
+    "lateral_at_least": 1,
+    "eligible": 33,
+    "witness": "0xe88e8eeef66f6fff86666668666868868668e11e68861ee1e668791e68861ee18668e99e68869ee12aaa9556a88056692aaa9557a880566886666668699999966668688699969669"
+   },
+   {
+    "lateral_at_least": 2,
+    "eligible": 33,
+    "witness": "0xe88e8eeef66f6fff86666668666868868668e11e68861ee1e668791e68861ee18668e99e68869ee12aaa9556a88056692aaa9557a880566886666668699999966668688699969669"
+   },
+   {
+    "lateral_at_least": 3,
+    "eligible": 33,
+    "witness": "0xe88e8eeef66f6fff86666668666868868668e11e68861ee1e668791e68861ee18668e99e68869ee12aaa9556a88056692aaa9557a880566886666668699999966668688699969669"
+   }
+  ],
+  "lateral_nodes": [
+   1,
+   32,
+   79,
+   31
+  ],
+  "eligible_nodes": [
+   2,
+   32,
+   107,
+   31
+  ]
+ }
+]

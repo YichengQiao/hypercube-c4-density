@@ -1,0 +1,22 @@
+{
+ "checked": {
+  "rooted_seven": 355,
+  "number_of_six_roots": 116,
+  "extensions_over_ten_seven_roots": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "cost": {
+  "cpu_s": 0.229,
+  "peak_kib": 14548
+ }
+}

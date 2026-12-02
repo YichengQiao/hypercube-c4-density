@@ -1,0 +1,2290 @@
+{
+ "checked": {
+  "seven": [
+   {
+    "root": "0x177ea9978ee7e779e97e7e97e779799c7e97e97ed4bd4bd6",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x2bbdbdd6d643bdd6d6bdbd6b977e7ee9dbb2b26d7ee9e987",
+    "known": 1,
+    "join_sizes": [
+     2,
+     4,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x2bbdc66b6ad6d4bdd6bdbd6b97e17e97db6db2db7e97e97e",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x2bbdc66b6ad6d4bdd6bdbd6b97e17e97db6db6db7e97e87e",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x2bbdc66b6ddbdbb6d4bdbd6bdbb6b665e87e87e97e97e97e",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x2bbdd66b6ddbdbb6d4bdbd6bdbb6b66497c17e977e97e97e",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x42bdbd4242bdbd42bdbdbd42e77e7ee17ee7e778dbbdbdd2",
+    "known": 4,
+    "join_sizes": [
+     7,
+     49,
+     11,
+     5,
+     5,
+     5,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "root": "0x42bdbd4242bdbd42bdbdbd42e77e7ee47ee7e774dbbdbdd8",
+    "known": 3,
+    "join_sizes": [
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "root": "0x42bdbd4242bdbd42bdbdbd42e77e7ee57ee7e77cdbbdbdda",
+    "known": 3,
+    "join_sizes": [
+     4,
+     5,
+     9,
+     5,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "root": "0x42bdbd4242bdbd42bdbdbd42e77e7eee7ee7e777dbbdbddd",
+    "known": 12,
+    "join_sizes": [
+     11,
+     121,
+     14,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12
+    ]
+   },
+   {
+    "root": "0x42bdbd4242bdbd42fdbdbd42a77e7ee43ee7e7745bbdbdd8",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x42bdbd4242bdbd9696bdbd42777e7eeeeee7e777bbbdbddd",
+    "known": 1,
+    "join_sizes": [
+     2,
+     4,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x42bdbd4242bdbd96bdbdbd42e77e7eee7ee7e777dbbdbddd",
+    "known": 6,
+    "join_sizes": [
+     5,
+     4,
+     4,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   {
+    "root": "0x42bdbd9642bdbd42bdbdbd42e77e7eee7ee7e777dbbdbddd",
+    "known": 6,
+    "join_sizes": [
+     5,
+     4,
+     4,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   {
+    "root": "0x42bdbdbf42bdbd4269bdbd42777e7ee5eee7e77cbbbdbdda",
+    "known": 1,
+    "join_sizes": [
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x42bdbdbf42bdbd42bdbdbd42e77e7ee57ee7e77cdbbdbdda",
+    "known": 3,
+    "join_sizes": [
+     5,
+     25,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "root": "0x42bdbdff42bdbd4296bdbd42777e7ee1eee7e778bbbdbdd2",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x42bdbdff42bdbd42bdbdbd42e77e7ee17ee7e778dbbdbdd2",
+    "known": 4,
+    "join_sizes": [
+     6,
+     36,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "root": "0x6880966996686997699696696996966969569669e9fe96e9",
+    "known": 4,
+    "join_sizes": [
+     6,
+     3,
+     4,
+     12,
+     11,
+     10,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "root": "0x6897976868979768699797686669699c6669699c8eefeff6",
+    "known": 2,
+    "join_sizes": [
+     3,
+     5,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x689797d768979768689797686669699c6669699c8eefeff6",
+    "known": 6,
+    "join_sizes": [
+     1,
+     1,
+     3,
+     9,
+     9,
+     9,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   {
+    "root": "0x6996936c9669699693336996966969967fff977fd669fdd6",
+    "known": 2,
+    "join_sizes": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x69969669699696696993933359969669977f7ffffdd6d669",
+    "known": 4,
+    "join_sizes": [
+     6,
+     7,
+     19,
+     32,
+     52,
+     52,
+     13,
+     5,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "root": "0x6996966996696987699696696896806969569669e9fe96e9",
+    "known": 4,
+    "join_sizes": [
+     6,
+     3,
+     4,
+     12,
+     11,
+     10,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "root": "0x6996a56996696993699696695955966997697f97fdffd6fd",
+    "known": 5,
+    "join_sizes": [
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ]
+   },
+   {
+    "root": "0x6996a56996696996699693695955966997697f97fdffd6fd",
+    "known": 5,
+    "join_sizes": [
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ]
+   },
+   {
+    "root": "0x6996a66996696996699696696996936997697f97fdffd6fd",
+    "known": 6,
+    "join_sizes": [
+     9,
+     6,
+     10,
+     16,
+     20,
+     13,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   {
+    "root": "0x6996c6699669699669969669699695692902966997697f97",
+    "known": 4,
+    "join_sizes": [
+     6,
+     3,
+     4,
+     12,
+     11,
+     10,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "root": "0x6997977f96696996966969969669b9965669d556fee9bffe",
+    "known": 2,
+    "join_sizes": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x69999997e11e788f791e968fe99ef66f95566aa995566aa9",
+    "known": 1,
+    "join_sizes": [
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x6ad6d6bdd643bdd6d6bdbd6b977ee117dbb26ddb7ee9977e",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x6ee9977ee987977e9e67e7799769e97ed66b6b3d937e7e69",
+    "known": 2,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x6fff9fff999796681e8fe1709e6fe1f056a9699656a96996",
+    "known": 3,
+    "join_sizes": [
+     2,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "root": "0x78878777788787787987877887777778fbbebeebaeebebbe",
+    "known": 1,
+    "join_sizes": [
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x7887877778878778f8878778788797786aa9a994c22b2bbe",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x78878778788787767687877887777778fbbebeeaaeebebbf",
+    "known": 1,
+    "join_sizes": [
+     2,
+     4,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x78878778788787787f87877887777778cbbebeea9eebebbe",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x7887877f788787787687877887777778fbbebee9aeebebbc",
+    "known": 2,
+    "join_sizes": [
+     2,
+     4,
+     4,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x7887877f7887877878878778788797786aa9a9966aa9a996",
+    "known": 2,
+    "join_sizes": [
+     4,
+     10,
+     28,
+     2,
+     4,
+     4,
+     4,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x799f9fff788f8770968f8f70f66f6ff06aa9a9966aa9a996",
+    "known": 3,
+    "join_sizes": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     5,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "root": "0x7ae9977ee993977eb65bdb6dd66b6b3d6e9797e9957e7e69",
+    "known": 2,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x7ae9977ee997977eb65bdb6dd66b6b3d6e9797e9977e7e69",
+    "known": 2,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x7ae9e997b6dbdb6cb66ddbb6d66b6bbc6ee9977e975e7ee9",
+    "known": 2,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x7ee9977e799e8ee791e9e97e9ee7e77197c17e97bd6bd6bd",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x7ee9977ee997977ebd56d669b65bdb6d7e9797e9977e7e69",
+    "known": 2,
+    "join_sizes": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x7ee9977ee997977edb36b669d63dbd6b977e7e697e9797e9",
+    "known": 2,
+    "join_sizes": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x7f97ff7f80697f966897976896696996966965969e69ef9e",
+    "known": 5,
+    "join_sizes": [
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ]
+   },
+   {
+    "root": "0x7f97ff7f80697f96689797689669699696696d969e69e79e",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x7fff977f6997966896696996966969969669695696e9e9fe",
+    "known": 6,
+    "join_sizes": [
+     9,
+     6,
+     10,
+     16,
+     20,
+     13,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   {
+    "root": "0x966939966996965a9669699695695596d6fd69967f97ff7f",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x966959966996963c96696996936933967f97ff7fd6fd69d6",
+    "known": 5,
+    "join_sizes": [
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ]
+   },
+   {
+    "root": "0x966969966996936c93693396965969967f97ff7fd6fd69d6",
+    "known": 5,
+    "join_sizes": [
+     6,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5,
+     5
+    ]
+   },
+   {
+    "root": "0x96696996699696696993966959965559977f6997fdd6fffd",
+    "known": 4,
+    "join_sizes": [
+     6,
+     7,
+     19,
+     32,
+     52,
+     52,
+     13,
+     5,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "root": "0x966969966996966c96696996965969967f97ff7fd6fd69d6",
+    "known": 6,
+    "join_sizes": [
+     9,
+     6,
+     10,
+     16,
+     20,
+     13,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   {
+    "root": "0x9669699996696996f6696996966969969556566a9556566a",
+    "known": 2,
+    "join_sizes": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x9669699d96696996b6696996966969969556566bebbfbffd",
+    "known": 2,
+    "join_sizes": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x96699996699696789669699697697f9656556996feffe9fe",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x9768689797686897976869979666666996666669f88e8eef",
+    "known": 1,
+    "join_sizes": [
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x9768689797686897bf6868979666666996666669f88e8eef",
+    "known": 4,
+    "join_sizes": [
+     3,
+     9,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "root": "0x97686897bf686897976868979666666996666669f88e8eef",
+    "known": 4,
+    "join_sizes": [
+     3,
+     9,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "root": "0x97686897bf686897976869979666666996666669f88e8eef",
+    "known": 1,
+    "join_sizes": [
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x97697f9768969769966969966996966965965d65ef9efbef",
+    "known": 2,
+    "join_sizes": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x97697f9768969769966969966996966969969a69ef9effef",
+    "known": 6,
+    "join_sizes": [
+     9,
+     10,
+     10,
+     18,
+     32,
+     16,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   {
+    "root": "0x97697f9768969769966969966996966969969e6961961861",
+    "known": 2,
+    "join_sizes": [
+     6,
+     15,
+     51,
+     27,
+     48,
+     6,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x97697f97689697699669699669969b6965965d65ef9efbef",
+    "known": 2,
+    "join_sizes": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x977e7ee95b6d6d965bb66dda6bbd3dd6977ee9967ee96997",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x977e7ee9db6c6d96dbb66dda6bbc3dd6977ee9967ee96997",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x977f6996699796689669699696b9699656d56956febfe9fe",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0x977f69979668699769969669699696b9695656d5e9fefebf",
+    "known": 2,
+    "join_sizes": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0x977f7fff6880977f699696696996966969965669e996fee9",
+    "known": 4,
+    "join_sizes": [
+     6,
+     7,
+     19,
+     32,
+     52,
+     52,
+     13,
+     5,
+     4,
+     4,
+     4,
+     4
+    ]
+   },
+   {
+    "root": "0x999696681ee187701ee18f709ee16ff05669a9965669a996",
+    "known": 1,
+    "join_sizes": [
+     4,
+     16,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xa56969969669699696696996555969966997977ffffdfdd6",
+    "known": 2,
+    "join_sizes": [
+     3,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xa9977ee9973e7ee96bbdbcd66db6b6daa97e7e9676e9e997",
+    "known": 2,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xb44b4bb4b44b4bb4bf4b4bb44bbbbbb46dd7d77dcbbebeea",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xb44b4bb4b44b4bb4bf4b4bb44bbbbbb4c77d7dd59eebebbe",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xb44b4bb4b44b4bb9b94b4bb44bbbbbb45dd7d77ffbbebeea",
+    "known": 1,
+    "join_sizes": [
+     2,
+     4,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xb44b4bb4b44b4bb9b94b4bb44bbbbbb4f77d7dd5aeebebbf",
+    "known": 1,
+    "join_sizes": [
+     2,
+     4,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xb44b4bbbb44b4bb4b64b4bb44bbbbbb45dd7d77dfbbebeeb",
+    "known": 1,
+    "join_sizes": [
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xb44b4bbbb44b4bb4b64b4bb44bbbbbb4f77d7dd7aeebebbe",
+    "known": 1,
+    "join_sizes": [
+     3,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xb44b4bbfb44b4bb4b94b4bb44bbbbbb45dd7d77cfbbebee9",
+    "known": 2,
+    "join_sizes": [
+     2,
+     4,
+     4,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xb44b4bbfb44b4bb4b94b4bb44bbbbbb4f77d7dd6aeebebbc",
+    "known": 2,
+    "join_sizes": [
+     2,
+     4,
+     4,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xbd4242bdbd4242bd42bdbdbd77e7e77eee7e7ee7bbdbdbbd",
+    "known": 12,
+    "join_sizes": [
+     11,
+     121,
+     14,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12,
+     12
+    ]
+   },
+   {
+    "root": "0xbd4242bdbd4242bd42bdbdbd7ae7e77ee37e7ee7b5dbdbbd",
+    "known": 3,
+    "join_sizes": [
+     4,
+     5,
+     9,
+     5,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "root": "0xbd4242bdbd4242bdbd4242bd7ee7e77ee77e7ee7bddbdbbd",
+    "known": 72,
+    "join_sizes": [
+     17,
+     289,
+     448,
+     784,
+     588,
+     441,
+     90,
+     72,
+     72,
+     72,
+     72,
+     72
+    ]
+   },
+   {
+    "root": "0xbd4242bdbd6942bd42bdbdbd77e7e77eee7e7ee7bbdbdbbd",
+    "known": 6,
+    "join_sizes": [
+     5,
+     4,
+     4,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   {
+    "root": "0xbd4242bdbd9642bd42bdbdbd77e7e77eee7e7ee7bbdbdbbd",
+    "known": 6,
+    "join_sizes": [
+     5,
+     4,
+     4,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6,
+     6
+    ]
+   },
+   {
+    "root": "0xbd4242bdbdfd42bd42bdbdbd7ae7e77ee37e7ee7b5dbdbbd",
+    "known": 3,
+    "join_sizes": [
+     5,
+     25,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "root": "0xbdd62bbda66d4ddb63d6d6bd6ddbdbb67e97e97ee97e93e8",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xbdd66bbda66d4ddb63d6d6bd6ddbdbb27e97e97ee97e93e8",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xbdd66bbdd6bdbd6b43d6d6bd7e17e97eb2db2db6e97e97e8",
+    "known": 1,
+    "join_sizes": [
+     2,
+     4,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xbdd66bbdd6bdbd6bbd6b6b527e17e97eb2db6db6e97e87e8",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xc66b6bbdbdd66bbdbd6b6b52e117977e6ddbdbb6977e7ee8",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xc9977ee9975e7ee96ddbdab66bd6d6bce997967ea97e7e96",
+    "known": 2,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xd22d2dd2d22d2dd2dd2d2dd22dddddd2beebebbcd77d7dd4",
+    "known": 1,
+    "join_sizes": [
+     2,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xd22d2dd2d22d2dd2dd2d2dd22dddddd2ebbebee87dd7d77c",
+    "known": 1,
+    "join_sizes": [
+     2,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xd22d2dd2d22d2dd6d62d2dd22dddddd2aeebebbff77d7dd5",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xd22d2dd2d22d2dd6d62d2dd22dddddd2fbbebeea5dd7d77f",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xd22d2ddfd22d2dd2d62d2dd22dddddd2aeebebbcf77d7dd6",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xd22d2ddfd22d2dd2d62d2dd22dddddd2fbbebee95dd7d77c",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xd22d2ddfd22d2dd2d92d2dd22dddddd2aeebebbcf77d7dd6",
+    "known": 2,
+    "join_sizes": [
+     2,
+     4,
+     4,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xd22d2ddfd22d2dd2d92d2dd22dddddd2fbbebee95dd7d77c",
+    "known": 2,
+    "join_sizes": [
+     2,
+     4,
+     4,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xd4bdbd6bbdd66bbdbd6b6b527ee9977eb26ddbb6e9877ee8",
+    "known": 1,
+    "join_sizes": [
+     2,
+     4,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xd77f6bbf6aa9a996c36b3c94639b3cb4ebd7bc7c817e16e9",
+    "known": 3,
+    "join_sizes": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     3,
+     5,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "root": "0xe11e1ee1e11e1ee1ee1e1ee11eeeeee17dd7d77cd77d7dd4",
+    "known": 1,
+    "join_sizes": [
+     2,
+     4,
+     4,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xe11e1ee1e11e1ee9e91e1ee11eeeeee15dd7d77ff77d7dd5",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xe11e1eefe11e1ee1e61e1ee11eeeeee15dd7d77cf77d7dd6",
+    "known": 2,
+    "join_sizes": [
+     2,
+     4,
+     4,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xe11e1eefe11e1ee1e91e1ee11eeeeee15dd7d77cf77d7dd6",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xe9977ee9937e7ee96db6b6da6bbdbcd6e97e7e965ee9e997",
+    "known": 2,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xe9977ee9977e7ee9db6d6c966bbdbcd6e97e7e967ee9e997",
+    "known": 2,
+    "join_sizes": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xe9977ee9977e7ee9e7797896e97e7e966bbdbcd67ee9e997",
+    "known": 2,
+    "join_sizes": [
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xe997937eb6db5b6db66d5bb6d66b6bbd6ee9977e975e7ee9",
+    "known": 2,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ]
+   },
+   {
+    "root": "0xebbfd77f9557566896c3693cd663693c96eb69bc7e81e916",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xf66f6fffe11e1ee1791e1ee1e99e9ee19556566995565669",
+    "known": 1,
+    "join_sizes": [
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "root": "0xf66f799f6999999679961e8fe9f69e6f956a56a9956a56a9",
+    "known": 3,
+    "join_sizes": [
+     2,
+     2,
+     1,
+     1,
+     3,
+     5,
+     5,
+     4,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "root": "0xf66f799f69999996e1781e8771981e87956a56a9956a56a9",
+    "known": 3,
+    "join_sizes": [
+     2,
+     2,
+     1,
+     1,
+     3,
+     5,
+     4,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   },
+   {
+    "root": "0xf66f799f69999996e1781e87e9f69e6f956a56a9956a56a9",
+    "known": 3,
+    "join_sizes": [
+     2,
+     2,
+     2,
+     1,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3,
+     3
+    ]
+   }
+  ],
+  "eight": [
+   {
+    "bottom": "0x2bbdbdd6c66b6bbd6ad6d6bdd4bdbd6bd643bdd6bdd66bbdd6bdbd6bbd6b6b52977ee1177ee9977edbb26ddbb26ddbb67ee9977ee9877ee8",
+    "join_sizes": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bottom": "0x69969669a5696996966969966996936c699696699669699669939669933369965996555996696996977f69977fff977ffdd6fffdd669fdd6",
+    "join_sizes": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bottom": "0x7ae9e997977e7ee9e997937e977e7ee9b6db5b6ddb6c6d96b66d5bb6dbb66ddad66b6bbd6bbc3dd66ee9977e977ee996975e7ee97ee96997",
+    "join_sizes": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bottom": "0x97686897689797d79768689768979768bf686897689797689768689769979768966666696669699c966666696669699cf88e8eef8eefeff6",
+    "join_sizes": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bottom": "0x977f69977fff977f68809669977f6996966869976997966869969669966969966996966996b969966956966956d56956e9fe96e9febfe9fe",
+    "join_sizes": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bottom": "0xbd4242bd42bdbd42bd4242bd42bdbd42bdfd42bd42bdbd4242bdbdbdbdbdbd427ae7e77ee77e7ee4e37e7ee77ee7e774b5dbdbbddbbdbdd8",
+    "join_sizes": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bottom": "0xbd4242bd42bdbd42bd4242bd42bdbd96bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7eeeee7e7ee77ee7e777bbdbdbbddbbdbddd",
+    "join_sizes": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bottom": "0xbd4242bd42bdbdbfbd4242bd42bdbd42bd6942bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7ee5ee7e7ee77ee7e77cbbdbdbbddbbdbdda",
+    "join_sizes": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bottom": "0xbd4242bd42bdbdffbd4242bd42bdbd42bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7ee1ee7e7ee77ee7e778bbdbdbbddbbdbdd2",
+    "join_sizes": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "bottom": "0xf66f6fff799f9fff6999999799969668e11e788f1ee18770791e968f1ee18f70e99ef66f9ee16ff095566aa95669a99695566aa95669a996",
+    "join_sizes": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "cost": {
+  "cpu_s": 0.162,
+  "peak_kib": 15752
+ }
+}

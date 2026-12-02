@@ -1,0 +1,18 @@
+{
+  "commit": "47fa353234ddb9adeab83dd91abbae16e649a52b",
+  "release_sha256": "d38818acdf55339ec975dd724c90c6fdfec9d15d6ae47f3c0b32935758e58e67",
+  "bytes": 123295648,
+  "source_sha256": {
+    "asymptotic/README.md": "dec41dcc018587d36d30c5c05c76bc8c297f579c64203912f5886b1a3d74ff13",
+    "asymptotic/delta.json": "b20ae5fe715353b496ee46129e6de6c09d9c3b8b552ce09ab001157061735260",
+    "asymptotic/proof.md": "2d6c00dc24c83034f0c2dbae4e4ba133b891cde5e72433b39ad13f56e8822970",
+    "asymptotic/tools/exact_five_exterior.py": "62be70dc2b40b5b67cd788a6705334a15f7290621a8ace0daac0c41e1ebefa71",
+    "asymptotic/tools/facet_matching_keys.hpp": "83ad1178850f1365449adc3389165998ce629ed8704d8c3f1968f5278cb669b6",
+    "asymptotic/tools/five_exterior_matching.cpp": "e78ce05e6ae4118e28cac703d45db2f0852fc77a4e4558c413b50c281757c6d9",
+    "asymptotic/tools/verify_deeper_transfer.py": "33b7b1b2f78b32fafa6b8319e2bcb3448dd5ec70658064247558ab5b81ce1506",
+    "asymptotic/tools/verify_exact_exterior_delta.py": "dd240a4551afdca1199c673a53cdd86ff320d914de03e81fa1937f67d672ed80",
+    "asymptotic/tools/verify_full_four_exact.py": "2836660e8733ae100cb9f656d648028a073cb0b6e6370121c1b0ab576048b79f",
+    "asymptotic/verify.py": "353a539fcdc64a8bd8a81463bb0b9c609dd206d2ef69611437edb2e179158bfd"
+  },
+  "wall_seconds": 30.763390600011917
+}

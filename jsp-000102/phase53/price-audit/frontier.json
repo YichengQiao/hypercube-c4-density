@@ -1,0 +1,97 @@
+[
+  {
+    "root": 0,
+    "frontier": [
+      24,
+      24,
+      24
+    ],
+    "decision_nodes": 36
+  },
+  {
+    "root": 1,
+    "frontier": [
+      40,
+      40,
+      40,
+      35
+    ],
+    "decision_nodes": 209
+  },
+  {
+    "root": 2,
+    "frontier": [
+      29,
+      29,
+      29
+    ],
+    "decision_nodes": 126
+  },
+  {
+    "root": 3,
+    "frontier": [
+      36,
+      36,
+      36,
+      36
+    ],
+    "decision_nodes": 619
+  },
+  {
+    "root": 4,
+    "frontier": [
+      39,
+      39,
+      39,
+      35
+    ],
+    "decision_nodes": 216
+  },
+  {
+    "root": 5,
+    "frontier": [
+      36,
+      36,
+      36,
+      36
+    ],
+    "decision_nodes": 268
+  },
+  {
+    "root": 6,
+    "frontier": [
+      35,
+      35,
+      35
+    ],
+    "decision_nodes": 458
+  },
+  {
+    "root": 7,
+    "frontier": [
+      35,
+      35,
+      35
+    ],
+    "decision_nodes": 311
+  },
+  {
+    "root": 8,
+    "frontier": [
+      29,
+      29,
+      29
+    ],
+    "decision_nodes": 360
+  },
+  {
+    "root": 9,
+    "frontier": [
+      33,
+      33,
+      33,
+      33
+    ],
+    "decision_nodes": 154
+  }
+]

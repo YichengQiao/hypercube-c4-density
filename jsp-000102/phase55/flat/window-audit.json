@@ -1,0 +1,21 @@
+{
+ "checked": {
+  "cheap_five_labels": 25968,
+  "root_count": 10,
+  "joined": {
+   "covered_1": 1240,
+   "weak_1": 1059,
+   "covered_0": 530,
+   "weak_0": 448
+  },
+  "independent_min_partial": {
+   "1": 28743977400,
+   "0": 28743977400
+  },
+  "priced_catalogue_rows": 11
+ },
+ "cost": {
+  "cpu_s": 11.576,
+  "peak_kib": 73940
+ }
+}

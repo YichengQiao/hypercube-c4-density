@@ -1,0 +1,115 @@
+{
+  "manifest_sha256": "1c711c5a20d1eba36525e27d11c7090d103b470182fba051bceb1960eb02d9cb",
+  "driver_sha256": "9eaac67ff7a9ad0342ffc818221709836cfcd36bd91aba6f31140b87b1e141b7",
+  "source_manifest_sha256": "62dd333a5d3efe16247706d2fa9513a11cdad77751168bcb12f6421ceb407e85",
+  "environment": {
+    "system": "Linux x86_64 (WSL2, isolated ext4 directory)",
+    "python": "3.12.3",
+    "compiler": "13.3.0",
+    "numpy": "2.4.4",
+    "lean": "4.19.0 (Windows executable through WSL interop)"
+  },
+  "setup": {
+    "team_inputs": 121,
+    "fetched_from_pinned_HTTPS": 31,
+    "download_bytes": 154142590,
+    "generated_inputs": 2,
+    "stage55_pinned_runtime_inputs": 145,
+    "historical_supplement_archives_used": 0
+  },
+  "original_682": {
+    "accepted": true,
+    "distinct_unit_edges": 682,
+    "coordinate_faces_checked": 1792,
+    "face_histogram_0_through_4": [
+      0,
+      301,
+      0,
+      1491,
+      0
+    ],
+    "four_cycles_via_common_neighbors": 0,
+    "sha256": "edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d"
+  },
+  "commands": [
+    {
+      "command": "python3 -B phase55/window/window.py zero",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/window/window.py one",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/window/window.py two",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/window/catalogue.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/flat/window_audit.py",
+      "exit_code": 0
+    },
+    {
+      "command": "lean -j 1 phase55/window/Physical96.lean",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/flat/flat.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/flat/alternative.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/flat/gap.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/flat/mixed.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/bound/reprice.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/bound/floor.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/bound/terminal.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/bound-audit/check.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/labels/replay.py --four",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 -B phase55/build/replay.py",
+      "exit_code": 0
+    }
+  ],
+  "complete": true,
+  "earlier_independent_file_closure_test_wall_s": 97.7,
+  "download_cost": {
+    "cpu_user_s": 0.43,
+    "cpu_system_s": 0.23,
+    "wall_s": 116.43,
+    "max_RSS_KiB": 25140
+  },
+  "replay_cost": {
+    "cpu_user_s": 84.67,
+    "cpu_system_s": 1.62,
+    "wall_s": 93.19,
+    "max_RSS_KiB": 266212
+  },
+  "cost_scope": "GNU time for the 31 initial downloads and for the subsequent full mathematical replay, respectively. Linux CPU and RSS exclude the Windows Lean process. Replay wall time includes Lean."
+}

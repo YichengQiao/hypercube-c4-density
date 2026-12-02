@@ -1,0 +1,273 @@
+{
+ "checked": {
+  "rooted_raw": {
+   "2": 18,
+   "3": 22,
+   "4": 151,
+   "5": 631
+  },
+  "rooted_clean": {
+   "2": 18,
+   "3": 22,
+   "4": 151,
+   "5": 541
+  },
+  "classes": {
+   "0": [
+    {
+     "word": "0x2bbdbdd6c66b6bbd6ad6d6bdd4bdbd6bd643bdd6bdd66bbdd6bdbd6bbd6b6b52977ee1177ee9977edbb26ddbb26ddbb67ee9977ee9877ee8",
+     "transverse": 27,
+     "forced_bad": 57
+    },
+    {
+     "word": "0x69969669a5696996966969966996936c699696699669699669939669933369965996555996696996977f69977fff977ffdd6fffdd669fdd6",
+     "transverse": 43,
+     "forced_bad": 41
+    },
+    {
+     "word": "0x7ae9e997977e7ee9e997937e977e7ee9b6db5b6ddb6c6d96b66d5bb6dbb66ddad66b6bbd6bbc3dd66ee9977e977ee996975e7ee97ee96997",
+     "transverse": 35,
+     "forced_bad": 49
+    },
+    {
+     "word": "0x97686897689797d79768689768979768bf686897689797689768689769979768966666696669699c966666696669699cf88e8eef8eefeff6",
+     "transverse": 38,
+     "forced_bad": 46
+    },
+    {
+     "word": "0x977f69977fff977f68809669977f6996966869976997966869969669966969966996966996b969966956966956d56956e9fe96e9febfe9fe",
+     "transverse": 45,
+     "forced_bad": 39
+    },
+    {
+     "word": "0xbd4242bd42bdbd42bd4242bd42bdbd42bdfd42bd42bdbd4242bdbdbdbdbdbd427ae7e77ee77e7ee4e37e7ee77ee7e774b5dbdbbddbbdbdd8",
+     "transverse": 42,
+     "forced_bad": 42
+    },
+    {
+     "word": "0xbd4242bd42bdbd42bd4242bd42bdbd96bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7eeeee7e7ee77ee7e777bbdbdbbddbbdbddd",
+     "transverse": 35,
+     "forced_bad": 49
+    },
+    {
+     "word": "0xbd4242bd42bdbdbfbd4242bd42bdbd42bd6942bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7ee5ee7e7ee77ee7e77cbbdbdbbddbbdbdda",
+     "transverse": 36,
+     "forced_bad": 48
+    },
+    {
+     "word": "0xbd4242bd42bdbdffbd4242bd42bdbd42bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7ee1ee7e7ee77ee7e778bbdbdbbddbbdbdd2",
+     "transverse": 29,
+     "forced_bad": 55
+    },
+    {
+     "word": "0xf66f6fff799f9fff6999999799969668e11e788f1ee18770791e968f1ee18f70e99ef66f9ee16ff095566aa95669a99695566aa95669a996",
+     "transverse": 34,
+     "forced_bad": 50
+    }
+   ],
+   "2": [
+    {
+     "word": "0x5996755996695996966979966996a669699696699669699696697c966996966993693793699693697f97fb7f97697f97d6bd69d6fdffd6fd",
+     "transverse": 44,
+     "forced_bad": 42
+    }
+   ],
+   "3": [
+    {
+     "word": "0x5996755996695996966979966996a6696996966996696996966969966996966993693393699693697f97ff7f97697f97d6bd69d6fdffd6fd",
+     "transverse": 47,
+     "forced_bad": 40
+    }
+   ],
+   "4": [
+    {
+     "word": "0x1e69e79ee79e79e63ee9977ee9977ee9e997977e977e7ee91ee7e779e77978963e979769e97e7e96d66b6bbd6bbdbcd6977e7ee97ee9e997",
+     "transverse": 35,
+     "forced_bad": 53
+    },
+    {
+     "word": "0x42bdbdbdbdbdbd4242bdbd42bd4242bd42bdbd42bd4242bd42bdbdffbd4242bd277e7ee17ee7e77e2ee7e778e77e7ee71bbdbdd2bddbdbbd",
+     "transverse": 33,
+     "forced_bad": 55
+    },
+    {
+     "word": "0x42bdbdbdbdbdbd4242bdbd42bd4242bd42bdbd42bd4242bd42bdbdffbd4242bd677e7ee17ee7e77e6ee7e778e77e7ee79bbdbdd2bddbdbbd",
+     "transverse": 27,
+     "forced_bad": 61
+    },
+    {
+     "word": "0x42bdbdbdbdbdbd4242bdbd42bd4242bd42bdbd69bd4242bdfdbdbd42bd4242bda77e7eee7ee7e77e3ee7e777e77e7ee75bbdbdddbddbdbbd",
+     "transverse": 36,
+     "forced_bad": 52
+    },
+    {
+     "word": "0x5659599659969669966969966996966996696996699696699669699369939333a6696996599696696997977f977f7ffffffdfdd6fdd6d669",
+     "transverse": 47,
+     "forced_bad": 41
+    },
+    {
+     "word": "0x5996755996695996966979966996a6696996966996696996966969966996966993693793699693697f97fb7f97697f97d6bd69d6fdffd6fd",
+     "transverse": 47,
+     "forced_bad": 41
+    },
+    {
+     "word": "0x5996755996695996967c79966996a6696996966996696996966969966996966993693793699693697f97fb7f97697f97d6bd69d6fdffd6fd",
+     "transverse": 41,
+     "forced_bad": 47
+    }
+   ],
+   "5": [
+    {
+     "word": "0x36dbdb6ddb6c6db67ae9975ee9977ee9e997975e937e7ee936dbdb6d6db6b6dad66b6b9d6bbdbcd66e9797e9e97e7e96977e7ea95ee9e997",
+     "transverse": 31,
+     "forced_bad": 58
+    },
+    {
+     "word": "0x5996555996696996966959966996a6696996963c96696996966969966996966993693393699693697f97ff7b97697f97d6fd69d6fdffd6fd",
+     "transverse": 43,
+     "forced_bad": 46
+    },
+    {
+     "word": "0x5996555996696996966959966996a6696996963c96696996966969966996966993693393699693697f97ff7f97697f97d6fd69d6fdffd6fd",
+     "transverse": 51,
+     "forced_bad": 38
+    },
+    {
+     "word": "0x5996555996696996966959966996a6696996963c96696996966969966996966993693396699693697f97bf7f97697f97d6fd69d6fdffd6fd",
+     "transverse": 36,
+     "forced_bad": 53
+    },
+    {
+     "word": "0x5996555996696996966959966996a6696996963c96696996966969966996966993693396699693697f97ff7b97697f97d6fd69d6fdffd6fd",
+     "transverse": 38,
+     "forced_bad": 51
+    },
+    {
+     "word": "0x5996555996696996966959966996a6696996963c96696996966969966996966993693397699693697f97ff7b97697f97d6fd69d6fdffd6fd",
+     "transverse": 41,
+     "forced_bad": 48
+    },
+    {
+     "word": "0x5996555996696996966959966996a6696996963c96696996966969966996966993693397699693697f97ff7e97697f97d6fd69d6fdffd6fd",
+     "transverse": 45,
+     "forced_bad": 44
+    },
+    {
+     "word": "0x5996555996696996966959966996a669699696699669699696697c966996966993692793699693697f97fb7f97697f97d6fd69d6fdffd6fd",
+     "transverse": 36,
+     "forced_bad": 53
+    },
+    {
+     "word": "0x5996555996696996966959966996a669699696699669699696697c966996966993693793699693697f97bb7f97697f97d6fd69d6fdffd6fd",
+     "transverse": 41,
+     "forced_bad": 48
+    },
+    {
+     "word": "0x5996555996696996966959966996a669699696699669699696697c966996966993693793699693697f97fb7b97697f97d6fd69d6fdffd6fd",
+     "transverse": 40,
+     "forced_bad": 49
+    },
+    {
+     "word": "0x5996555996696996966959966996a669699696699669699696697c966996966993693793699693697f97fb7f97697f9796fd69d6fdffd6fd",
+     "transverse": 37,
+     "forced_bad": 52
+    },
+    {
+     "word": "0x5996555996696996967c59966996a6696996966996696996966969966996966993693793699693697f97fb7f97697f97d6fd69d6fdffd6fd",
+     "transverse": 41,
+     "forced_bad": 48
+    },
+    {
+     "word": "0x5996755996695996966979966996a6696996963c96696996966969966996966993693393699693697f97ff7b97697f97d6bd69d6fdffd6fd",
+     "transverse": 41,
+     "forced_bad": 48
+    },
+    {
+     "word": "0x5996755996695996966979966996a6696996963c96696996966969966996966993693393699693697f97ff7f97697f97d6bd69d6fdffd6fd",
+     "transverse": 50,
+     "forced_bad": 39
+    },
+    {
+     "word": "0x5996755996695996966979966996a6696996963c96696996966969966996966993693396699693697f97ff7b97697f97d6bd69d6fdffd6fd",
+     "transverse": 36,
+     "forced_bad": 53
+    },
+    {
+     "word": "0x5996755996695996966979966996a6696996963c96696996966969966996966993693397699693697f97ff7b97697f97d6bd69d6fdffd6fd",
+     "transverse": 40,
+     "forced_bad": 49
+    },
+    {
+     "word": "0x5996755996695996966979966996a669699696699669699696697c966996966993693793699693697f97bb7f97697f97d6bd69d6fdffd6fd",
+     "transverse": 39,
+     "forced_bad": 50
+    },
+    {
+     "word": "0x5996755996695996966979966996a669699696699669699696697c966996966993693793699693697f97fb7b97697f97d6bd69d6fdffd6fd",
+     "transverse": 39,
+     "forced_bad": 50
+    },
+    {
+     "word": "0x69969669a569699669969669966969969669699669969669933769936993966996696996599655597fef977f977f6997d669fdd6fdd6fffd",
+     "transverse": 46,
+     "forced_bad": 43
+    },
+    {
+     "word": "0x6ee9977e977ee9966ee9977ee9977ee9e997977e977e7ee99e67e779e77978969669e97ee97e7e96d66b6b3d6bbdbcd6977e7e697ee9e997",
+     "transverse": 35,
+     "forced_bad": 54
+    },
+    {
+     "word": "0x791e968f1ee18f706fff9ffff66f799f99969669699999961e8fe170e1781e879e6fe1f0e9f69e6f56a96996956a56a956a96996956a56a9",
+     "transverse": 34,
+     "forced_bad": 55
+    },
+    {
+     "word": "0x966666696669699c788787779669699d7887877896696996f8878778b669699678878778966969966aa9a9949556566bc22b2bbeebbfbffd",
+     "transverse": 40,
+     "forced_bad": 49
+    },
+    {
+     "word": "0x966666696669699c788787779669699d7887877896696996f8878778b669699678978778966969966aa9a9949556566bc22b2bbeebbfbffd",
+     "transverse": 37,
+     "forced_bad": 52
+    },
+    {
+     "word": "0x966666696669699c788787779669699d7887877896696996f8878778b669699678979778966969966aa9a9949556566bc22b2bbeebbfbffd",
+     "transverse": 36,
+     "forced_bad": 53
+    },
+    {
+     "word": "0x966666696669699c788787779669699d7887877896696996f8879778b669699678878778966969966aa9a9949556566bc22b2bbeebbfbffd",
+     "transverse": 38,
+     "forced_bad": 51
+    },
+    {
+     "word": "0x966666696669699c788787779669699d7887977896696996f8878778b669699678978778966969966aa9a9949556566bc22b2bbeebbfbffd",
+     "transverse": 36,
+     "forced_bad": 53
+    },
+    {
+     "word": "0x966666696669699c788797779669699d7887877896696996f8878778b669699678878778966969966aa9a9949556566bc22b2bbeebbfbffd",
+     "transverse": 37,
+     "forced_bad": 52
+    },
+    {
+     "word": "0x966666696669699c788797779669699d7887877896696996f8878778b669699678879778966969966aa9a9949556566bc22b2bbeebbfbffd",
+     "transverse": 36,
+     "forced_bad": 53
+    },
+    {
+     "word": "0x97686897689797d79f68689768979768b7686897689797689768689769979768966666696669699c966666696669699cf88e8eef8eefeff6",
+     "transverse": 38,
+     "forced_bad": 51
+    }
+   ]
+  }
+ },
+ "cost": {
+  "cpu_s": 4.088,
+  "wall_s": 5.126,
+  "peak_kib": 128724
+ }
+}

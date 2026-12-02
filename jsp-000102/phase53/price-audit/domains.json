@@ -1,0 +1,18 @@
+[
+  {
+    "base_dimension": 5,
+    "faces_per_root": 84,
+    "bottom_patterns": 488,
+    "image_hits": 7660,
+    "raw_extensions": 1252,
+    "completed_extensions": 4384
+  },
+  {
+    "base_dimension": 6,
+    "faces_per_root": 14,
+    "bottom_patterns": 116,
+    "image_hits": 811,
+    "raw_extensions": 134,
+    "completed_extensions": 355
+  }
+]

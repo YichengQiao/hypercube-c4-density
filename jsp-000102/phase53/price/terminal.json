@@ -1,0 +1,131 @@
+{
+ "checked": {
+  "upper": "13191532174929019181175861851938250494674529844543923754692622379547324411848157212407341245896254659641645108174120/22325141150112900790712642715965478577390774832332124528003722632772740862205816912960435342902726388101774460789763",
+  "upward18": 590882363799178403,
+  "gain": "227344755561176800103286108442753901693775615080334618014722696725377979568543308655308048963959911217267272049869745561985541850701056409125157874028875200296038160343593123840000000000000000000000000000000000000/102744161430643954075087878967672723502475576501000859997477493920825846756948495246346498494580789557018878409946611560989921339397622905837944685385849332137017959985809046112741500820466054180571173114209606596811998831104019",
+  "rho": "4501057843747022198308868630557361037536840325959516160/4501065833749024087044434085669260875118620482543803071",
+  "extra_per_high_seven": {
+   "0x2bbdbdd6c66b6bbd6ad6d6bdd4bdbd6bd643bdd6bdd66bbdd6bdbd6bbd6b6b52977ee1177ee9977edbb26ddbb26ddbb67ee9977ee9877ee8": "4445533486553430/49",
+   "0x69969669a5696996966969966996936c699696699669699669939669933369965996555996696996977f69977fff977ffdd6fffdd669fdd6": "3260057890139182/49",
+   "0x7ae9e997977e7ee9e997937e977e7ee9b6db5b6ddb6c6d96b66d5bb6dbb66ddad66b6bbd6bbc3dd66ee9977e977ee996975e7ee97ee96997": "8150144725347955/98",
+   "0x97686897689797d79768689768979768bf686897689797689768689769979768966666696669699c966666696669699cf88e8eef8eefeff6": "3556426789242744/49",
+   "0x977f69977fff977f68809669977f6996966869976997966869969669966969966996966996b969966956966956d56956e9fe96e9febfe9fe": "6668300229830145/98",
+   "0xbd4242bd42bdbd42bd4242bd42bdbd42bdfd42bd42bdbd4242bdbdbdbdbdbd427ae7e77ee77e7ee4e37e7ee77ee7e774b5dbdbbddbbdbdd8": "3556426789242744/49",
+   "0xbd4242bd42bdbd42bd4242bd42bdbd96bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7eeeee7e7ee77ee7e777bbdbdbbddbbdbddd": "148184449551781/2",
+   "0xbd4242bd42bdbdbfbd4242bd42bdbd42bd6942bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7ee5ee7e7ee77ee7e77cbbdbdbbddbbdbdda": "148184449551781/2",
+   "0xbd4242bd42bdbdffbd4242bd42bdbd42bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7ee1ee7e7ee77ee7e778bbdbdbbddbbdbdd2": "8150144725347955/98",
+   "0xf66f6fff799f9fff6999999799969668e11e788f1ee18770791e968f1ee18f70e99ef66f9ee16ff095566aa95669a99695566aa95669a996": "7557406927140831/98"
+  },
+  "cases": [
+   {
+    "ineligible": {
+     "0": 60,
+     "1": 60,
+     "2": 60
+    },
+    "near_ineligible": 60,
+    "limiting_case": "2"
+   },
+   {
+    "ineligible": {
+     "0": 44,
+     "1": 44,
+     "2": 44,
+     "3": 49
+    },
+    "near_ineligible": 57,
+    "limiting_case": "2"
+   },
+   {
+    "ineligible": {
+     "0": 55,
+     "1": 55,
+     "2": 55
+    },
+    "near_ineligible": 57,
+    "limiting_case": "2"
+   },
+   {
+    "ineligible": {
+     "0": 48,
+     "1": 48,
+     "2": 48,
+     "3": 48
+    },
+    "near_ineligible": 57,
+    "limiting_case": "2"
+   },
+   {
+    "ineligible": {
+     "0": 45,
+     "1": 45,
+     "2": 45,
+     "3": 49
+    },
+    "near_ineligible": 57,
+    "limiting_case": "2"
+   },
+   {
+    "ineligible": {
+     "0": 48,
+     "1": 48,
+     "2": 48,
+     "3": 48
+    },
+    "near_ineligible": 57,
+    "limiting_case": "2"
+   },
+   {
+    "ineligible": {
+     "0": 49,
+     "1": 49,
+     "2": 49
+    },
+    "near_ineligible": 57,
+    "limiting_case": "2"
+   },
+   {
+    "ineligible": {
+     "0": 49,
+     "1": 49,
+     "2": 49
+    },
+    "near_ineligible": 57,
+    "limiting_case": "2"
+   },
+   {
+    "ineligible": {
+     "0": 55,
+     "1": 55,
+     "2": 55
+    },
+    "near_ineligible": 57,
+    "limiting_case": "2"
+   },
+   {
+    "ineligible": {
+     "0": 51,
+     "1": 51,
+     "2": 51,
+     "3": 51
+    },
+    "near_ineligible": 57,
+    "limiting_case": "2"
+   }
+  ],
+  "attaining": [
+   [
+    "0xbd4242bd42bdbd42bd4242bd42bdbd96bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7eeeee7e7ee77ee7e777bbdbdbbddbbdbddd",
+    3
+   ],
+   [
+    "0xbd4242bd42bdbd42bd4242bd42bdbd96bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7eeeee7e7ee77ee7e777bbdbdbbddbbdbddd",
+    12
+   ],
+   [
+    "0xbd4242bd42bdbd42bd4242bd42bdbd96bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7eeeee7e7ee77ee7e777bbdbdbbddbbdbddd",
+    48
+   ]
+  ]
+ }
+}

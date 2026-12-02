@@ -1,0 +1,33 @@
+{
+  "release_sha256": "d38818acdf55339ec975dd724c90c6fdfec9d15d6ae47f3c0b32935758e58e67",
+  "rooted_patterns": 1305,
+  "direct_four_roots": 50,
+  "listed_profiles": 194,
+  "threshold_profiles": 192,
+  "positive_counts": {
+    "3": {
+      "faces_per_graph": 560,
+      "root_types": 5,
+      "positive_patterns": 154,
+      "positive_occurrences": 15442
+    },
+    "4": {
+      "faces_per_graph": 280,
+      "root_types": 103,
+      "positive_patterns": 1020,
+      "positive_occurrences": 18272
+    },
+    "5": {
+      "faces_per_graph": 84,
+      "root_types": 23,
+      "positive_patterns": 131,
+      "positive_occurrences": 504
+    }
+  },
+  "minimum_seven_slack": "0",
+  "equality_profiles": 1,
+  "prior_bound": "5248749052721021724252611363347051168722807/8882874861470454950941788631790939212349440",
+  "refined_bound_using_published_intercept": "1343679757496581533352481684378126094658341227/2274015964536436467441097889738480438361456640",
+  "cpu_seconds": 1.859375,
+  "wall_seconds": 1.8572077999997418
+}

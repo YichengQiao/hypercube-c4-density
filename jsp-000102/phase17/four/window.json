@@ -1,0 +1,40 @@
+{
+  "checked": {
+    "threshold": 4800000000000000,
+    "inclusive": true,
+    "classified_masks": 12,
+    "orbits": 3,
+    "classes": [
+      {
+        "price": 4770109643063136,
+        "edges": 288,
+        "automorphisms": 96,
+        "labelled": 6720,
+        "single_hits": 2,
+        "double_hits": 2,
+        "representative": "0x699696699669699696696996699696699669699669969669bddbdbe77ebdbddbe77e7edbbde7e77e7ebdbde7db7e7ebddbe7e77ebddbdbe7"
+      },
+      {
+        "price": 4770109643063328,
+        "edges": 288,
+        "automorphisms": 48,
+        "labelled": 13440,
+        "single_hits": 4,
+        "double_hits": 4,
+        "representative": "0x699696699669699696696996699696699669699669969669bddbdb7e7ebdbddb7ee7e7dbdb7e7ee7e7dbdbbdbde7e7dbbd7e7edbdbbdbd7e"
+      },
+      {
+        "price": 4770109643063424,
+        "edges": 288,
+        "automorphisms": 96,
+        "labelled": 6720,
+        "single_hits": 2,
+        "double_hits": 2,
+        "representative": "0x699696699669699696696996699696699669699669969669bddbdbe77ebdbddb7ee7e7bddb7e7ee7e7dbdb7ebde7e7dbbd7e7ee7dbbdbd7e"
+      }
+    ],
+    "total_labelled": 26880,
+    "isomorphism_table_sha256": "c4df35fcf88e9a8f807c33449b20814a01efc27ed5476f95751c3ae713c30055"
+  },
+  "cpu_s": 0.524806216
+}

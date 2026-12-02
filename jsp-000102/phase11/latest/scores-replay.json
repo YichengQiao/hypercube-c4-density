@@ -1,0 +1,25 @@
+{
+  "release_sha256": "d38818acdf55339ec975dd724c90c6fdfec9d15d6ae47f3c0b32935758e58e67",
+  "parent_sha256": "91256d36e67fda027ecac014a3f1006fa352300fbe3e0b5f0a493633e57ec3dd",
+  "masks_rescored": 194,
+  "old_inputs_identical_sha256": {
+    "q128.bin": "de0c38a1665037adf660487229e34d524f0a9965f7602e01b69235aead774e90",
+    "q128-first.bin": "39b024b31229ccbceca139ab35c83f2556ff02982f1551f9b2fe45ab03dffe7a",
+    "q128-second.bin": "38f5259e2204b2c44077d7c819e6810fbbf7f8af8cabe0235c48430ba8b67afa",
+    "factors.bin": "e064af40555c3fd2ce7f3a6595e0b9680146ac4726871005ab597eef382d9506",
+    "factors-first.bin": "59ab35372c05f57002b7a171fab6a573f950e68843a8e5e48cbf9c42fbf6e5d4",
+    "factors-second.bin": "dcfb55b6bda056716685da4fea7092a211b4029dde166e700494c73c63138714",
+    "cop_terms_general.txt": "2db92016aca62dd07bc1ce94a6adaa4a30f42ce944528f130783814716ac9772",
+    "cubic_terms.txt": "71f15ab8305ae5adf4e1b112369291e38c6f4a5a00babfd8c52083cbf2555398"
+  },
+  "weights_f0_f1_f2_pure_density": [
+    "521479882209321/562949953421312",
+    "4706761770967/562949953421312",
+    "68033/1048576",
+    "111/262144"
+  ],
+  "wall_seconds": 4.382640608004294,
+  "cpu_self": 0.44290358999999996,
+  "cpu_children": 1.687704,
+  "peak_child_KiB": 208252
+}

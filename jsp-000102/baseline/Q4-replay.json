@@ -1,0 +1,61 @@
+{
+  "scores": {
+    "status": "PASS",
+    "seconds": 10.3415,
+    "T3_exact": "681653995482306581/1152921504606846976",
+    "T4_exact": "9701859764505653085708308080340303/16409326186106551516455239680000000",
+    "track1_cpp": {
+      "status": "PASS",
+      "independent_geometry": true,
+      "copositive_trianglefree_graphs_verified": true,
+      "COP_terms_checked": 35,
+      "largest_COP_graph_order": 41,
+      "integer_PSD_base_Gram_verified": true,
+      "matrix_component_decomposition_verified": true,
+      "signed_cubic_decomposition_verified": true,
+      "cubic_terms_checked": 29,
+      "cubic_breakdown": {
+        "cyclic_AMGM": 0,
+        "symmetric_cubic": 2,
+        "slice_PSD": 27,
+        "slice_COP": 0
+      },
+      "D_cubic_numerator": "3706061930017200",
+      "D_face_numerator": "5833229146626283599",
+      "D_vertex_numerator": "2919457067441982378",
+      "graphs_checked": 3212821,
+      "square_checks": 77107704,
+      "maximum_numerator": "523510268530411454208",
+      "common_denominator": "885443715538058477568",
+      "maximizing_id": 3212820,
+      "maximizing_mask": 2079250395,
+      "second_maximum_numerator": "523510268502610183686",
+      "second_maximizing_id": 2582019
+    },
+    "potential_m1024_cpp": {
+      "status": "PASS_EXACT_128BIT_POTENTIAL",
+      "m": 1024,
+      "Q4_orbits_checked": 3212821,
+      "maximum_numerator": "523510268530411454208",
+      "common_denominator": "885443715538058477568",
+      "minimum_Q4_slack": "0",
+      "minimizing_Q4_mask": 368638651,
+      "min_phi_m": "-89408490718445392581167228928",
+      "minimizing_degree_d": 725,
+      "deficit_numerator": "1606145007833500875963671347200",
+      "deficit_denominator": "45545029376000000000"
+    },
+    "receipt_script_exit": 0
+  },
+  "coverage": {
+    "status": "PASS",
+    "representatives": 3212821,
+    "cube_isometries_per_representative": 384,
+    "labelled_graphs_direct": 1226436381,
+    "sum_of_disjoint_orbit_sizes": 1226436381,
+    "completeness_proved_by_counting": true
+  },
+  "wall_seconds": 17.946,
+  "child_cpu_seconds": 14.617,
+  "peak_child_rss_KiB": 174828
+}

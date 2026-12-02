@@ -1,0 +1,51 @@
+{
+  "release_sha256": "d38818acdf55339ec975dd724c90c6fdfec9d15d6ae47f3c0b32935758e58e67",
+  "parent_sha256": "91256d36e67fda027ecac014a3f1006fa352300fbe3e0b5f0a493633e57ec3dd",
+  "members": {
+    "arm_factors.txt": {
+      "source": "parent.zip:arm_factors.txt",
+      "bytes": 197235,
+      "sha256": "8646f83c177f850e703cde5301e40725ce67f7007a160d1bdfa196ce4233a44a"
+    },
+    "cop_terms_general.txt": {
+      "source": "parent.zip:cop_terms_general.txt",
+      "bytes": 6872,
+      "sha256": "2db92016aca62dd07bc1ce94a6adaa4a30f42ce944528f130783814716ac9772"
+    },
+    "cubic_terms.txt": {
+      "source": "parent.zip:cubic_terms.txt",
+      "bytes": 1348,
+      "sha256": "71f15ab8305ae5adf4e1b112369291e38c6f4a5a00babfd8c52083cbf2555398"
+    },
+    "factors-first.bin": {
+      "source": "parent.zip:factors-first.bin",
+      "bytes": 1620752,
+      "sha256": "59ab35372c05f57002b7a171fab6a573f950e68843a8e5e48cbf9c42fbf6e5d4"
+    },
+    "factors-second.bin": {
+      "source": "parent.zip:factors-second.bin",
+      "bytes": 1620752,
+      "sha256": "dcfb55b6bda056716685da4fea7092a211b4029dde166e700494c73c63138714"
+    },
+    "factors.bin": {
+      "source": "parent.zip:factors.bin",
+      "bytes": 1620752,
+      "sha256": "e064af40555c3fd2ce7f3a6595e0b9680146ac4726871005ab597eef382d9506"
+    },
+    "frontier.json": {
+      "source": "frontier.json",
+      "bytes": 27091,
+      "sha256": "8cb6202be0c56f53c2bc9a6252796c449e9e556d7027aeb77b58d0f397196947"
+    },
+    "gamma-factors.txt": {
+      "source": "parent.zip:gamma-factors.txt",
+      "bytes": 176658,
+      "sha256": "f51101e0d7f86dbea9bbdcd659f86955e22378117046feff9371bd164f78cb2c"
+    },
+    "transfer.json": {
+      "source": "transfer.json",
+      "bytes": 53377,
+      "sha256": "89066c2a09dc09d28753b3e040aeaee3c2cd292c4ac9f5dfa7e27f2311476377"
+    }
+  }
+}

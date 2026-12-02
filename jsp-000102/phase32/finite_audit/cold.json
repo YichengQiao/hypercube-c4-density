@@ -1,0 +1,14 @@
+{
+  "standalone_inputs": {
+    "check.py": "b4d888d59db589f2a8f6ab7caa485695623db1bd0c2a4355e4485eb6dea0b214",
+    "inputs.py": "eb2e06a4babf190926450ac2431135a0380acbf2b5c4c2d0d1c49737a77ae0fd",
+    "inputs.json": "8fb279e244988b937f81e73f604c601be9a683c2e6dcc553034cab303b99f120",
+    "inputs.zip": "2aa05e880d3ef6eac96987dedff6a828e9e88c17830645ddc9fb350740d41f8a",
+    "receipt.json": "802ea69cbb6f9f4cea9ec40a463eeb84b967298a8210002d486ab361c7158c4f"
+  },
+  "release_in_clean_directory": false,
+  "stdout": "{'3/5': 524, '119/200': 1165, '591/1000': 81935} 0.188",
+  "wall_seconds": 0.42969,
+  "python": "3.13.2",
+  "bundle_bytes": 1774525
+}

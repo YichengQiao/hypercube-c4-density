@@ -1,0 +1,221 @@
+{
+  "sources": [
+    {
+      "group": "density",
+      "path": "jsp-000102/baseline/source/asymptotic_05912_flag_algebra/cop_terms_general.txt",
+      "bytes": 6872,
+      "sha256": "2db92016aca62dd07bc1ce94a6adaa4a30f42ce944528f130783814716ac9772",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/asymptotic-05912/source/asymptotic_05912_flag_algebra/cop_terms_general.txt"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/baseline/source/asymptotic_05912_flag_algebra/cubic_terms.txt",
+      "bytes": 1348,
+      "sha256": "71f15ab8305ae5adf4e1b112369291e38c6f4a5a00babfd8c52083cbf2555398",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/asymptotic-05912/source/asymptotic_05912_flag_algebra/cubic_terms.txt"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/baseline/source/asymptotic_05912_flag_algebra/factors_int64.bin",
+      "bytes": 1620752,
+      "sha256": "fb59b508b076213babf1fe34e7544f96a149348a1aa7332971beeca3bf3c6cb5",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/asymptotic-05912/source/asymptotic_05912_flag_algebra/factors_int64.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/baseline/source/asymptotic_05912_flag_algebra/independent_cubic_lift_v2.hpp",
+      "bytes": 7042,
+      "sha256": "9c576a49c69852128ccee28cb93f685e07712a4282643b835f37a6106cf4de79",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/asymptotic-05912/source/asymptotic_05912_flag_algebra/independent_cubic_lift_v2.hpp"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/baseline/source/asymptotic_05912_flag_algebra/independent_verify_track1.cpp",
+      "bytes": 13255,
+      "sha256": "5f7698b7f4464154b616a05d40384426f858acaabe9448aacd0512e441a2dfb0",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/asymptotic-05912/source/asymptotic_05912_flag_algebra/independent_verify_track1.cpp"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/baseline/source/asymptotic_05912_flag_algebra/q_int64.bin",
+      "bytes": 1620752,
+      "sha256": "00eae18e098514e70cc4e31081a6a452a3550cb0a4b5f0f6182b6d5b4e3fcdd9",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/asymptotic-05912/source/asymptotic_05912_flag_algebra/q_int64.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/baseline/source/research_asymptotic_20261031/baseline/full_masks.bin",
+      "bytes": 12851284,
+      "sha256": "aa242312febb5be4beeeef02fd53b436e0fa666a0a14a1c2d08b35a6e4a3fed5",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/asymptotic-05912/source/research_asymptotic_20261031/baseline/full_masks.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/baseline/source/research_asymptotic_20261031/vendor/data/flag_id.bin",
+      "bytes": 4096,
+      "sha256": "348efb76db1601627bdb69e0e1b17fa6c505f19375184b8d5ea682c32ef8e3d8",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/asymptotic-05912/source/research_asymptotic_20261031/vendor/data/flag_id.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/baseline/source/research_asymptotic_20261031/vendor/data/flag_metadata.json",
+      "bytes": 12238,
+      "sha256": "0c88bac6eaa1b79d5070d035125567efbafccbc8a577e18cf10dd7d0bfb3715e",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/asymptotic-05912/source/research_asymptotic_20261031/vendor/data/flag_metadata.json"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/baseline/source/research_asymptotic_20261031/vendor/data/flag_type.bin",
+      "bytes": 4096,
+      "sha256": "9dc01d5f29e5793932b181b54acdeca8bf6d35e12f0e8edb7a369a18d0ea2a9d",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/asymptotic-05912/source/research_asymptotic_20261031/vendor/data/flag_type.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/baseline/source/research_asymptotic_20261031/vendor/data/vertex_flag.bin",
+      "bytes": 16,
+      "sha256": "232bcab44fe35491720407abfc118fd67e90ed85ae8b0ba4d813587735ad04d5",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/asymptotic-05912/source/research_asymptotic_20261031/vendor/data/vertex_flag.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/rounding/source/cop_terms_general.txt",
+      "bytes": 6872,
+      "sha256": "2db92016aca62dd07bc1ce94a6adaa4a30f42ce944528f130783814716ac9772",
+      "url": "https://raw.githubusercontent.com/zhelizhou/hypercube-c4/4052930f6da0bb39bfaa830bc4c450b799b00d0c/asymptotic/cop_terms_general.txt"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/rounding/source/cubic_terms.txt",
+      "bytes": 1348,
+      "sha256": "71f15ab8305ae5adf4e1b112369291e38c6f4a5a00babfd8c52083cbf2555398",
+      "url": "https://raw.githubusercontent.com/zhelizhou/hypercube-c4/4052930f6da0bb39bfaa830bc4c450b799b00d0c/asymptotic/cubic_terms.txt"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/rounding/source/factors.bin",
+      "bytes": 1620752,
+      "sha256": "e064af40555c3fd2ce7f3a6595e0b9680146ac4726871005ab597eef382d9506",
+      "url": "https://raw.githubusercontent.com/zhelizhou/hypercube-c4/4052930f6da0bb39bfaa830bc4c450b799b00d0c/asymptotic/factors.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/rounding/source/factors-first.bin",
+      "bytes": 1620752,
+      "sha256": "59ab35372c05f57002b7a171fab6a573f950e68843a8e5e48cbf9c42fbf6e5d4",
+      "url": "https://raw.githubusercontent.com/zhelizhou/hypercube-c4/4052930f6da0bb39bfaa830bc4c450b799b00d0c/asymptotic/factors-first.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/rounding/source/factors-second.bin",
+      "bytes": 1620752,
+      "sha256": "dcfb55b6bda056716685da4fea7092a211b4029dde166e700494c73c63138714",
+      "url": "https://raw.githubusercontent.com/zhelizhou/hypercube-c4/4052930f6da0bb39bfaa830bc4c450b799b00d0c/asymptotic/factors-second.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/rounding/source/q128.bin",
+      "bytes": 3241504,
+      "sha256": "de0c38a1665037adf660487229e34d524f0a9965f7602e01b69235aead774e90",
+      "url": "https://raw.githubusercontent.com/zhelizhou/hypercube-c4/4052930f6da0bb39bfaa830bc4c450b799b00d0c/asymptotic/q128.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/rounding/source/q128-first.bin",
+      "bytes": 3241504,
+      "sha256": "39b024b31229ccbceca139ab35c83f2556ff02982f1551f9b2fe45ab03dffe7a",
+      "url": "https://raw.githubusercontent.com/zhelizhou/hypercube-c4/4052930f6da0bb39bfaa830bc4c450b799b00d0c/asymptotic/q128-first.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/rounding/source/q128-second.bin",
+      "bytes": 3241504,
+      "sha256": "38f5259e2204b2c44077d7c819e6810fbbf7f8af8cabe0235c48430ba8b67afa",
+      "url": "https://raw.githubusercontent.com/zhelizhou/hypercube-c4/4052930f6da0bb39bfaa830bc4c450b799b00d0c/asymptotic/q128-second.bin"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/rounding/source/receipt.json",
+      "bytes": 510,
+      "sha256": "de02d728c4278111c6089470bb9db8a6ca2b5858850964a5f3fd1ff5303bf0a8",
+      "url": "https://raw.githubusercontent.com/zhelizhou/hypercube-c4/4052930f6da0bb39bfaa830bc4c450b799b00d0c/asymptotic/receipt.json"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/phase11/latest/.cache/asymptotic/delta.json",
+      "bytes": 485,
+      "sha256": "b20ae5fe715353b496ee46129e6de6c09d9c3b8b552ce09ab001157061735260",
+      "url": "https://raw.githubusercontent.com/zhelizhou/hypercube-c4/47fa353234ddb9adeab83dd91abbae16e649a52b/asymptotic/delta.json"
+    },
+    {
+      "group": "density",
+      "path": "jsp-000102/phase11/latest/.cache/asymptotic-certificate.zip",
+      "bytes": 123295648,
+      "sha256": "d38818acdf55339ec975dd724c90c6fdfec9d15d6ae47f3c0b32935758e58e67",
+      "url": "https://github.com/zhelizhou/hypercube-c4/releases/download/q8-asymptotic-artifacts-v0.1/asymptotic-certificate.zip"
+    },
+    {
+      "group": "seeds",
+      "path": "verification/seed1.edges",
+      "bytes": 4869,
+      "sha256": "185d2857fa64b4ff8f53314363333f5ca1ee85c3560d254027d1b2e623c56a2c",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/q8-683/research/ex_qn_c4/proofs/q8_seed_isometries_cycle011/seed1.edges"
+    },
+    {
+      "group": "seeds",
+      "path": "verification/seed2.edges",
+      "bytes": 4870,
+      "sha256": "651feed7c3f8e3597092ee37bc02d165a211e17dfe4f479791c9af71dad5db60",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/q8-683/research/ex_qn_c4/proofs/q8_seed_isometries_cycle011/seed2.edges"
+    },
+    {
+      "group": "seeds",
+      "path": "verification/seed3.edges",
+      "bytes": 4869,
+      "sha256": "fa08eb17a7d9060a738dbd11a22a48bc43e8632168d748b97afd6e025c980976",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/q8-683/research/ex_qn_c4/proofs/q8_seed_isometries_cycle011/seed3.edges"
+    },
+    {
+      "group": "seeds",
+      "path": "verification/seed4.edges",
+      "bytes": 4869,
+      "sha256": "445463953419eeabe1f104e4a3d00a8768cd3974d0bc59f7ec644e8d2c911093",
+      "url": "https://raw.githubusercontent.com/lisresearchgroup/math-rsi/6171bf703c008e99ca4cb6e9f856a44fde6c3214/plugins/hypercube-extremal/archive/q8-683/research/ex_qn_c4/proofs/q8_seed_isometries_cycle011/seed4.edges"
+    },
+    {
+      "group": "seeds",
+      "path": "verification/q8_odd_square_682.json",
+      "bytes": 6922,
+      "sha256": "edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d",
+      "url": "https://raw.githubusercontent.com/minamominamoto/c4free-hypercube/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json"
+    },
+    {
+      "group": "seeds",
+      "path": "construction/q8_682_deg56_zero_defect_n2o2_n2a10.edges",
+      "bytes": 4871,
+      "sha256": "31b3bdf85cfbf573f9817e0c74b0d5ef2951910006d75d59909176a84b025855",
+      "url": "https://raw.githubusercontent.com/mizopl/we-star/fcb18958d86716a2bb3120d83f46435ce8818a32/solutions/q8-c4-extremal-forcing/atlas/q8_682_deg56_zero_defect_n2o2_n2a10.edges"
+    },
+    {
+      "group": "seeds",
+      "path": "jsp-000102/phase22/slices/reader1532a.txt",
+      "bytes": 13128,
+      "sha256": "d701bd189b9c79466089a2a1f8601c2fcbf82833f0a7c717938c35da1f52a8b1",
+      "url": "https://raw.githubusercontent.com/pw/erdosproblemaday-verification/bec94207241ce7feb7e67e621914ff75c9977487/86/reader-q9-1532/submitted/edges_q9_1532.txt"
+    },
+    {
+      "group": "seeds",
+      "path": "jsp-000102/phase22/slices/reader1532b.txt",
+      "bytes": 13128,
+      "sha256": "3870b0d4f05f7779a40b01a009b0b66909b20716719407e4b0bd78b48de0e17e",
+      "url": "https://raw.githubusercontent.com/pw/erdosproblemaday-verification/bec94207241ce7feb7e67e621914ff75c9977487/86/reader-q9-1532/submitted/q9b_spin_6.txt"
+    },
+    {
+      "group": "seeds",
+      "path": "jsp-000102/phase22/slices/white1531.json",
+      "bytes": 51682,
+      "sha256": "4592a484fcfa65ef9883843485a60ff7b8d3856e81b4a667ae9cf14536132a5a",
+      "url": "https://raw.githubusercontent.com/pw/erdosproblemaday-verification/bec94207241ce7feb7e67e621914ff75c9977487/86/q9-1531/author/q9_edges_1531.json"
+    }
+  ]
+}

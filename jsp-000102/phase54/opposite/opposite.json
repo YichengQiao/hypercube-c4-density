@@ -1,0 +1,219 @@
+{
+ "checked": [
+  {
+   "word": "0x2bbdbdd6c66b6bbd6ad6d6bdd4bdbd6bd643bdd6bdd66bbdd6bdbd6bbd6b6b52977ee1177ee9977edbb26ddbb26ddbb67ee9977ee9877ee8",
+   "candidate_tops": 7,
+   "anchored_options": 14,
+   "top_histogram": {
+    "1": 7
+   },
+   "side_cliques": [
+    14
+   ],
+   "eligible_nodes": 14,
+   "frontier": [
+    {
+     "lateral_at_least": 1,
+     "eligible": 12,
+     "top": "0x177e7ee9c997977e95e9e97ee87e7e97e9837ee97ee9977ee97e7e977e9797a16bbdd22bbdd66bbde7719ee7719ee7797ee9977ee9877ee8",
+     "vertical": "0x15545441411515545441401515545440",
+     "actual_lateral": 1
+    }
+   ]
+  },
+  {
+   "word": "0x69969669a5696996966969966996936c699696699669699669939669933369965996555996696996977f69977fff977ffdd6fffdd669fdd6",
+   "candidate_tops": 91,
+   "anchored_options": 148,
+   "top_histogram": {
+    "1": 91
+   },
+   "side_cliques": [
+    148
+   ],
+   "eligible_nodes": 148,
+   "frontier": [
+    {
+     "lateral_at_least": 1,
+     "eligible": 12,
+     "top": "0x966969965a9696696996966996696b9c966969966996966996636996633b9663a669aaa6699696696bbf966bbfdf6bbffdd6fffdd669fdd6",
+     "vertical": "0x55515114555555515114144155515114",
+     "actual_lateral": 1
+    }
+   ]
+  },
+  {
+   "word": "0x7ae9e997977e7ee9e997937e977e7ee9b6db5b6ddb6c6d96b66d5bb6dbb66ddad66b6bbd6bbc3dd66ee9977e977ee996975e7ee97ee96997",
+   "candidate_tops": 25,
+   "anchored_options": 48,
+   "top_histogram": {
+    "1": 25
+   },
+   "side_cliques": [
+    48
+   ],
+   "eligible_nodes": 48,
+   "frontier": [
+    {
+     "lateral_at_least": 1,
+     "eligible": 12,
+     "top": "0xb5d6d66b6bbdbdd6d66b63bd6bbdbdd679e7a79ee79c9e69799ea779e7799ee5e997977e977c3ee99dd66bbd6bbdd669975e7ee97ee96997",
+     "vertical": "0x41151154155454411554544114414115",
+     "actual_lateral": 1
+    }
+   ]
+  },
+  {
+   "word": "0x97686897689797d79768689768979768bf686897689797689768689769979768966666696669699c966666696669699cf88e8eef8eefeff6",
+   "candidate_tops": 69,
+   "anchored_options": 104,
+   "top_histogram": {
+    "1": 69
+   },
+   "side_cliques": [
+    104
+   ],
+   "eligible_nodes": 104,
+   "frontier": [
+    {
+     "lateral_at_least": 1,
+     "eligible": 12,
+     "top": "0x6b94946b946b6beb6b94946b946b6b947f94946b946b6b946b94946b966b6b94699999969996966c699999969996966cf88e8eef8eefeff6",
+     "vertical": "0x55404054405454554054545554555514",
+     "actual_lateral": 1
+    }
+   ]
+  },
+  {
+   "word": "0x977f69977fff977f68809669977f6996966869976997966869969669966969966996966996b969966956966956d56956e9fe96e9febfe9fe",
+   "candidate_tops": 108,
+   "anchored_options": 155,
+   "top_histogram": {
+    "1": 108
+   },
+   "side_cliques": [
+    155
+   ],
+   "eligible_nodes": 155,
+   "frontier": [
+    {
+     "lateral_at_least": 1,
+     "eligible": 12,
+     "top": "0x6bbf966bbfff6bbf944069966bbf96696994966b966b699496696996699696699669699669669669d6fd69d6fdffd6fd6956966956656956",
+     "vertical": "0x14411114411414411114141114411114",
+     "actual_lateral": 1
+    }
+   ]
+  },
+  {
+   "word": "0xbd4242bd42bdbd42bd4242bd42bdbd42bdfd42bd42bdbd4242bdbdbdbdbdbd427ae7e77ee77e7ee4e37e7ee77ee7e774b5dbdbbddbbdbdd8",
+   "candidate_tops": 138,
+   "anchored_options": 234,
+   "top_histogram": {
+    "1": 138
+   },
+   "side_cliques": [
+    234
+   ],
+   "eligible_nodes": 234,
+   "frontier": [
+    {
+     "lateral_at_least": 1,
+     "eligible": 12,
+     "top": "0x7e81817e817e7e817e81817e817e7e817efe817e817e7e81817e7e7e7e7e7e81b5dbdbbddbbdbdd8d3bdbddbbddbdbb8b5dbdbbddbbdbdd8",
+     "vertical": "0x45115145514545515145455145515140",
+     "actual_lateral": 1
+    }
+   ]
+  },
+  {
+   "word": "0xbd4242bd42bdbd42bd4242bd42bdbd96bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7eeeee7e7ee77ee7e777bbdbdbbddbbdbddd",
+   "candidate_tops": 226,
+   "anchored_options": 382,
+   "top_histogram": {
+    "1": 226
+   },
+   "side_cliques": [
+    382
+   ],
+   "eligible_nodes": 382,
+   "frontier": [
+    {
+     "lateral_at_least": 1,
+     "eligible": 12,
+     "top": "0x7e81817e817e7e817e81817e817e7e697e69817e817e7e81817e7e7e7e7e7e81bbdbdbbddbbdbdddddbdbddbbddbdbbbbbdbdbbddbbdbddd",
+     "vertical": "0x45455145514545515145455145515151",
+     "actual_lateral": 1
+    }
+   ]
+  },
+  {
+   "word": "0xbd4242bd42bdbdbfbd4242bd42bdbd42bd6942bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7ee5ee7e7ee77ee7e77cbbdbdbbddbbdbdda",
+   "candidate_tops": 203,
+   "anchored_options": 329,
+   "top_histogram": {
+    "1": 203
+   },
+   "side_cliques": [
+    329
+   ],
+   "eligible_nodes": 344,
+   "frontier": [
+    {
+     "lateral_at_least": 1,
+     "eligible": 15,
+     "top": "0xbdbf42bd42bdbd4242bdbd69bd4242bd42bdbd42bd4242bdbdbdbd4242bdbdbde77e7eee7ce7e77e7ee7e777e57e7ee7dbbdbdddbcdbdbbd",
+     "vertical": "0xbd4242bd42bdbd4200bd0040004000bd",
+     "actual_lateral": 1
+    }
+   ]
+  },
+  {
+   "word": "0xbd4242bd42bdbdffbd4242bd42bdbd42bd9642bd42bdbd4242bdbdbdbdbdbd4277e7e77ee77e7ee1ee7e7ee77ee7e778bbdbdbbddbbdbdd2",
+   "candidate_tops": 213,
+   "anchored_options": 368,
+   "top_histogram": {
+    "1": 213
+   },
+   "side_cliques": [
+    368
+   ],
+   "eligible_nodes": 368,
+   "frontier": [
+    {
+     "lateral_at_least": 1,
+     "eligible": 12,
+     "top": "0x7e81817e817e7eff7e81817e817e7e817e69817e817e7e81817e7e7e7e7e7e81bbdbdbbddbbdbdd2ddbdbddbbddbdbb4bbdbdbbddbbdbdd2",
+     "vertical": "0x45455145514545515145455145515104",
+     "actual_lateral": 1
+    }
+   ]
+  },
+  {
+   "word": "0xf66f6fff799f9fff6999999799969668e11e788f1ee18770791e968f1ee18f70e99ef66f9ee16ff095566aa95669a99695566aa95669a996",
+   "candidate_tops": 37,
+   "anchored_options": 74,
+   "top_histogram": {
+    "1": 37
+   },
+   "side_cliques": [
+    74
+   ],
+   "eligible_nodes": 74,
+   "frontier": [
+    {
+     "lateral_at_least": 1,
+     "eligible": 12,
+     "top": "0xf99f9fffb66f6fff9666666966696996d22db44f2dd24bb0b62d694f2dd24fb0d66df99f6dd29ff06aab9556a994566995566aa95669a996",
+     "vertical": "0x41111114144444411114144144414114",
+     "actual_lateral": 1
+    }
+   ]
+  }
+ ],
+ "cost": {
+  "cpu_s": 1.446,
+  "wall_s": 2.109,
+  "peak_kib": 121108
+ }
+}

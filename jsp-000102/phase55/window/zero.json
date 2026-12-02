@@ -1,0 +1,13 @@
+{
+ "checked": {
+  "stats": {
+   "branches": 3417
+  },
+  "rows": []
+ },
+ "cost": {
+  "cpu_s": 8.564,
+  "wall_s": 8.552,
+  "peak_kib": 71220
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "command": "lean -j 1 Physical96.lean",
+  "source_sha256": "18f682ed413eb9ba341c236c56da312d4093391d61eca6c3ae4e816e4cb98639",
+  "source_word": "561842604632166095167151891405529990308124403735421622633",
+  "exit_code": 0,
+  "axiom_output": [
+    "'Physical96.gridSize' depends on axioms: [propext]",
+    "'Physical96.edgeCount' depends on axioms: [propext]",
+    "'Physical96.clean' depends on axioms: [propext]",
+    "'Physical96.twelveFacets' depends on axioms: [propext]"
+  ],
+  "wall_s": 8.45,
+  "cpu_s": 2.562,
+  "sampled_peak_working_set_bytes": 413663232
+}

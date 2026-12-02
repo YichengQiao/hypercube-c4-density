@@ -1,0 +1,58 @@
+# Local restrictions and edge density in square-free hypercubes
+
+**yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
+[Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
+
+How much of a hypercube can survive after deleting enough edges to break every four-cycle? For the maximum number of surviving edges in dimension $n$, write $e_n=\operatorname{ex}(Q_n,C_4)$. The results here give
+
+$$
+\frac12\ \le\ \lim_{n\to\infty}\frac{e_n}{n2^{n-1}}\ \le\ 0.590882363799161605 .
+$$
+
+The upper endpoint is an exact rational rounded **up** for display. The proof refines Zhou et al.'s flag inequalities and uses their seven-dimensional covering theorem. The conjectured limiting value $1/2$ and the existence of a 683-edge square-free subgraph of $Q_8$ both remain open. [Exact upper bound](jsp-000102/phase55/bound/terminal.json) · [Independent verification](jsp-000102/phase55/bound-audit/README.md) · [Zhou et al., v2](https://arxiv.org/abs/2611.27284v2)
+
+## Results and evidence
+
+| Result | What was checked |
+|---|---|
+| A restriction on six-dimensional faces | Call a six-face eligible if its subgraph occurs as a facet of one of ten specified seven-dimensional types. Thirteen eligible facets in a square-free seven-cube force the entire seven-cube to be one of those types. At most 68 of the 112 six-faces of an eight-cube can be eligible, or 64 when it contains no such seven-dimensional type. [Geometry and two enumeration methods](jsp-000102/phase55/flat/README.md) |
+| Two parallel squares at distance two | For any sequence of square-free graphs with limiting lower edge density at least 0.59088, at least 0.15658% of random pairs of parallel squares at transverse distance two, in the limit inferior, each retain three edges and have missing edges in different directions. The paper also gives a bound for finite dimension. [Theorem, exact constants and verification](jsp-000102/phase55/labels/README.md) |
+| The eight-dimensional search | The published interval is $682\le e_8\le683$. For 894 specified seeds of size 682, varying the edges in each designated 512-edge region and any one exterior edge never gives more than 682. The primary search covered all 166,612,992 such cases. A separate program checked all 325,416 base regions and 12,352 nontrivial exterior changes. [Coverage and controls](jsp-000102/phase55/build/README.md) · [Published eight-dimensional bound](https://arxiv.org/abs/2611.27284v2) |
+| Lean 4.19.0 | The kernel checks the public 682-edge witness, the correspondence between four-cycles and coordinate squares, and the reduction from at least 683 edges to exactly 683. It also verifies a 96-edge six-cube with no four-cycle and 40 edges in each five-facet. The asymptotic results use mathematical arguments and exact computational checks. [Eight-dimensional formal statement](lean4/Main.lean) · [Six-dimensional certificate](jsp-000102/phase55/window/Physical96.lean) |
+
+## Reproduce
+
+From the repository root, Python alone can check Minamoto's 682-edge example. The checker reports 301 squares containing one edge, 1,491 containing three, and zero four-cycles among all 1,792 squares. The tests also add the edge $\{0,8\}$ and find five four-cycles. [Witness source](https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json)
+
+~~~sh
+python3 -B verification/verify.py verification/q8_odd_square_682.json --edges 682
+python3 -B verification/check_tests.py
+~~~
+
+To run the two standalone Lean checks, use Lean 4.19.0 with its standard library.
+
+~~~sh
+python3 -B lean4/replay.py
+lean -j 1 jsp-000102/phase55/window/Physical96.lean
+~~~
+
+The complete computational replay uses Linux or WSL, Python 3.12, NumPy, g++ with C++20, and an x86-64 CPU supporting the BMI2 instructions used by the enumerators. The fetch step retrieves and verifies the pinned external inputs. To run only the eight-dimensional region search, use the finite suite.
+
+~~~sh
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install numpy==2.4.4
+python3 -B tools/reproduce.py replay --suite all --fetch --lean "$(command -v lean)"
+# Eight-dimensional region search only
+python3 -B tools/reproduce.py replay --suite finite --fetch
+~~~
+
+A clean replay fetched all 31 pinned external inputs, checked 145 runtime digests, and passed all 16 commands in 93.19 seconds elapsed (86.29 Linux CPU seconds). [Public replay receipt](tools/portable-test.json) · [Portable instructions](tools/README.md)
+
+An earlier reconstruction from the project's archival supplements ran all 16 checks in 169.19 Linux CPU seconds and 216.07 seconds of wall time. Windows Lean contributed to wall time only. The author catalogue's completeness is an upstream theorem. The paper describes which new searches were repeated with a separate implementation. [Archival run receipt](evidence/archival-replay.json) · [Input provenance and licenses](THIRD_PARTY.md)
+
+To rebuild the PDF from the manuscript, install Pandoc and XeLaTeX with the Latin Modern fonts and run `python3 paper/build_pdf.py`.
+
+## Citation and licensing
+
+Please cite **yicheng qiao, *Local restrictions and edge density in square-free hypercubes* (2026), version 1.0.0**. Credit Zhou et al. for their covering theorem, certificates and eight-dimensional upper bound, and Minamoto for the published witness and odd-square result. The original software is distributed under MIT and the manuscript under CC BY 4.0. Third-party materials retain their own terms. [Citation metadata](CITATION.cff) · [MIT license](LICENSE) · [Manuscript license](paper/LICENSE.md) · [Third-party notices](THIRD_PARTY.md)

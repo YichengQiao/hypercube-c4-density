@@ -1,0 +1,75 @@
+{
+  "abstract": {
+    "ternary_tables": 6651,
+    "mixed_equality_cases": 24
+  },
+  "source": "0x6996966b87791ee7967979e797787ee16bbd966b7ee9e996",
+  "Q6_115": {
+    "n": 6,
+    "edges": 115,
+    "squares": 240,
+    "B_ordered": 0,
+    "C_ordered": 664,
+    "total_ordered": 1440,
+    "minimum_even_different_side": null,
+    "minority_sum": 0,
+    "triple_spectral_weight": 2656
+  },
+  "local_sharp": {
+    "n": 7,
+    "edges": 96,
+    "squares": 672,
+    "B_ordered": 128,
+    "C_ordered": 0,
+    "total_ordered": 6720,
+    "minimum_even_different_side": null,
+    "minority_sum": 16,
+    "triple_spectral_weight": 0
+  },
+  "barriers": [
+    {
+      "n": 6,
+      "edges": 102,
+      "squares": 240,
+      "B_ordered": 0,
+      "C_ordered": 144,
+      "total_ordered": 1440,
+      "minimum_even_different_side": 4,
+      "minority_sum": 1,
+      "triple_spectral_weight": 576
+    },
+    {
+      "n": 8,
+      "edges": 541,
+      "squares": 1792,
+      "B_ordered": 0,
+      "C_ordered": 2490,
+      "total_ordered": 26880,
+      "minimum_even_different_side": 4,
+      "minority_sum": 7,
+      "triple_spectral_weight": 39840
+    },
+    {
+      "n": 10,
+      "edges": 2634,
+      "squares": 11520,
+      "B_ordered": 0,
+      "C_ordered": 18928,
+      "total_ordered": 322560,
+      "minimum_even_different_side": 4,
+      "minority_sum": 37,
+      "triple_spectral_weight": 1211392
+    },
+    {
+      "n": 11,
+      "edges": 5724,
+      "squares": 28160,
+      "B_ordered": 0,
+      "C_ordered": 33840,
+      "total_ordered": 1013760,
+      "minimum_even_different_side": 6,
+      "minority_sum": 18,
+      "triple_spectral_weight": 4331520
+    }
+  ]
+}
