@@ -1,0 +1,14 @@
+find446.py:106: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  ans=linprog([0]*(len(cols)+nb)+[1],A_ub=N,b_ub=rhs[~eq],A_eq=Z,b_eq=rhs[eq],bounds=(0,None),method='highs-ipm',options={'threads':1,'time_limit':2.6})
+0 (2556, 707) status 0 0.0 cpu 0.2202528090000001
+1 (2556, 740) status 0 0.0 cpu 0.3840035719999999
+2 (5045, 1460) status 0 0.0 cpu 1.079988567
+3 (5045, 1445) status 0 0.0 cpu 0.8839424980000001
+4 (5045, 1537) status 0 0.0 cpu 0.9279634730000001
+5 (2556, 706) status 0 0.0 cpu 0.20796781000000042
+6 (2556, 702) status 0 0.0 cpu 0.2479717310000007
+7 (2556, 726) status 0 0.0 cpu 0.2519803010000006
+8 (5045, 1457) status 0 0.0 cpu 0.8758432119999995
+10 (5045, 1482) status 0 0.0 cpu 0.9599881029999988
+whole program CPU after importing SciPy 9.540075932
+9.89:0.28

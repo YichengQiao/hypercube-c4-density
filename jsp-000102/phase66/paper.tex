@@ -1,0 +1,90 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\newcommand{\F}{\mathbb F_2}
+\title{Affine span of the missing edges in profile \((88,85^7)\)\\
+and exclusion of its \(4,4,8\) full-vertex geometry in \(Q_8\)}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the direction profile with one 88-edge direction and seven 85-edge directions in square-free subgraphs of the finite eight-cube. We prove that the 40 missing edges of the 88-edge direction, indexed by seven-bit addresses, affinely span \(\F^7\). The proof starts from the physical graph in Lean 4. We also exclude this direction profile when three degree-eight vertices on a parity side have pairwise distances \(4,4,8\), using a published six-face inequality and two independent finite verifiers. We give restricted results on distances \(4,4,6\), opposite 296-edge facets and modifications of two specified layer pairs. The existence of a square-free 683-edge graph, including one with the stated direction profile, remains open.
+\end{abstract}
+
+\section{Direction counts and the forty missing positions}
+In \(Q_8\), every closed walk flips each bit an even number of times. A simple four-cycle must flip two distinct bits twice each, in alternating order. Thus the 1,792 coordinate squares suffice to check square-freeness. If all eight direction counts of a 683-edge graph are at least 85, subtracting 85 gives a partition of three. The excesses are \(3\), \(2+1\), or \(1+1+1\). This physical-edge classification is \code{Q8Directions.counterexample\_profile}. We treat the first case, called A. The other counts need no further ordering once the heavy axis is chosen. Our unrestricted A model counts all 1,024 actual edge variables and imposes exactly the direction and square constraints. Any larger square-free subgraph can be reduced to exactly 683 edges by deletion.
+
+Cut along the heavy axis. Write \(H\subset\F^7\) for the forty addresses of the omitted vertical edges. A horizontal slot is an unordered seven-cube edge and has multiplicity zero, one or two across the two layers. A slot of multiplicity two has an endpoint in \(H\), since otherwise a vertical square closes.
+\begin{theorem}
+For every nonzero \(a\in\F^7\), each level set \(a\cdot x=b\) contains at least \(5\) points of \(H\) if \(1\le|a|\le5\), at least \(1\) if \(|a|=6\), and at least \(3\) if \(|a|=7\). In particular \(H\) affinely spans \(\F^7\).
+\end{theorem}
+Lean proves the numerical bound in \code{Physical66.profileA}. The lemmas \code{Normalize66.counts} and \code{Normalize66.squares} justify the change of coordinates. The two-sided intersection in arbitrary coordinates is \code{Normalize66.arbitraryHeavy}. For any nonempty subset, failure to span affinely is equivalent to constancy of a nonzero functional: take a nonzero functional annihilating all differences from a fixed point of the subset.
+
+\newpage
+\section{Proof of the character bounds}
+Let \(n\) count the holes on one chosen side of the character and \(r=|a|\). If \(r\le5\), choose two axes outside its support. Their 32 disjoint address squares split into sixteen on each side. Each contributes at most six occupied horizontal edge copies, since the two layers are square-free. On the chosen side each also contributes at most four plus twice the number of its holes: a doubled edge needs a hole at one end, and a hole touches two edges of the square. All horizontal edges in the two directions are thereby counted, so \(170\le96+64+2n\).
+
+For \(r=6,7\), use the opposite character side, which has \(40-n\) holes and \(24+n\) nonholes. Count only directions in the support. Write \(d\) for the active degree in one layer. Summing the degrees in both layers over this side gives \(E=85r\), since every active slot has exactly one endpoint here. On its nonholes the degree sum \(T\) satisfies
+\[
+T\le r(24+n)+rn.
+\]
+Indeed, an extra copy in a slot incident to such a nonhole requires a hole at the opposite end, and each of the \(n\) opposite holes can be charged at most \(r\) times.
+
+Any triple of active axes partitions the address cube into sixteen three-cubes. In each three-cube the four vertices on the character side are pairwise at distance two. If two held all three incident edges in the same layer, they would close a square. Counting triples at vertices in both layers gives
+\[
+U=\sum \binom d3 \ \le\ 32\binom r3 .
+\]
+For \(0\le d\le7\), the integer \(\binom d3\) is at least each of \(3d-8,\ 6d-20,\ 10d-40\). At a nonhole use the first bound in both layers. At a hole use the second for \(r=6\) and the third for \(r=7\). With \(E=85r\) and the bound on \(T\), this gives
+\[
+\begin{array}{rcccl}
+r=6: & 640 &\ge U \ge& 644-12n, & n\ge1,\\
+r=7: &1120 &\ge U \ge&1190-34n, & n\ge3.
+\end{array}
+\]
+The argument is symmetric in the two sides, proving Theorem~1. Its Lean development uses the physical square and exact-direction hypotheses alone. The axiom report includes \code{Lean.ofReduceBool} for the compiled finite geometry checks.
+
+As an application, we revisited the 3,043 surviving orbits in a previous catalogue of forty-hole masks with two independent translation periods. Nine have a constant character of weight six, removing 967,680 labelled masks. A second program rebuilt the 128-bit masks directly and tested all 127 functionals. The 3,034 orbits left by this calculation describe possible masks; their extension to square-free graphs is undecided.
+
+\newpage
+\section{Three full vertices on one parity side}
+For the \(4,4,8\) geometry translate the middle vertex to zero. The two endpoints are complementary weight-four words. Exchanging endpoints if necessary and permuting coordinates sends them to 15 and 240 and the heavy direction to bit 0. The one-shore degree histogram in this case is \(5^{91}6^{34}8^3\) by the previous physical classification, using the six-face theorem of Zhou et al.~\cite{zhou}. For a signed six-face \(F\), let \(k\) count global full vertices, \(c\) locally full vertices and \(S=\sum\binom{d_F}3\) on the chosen shore. Its minimum local degree is three. The cited bound gives \(4S+2c\le632\). The integer loss used in the preceding paper is
+\[
+  r_F=\big(316+2c-2S-3k-3(k\bmod2)\big)/6\ge0 .
+\]
+If \(X_F\) counts the global degree-six vertices whose missing directions are the two fixed axes of \(F\), then \(c=k+X_F\), so \(X_F\le(k\bmod2)+2r_F\). Globally \(\sum_F r_F=6\). On the seven-face \(x_i=s\), let \(m\) count degree-six vertices missing \(i\), \(L\) sum its face losses, \(k'\) count its roots and \(u\) sum its fourteen root parities. Its edge count \(f\) satisfies \(16f+10m+2L=4888-37k'-u\).
+
+Orient each of the 34 missing pairs both ways. The two copies of a signed coordinate have demand \(m\), and the arc between signed coordinates has the capacity just proved. Hence a physical configuration requires a flow of 68. The integer loss budgets leave 168,448 signed configurations at fixed roots and heavy axis. Of these only 84 can carry the demand. Taking the exceptional coordinate up to the remaining block permutations gives 147,968 configurations and 21 survivors, with five terminal orbits. In each orbit signed integer multipliers on physical star constraints give a lower bound for the score of any actual graph. Maximizing at every vertex separately gives the following smaller upper bounds.
+\[
+\begin{array}{lrrrrr}\toprule
+\text{Orbit}&01&10&13&22&31\\\midrule
+\text{Required minus maximum}&9145&5425&971&5013&11094\\\bottomrule
+\end{array}
+\]
+Lean checks the five numerical sums in \code{StarPrice66.FiveTotals.exact}. For each of 01, 10, 13, 22 and 31, the namespace \code{Direct448.T} followed by that label supplies \code{every\_upper} and \code{every\_max}. These lemmas recalculate all 7,683 allowed physical site--star choices per terminal by ordinary integer scoring. The five strict contradictions exclude \(4,4,8\) for every A graph. Two implementations enumerate the signed inputs and verify the prices at the actual even vertices. Neither requires a seven-cube facet catalogue or regularity. The physical local identities and cut inequality are \code{Signed66.fullSplit}, \code{Signed66.physicalCapacity} and \code{Signed66.incidenceCut}. The passage from every physical graph to the enumerated signed configurations and the five terminal orbits is a mathematical coverage argument with native checks.
+
+For \(4,4,6\), place the roots at \(0,15,113\). Signed counts and cuts with the seven-cube bound \(304\) force the heavy axis to be the unique common axis of the two weight-four displacements. At least three different light axes have a facet of at least 302 edges. The regular A case therefore cannot occur, by the previous regular facet bounds. A further integer price excludes eight more signed loss orbits. The remaining 10,524 labelled loss arrays occupy 307 full-array orbits and ten marginal orbits.
+
+\newpage
+\section{Facets, constructions and verification}
+For regular A with a light-normal 302-edge facet, the catalogue has twenty oriented root types. The opposite facet has 296 edges. Fourteen of its 64 heavy slots are absent. A preceding calculation restricted any non-full affine span of these holes to one of six translated hyperplanes. On nineteen of the twenty roots the present and preceding certificates exclude every such mask. A separate CaDiCaL refutation of the last mask on root 0 is checked by \code{Affine66.Root0Board261915.full\_unsat}. This leaves 2,007 mask orbits on root 1, representing 3,988 labelled masks. The general full-span case is open on all twenty. This six-dimensional facet result concerns a different set of missing edges from the seven-dimensional result of Theorem~1.
+
+Across an 85-edge cut, the two seven-dimensional layers have 598 edges altogether. Given fixed layers \(G_0,G_1\), the crossing positions form an independent set of their bipartite intersection, so their maximum possible number is \(128-\nu(G_0\cap G_1)\). For our labelled 299+299 source we also varied the horizontal layers. Let \(r_e,m_e\) denote the old and new multiplicities of a slot, and set \(k=\sum_e(m_e-r_e)_+\). Recoloring a single slot costs zero in this metric. An exhaustive physical search, allowing every cross set and both colors, excludes \(k\le5\) for A. For a second pair, with 298+300 horizontal edges and an intersection of size 197, we have a sharper exact obstruction.
+\begin{theorem}
+For this specified pair of layers, any choice of 85 crossing positions leaves at least eleven common slots with both ends selected. A specific choice attains eleven.
+\end{theorem}
+The physical finite results are \code{Capacity66.uncovered\_eleven} and \code{Capacity66.attained}. Three disjoint edge sets forming matchings have sizes \(47,47,46\). The 43 omitted crossing positions meet at most \(3\cdot43\) of their 140 edges. The supplied 43-point set attains eleven on the entire intersection. The corresponding 683-edge control has eleven four-cycles; deleting one horizontal copy on each of them gives 672 edges and zero four-cycles.
+
+The old 682-edge witness of Minamoto~\cite{min} is certified by \code{Q8Certificate.atLeast682}. The independent edge audit found 301 squares with one selected edge, 1,491 with three and no complete square. Adding \((0,8)\) produces five four-cycles. The standalone A formula has 3,056 Boolean variables and 17,664 clauses, including all 1,792 physical squares and eight exact direction counts. A 50,000-conflict trial ended UNKNOWN after 50,032 conflicts. The 3,521 archived distance-two syndromes at \(D=53\) have a separate mixed A exclusion in the preceding release. These restricted checks leave the full A decision and the unrestricted extremal interval \(682\)--\(683\) open. The public upper bound is cited, with a separate replay of the authors' flag-query and auxiliary data.
+
+\begin{thebibliography}{3}\small
+\bibitem{zhou} Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li,
+\emph{The extremal number \(\mathrm{ex}(Q_7,C_4)\) and further bounds for \(C_4\)-free hypercube subgraphs}, \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}, 2026. See the authors' \href{https://github.com/zhelizhou/hypercube-c4}{proof archive}.
+\bibitem{min} M. Minamoto, \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{Eight-cube 682-edge certificate}, commit 918025d, 2026.
+\bibitem{code} yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density}{Finite hypercube research archive}, sources, exact ledgers and build instructions in \code{jsp-000102/phase66}, 2026.
+\end{thebibliography}
+\end{document}

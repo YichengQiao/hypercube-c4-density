@@ -1,0 +1,28 @@
+{
+ "completely_closed_roots": [
+  0,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "open_root": 1,
+ "remaining_orbits": 2007,
+ "remaining_labelled": 3988,
+ "raw_sha256": "3980a26f67f862fe6dc0e2ff9b73bcef080f133ee89878d0b676e6937a624ae4",
+ "source_orbits": 2008
+}

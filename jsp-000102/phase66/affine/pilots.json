@@ -1,0 +1,14 @@
+{
+  "solver": "PySAT Glucose4.solve_limited",
+  "columns": ["root","canonical_row","formula_strength","requested_conflicts","observed_conflicts","outcome"],
+  "rows": [
+    [4,109213,0,3500,3591,"UNKNOWN"],
+    [0,261915,6,10000,13056,"UNKNOWN"],
+    [2,343988,6,10000,10944,"UNKNOWN"],
+    [0,261915,24,10000,10293,"UNKNOWN"],
+    [0,261915,25,22000,22429,"UNKNOWN"],
+    [9,329321,24,10000,7942,"UNSAT"],
+    [9,374733,24,10000,8843,"UNSAT"],
+    [9,446960,24,10000,8792,"UNSAT"]
+  ]
+}

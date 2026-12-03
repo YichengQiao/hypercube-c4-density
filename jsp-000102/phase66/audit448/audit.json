@@ -1,0 +1,124 @@
+{
+  "checked": {
+    "raw_axes": {
+      "0": [
+        139776,
+        0,
+        52056
+      ],
+      "1": [
+        4096,
+        0,
+        0
+      ],
+      "2": [
+        4096,
+        0,
+        0
+      ],
+      "3": [
+        4096,
+        0,
+        0
+      ],
+      "4": [
+        4096,
+        21,
+        0
+      ],
+      "5": [
+        4096,
+        21,
+        0
+      ],
+      "6": [
+        4096,
+        21,
+        0
+      ],
+      "7": [
+        4096,
+        21,
+        0
+      ]
+    },
+    "raw_signed_rows": 168448,
+    "normal_axes_014": 147968,
+    "raw_pass": 84,
+    "normalized_pass": 21,
+    "physical_site_domain": 7683,
+    "tariffs": {
+      "01": {
+        "raw_orbit_size": 12,
+        "required": 1424281,
+        "site_max": 1415136,
+        "gap": 9145,
+        "price_kinds": {
+          "axis": 4,
+          "clique": 1540,
+          "full": 54,
+          "omit": 16,
+          "stars": 102
+        }
+      },
+      "10": {
+        "raw_orbit_size": 12,
+        "required": -1462905,
+        "site_max": -1468330,
+        "gap": 5425,
+        "price_kinds": {
+          "axis": 5,
+          "clique": 1425,
+          "full": 53,
+          "omit": 16,
+          "stars": 99
+        }
+      },
+      "13": {
+        "raw_orbit_size": 12,
+        "required": 1282173,
+        "site_max": 1281202,
+        "gap": 971,
+        "price_kinds": {
+          "axis": 3,
+          "clique": 1475,
+          "full": 53,
+          "omit": 16,
+          "stars": 101
+        }
+      },
+      "22": {
+        "raw_orbit_size": 36,
+        "required": 411719,
+        "site_max": 406706,
+        "gap": 5013,
+        "price_kinds": {
+          "axis": 5,
+          "clique": 1458,
+          "full": 39,
+          "omit": 16,
+          "stars": 106
+        }
+      },
+      "31": {
+        "raw_orbit_size": 12,
+        "required": 2273772,
+        "site_max": 2262678,
+        "gap": 11094,
+        "price_kinds": {
+          "axis": 4,
+          "clique": 833,
+          "full": 51,
+          "omit": 16,
+          "stars": 101
+        }
+      }
+    },
+    "raw_table_sha256": "a064059cf0c1b7e1fd081fe6415e9626e915d24a4b4773e66cb7dfd87de5a370"
+  },
+  "cost": {
+    "cpu": 1.368,
+    "wall": 2.524,
+    "peak_kib": 109448
+  }
+}

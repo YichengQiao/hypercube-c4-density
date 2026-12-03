@@ -1,0 +1,25 @@
+{
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "mode": "six imported objects reused",
+ "modules": [
+  [
+   "Signed66",
+   "8cb33b7035cfe4b6da437148f56545601e70490462ad9e6530e991ca55709f69",
+   7.379,
+   [
+    "'Signed66.fullSplit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Signed66.physicalCapacity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Signed66.incidenceCut' depends on axioms: [propext, Quot.sound]"
+   ]
+  ],
+  [
+   "Tariff66",
+   "32131bed5cfab36be11d957174bc9ab479024f60b3ba9e84cc71fa51bea55b11",
+   0.777,
+   [
+    "'Tariff66.excludes' depends on axioms: [propext, Quot.sound]"
+   ]
+  ]
+ ],
+ "elapsed_seconds": 8.179
+}

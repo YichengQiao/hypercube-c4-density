@@ -1,0 +1,92 @@
+{
+  "budget_seconds": 38.0,
+  "total_wall": 38.051,
+  "modules": [
+    {
+      "name": "StarPrice66",
+      "status": "verified",
+      "sha256": "c0778ec6097892a5126673d8f5cd914fbbef83bb4df2d27d6958b246d33506ca",
+      "wall": 1.126,
+      "output": [],
+      "cpu": 1.0781,
+      "peak_kib": 271992
+    },
+    {
+      "name": "Direct448",
+      "status": "verified",
+      "sha256": "23d6fd902777cd7b3f58e047e7ed6d4ce4fcfbe642a30b4c36b904410ca8ae87",
+      "wall": 0.729,
+      "output": [
+        "'Direct448.upper' depends on axioms: [propext, Quot.sound]",
+        "'Direct448.optimum' depends on axioms: [propext, Quot.sound]"
+      ],
+      "cpu": 0.6875,
+      "peak_kib": 263836
+    },
+    {
+      "name": "Raw31",
+      "status": "verified",
+      "sha256": "3237d173743cca39dd85d0f8a3c29884d1fb633c91e33e3bdf2db9570f0d40a5",
+      "wall": 6.378,
+      "output": [
+        "'Direct448.T31.all_sites' depends on axioms: [propext, Lean.ofReduceBool]",
+        "'Direct448.T31.totals' depends on axioms: [propext, Lean.ofReduceBool]",
+        "'Direct448.T31.every_upper' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+        "'Direct448.T31.every_max' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+      ],
+      "cpu": 6.4062,
+      "peak_kib": 299816
+    },
+    {
+      "name": "Raw01",
+      "status": "verified",
+      "sha256": "e8976fc160aaa53b8159e0d57a1db7c91b012a75cac665defc2f0441eee11a86",
+      "wall": 9.603,
+      "output": [
+        "'Direct448.T01.all_sites' depends on axioms: [propext, Lean.ofReduceBool]",
+        "'Direct448.T01.totals' depends on axioms: [propext, Lean.ofReduceBool]",
+        "'Direct448.T01.every_upper' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+        "'Direct448.T01.every_max' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+      ],
+      "cpu": 9.5938,
+      "peak_kib": 334596
+    },
+    {
+      "name": "Raw10",
+      "status": "verified",
+      "sha256": "d7abcd11a597c67d5ea551fee454da680504222fb86330cb32a379c36e35a663",
+      "wall": 8.887,
+      "output": [
+        "'Direct448.T10.all_sites' depends on axioms: [propext, Lean.ofReduceBool]",
+        "'Direct448.T10.totals' depends on axioms: [propext, Lean.ofReduceBool]",
+        "'Direct448.T10.every_upper' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+        "'Direct448.T10.every_max' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+      ],
+      "cpu": 8.8906,
+      "peak_kib": 327496
+    },
+    {
+      "name": "Raw13",
+      "status": "verified",
+      "sha256": "35a0e6d513698028d862fc74fed6f47c42be2c22175ac0ffc47663afcd27e21a",
+      "wall": 8.22,
+      "output": [
+        "'Direct448.T13.all_sites' depends on axioms: [propext, Lean.ofReduceBool]",
+        "'Direct448.T13.totals' depends on axioms: [propext, Lean.ofReduceBool]",
+        "'Direct448.T13.every_upper' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+        "'Direct448.T13.every_max' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+      ],
+      "cpu": 8.2031,
+      "peak_kib": 327596
+    },
+    {
+      "name": "Raw22",
+      "status": "timeout",
+      "sha256": "1c6425288d4b76aba58c1188db8d17132f54b90f7ae5cae7bd166bf70c4b8604",
+      "wall": 3.073,
+      "output": [],
+      "cpu": 3.0,
+      "peak_kib": 317896
+    }
+  ]
+}

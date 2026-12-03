@@ -1,0 +1,67 @@
+{
+ "checked": {
+  "samples": [
+   {
+    "slack": 0,
+    "orbits": 141,
+    "labels": 279,
+    "row": 68962,
+    "mask": "20181a2008248540",
+    "variables": 17059,
+    "clauses": 93135,
+    "bytes": 1653007,
+    "sha256": "f56116eed13b6e4f17030084ad49f25a9e93d094c32437bef8b6493c6fa0a0b8"
+   },
+   {
+    "slack": 1,
+    "orbits": 291,
+    "labels": 578,
+    "row": 55908,
+    "mask": "200a482408a48140",
+    "variables": 20314,
+    "clauses": 108372,
+    "bytes": 1932110,
+    "sha256": "d4453d1510742da652b93eb193f6f1b5e1a18a096eab59b268b0adb771db216e"
+   },
+   {
+    "slack": 2,
+    "orbits": 1348,
+    "labels": 2686,
+    "row": 64250,
+    "mask": "2018182048248118",
+    "variables": 15389,
+    "clauses": 85202,
+    "bytes": 1511962,
+    "sha256": "9f533ecf3b03b16cc40e9387555798a729ff1307ae9b5226e894b2a8a8702729"
+   },
+   {
+    "slack": 3,
+    "orbits": 209,
+    "labels": 413,
+    "row": 67436,
+    "mask": "201818a008248118",
+    "variables": 18949,
+    "clauses": 102349,
+    "bytes": 1823810,
+    "sha256": "ec1780a5ff3d36ebeeab70cec0589cd4980c29ed78fde32171846ab422f9a60a"
+   },
+   {
+    "slack": 4,
+    "orbits": 18,
+    "labels": 32,
+    "row": 205519,
+    "mask": "241248a002248140",
+    "variables": 15567,
+    "clauses": 87036,
+    "bytes": 1542395,
+    "sha256": "bbf56db3833c1da084952642378ea831130f9474c90b5767e763870c19b7039c"
+   }
+  ],
+  "total_orbits": 2007,
+  "total_labels": 3988
+ },
+ "cost": {
+  "cpu_s": 0.4518,
+  "peak_kib": 56712
+ }
+}

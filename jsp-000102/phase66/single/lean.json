@@ -1,0 +1,52 @@
+{
+ "checked": {
+  "root": 0,
+  "index": 261915,
+  "orbit_weight": 2,
+  "hole_mask": "0x20814020c1242441",
+  "minimum_slack": 3,
+  "strength": 24,
+  "physical_fixed_square_clauses": 880,
+  "free_physical_slots": 512,
+  "formula_variables": 22242,
+  "formula_clauses": 115871,
+  "formula_bytes": 2077661,
+  "formula_sha256": "013bce8d301ba19cc0fccc557fe240842813d79a53596d4e722d521e5f4909b8",
+  "certificate_bytes": 428623,
+  "certificate_sha256": "54013d3d7ce2d761133824803de63369a435ada71d652bbe859ab001dd5d9121",
+  "checker_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "lrat_bytes": 8099282,
+  "lrat_sha256": "97eced92a7dc0620034c4ebb627b215734a3e62569c1cf35550cacdd89f8c1f5",
+  "lean_source_sha256": "d1ee766e240f6b8601ae4b13b7ab837900db3f4cb06c93e243b80f98bb574d6c",
+  "objects": {
+   "core.ids": [
+    93490,
+    "eff5ac2fb8d80cb9eb0dac6b148af863134e5b5f8d8bee58b317f42684001676"
+   ],
+   "core.txt": [
+    211375,
+    "2ee005438f6f5f4527ccf3e1db2a3286dcd8797562d742148371c67279f8b934"
+   ],
+   "dense.lrat": [
+    6377692,
+    "d8169b1aa60de90097e3811531df2a0587b137bb33aa3358918fbf56a8ab56b4"
+   ],
+   "full.txt": [
+    1845900,
+    "997a89c9f07c326762652a53ae735b64fffb294e02ab2cd2f632db3da6104469"
+   ]
+  },
+  "axioms": "'Affine66.Root0Board261915.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Affine66.Root0Board261915.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+  "lean_version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+ },
+ "cost": {
+  "cpu_s": 5.2409,
+  "wall_s": 7.9167,
+  "peak_KiB": 658148,
+  "lean": {
+   "cpu_s": 1.71875,
+   "wall_s": 1.867711299972143,
+   "peak_KiB": 658148
+  }
+ }
+}

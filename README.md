@@ -3,7 +3,7 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
-**Finite eight-cube result.** In a square-free 683-edge graph, three full vertices on one parity side at distances 4,6,6 force a direction with at most 83 edges. A regular graph of profile (88,85,85,85,85,85,85,85) can have at most one light-normal 302-edge facet. Eight fixed-facet cases force their opposite heavy holes to span all six dimensions. The unrestricted extremal interval remains 682–683. [Paper, Lean proofs, native certificates and scopes](jsp-000102/phase65/README.md) · [Preceding research](jsp-000102/phase64/README.md)
+**Finite eight-cube result.** In direction profile (88,85,85,85,85,85,85,85), the 40 missing heavy edges affinely span their entire seven-dimensional address space. Three full vertices on a single parity side at mutual distances 4,4,8 are excluded in this profile. Nineteen of twenty specified regular 302-edge facet types force full affine span of the opposite fourteen holes. The unrestricted extremal number remains 682 or 683. [Paper, Lean proofs, finite certificates and open cases](jsp-000102/phase66/README.md) · [Preceding research](jsp-000102/phase65/README.md)
 
 How much of a hypercube can survive after deleting enough edges to break every four-cycle? For the maximum number of surviving edges in dimension $n$, write $e_n=\operatorname{ex}(Q_n,C_4)$. The results here give
 

@@ -1,0 +1,12 @@
+{
+  "command": "lean Capacity66.lean",
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "f9cc4f4870c36c91e6216477d8dc14ce08d82ed0c60482e01a7e752415a60712",
+  "axioms": [
+    "'Capacity66.uncovered_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Capacity66.attained' depends on axioms: [propext]"
+  ],
+  "cpu": 4.078125,
+  "wall": 4.071,
+  "peak_kib": 685728
+}

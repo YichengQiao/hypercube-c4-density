@@ -1,0 +1,20 @@
+[
+  {
+    "module": "StarPrice66",
+    "cpu": 0.875,
+    "wall": 0.885,
+    "peak_kib": 271932,
+    "stdout": []
+  },
+  {
+    "module": "Tariff31",
+    "cpu": 28.4375,
+    "wall": 28.805,
+    "peak_kib": 3544412,
+    "stdout": [
+      "'StarPrice66.T31.direct_site' depends on axioms: [propext]",
+      "'StarPrice66.T31.numerical' depends on axioms: [propext]",
+      "'StarPrice66.T31.packed_sites' depends on axioms: [propext]"
+    ]
+  }
+]

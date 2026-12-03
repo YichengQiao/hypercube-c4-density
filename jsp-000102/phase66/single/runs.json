@@ -1,0 +1,18 @@
+{
+ "runs": [
+  {
+   "index": 261915,
+   "mask": "0x20814020c1242441",
+   "level": 24,
+   "solver": "cadical195",
+   "conf_budget": 26000,
+   "formula_sha256": "013bce8d301ba19cc0fccc557fe240842813d79a53596d4e722d521e5f4909b8",
+   "status": "UNSAT independently checked",
+   "conflicts": 19473,
+   "proof_sha256": "54013d3d7ce2d761133824803de63369a435ada71d652bbe859ab001dd5d9121",
+   "bytes": 428623
+  }
+ ],
+ "cpu_s": 5.589,
+ "peak_kib": 139468
+}

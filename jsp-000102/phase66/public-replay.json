@@ -1,0 +1,79 @@
+{
+ "complete": true,
+ "full": true,
+ "cpu_s": 355.1385,
+ "steps": [
+  {
+   "step": "global/front446.py",
+   "cpu_s": 0.0264,
+   "wall_s": 0.0806,
+   "stdout": "[(0, [[0, 12], [1, 276], [2, 1296], [3, 2760], [4, 3180], [5, 2052], [6, 696], [7, 96]]), (1, [[0, 8], [1, 194], [2, 828], [3, 1555], [4, 1540], [5, 828], [6, 224], [7, 23]]), (7, [[0, 32], [1, 200], [2, 528], [3, 760], [4, 640], [5, 312], [6, 80], [7, 8]])]"
+  },
+  {
+   "step": "global/pool.py",
+   "cpu_s": 1.0997,
+   "wall_s": 2.1923,
+   "stdout": "18128 63 [(0, 1, 1), (0, 3, 38), (0, 4, 12), (1, 4, 4), (7, 1, 2), (7, 3, 6)]"
+  },
+  {
+   "step": "global/residual.py",
+   "cpu_s": 5.1293,
+   "wall_s": 6.2411,
+   "stdout": "[[0, 1, 'pass', 0], [0, 1, 'tested', 1785], [0, 3, 'pass', 7890], [0, 3, 'tested', 34290], [0, 4, 'pass', 2904], [0, 4, 'tested', 10800], [1, 4, 'pass', 0], [1, 4, 'tested', 2110], [7, 1, 'pass', 0], [7, 1, 'tested', 4010], [7, 3, 'pass', 0], [7, 3, 'tested', 12540]] 315"
+  },
+  {
+   "step": "global/audit446.py",
+   "cpu_s": 2.641,
+   "wall_s": 3.1346,
+   "stdout": "{'half_rows': 63, 'independent_strict_cuts': 54741, 'kept': 10794, 'python_cpu': 0.504}"
+  },
+  {
+   "step": "global/final446.py",
+   "cpu_s": 0.1621,
+   "wall_s": 0.3006,
+   "stdout": "[(0, None), (1, None), (2, None), (3, None), (4, None), (5, None), (6, None), (7, None), (8, None), (9, 8296), (10, None)] 0.133"
+  },
+  {
+   "step": "construction/capacity_lean.py",
+   "cpu_s": 0.0422,
+   "wall_s": 0.4158,
+   "stdout": ""
+  },
+  {
+   "step": "construction/replay.py",
+   "cpu_s": 19.7085,
+   "wall_s": 26.5767,
+   "stdout": "one exception 122 of 4634 still possible; {'cpu': 19.642, 'wall': 25.986, 'peak_kib': 110440}"
+  },
+  {
+   "step": "audit448/render.py",
+   "cpu_s": 0.4263,
+   "wall_s": 0.967,
+   "stdout": ""
+  },
+  {
+   "step": "audit448/totals_data.py",
+   "cpu_s": 0.0477,
+   "wall_s": 0.1348,
+   "stdout": ""
+  },
+  {
+   "step": "affine/replay.py",
+   "cpu_s": 323.4616,
+   "wall_s": 353.0346,
+   "stdout": "5 18 304650 16935 {'cpu_s': 0.681, 'peak_KiB': 217868}\n6 18 261936 14562 {'cpu_s': 0.6508, 'peak_KiB': 217868}\n7 18 304236 16912 {'cpu_s': 0.7357, 'peak_KiB': 217868}\n8 18 261630 14545 {'cpu_s': 0.7062, 'peak_KiB': 217868}\n10 18 302994 16843 {'cpu_s': 0.8672, 'peak_KiB': 217868}\n11 18 303372 16864 {'cpu_s': 0.9523, 'peak_KiB': 217868}\nchecked canonical.py 5 6 7 8 10 11 wall 19.623\n0 2 1142332 571166 {'cpu_s': 0.9956, 'peak_KiB': 217844}\n1 2 1074272 537411 {'cpu_s': 1.0109, 'peak_KiB': 217844}\n2 2 915110 457555 {'cpu_s': 1.0499, 'peak_KiB': 217844}\n3 2 722634 361575 {'cpu_s': 0.9659, 'peak_KiB': 217844}\n4 2 685180 342590 {'cpu_s': 0.9419, 'peak_KiB': 217844}\n9 2 1124904 562452 {'cpu_s': 1.579, 'peak_KiB': 217844}\nchecked canonical.py 0 1 2 3 4 9 wall 21.457\n0 0 571166 to 5247 4.238 cpu\n0 1 5247 to 867 2.68 cpu\n0 2 867 to 50 4.928 cpu\n0 3 50 to 15 2.28 cpu\n0 4 15 to 1 3.27 cpu\n0 5 1 to 1 1.807 cpu\nroot 0 {'cpu_s': 19.4311, 'peak_KiB': 270208}\n2 0 457555 to 8430 3.762 cpu\n2 1 8430 to 1538 3.362 cpu\n2 2 1538 to 92 7.917 cpu\n2 3 92 to 2 7.511 cpu\n2 4 2 to 1 0.296 cpu\n2 5 1 to 0 0.844 cpu\nroot 2 {'cpu_s': 23.8794, 'peak_KiB': 270208}\n9 0 562452 to 12358 5.157 cpu\n9 1 12358 to 2046 5.402 cpu\n9 2 2046 to 262 12.622 cpu\n9 3 262 to 64 12.958 cpu\n9 4 64 to 7 9.129 cpu\n9 5 7 to 3 8.547 cpu\nroot 9 {'cpu_s': 54.0292, 'peak_KiB': 270208}\ntotal {'cpu_s': 98.9126, 'peak_KiB': 270208}\nchecked pipeline.py 0 2 9 --stop 6 wall 101.459\n1 0 537411 to 30130 7.11 cpu\n1 1 30130 to 10116 14.85 cpu\n1 2 10116 to 2007 90.457 cpu\nroot 1 {'cpu_s': 112.6501, 'peak_KiB': 270900}\ntotal {'cpu_s': 114.2809, 'peak_KiB': 270900}\nchecked pipeline.py 1 --stop 3 wall 116.264\n3 0 361575 to 8346 4.101 cpu\n3 1 8346 to 1439 5.819 cpu\n3 2 1439 to 132 13.178 cpu\n3 3 132 to 13 11.802 cpu\n3 4 13 to 0 0.903 cpu\nroot 3 {'cpu_s': 36.0073, 'peak_KiB': 270136}\n4 0 342590 to 4643 2.861 cpu\n4 1 4643 to 738 2.289 cpu\n4 2 738 to 30 3.849 cpu\n4 3 30 to 1 1.772 cpu\n4 4 1 to 0 0.275 cpu\nroot 4 {'cpu_s': 11.2039, 'peak_KiB': 270136}\ntotal {'cpu_s': 49.1713, 'peak_KiB': 270136}\nchecked pipeline.py 3 4 --stop 5 wall 51.366\n5 0 16935 to 332 0.326 cpu\n5 1 332 to 56 0.413 cpu\n5 2 56 to 7 0.661 cpu\n5 3 7 to 0 0.409 cpu\nroot 5 {'cpu_s': 1.8336, 'peak_KiB': 270960}\n6 0 14562 to 201 0.254 cpu\n6 1 201 to 36 0.278 cpu\n6 2 36 to 2 0.47 cpu\n6 3 2 to 0 0.416 cpu\nroot 6 {'cpu_s': 1.4354, 'peak_KiB': 270960}\n7 0 16912 to 330 0.299 cpu\n7 1 330 to 49 0.34 cpu\n7 2 49 to 6 0.599 cpu\n7 3 6 to 0 0.38 cpu\nroot 7 {'cpu_s': 1.6345, 'peak_KiB': 270960}\n8 0 14545 to 200 0.247 cpu\n8 1 200 to 34 0.253 cpu\n8 2 34 to 2 0.464 cpu\n8 3 2 to 0 0.398 cpu\nroot 8 {'cpu_s': 1.3758, 'peak_KiB': 270960}\n10 0 16843 to 344 0.335 cpu\n10 1 344 to 54 0.368 cpu\n10 2 54 to 8 0.661 cpu\n10 3 8 to 0 0.668 cpu\nroot 10 {'cpu_s': 2.051, 'peak_KiB': 270960}\n11 0 16864 to 337 0.298 cpu\n11 1 337 to 53 0.411 cpu\n11 2 53 to 9 0.656 cpu\n11 3 9 to 0 0.689 cpu\nroot 11 {'cpu_s': 2.0682, 'peak_KiB': 270960}\ntotal {'cpu_s': 12.0441, 'peak_KiB': 270960}\nchecked pipeline.py 5 6 7 8 10 11 --stop 4 wall 14.098\n{'roots': [[0, 1142332, 571166, 1, 1, 2], [1, 1074272, 537411, 2007, 2007, 3988], [2, 915110, 457555, 0, 0, 0], [3, 722634, 361575, 0, 0, 0], [4, 685180, 342590, 0, 0, 0], [5, 304650, 16935, 0, 0, 0], [6, 261936, 14562, 0, 0, 0], [7, 304236, 16912, 0, 0, 0], [8, 261630, 14545, 0, 0, 0], [9, 1124904, 562452, 3, 0, 0], [10, 302994, 16843, 0, 0, 0], [11, 303372, 16864, 0, 0, 0]], 'new_labels': 7403250, 'new_orbits': 2929410, 'unknown_orbits': 2008, 'unknown_labels': 3990, 'open_rows_sha256': '87cca546a9570a05fe33642a65f37de43e28b728d5d197df45b9a4b93aa17e72', 'proofs': 7, 'proof_bytes': 458786} {'cpu_s': 1.2936, 'peak_KiB': 210828}\nchecked tally.py wall 3.445\n3200 chart cells; 20 intact and 20 corrupted graphs {'cpu_s': 6.1875, 'peak_KiB': 270916}\nchecked audit.py wall 8.355\n6 3626 0 10255\n6 9240 0 55591\n8 3625 0 10959\n8 9236 0 43904\ncost {'cpu_s': 3.2515, 'peak_KiB': 139544}\nchecked certify.py 4,3 6,2 8,2 wall 9.219\n9 329321 0 90089\n9 374733 0 128473\n9 446960 0 119515\ncost {'cpu_s': 3.3143, 'peak_KiB': 139564}\nchecked certify.py 0,5 9,5 --strength 24 wall 7.663"
+  },
+  {
+   "step": "single/replay.py",
+   "cpu_s": 2.3598,
+   "wall_s": 4.8947,
+   "stdout": "{'index': 261915, 'mask': '0x20814020c1242441', 'level': 24, 'solver': 'cadical195', 'conf_budget': 26000, 'formula_sha256': '013bce8d301ba19cc0fccc557fe240842813d79a53596d4e722d521e5f4909b8', 'status': 'UNSAT independently checked', 'proof_sha256': '54013d3d7ce2d761133824803de63369a435ada71d652bbe859ab001dd5d9121', 'bytes': 428623}"
+  },
+  {
+   "step": "single/after.py",
+   "cpu_s": 0.0339,
+   "wall_s": 0.2099,
+   "stdout": "{'completely_closed_roots': [0, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19], 'open_root': 1, 'remaining_orbits': 2007, 'remaining_labelled': 3988, 'raw_sha256': '3980a26f67f862fe6dc0e2ff9b73bcef080f133ee89878d0b676e6937a624ae4', 'source_orbits': 2008}"
+  }
+ ]
+}
