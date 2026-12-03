@@ -1,0 +1,10 @@
+phase74/walk/release.txt
+phase74/adjacent/README.md
+phase74/adjacent/release.txt
+phase74/adjacent/local.cpp
+phase74/adjacent/test.py
+phase74/adjacent/result.json
+phase74/adjacent/physical.cpp
+phase74/adjacent/independent.cpp
+phase74/adjacent/independent.py
+phase74/adjacent/independent.json

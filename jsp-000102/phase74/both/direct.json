@@ -1,0 +1,12 @@
+{
+ "checked": {
+  "roots": 60,
+  "tested": 91622400,
+  "matching_and_saturation": 2164,
+  "unique": 2152,
+  "found": 2152,
+  "sha": "1335633fd47fbf14768f566e1527618917378fb3f3522145a1191797de55a8ff"
+ },
+ "cpu_s": 9.580444666999998,
+ "peak_kib": 313532
+}

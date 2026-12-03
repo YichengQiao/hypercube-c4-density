@@ -1,0 +1,32 @@
+{
+  "checked": {
+    "gap": 10,
+    "group": "caac2654c5b9f78f7fb243b98226c514a992173bd1bfc3e0bce17501bd383b5e",
+    "raw": "9d89ea886ffdfa6429650a7d654fce016d48a3f30a6b4e9d72ccc8113b54fccc",
+    "source": "76e352ae1cc5acd296d38df8ccb22c78397da860adde58a8c6bf10a034ffa8cb",
+    "cuda": "eb7875d0f2739af276e5662f15ab31dab9c4bc806eda4bc3ec594a3487556167",
+    "bank": "74c801312c3e49cc7c9bd55c04f8244eda618155c6837eaa4edc91680dcac0c8",
+    "mass": 1718272,
+    "q": [
+      40,
+      41,
+      41,
+      43,
+      45,
+      37
+    ],
+    "input": "c4942fd45cb9dc3c3ea7f82ce503aa7dd3b1843a460e27aa2039805268a6475a",
+    "count": 5624,
+    "sums": [
+      4525959,
+      55451,
+      0
+    ],
+    "bad": [],
+    "output": "37a587bb55c0091feb34c57cffd227cc361edcf95732995927d6085cfb0b5b83"
+  },
+  "cpu_s": 4.131,
+  "wall_s": 5.362,
+  "peak_kib": 636620,
+  "ptx": "171abe49b59e81c9774b342ce63e96fe9b8d2c70fb0c7ef78c3d29eabdcf05a5"
+}

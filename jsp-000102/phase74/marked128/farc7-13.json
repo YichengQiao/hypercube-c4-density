@@ -1,0 +1,19 @@
+{
+  "checked": {
+    "rows": 4120338,
+    "input": "8c1c79185eed8ef2c4cb100bafe3ed6b0fff90131a84ab64bb16f717e13e9704",
+    "bank": "ef06dd43edd96a1315835ad1889f4137f382aca982d79c5af5998c20d1fb890d",
+    "sums": [
+      352133000,
+      3015746,
+      0
+    ],
+    "missing": [],
+    "sha": "799c84d3541c3e5a4aea56ef123c596b486dd0a2f7e5a19c9841d7945be46c3b"
+  },
+  "cpu_s": 735.8510911870001,
+  "wall_s": 739.920491945988,
+  "peak_kib": 310764,
+  "source": "45456e623e8b67fff0d207bc1efbe9b7a403f71dec4e7091b6befffc3ab1fa5b",
+  "ptx": "bbc34e0b64251007de2e661a4b15a7e1f329c3ee6535eacaf27d713d3ad02a70"
+}

@@ -1,0 +1,94 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Excluding the facet counts (51,37) in eight-cube profile A}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newtheorem{theorem}{Theorem}
+\setlength{\emergencystretch}{4em}
+\linespread{1.07}
+\title{Excluding the facet counts $(51,37)$ in the eight-cube direction profile $(88,85^7)$}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Consider a square-free subgraph of the eight-cube with 88 edges parallel to one axis and 85 parallel to each other axis. On a coordinate facet containing 51 edges of the first axis, we exclude 37 edges in any other internal direction. The resulting lower bound is 38. Lean proves the implication from explicit finite premises. Exhaustive native computations support those premises, and Lean checks 335 residual matching certificates on physical edges. Separately, a parity reduction preserves existence for every direction vector with entries at least 65. The existence of a 683-edge graph remains open.
+\end{abstract}
+\section{The question and the scope of the result}
+Number vertices by their eight bits. A closed walk flips each bit evenly often. A simple four-cycle cannot use one bit four times or have consecutive equal flips. Its two bits alternate, with all other bits fixed. Thus the 1,792 sets obtained by varying two bits are the complete list of four-cycles on the 1,024 edges. Deleting edges preserves feasibility. For the existence question we may require exactly 683 edges.
+
+The known construction has 682 edges (\id{Q8Certificate.atLeast682}). We cite the upper bound 683 in Zhou et al.\ [1]. A counterexample to the proposed bound of 84 on the smallest column would have just three units in excess of eight 85s. Sorting the columns gives
+\[
+ A=(88,85^7),\qquad B=(87,86,85^6),\qquad C=(86^3,85^5),
+\]
+where powers denote repetitions (\id{Q8Directions.counterexample\_profile}). Only $A$ is subject to our new facet bound.
+
+\begin{theorem}[\id{Profile74.excludes37}]
+Assume \id{Profile74.Finite}. In a square-free graph of type $A$, let $h$ have count 88. Fix a bit $i\ne h$ to either value. If the resulting facet contains 51 edges parallel to $h$, then each of its six other internal directions has at least 38 edges.
+\end{theorem}
+There is no assumption of odd occupancy on squares. The result leaves open graphs with no such facet and graphs satisfying all these inequalities. The exact maximum and the proposed bound of 84 are both undecided.
+
+\newpage
+\section{Two ways of exchanging edges}
+Suppose a missing edge $e$ parallel to $d$ can be inserted on one side of a cut $i\ne d$ without creating a square there. At most one new square can cross the cut. Remove the translate of $e$ across the cut if present, and otherwise remove any selected $d$-edge on the opposite side. Such an edge exists for $|E_d|\ge65$, since either side has only 64 slots. The result is square-free and preserves each direction count (\id{Shift74.transfer}).
+
+\subsection*{Descending induction within a facet}
+In the facet in Theorem 1 write $p$ for the total of the six other columns, $j$ for a column at most 37, and $q$ for its count. Earlier bounds [2] give $246\le p\le248$, $q=37$ and $p\ne248$. The 13 missing heavy edges split into six and seven missing positions on the two sides of $j$. Let $u$ and $v$ count the five remaining directions there, in that order. The table lists all possibilities from \id{Final73.five}.
+\begin{center}
+\begin{tabular}{cccl}
+\toprule
+$p$ & $u$ & $v$ & Native computation in the repository\\
+\midrule
+247&103&107&\id{near129}, \id{direct}, \id{far}\\
+247&104&106&\id{equality}, \id{direct}, \id{far}\\
+246&103&106&\id{both}, \id{low}\\
+246&102&107&\id{lift128}, \id{marked128}, \id{low}\\
+246&104&105&\id{high130}, \id{low}\\
+\bottomrule
+\end{tabular}
+\end{center}
+Once $p+1$ is excluded, the exchange shows that no missing edge in the five remaining directions can be added inside this facet. Otherwise $p$ increases by one while 51 and $q$ are unchanged. This is \id{Three74.descend}. Apply it first at 247 and only then at 246. The required saturation concerns individual missing edges of the \emph{whole facet}. A smaller prism cut out of it may admit additional edges.
+
+\subsection*{A representative for an entire profile}
+\begin{theorem}[\id{Block74.canonical}]
+Fix a preferred parity per direction, measured at the endpoint whose corresponding bit is zero. For any square-free graph with each column of size at least 65 there exists a square-free graph with the same column sizes in which every missing preferred edge would complete squares in at least two distinct planes through the edge.
+\end{theorem}
+Minimize the number of selected edges of the other parity. A single blocking square allows an exchange against its opposite, of the other parity. With no blocker, remove any edge of the other parity in that column, which exists since there are only 64 preferred slots. Both exchanges lower the objective.
+
+Under \id{Quarter69.UpperInputs}, any two columns of a 683-edge graph sum to at least $683-4(132)=155$. Summing over partners gives $6|E_d|+683\ge1085$, hence $|E_d|\ge67$ (\id{General74.exact683}). The replacement can change a signed facet. Apply Theorem 1 \emph{after} the replacement (\id{Profile74.existsIff}).
+
+\newpage
+\section{How the finite search covers a putative graph}
+Remove directions $i,h$ to obtain four six-cubes. The two far sheets have $510-p$ ordinary edges between them. The six-cube ceiling 132 forces their sizes to be 132 and 131 in either order, or both 132. Include every relative placement consistent with the six complementary direction sums. On the near facet we instead split along $j$ and mark $h$ on both pieces. Their sizes are $26+u$ and $25+v$.
+
+Sort the five other directions by near count, carrying all positions along with them. Ties may use any order. Each column is at most $32+13$ since an ordinary edge can occupy both sheets only at a slot incident to a missing heavy edge. Four columns contribute at most $4(36)+2(13)=170$ by the four-prism bounds in [2]. With $p=246$ there are nine compatible ordered spectra. To anchor one prism, apply the same coordinate map to both and enumerate the relative motions of the other. A flip of the heavy coordinate exchanges sheets, so the far partners are ordered. The independent marked census reproduces all five required lists of size 129 through 132 by assigning each ordinary slot a multiplicity of zero, one or two and checking the sheet assignments.
+
+\subsection*{Lower bounds on omissions}
+Index three masks on the common set of 64 base sites. The first two are the $i$-edges on the two $h$-sides. The third is the far $h$-column. Their required counts are 85 combined and 37, so there are at most 43 and 27 omissions respectively. Each mask must be independent in the graph of ordinary edges common to its two sheets. At any site with a selected near $h$-edge, at least one mask must omit that site.
+
+Take three matchings in these common graphs. Each matching edge requires a distinct omission in its mask. Each selected near $h$-site unused by all three matchings requires one further omission. A sum above 70 is impossible. When a separate bound is tight, any site exposed by some equally large matching in that row must be selected. These rules justify the leaves in \id{Joint73.excludes}. A subset of ordinary edges gives only weaker constraints. Intersecting related sheets to share tests is sound if every original arrangement contains a tested subset after the same transport of all parts.
+
+\subsection*{Recovery from smaller prisms}
+If a missing ordinary edge would be legal in one prism, saturation of the facet forces its opposite and both incident $j$-edges. We can enumerate the prism with that edge added and recover the original by deleting it. When both prisms admit such an addition, the two added edges are distinct. Their presence in the opposite prism makes them available for the deletion search. Enumerate also the prisms permitting no such addition. This partition covers the $103+106$ case and the lower prism at $102+107$. For joins at a tight matching bound the search propagates the endpoint choices on matched edges. With slack it retains additional choices or weakens the constraints. The per-case reports give the counts and replay commands.
+
+\newpage
+\section{Checks and limits}
+For $p=247$, the two scans for $103+107$ cover 31,673 and 295,580 near rows. At $104+106$ the compressed scan covers 141,216 rows. Two outstanding far placements belong to one such row. All 37 corresponding exact near rows fail the far test.
+
+For $p=246$, the primary scans cover 387,677 rows at $103+106$ and 168,829 where the smaller $102$ prism admits an addition. These leave seven and one explicit residual packings. For the remaining $102+107$ search, two implementations agree on both matching pass counts on each of 8,511,031 rows.
+
+For $104+105$, retain far pairs whose common graph has matching number at most 27. A separate program reconstructs the required count by translation orbits, then checks each stored ordered pair and uniqueness. This gives 1,324,928 of 7,193,812,992 pairs. Test 9,300,855 near rows against their quota groups. Of 280 primary exceptions, 272 admit explicit packings. Both far implementations identify the same eight weak pairs after further checks. Recovering every corresponding oriented superset from the preceding stream gives 55 rows. Each admits a packing.
+
+\begin{theorem}[\id{Tickets74.excludes}]
+Let $r$ be any of the 335 records in \id{Tickets74.cases}. No square-free graph of type $A$ with heavy axis 7 and 51 heavy edges on bit $6=0$ contains all edges specified in $r$.
+\end{theorem}
+The Lean checker verifies three disjointness conditions within rows, every common edge in physical coordinates, all extra sites and the strict numerical inequality (\id{Tickets74.refutes}). Theorem 3 needs no census premise. Theorem 1 takes five \id{Three74.pair} inputs and the earlier \id{Three74.Previous} premises. Their universal coverage, including the far atlases and transport, is outside Lean. The printed axioms of Theorems 1--3 are \id{propext}, \id{Classical.choice}, \id{Lean.ofReduceBool} and \id{Quot.sound}. Explicit hypotheses do not appear in that list.
+
+\subsection*{Other searches}
+The A formula combining both reductions has 44,104 variables and 220,454 clauses. Two 80,000-conflict trials returned unknown. An independent constructive search allowed arbitrary joins and star edits on 48 source faces. Each side allowed at most one pair of edit centres at distance one or two. Both scans found an upper bound of 682 on this family. The abstract transfer is in \id{Star74.dominates}. The physical census and placement tests are native computations.
+
+\subsection*{Sources}
+[1] Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li, \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}. The eight-cube upper bound is external. The 682-edge witness is from \href{https://github.com/minamominamoto/c4free-hypercube/tree/918025df85b509c4311675e0d1ba65f26f23d98d}{minamominamoto, revision 918025d}.
+
+[2] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-five-facet-cases-v1/jsp-000102/phase73}{previous facet bounds and dependencies}, revision 2b82434. This note accompanies \id{jsp-000102/phase74}. The author used AI assistance in research, programming and exposition.
+\end{document}

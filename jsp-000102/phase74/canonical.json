@@ -1,0 +1,83 @@
+{
+ "checked": {
+  "Q3": [
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24,
+   24
+  ],
+  "Q4_profiles": 35,
+  "A": {
+   "variables": 6640,
+   "clauses": 32000,
+   "bytes": 655691,
+   "sha256": "cfed1094c67edf92eda7bbfab852b32e4341059920d2e7ab91782da859fa1b52"
+  },
+  "any": {
+   "variables": 6654,
+   "clauses": 32427,
+   "bytes": 668622,
+   "sha256": "d7f2ded42c5cb93e9476297024de05b893e58c53ce7c93c3314e7d7ce2e87850"
+  }
+ },
+ "logs": [
+  {
+   "mode": "A",
+   "name": "cadical195",
+   "stats": {
+    "restarts": 4397,
+    "conflicts": 80000,
+    "decisions": 1407727,
+    "propagations": 22795167
+   },
+   "cpu_s": 2.582658252,
+   "status": "UNKNOWN",
+   "budget": 80000
+  },
+  {
+   "mode": "A",
+   "name": "glucose4",
+   "stats": {
+    "restarts": 433,
+    "conflicts": 80429,
+    "decisions": 893279,
+    "propagations": 12731851
+   },
+   "cpu_s": 1.3194080390000003,
+   "status": "UNKNOWN",
+   "budget": 80000
+  },
+  {
+   "mode": "any",
+   "name": "cadical195",
+   "stats": {
+    "restarts": 3623,
+    "conflicts": 80012,
+    "decisions": 1152850,
+    "propagations": 18774379
+   },
+   "cpu_s": 2.3848177870000002,
+   "status": "UNKNOWN",
+   "budget": 80000
+  },
+  {
+   "mode": "any",
+   "name": "glucose4",
+   "stats": {
+    "restarts": 388,
+    "conflicts": 80072,
+    "decisions": 809429,
+    "propagations": 11678872
+   },
+   "cpu_s": 1.2491085769999994,
+   "status": "UNKNOWN",
+   "budget": 80000
+  }
+ ],
+ "cpu_s": 7.845672555,
+ "peak_kib": 56196
+}

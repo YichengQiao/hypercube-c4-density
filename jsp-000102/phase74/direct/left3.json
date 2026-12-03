@@ -1,0 +1,19 @@
+{
+  "checked": {
+    "size": 44874,
+    "mass": 5953344,
+    "bank": "3f752baa4aa7ef89c12cd8c0d2a8108a7eefe94769b9c2786c1e8be6d146d75e",
+    "sums": [
+      8851768,
+      242607,
+      0
+    ],
+    "input": "2167ebb084ced9770533a7c0c7693574a056488cddce8e9a22aafe162f5030be",
+    "missing": [],
+    "sha": "38bf199de6eafd04f75e3221799794e97bc8a7b10d1b73bfbe59f88cbf9223a1"
+  },
+  "source": "8f9894ff3b3e5739f8393d37016738a4c1a75139a13355c81be68e191ae8a352",
+  "cpu": 125.67427423599997,
+  "wall": 125.7583355929819,
+  "rss_kib": 698252
+}

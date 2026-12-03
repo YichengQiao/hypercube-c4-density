@@ -1,0 +1,19 @@
+{
+  "checked": {
+    "bank": "5a4b7c37fe2e8c65f8936819ceb593083d71631bf5c6f1eb85b81593afb6c7f0",
+    "source": "59558b6899318a3eeddae3b23a6ac9f0c5ce52e15df1f0756e3585fd5a2d5de2",
+    "input": "adb81503ad3bffdbe67ab0e9942ce436df715e22fd16944b84ef3163783a5d03",
+    "rows": 9997,
+    "sums": [
+      914592,
+      8722,
+      0
+    ],
+    "missing": [],
+    "sha": "9e6454a95a5c149bfff4ae08b9f4f5dd6ccc5ef259068100929dbc2f27909c54"
+  },
+  "cpu_s": 4.732355931,
+  "wall": 13.2804214360076,
+  "peak_kib": 340216,
+  "ptx": "6d8b96f4a9a62ecd531312cc2177b1d00eb7a875e71344adc6c7b295b1f8c57e"
+}

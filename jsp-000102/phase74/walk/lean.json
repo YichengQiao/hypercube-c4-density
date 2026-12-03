@@ -1,0 +1,7 @@
+{
+ "file": "Star74.lean",
+ "sha": "b9d932d46d12d8b13cabdeebf8ab4132b0391d680ceccc0337ada2764708cee6",
+ "wall": 0.9383286000229418,
+ "stdout": "'Star74.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Star74.baseBound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Star74.patch' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)\n"
+}
