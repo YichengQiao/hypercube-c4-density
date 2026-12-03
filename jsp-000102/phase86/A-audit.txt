@@ -1,0 +1,148 @@
+Independent review of the opposite-facet search, stage 86
+
+Result and scope
+
+I found no coverage defect in the exclusion of the near spectrum
+(38,40,41,41,43,43,51) for profile A = (88,85^7), when cutting on
+an ordinary axis and treating the final entry as distinguished.
+For any two square-free Q7 graphs placed with these and the respective
+complementary directional counts, the common graph must have matching
+number >=44. Indeed a smaller matching number would permit 85 joining
+sites by bipartite vertex-cover duality, producing exactly profile A.
+Other spectra and the general 683-edge problem remain open to this test.
+
+Dependencies
+
+The far census, chamber restrictions, high-prism atlases, quota tables,
+and phase-85 shared-placement search are inherited native results.
+Their origins and regeneration commands are in ../phase85/q5/README.md.
+The auxiliary formal lemmas in Rect85.lean cover conditional local rules.
+The physical census, tables, enumeration and decision-to-graph chain are
+outside their scope. I inspected source and recorded decisions and
+independently checked the set arithmetic below. I did not repeat the
+large native searches in this audit.
+
+Why the cover works
+
+Normalize the far facet by applying the same isometry to both facets
+and the joining sites. Labels with equal directional counts may move
+together. Near chambers remain independently placed with all marked
+isometries, including sheet swaps. A profile-A completion meets the
+inherited restrictions on the four hole counts and their pair sums.
+The ordinary chamber bounds sum to 170, whereas the chambers use 168
+ordinary edges. Thus the four gaps are either two ones or a single two.
+The pre-terminal ledger contains 756,279 label-array pairs. The four
+earlier individual cases use 8,615 of them. In those cases transferring
+to a previously excluded far marking forces the matching near edge and
+both outer joins of the one new far edge. This reasoning goes from 69
+to 70 and from the previously excluded labels to 51 and 52. The
+stage-86 joint search uses id -1, disabling those individual restrictions.
+
+Intersect all far graphs in a group. Removing far edges only relaxes
+the conflict constraints. Each resulting chamber is exactly the
+corresponding chamber of at least one group member, checked independently
+below. The minimum member price is therefore a valid lower bound for
+that chamber, even if the four minima come from different members.
+Without the chamber identity, that minimum need not be a lower bound.
+Every surviving array of every member enters the group union. Singleton
+6 is repeated four times in the worker interface only.
+
+For 85 outer joins the total omission budget is 43. Each chamber costs
+at least the matching number in its common graph. No omitted zero-price
+bank can contain a feasible placement. In fact the smallest common far
+chamber has 49 edges and each near chamber has at least 52, among 80
+slots. A placement's score is the exact matching number. The search
+allocates all possible score excesses within the residual budget.
+Disjoint greedy matchings can safely reject a placement. A site exposed
+by some maximum matching is compulsory at saturation, since all available
+omissions must pay distinct matched edges. Isolating banned sites and
+subtracting their count from the independence number gives exactly
+the allowed-site capacity.
+
+The optional gap-two path bound pays for the other three chambers.
+For a fixed opposite midpoint it minimizes adjacent prices separately.
+If a minimum cannot support its required link with exposed sites forced,
+then either a price increases or some outer slack is needed. Charging
+one extra unit in total suffices. An interrupted path probe restores
+the original upper bound. The placement cache uses the start of a
+nonempty exact-score range in a fixed bank, the other placement, the
+cut mask and the minimum link size. The range end is determined by
+the start. Its contents are independent of other choices.
+
+The eight independent-set domains represent the four outer joins and
+the two pairs of near joins. Their three quotas are 85, 38, 40. A
+selected far link forbids the two outer sites and corresponding near
+site jointly. The four near links cannot all be used at one site.
+A feasible assignment must ban at least one entry of any such conflict.
+At positive quota slack, even a site compulsory in a maximum independent
+set can be banned. The site masks in cached.py partition the possible
+conflicts by the exact number of branch choices. focus.py only changes
+which conflict is chosen. Every permitted branch of the chosen conflict
+is visited, with just the changed matching recomputed. A step cap yields
+an unfinished status. No cap or interrupted run receives exclusion credit.
+
+Independent accounting
+
+The following check ran in 0.350 process CPU seconds on the review host.
+The two rows report labels, label-array pairs, shards, component-array
+pairs, completed tuples, coherent retries and counted steps.
+
+links  16  114781  18   30409    772206  0   1439414852
+batch  57  632883  81  178786  14955968  0  13366493074
+
+In particular all the new exclusions already hold with the relaxed far
+graph. No result depends on choosing a coherent marking at the terminal.
+Only the final 99 shards are counted. The digest checks and full rerun
+commands are in links/README.md and batch/README.md.
+
+To repeat just the independent accounting, run the following block in
+the phase86 directory with standard Python and assertions enabled.
+
+python3 -B - <<'PY'
+import gzip,json,glob,time
+def get(p):return json.load(gzip.open(p))
+st=time.process_time()
+S={}
+for r in gzip.open('../phase85/q5/remaining.txt.gz'):
+ i,*ix=map(int,r.split())
+ assert i==len(S) and len(ix)==len(set(ix)) and min(ix)>=0 and max(ix)<20100
+ S[i]=set(ix)
+assert len(S)==77
+print('initial',sum(map(len,S.values())))
+for i in [51,52,69,70]:
+ a=get('../phase85/q5/class%d.json.gz'%i)
+ rows=[a] if i!=69 else a.values()
+ done={r[0] for shard in rows for r in shard["rows"] if not r[-1]}
+ assert done==S.pop(i)
+ print(i,len(done))
+F=[]
+for halves,vv in get('../phase84/spectrum/exact.json.gz')['5']:
+ for v in vv:
+  w=[a+(b<<32)for a,b in zip(halves[:6],halves[6:])]+[v]
+  assert [x.bit_count()for x in w]==[47,45,44,44,42,42,37]
+  F.append({(a,b%(1<<a)+((b>>a)<<(a+1)))for a,x in enumerate(w)for b in range(64)if x>>b&1})
+print(len(F))
+stats=[[0]*7 for _ in range(2)]; minsize=80
+for c in json.load(open('links/components.json')):
+ ids=c['component']
+ i=ids[0];f=set.intersection(*(F[j]for j in ids))
+ for b in range(4):
+  E=lambda z:{(a,x) for a,x in z if a>=2 and x%4==b}
+  assert any(E(f)==E(F[j])for j in ids)
+  minsize=min(minsize,len(E(f)))
+ path={21:'links/full',27:'links/second',4:'links/p4-',49:'links/p49-'}.get(i,'batch/b%d-'%i)
+ k=stats[int(path.startswith('batch'))]
+ k[0]+=len(ids); k[1]+=sum(len(S[j])for j in ids)
+ target=set.union(*(S.pop(j)for j in ids))
+ for p in sorted(glob.glob(path+'*.json.gz')):
+  z=get(p)['checked']
+  assert z['rc']==0
+  k[2]+=1
+  for j,a,b,n,y in z['rows']:
+   assert y==0 and 0<=n<=z['limit']
+   target.remove(j)
+   k[3]+=1;k[4]+=a;k[5]+=b;k[6]+=n
+ assert not target
+assert not S
+print(stats,minsize,time.process_time()-st)
+PY

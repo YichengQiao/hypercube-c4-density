@@ -1,0 +1,59 @@
+{
+  "units": "CPU seconds printed by run.py, including input/compilation and allocation retries",
+  "discarded": [
+    {
+      "groups": [
+        0
+      ],
+      "cpu": 236.388112908,
+      "rows_credited": 0
+    }
+  ],
+  "credit": [
+    {
+      "groups": [
+        0
+      ],
+      "cpu": 73.735367993
+    },
+    {
+      "groups": [
+        23
+      ],
+      "cpu": 62.863042665
+    },
+    {
+      "groups": [
+        53,
+        59,
+        61,
+        33
+      ],
+      "cpu": 290.632141096
+    },
+    {
+      "groups": [
+        2,
+        25,
+        29,
+        31
+      ],
+      "cpu": 395.970270958
+    },
+    {
+      "groups": [
+        55,
+        57,
+        6
+      ],
+      "cpu": 377.098696221
+    },
+    {
+      "groups": [
+        9,
+        7
+      ],
+      "cpu": 255.948468015
+    }
+  ]
+}

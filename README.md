@@ -3,6 +3,8 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
+**An entire facet distribution excluded in profile A.** The 77 opposite classes for near counts (38,40,41,41,43,43,51) are exhausted. For any free pair with these complementary quotas at most 84 sites can be joined. Independently, a C₄-free graph with exactly 57 even squares and distance at least 17 from all-odd labellings has at most 681 edges. Both exclusions use native computations outside the Lean kernel. Profile A and the exact maximum remain open. [Paper](jsp-000102/phase86/paper.pdf) · [Reproduction and audit](jsp-000102/phase86/)
+
 **Four opposite facets excluded in profile A.** With facet counts (38,40,41,41,43,43,51), 73 of 77 opposite classes remain open. For any profile with 57 even squares, the least repair distance is 15 or 17. At 17 the least directional square incidence is 5 or 7. The finite exclusions rely on native computations. The paper distinguishes the Lean graph lemmas from those external inputs. [Paper](jsp-000102/phase85/paper.pdf) · [Reproduction](jsp-000102/phase85/)
 
 **At least 57 even squares.** Computer-assisted exclusions close every remaining 55-square case for a hypothetical 683-edge graph in the eight-cube. In profile (88,85⁷), a 38-edge column in the 51+246 facet splits 13 heavy omissions as 5+8 or 6+7. The Lean implications are conditional on external finite computations. The exact extremal value is still open. [Paper](jsp-000102/phase84/paper.pdf) · [Code and evidence](jsp-000102/phase84/)

@@ -1,0 +1,59 @@
+{
+  "checked": {
+    "frame": [
+      7,
+      1,
+      72
+    ],
+    "hist": {
+      "64": 9767,
+      "65": 11457,
+      "66": 6990,
+      "67": 5612,
+      "68": 2863,
+      "69": 1620,
+      "70": 762,
+      "71": 194,
+      "72": 99,
+      "73": 52,
+      "74": 4,
+      "75": 4
+    },
+    "graph": {
+      "accepted": true,
+      "errors": [],
+      "dimension": 8,
+      "ambient_vertices": 256,
+      "vertices_incident": 256,
+      "ambient_edges": 1024,
+      "distinct_unit_edges": 673,
+      "direction_counts_lsb_first": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        75
+      ],
+      "degree_histogram": {
+        "4": 24,
+        "5": 143,
+        "6": 88,
+        "7": 1
+      },
+      "coordinate_faces_checked": 1792,
+      "face_histogram_0_through_4": [
+        4,
+        308,
+        37,
+        1443,
+        0
+      ],
+      "four_cycles_via_common_neighbors": 0,
+      "first_four_cycle": null
+    }
+  },
+  "cpu": 0.726774512
+}

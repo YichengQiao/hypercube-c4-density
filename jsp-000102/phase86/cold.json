@@ -1,0 +1,43 @@
+[
+  {
+    "group": "repeat",
+    "command": [
+      "phase86/batch/run.py",
+      "0",
+      "6"
+    ],
+    "script_sha256": "397c82ff8e77d670f39135c85fa2ee3908255932b3f98ee9a38886ac21411b7b",
+    "exit_code": 0,
+    "wall_s": 221.879,
+    "cpu_s": 198.843,
+    "cumulative_peak_child_kib": 1234256,
+    "stdout": "chambers 230 prior Counter({1: 22032, 2: 7840}) eligible Counter({1: 15536, 2: 5928})\nlinks 20100\n1.1134136339999996 defaultdict(<class 'collections.Counter'>, {2: Counter({43: 94452, 41: 81339, 42: 66488, 44: 50826, 45: 35485, 40: 23945, 39: 22871, 46: 10452, 47: 4030, 38: 2568, 37: 1911, 48: 592, 49: 142, 36: 49, 35: 8, 50: 6}), 1: Counter({43: 279062, 42: 239056, 44: 206690, 41: 164904, 45: 112809, 40: 62952, 46: 42932, 39: 24632, 47: 13001, 48: 2906, 38: 2857, 49: 406, 37: 309, 50: 12, 36: 8})}) 160 0\nper-far feasible ranges 3483 18173 union 20075\nb0-0000.json.gz [3.59964, 5.84509] status Counter({0: 7173}) 7173 of 7173 nodes 206773730 cpu 9.547526476999998 rss 412960\nb0-0001.json.gz [13.0901, 1.91598] status Counter({0: 500}) 500 of 500 nodes 85349639 cpu 15.051689250000003 rss 674812\nb0-0002.json.gz [10.1083, 0.735984] status Counter({0: 375}) 375 of 375 nodes 36999784 cpu 10.876922365999995 rss 674812\nb0-0003.json.gz [10.3078, 2.20391] status Counter({0: 597}) 597 of 597 nodes 88859650 cpu 12.552222433999994 rss 674812\nb0-0004.json.gz [14.7872, 1.90394] status Counter({0: 400}) 400 of 400 nodes 59129172 cpu 16.745248285000017 rss 845828\n(0, 1, 11, 12) 9045 unknown 0 first []\nchambers 230 prior Counter({1: 22032, 2: 7840}) eligible Counter({1: 15536, 2: 5928})\nlinks 20100\n1.3323765730000048 defaultdict(<class 'collections.Counter'>, {2: Counter({43: 94452, 41: 81339, 42: 66488, 44: 50826, 45: 35485, 40: 23945, 39: 22871, 46: 10452, 47: 4030, 38: 2568, 37: 1911, 48: 592, 49: 142, 36: 49, 35: 8, 50: 6}), 1: Counter({43: 279062, 42: 239056, 44: 206690, 41: 164904, 45: 112809, 40: 62952, 46: 42932, 39: 24632, 47: 13001, 48: 2906, 38: 2857, 49: 406, 37: 309, 50: 12, 36: 8})}) 160 0\nper-far feasible ranges 3483 18173 union 20075\nb6-0000.json.gz [5.74845, 5.4706] status Counter({0: 10310}) 10310 of 10310 nodes 304947240 cpu 11.372700842 rss 845828\nb6-0001.json.gz [19.7617, 2.40747] status Counter({0: 720}) 720 of 720 nodes 146021059 cpu 22.225757075999994 rss 874580\nb6-0002.json.gz [14.7741, 0.695972] status Counter({0: 377}) 377 of 377 nodes 45528819 cpu 15.527535080999996 rss 1023344\nb6-0003.json.gz [15.4972, 1.22392] status Counter({0: 377}) 377 of 377 nodes 74634301 cpu 16.781622438000028 rss 1157408\nb6-0004.json.gz [24.6556, 2.15196] status Counter({0: 887}) 887 of 887 nodes 154042601 cpu 26.880780084999998 rss 1234256\nb6-0005.json.gz [13.9656, 2.25186] status Counter({0: 755}) 755 of 755 nodes 106909843 cpu 16.264481961 rss 1234256\n(6,) 13426 unknown 0 first []\nCPU 198.765619187 missing counts [0, 0]",
+    "stderr": ""
+  },
+  {
+    "group": "repeat",
+    "command": [
+      "phase86/pair/maximize.py"
+    ],
+    "script_sha256": "a0d3f0a06daa4bc2210db6b6b68ff72036ff28169f8a65cab7c247f2099cd6c4",
+    "exit_code": 0,
+    "wall_s": 1.794,
+    "cpu_s": 0.701,
+    "cumulative_peak_child_kib": 1234256,
+    "stdout": "{64: 9767, 65: 11457, 66: 6990, 67: 5612, 68: 2863, 69: 1620, 70: 762, 71: 194, 72: 99, 73: 52, 74: 4, 75: 4} 7 1 72 75",
+    "stderr": ""
+  },
+  {
+    "group": "repeat",
+    "command": [
+      "phase86/pair/control.py"
+    ],
+    "script_sha256": "965ed772070126e375c5b56a7902f84403db72c5e6789ae6e480fdf07aa9a361",
+    "exit_code": 0,
+    "wall_s": 4.613,
+    "cpu_s": 3.431,
+    "cumulative_peak_child_kib": 1234256,
+    "stdout": "39424 complete matching certificates 23927088 bfbd594ad22d24b36debddb4ac8348f60e8d5bc3774c718860a05910476b65b1 3.38 CPU seconds",
+    "stderr": ""
+  }
+]

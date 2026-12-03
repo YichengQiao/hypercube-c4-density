@@ -1,0 +1,109 @@
+{
+ "Q3": 1626,
+ "runs": [
+  {
+   "model": {
+    "name": "57-15-7-0",
+    "variables": 74464,
+    "clauses": 570717,
+    "bytes": 15886359,
+    "sha256": "9d374d60fb279785c3f48fd1e289145d23921e3950ede44992f705e0f5af87b0"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 5.504017552,
+   "stats": {
+    "restarts": 2910,
+    "conflicts": 50003,
+    "decisions": 946974,
+    "propagations": 23387241
+   }
+  },
+  {
+   "model": {
+    "name": "57-15-7-1",
+    "variables": 74464,
+    "clauses": 570717,
+    "bytes": 15886358,
+    "sha256": "7683a8e54af85dd085654b8ef69732dee70034274fa931c75d6a9256d267a191"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 6.474060518999999,
+   "stats": {
+    "restarts": 2858,
+    "conflicts": 50002,
+    "decisions": 984805,
+    "propagations": 31432413
+   }
+  },
+  {
+   "model": {
+    "name": "57-15-6-0",
+    "variables": 74464,
+    "clauses": 570716,
+    "bytes": 15886351,
+    "sha256": "9046995b4f99af45bd0c442a9a6cd41bfb8cb17c7561488dca5a5d2339a36cca"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 7.961050265000001,
+   "stats": {
+    "restarts": 3209,
+    "conflicts": 50000,
+    "decisions": 1532072,
+    "propagations": 43915397
+   }
+  },
+  {
+   "model": {
+    "name": "57-15-6-1",
+    "variables": 74464,
+    "clauses": 570716,
+    "bytes": 15886350,
+    "sha256": "383f659005391514445b71303727d364dd80ef22bec8d45c3a2ea97bc2d09a88"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 7.425674989000001,
+   "stats": {
+    "restarts": 2786,
+    "conflicts": 50001,
+    "decisions": 1453519,
+    "propagations": 38433287
+   }
+  },
+  {
+   "model": {
+    "name": "57-15-5-0",
+    "variables": 74464,
+    "clauses": 570717,
+    "bytes": 15886374,
+    "sha256": "e3e3dd99dc85480584dda18cf20cdc70eb558f6da0e39561633aa5377c869b85"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 6.898932500000001,
+   "stats": {
+    "restarts": 2604,
+    "conflicts": 50001,
+    "decisions": 993530,
+    "propagations": 29181036
+   }
+  },
+  {
+   "model": {
+    "name": "57-15-5-1",
+    "variables": 74464,
+    "clauses": 570717,
+    "bytes": 15886373,
+    "sha256": "5c43384ba51c5bc5de632e2eff06bbbe5eba05afc15f842359d6658b99b62a5b"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 6.757112981000006,
+   "stats": {
+    "restarts": 3300,
+    "conflicts": 50002,
+    "decisions": 1037108,
+    "propagations": 31892628
+   }
+  }
+ ],
+ "cpu_s": 44.051987909,
+ "peak_kib": 365700
+}

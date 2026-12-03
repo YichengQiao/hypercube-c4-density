@@ -1,0 +1,11 @@
+{'checked': 80000, 'closed': 71568, 'direct': 51651, 'open_priced': 8432, 'unpriced': 166924, 'nodes': 137942457}
+0 25 scalar pass
+1 25 scalar pass
+2 25 scalar pass
+3 25 scalar pass
+4 25 scalar pass
+5 25 scalar pass
+6 25 scalar pass
+7 25 scalar pass
+CPU seconds 1.52 peak child KiB 504428
+CPU seconds including compilation 6.658

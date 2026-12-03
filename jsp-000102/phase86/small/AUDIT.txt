@@ -1,0 +1,128 @@
+Independent review of the small-incidence proof
+
+Conclusion
+
+For a square-free edge graph G with 57 even squares, minimum directional
+incidence one or three and distance at least seventeen from all-odd
+labelings, the reported calculations give |G| <= 681. This is a conditional
+bound on this family. No size bound, defect floor or distance floor on other
+graphs is needed. The local hypothesis on the distance of G remains essential
+to the coverage argument. Attainment of 681 is unknown here.
+
+Coverage
+
+If the distance exceeds seventeen, it is at least nineteen by parity.
+The phase85/radius prices use a score threshold of one, hence apply to
+every size at least 683, including sizes larger than 683. This includes
+the special parallel class, whose relaxed maximum is zero.
+
+At distance seventeen choose a nearest repair with as few vertical
+edits as possible on a minimizing axis. Column81.optimal bounds that
+number by zero or one respectively. Copying any shortest horizontal
+layer repair to the other layer and toggling the crossing slots there
+costs at most twice that layer minimum plus the number of crossings.
+Equality is impossible if the preferred repair has a vertical edit.
+These are properties of the given label pattern.
+
+With one crossing the layers have eight and nine edits, differing by
+one edge. The eight-edit side is shortest within its layer. Its even
+count can only be 26, 28 or 30 since the two even counts sum to 56
+and differ by at most six. With three crossings and one vertical edit,
+both layers have eight edits and are shortest. At the vertical site
+each layer has at most two edited arms. The XOR with the seven-arm
+star has size three, forcing two disjoint pairs and identical off-star
+edits. With three crossings and no vertical edit, a minimum of seven
+on either layer gives a 7+10 copy. Otherwise the two sizes are 8+9
+with the smaller side shortest. There are seven common edits. Seed
+degree restrictions follow from one- and two-site shortening cuts.
+In particular the horizontal three-crossing generator removes the
+old zero-loss rejection on tied cuts.
+
+The finite placement, shortening and equivalence calculations are
+inherited from phase85/one, arms and triple17. Use only the geometry
+of one and arms, and the geometry and first two spin prices of
+triple17. In particular, the 862 inputs from triple17 precede its
+exchange-based role pruning. The original stronger role restrictions
+of those directories are unnecessary here.
+
+Role restrictions and budgets
+
+Let H be the all-odd source, M its r deleted edges, A the 17-r additions
+and U the union. For any graph B write Q(B) for the sum of
+q(d)=(d-5)(d-6)/2 over vertices, and F,Z,O for the numbers of full,
+empty and opposite-only squares. Counting incident selected pairs on
+each square gives F+Z-O-Q=3|B|-2048. If |G| >= 683, then
+Z(G)-O(G)-Q(G) >= 1. Since U contains H it has no empty squares.
+Thus F(U)-O(U)-Q(U) >= 1+3r. In particular r=0 is impossible as U
+would then equal the square-free target. A full union square must
+meet M and contain an odd number of A edges. This follows from target
+freeness and odd source occupancy. The latter candidate count must
+therefore be at least 1+3r.
+
+Sign each cube edge +1 when in H and -1 otherwise. The signed adjacency
+matrix S satisfies S^2=8I because the paths of length two between any
+distinct distance-two endpoints cancel. On either bipartition shore
+the sum of (d_H-4)^2 is 256 by applying S to the opposite shore's
+indicator. Since the sum of degrees on a shore is |H|, its charge is
+1024-3|H|/2. Now |H|=|G|-17+2r >= 666+2r, so the charge is at most
+25-3r. Nonnegativity gives r<=8. The same matrix identity gives
+S(d_H-5)=12-2d_H, which justifies the signed-neighbor interval test.
+
+The generated mark worker permits every deletion position. Its
+single-private test no longer controls insertion into the kept list.
+It enumerates masks of sizes one through eight with enough candidate
+full squares. The generated field worker removes the private-coverage,
+target-star and nine-empty-square tests. A two-edit candidate has
+one deletion and one addition. Its two untouched source bits are equal.
+A three-edit candidate has two deletions and one addition, so the
+remaining source bit is one. A four-edit candidate is automatically
+full in U. Thus only the two-edit candidates require branching over
+full versus non-full. When the spare count reaches zero, every further
+candidate must be full. For an added edge xy, directions with both
+source spokes selected give precisely the full union squares with
+that sole addition, by source oddness. Hence
+d_H(x)+d_H(y)+number of double misses = 7+number of such full squares.
+The interval test is valid without exchange or maximality. Degree
+minima and optimistic square scores only relax the necessary budgets.
+Unresolved branches are retained at the depth limit.
+
+Prices and final formulas
+
+Differences of two labelings with the same square parity are endpoint
+gradients, by exchanging coordinate steps and canceling double steps.
+Upper-bit and lower-bit reference parities, including a global edge
+complement, parametrize the same family. One spin may be fixed.
+The spin prices use lower degree charges and bound the required score
+of one for all sizes at least 683. The byte cap on penalties lowers
+losses and negative saturation raises scores. The total positive
+allowance is at most 57. Width failures and node cutoffs retain the
+input. The review uses the phase85/fast17 arithmetic argument.
+
+The formula in phase57/spins/physical.py pins the target bits of M
+off and A on. The unrestricted spin encoding covers all realizations.
+Off the touched squares G and U agree with H, contributing none of
+F,Z,O. A target empty square must be defective and avoid A. The two
+CNF caps are exactly relaxed forms of the union and target budgets
+above with only selected vertex charges. The sorted thresholds count
+degrees and the prefix bits admit the true capped sums. Any actual
+graph of size at least 683 therefore extends to the formula despite
+the default parameter target=683. The final even count forces |G| odd
+since the sum of occupancies is 7|G| and 1792-57 is odd.
+
+Review scope
+
+Read the code and compared the saved input and outcome records without
+new solver or enumeration runs. The three inputs have 2070, 95 and
+862 words. The sweep, deep and best ledgers retain 35, 22 and 16.
+Each next input index list equals the preceding residual. The final
+16 indices are 1419, 1420, 1421, 1422, 1423, 1440, 2708, 2709,
+2710, 2711, 2712, 2713, 2970, 2971, 3016 and 3017.
+The word stream hash agrees with weak.gz. Its successive retained
+role counts are 539, 328 and 123. The final 123 indexed role pairs
+are distinct. Every final word and role agrees with the corresponding
+formula record and verified proof digest. There are 122 radius-zero
+formulas and one radius-one formula. Deletion counts one through four
+occur 5, 44, 73 and 1 times respectively. The C verification is
+recorded by tails.py and verified.gz. This independent review checked
+digest continuity and did not rerun that checker. The combined
+calculation and graph-to-CNF implication are outside the Lean kernel.

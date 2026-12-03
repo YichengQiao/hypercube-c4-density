@@ -1,0 +1,176 @@
+[
+ {
+  "group": "test",
+  "command": [
+   "phase66/native.py"
+  ],
+  "script_sha256": "e3b4f5139a03f66afbe271f3ac569dcc8e8d1cec4dc56aadb858ebc16996217e",
+  "exit_code": 0,
+  "wall_s": 10.516,
+  "cpu_s": 9.657,
+  "cumulative_peak_child_kib": 109112,
+  "stdout": "phase53 ledger 2.5729\noriginal 682 0.032\nnegative controls 0.0925\nA model and all Q3 cases 0.1283\nall character masks and control 0.0952\n448 physical prices 5.1587\nindependent 448 including all eight exceptional axes 1.5223",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase85/witness.py"
+  ],
+  "script_sha256": "b16953b3338874c0991bc535f6010bfef1ab7c549a95f36b7347ffd57caf4997",
+  "exit_code": 0,
+  "wall_s": 0.204,
+  "cpu_s": 0.104,
+  "cumulative_peak_child_kib": 109112,
+  "stdout": "{'accepted': True, 'errors': [], 'dimension': 8, 'ambient_vertices': 256, 'vertices_incident': 256, 'ambient_edges': 1024, 'distinct_unit_edges': 682, 'direction_counts_lsb_first': [82, 86, 82, 86, 88, 84, 86, 88], 'degree_histogram': {4: 2, 5: 168, 6: 86}, 'coordinate_faces_checked': 1792, 'face_histogram_0_through_4': [0, 301, 0, 1491, 0], 'four_cycles_via_common_neighbors': 0, 'first_four_cycle': None} {'accepted': False, 'errors': ['found 5 four-cycles'], 'dimension': 8, 'ambient_vertices': 256, 'vertices_incident': 256, 'ambient_edges': 1024, 'distinct_unit_edges': 683, 'direction_counts_lsb_first': [82, 86, 82, 87, 88, 84, 86, 88], 'degree_histogram': {4: 2, 5: 167, 6: 86, 7: 1}, 'coordinate_faces_checked': 1792, 'face_histogram_0_through_4': [0, 299, 2, 1486, 5], 'four_cycles_via_common_neighbors': 5, 'first_four_cycle': [0, 1, 9, 8]}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/whole.py"
+  ],
+  "script_sha256": "1abc843650b8b05fbfd0d914b34e7280d2d7393c703431d807c96a514e4dd955",
+  "exit_code": 0,
+  "wall_s": 1.408,
+  "cpu_s": 0.292,
+  "cumulative_peak_child_kib": 109112,
+  "stdout": "{'variables': 15670, 'clauses': 55506, 'bytes': 1149884, 'sha256': '9861172a65d628c669606beb7f47d29e437f2c18b01a47c94d17a17a1cd74b1e', 'parent': 'ecbeb0211d8b04ef770885dd832bc74c6c45c8b23a975bba771c2c88403ce9f4', 'Q3_free_profiles': 91, 'control_moves': 7}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase86/decision86.py"
+  ],
+  "script_sha256": "6266843f6672d0466f3a12f5ae9cadfc84e7ea7679e8680a75e9878e3ff06ae0",
+  "exit_code": 0,
+  "wall_s": 4.832,
+  "cpu_s": 3.102,
+  "cumulative_peak_child_kib": 235776,
+  "stdout": "1626 feasible cube-of-dimension-3 triples, all CNF hashes checked",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase86/whole86.py"
+  ],
+  "script_sha256": "ab7406bd10535146ea3d3f0a8663069f238f1927f7540ce982e7ca9aa7d00ccd",
+  "exit_code": 0,
+  "wall_s": 2.061,
+  "cpu_s": 0.753,
+  "cumulative_peak_child_kib": 235776,
+  "stdout": "172 feasible cube-of-dimension-3 pairs, all CNF hashes checked",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase86/groups.py"
+  ],
+  "script_sha256": "81fdd80ae963e41ae6cec86a5655ba0626845b776d1a0483396a683ae0917826",
+  "exit_code": 0,
+  "wall_s": 0.123,
+  "cpu_s": 0.032,
+  "cumulative_peak_child_kib": 235776,
+  "stdout": "20 77 14424",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase86/small/verify.py",
+   ".",
+   "--summary"
+  ],
+  "script_sha256": "52c4fdd3fc50e8cd6971aa5102420fe9bf2ab5c4662511316c5cb4457dacb38f",
+  "exit_code": 0,
+  "wall_s": 1.377,
+  "cpu_s": 0.145,
+  "cumulative_peak_child_kib": 235776,
+  "stdout": "scores 3011 patterns 16 verified CNFs 123 CPU 0.06727555599999999",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase86/small/tails.py"
+  ],
+  "script_sha256": "6e5af57524fdd6b1899b558d98f62b55c1be4b4cde67afc2a605462836b6f10a",
+  "exit_code": 0,
+  "wall_s": 11.475,
+  "cpu_s": 10.392,
+  "cumulative_peak_child_kib": 235776,
+  "stdout": "123 verified 10.334172892",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase86/five/verify.py",
+   "--ledger"
+  ],
+  "script_sha256": "cd261c6ab15e353238576e8ffb3b06f4248a8c994d39ccb73003e9207ff5200d",
+  "exit_code": 0,
+  "wall_s": 0.714,
+  "cpu_s": 0.353,
+  "cumulative_peak_child_kib": 235776,
+  "stdout": "[{'cfg': [12000, 19, 1, 4], 'tested': 80000, 'tail': 8432}, {'cfg': [90000, 19, 1, 0], 'tested': 166924, 'tail': 9424}, {'cfg': [160000, 21, 1, 0], 'tested': 17856, 'tail': 1259}, {'cfg': [800000, 23, 1, 4], 'tested': 1259, 'tail': 40}, {'cfg': [24000000, 23, 1, 4], 'tested': 40, 'tail': 8}, {'cfg': [12000000, 23, 3, 2, 0], 'tested': 8, 'tail': 4}, {'cfg': [20000000, 24, 1, -2, 0], 'tested': 4, 'tail': 3}, {'cfg': [40000000, 23, 1, 0, 0], 'tested': 3, 'tail': 2}, {'cfg': [120000000, 23, 1, 2], 'tested': 2, 'tail': 0}]\nclosed 246924 remaining 0 nodes 2563289771",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase86/seven/replay.py",
+   "--summary"
+  ],
+  "script_sha256": "c2da0d4c43b4604b55441ae95da9592b58d72be4c2abf9cfc10833b6eb558a4d",
+  "exit_code": 0,
+  "wall_s": 1.527,
+  "cpu_s": 0.581,
+  "cumulative_peak_child_kib": 235776,
+  "stdout": "initial 65536 8138 245.574957717\nnext 65536 8243 249.728938763\nfinish 112213 13146 237.146387303\nw1 29527 2973 154.661322212\nw2 2973 661 38.451020789999994\nw3 661 38 23.585828983\nw4 38 10 9.927907396\nw5 10 8 4.36396831\nw6 8 0 3.802332171\nunresolved 0",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase86/links/ledger86.py"
+  ],
+  "script_sha256": "e5f9b32251dff43a1d35241adf78b947c01403632097ca5fe546d4a15ca26b6e",
+  "exit_code": 0,
+  "wall_s": 7.152,
+  "cpu_s": 5.832,
+  "cumulative_peak_child_kib": 235776,
+  "stdout": "chambers 230 prior Counter({1: 22032, 2: 7840}) eligible Counter({1: 15536, 2: 5928})\nlinks 20100\n1.282991885 defaultdict(<class 'collections.Counter'>, {2: Counter({43: 94452, 41: 81339, 42: 66488, 44: 50826, 45: 35485, 40: 23945, 39: 22871, 46: 10452, 47: 4030, 38: 2568, 37: 1911, 48: 592, 49: 142, 36: 49, 35: 8, 50: 6}), 1: Counter({43: 279062, 42: 239056, 44: 206690, 41: 164904, 45: 112809, 40: 62952, 46: 42932, 39: 24632, 47: 13001, 48: 2906, 38: 2857, 49: 406, 37: 309, 50: 12, 36: 8})}) 160 0\nper-far feasible ranges 3483 18173 union 20075\n4972 117486626 5197160 6769 0\n1241 56579156 3492494 12434 0\n168 118209028 11061594 13436 0\nremaining ordinary pairs / far classes / class-array pairs / distinct arrays 35 69 723659 19150\nchambers 230 prior Counter({1: 22032, 2: 7840}) eligible Counter({1: 15536, 2: 5928})\nlinks 20100\n1.2902741750000002 defaultdict(<class 'collections.Counter'>, {2: Counter({43: 94452, 41: 81339, 42: 66488, 44: 50826, 45: 35485, 40: 23945, 39: 22871, 46: 10452, 47: 4030, 38: 2568, 37: 1911, 48: 592, 49: 142, 36: 49, 35: 8, 50: 6}), 1: Counter({43: 279062, 42: 239056, 44: 206690, 41: 164904, 45: 112809, 40: 62952, 46: 42932, 39: 24632, 47: 13001, 48: 2906, 38: 2857, 49: 406, 37: 309, 50: 12, 36: 8})}) 160 0\nper-far feasible ranges 3483 18173 union 20075\n6729 86742656 699097 129924 0\n466 50753453 4192901 57688 0\n488 21687622 1290826 56781 0\n477 43608629 8529642 35058 0\n473 31477628 6259333 87926 0\nremaining ordinary pairs / far classes / class-array pairs / distinct arrays 33 65 690166 19106\nchambers 230 prior Counter({1: 22032, 2: 7840}) eligible Counter({1: 15536, 2: 5928})\nlinks 20100\n1.199627951 defaultdict(<class 'collections.Counter'>, {2: Counter({43: 94452, 41: 81339, 42: 66488, 44: 50826, 45: 35485, 40: 23945, 39: 22871, 46: 10452, 47: 4030, 38: 2568, 37: 1911, 48: 592, 49: 142, 36: 49, 35: 8, 50: 6}), 1: Counter({43: 279062, 42: 239056, 44: 206690, 41: 164904, 45: 112809, 40: 62952, 46: 42932, 39: 24632, 47: 13001, 48: 2906, 38: 2857, 49: 406, 37: 309, 50: 12, 36: 8})}) 160 0\nper-far feasible ranges 3483 18173 union 20075\n0 5373 119207575 4463860 16121 0 ['0 167397', '1 8097555']\n1 416 68339388 7380268 19437 0 ['0 255741', '1 0', 'path 228 193 15 7252846', '2 8745951']\n2 275 43788779 5720849 5830 0 ['0 250400', '1 0', 'path 172 142 18 3805523', '2 22948192']\n3 507 62000735 5464422 10476 0 ['0 256627', '1 0', 'path 331 306 15 7135752', '2 8033579']\n4 321 81928455 22869416 29126 0 ['0 243144', '1 0', 'path 203 195 19 4898145', '2 12742356']\n[49, 50, 67, 68] cpu 135.993490594 open []\nchambers 230 prior Counter({1: 22032, 2: 7840}) eligible Counter({1: 15536, 2: 5928})\nlinks 20100\n1.3022778509999995 defaultdict(<class 'collections.Counter'>, {2: Counter({43: 94452, 41: 81339, 42: 66488, 44: 50826, 45: 35485, 40: 23945, 39: 22871, 46: 10452, 47: 4030, 38: 2568, 37: 1911, 48: 592, 49: 142, 36: 49, 35: 8, 50: 6}), 1: Counter({43: 279062, 42: 239056, 44: 206690, 41: 164904, 45: 112809, 40: 62952, 46: 42932, 39: 24632, 47: 13001, 48: 2906, 38: 2857, 49: 406, 37: 309, 50: 12, 36: 8})}) 160 0\nper-far feasible ranges 3483 18173 union 20075\n0 6639 218002166 8584062 147713 0 ['0 320603', '1 9800172']\n1 518 66013533 14384485 53423 0 ['0 222791', '1 0', 'path 308 269 15 8154923', '2 3816898']\n2 337 62920736 8357459 20424 0 ['0 207879', '1 0', 'path 245 238 9 3687460', '2 11759598']\n3 663 77985682 7047046 24901 0 ['0 261369', '1 0', 'path 412 384 23 9327207', '2 16270471']\n4 346 112683005 10945207 44739 0 ['0 186831', '1 0', 'path 255 248 2 3473324', '2 15765121']\n[4, 5, 15, 16] cpu 182.308026154 open []\nremaining ordinary pairs / far classes / class-array pairs / distinct arrays: [29, 57, 632883, 19077]",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase86/batch/control.py",
+   "--focus"
+  ],
+  "script_sha256": "d6cc29e3c8b5de6a8488313b82247932bc7e736e25b42920e9f9157fba6e8f39",
+  "exit_code": 0,
+  "wall_s": 9.445,
+  "cpu_s": 3.518,
+  "cumulative_peak_child_kib": 339320,
+  "stdout": "{'answer': '32768 18097 10703', 'sha256': '5bef400c9c6d5977e26d2c79ad2ca42a71dff09f6848ff68b13c36f64e85efc5', 'cpu': 3.452622073}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase86/batch/summary.py"
+  ],
+  "script_sha256": "9dded57b509d8ac8fd524f5160d1319166f29991a9c3671c3e4d4f1054e3b315",
+  "exit_code": 0,
+  "wall_s": 5.975,
+  "cpu_s": 2.971,
+  "cumulative_peak_child_kib": 339320,
+  "stdout": "chambers 230 prior Counter({1: 22032, 2: 7840}) eligible Counter({1: 15536, 2: 5928})\nlinks 20100\n1.2964741499999999 defaultdict(<class 'collections.Counter'>, {2: Counter({43: 94452, 41: 81339, 42: 66488, 44: 50826, 45: 35485, 40: 23945, 39: 22871, 46: 10452, 47: 4030, 38: 2568, 37: 1911, 48: 592, 49: 142, 36: 49, 35: 8, 50: 6}), 1: Counter({43: 279062, 42: 239056, 44: 206690, 41: 164904, 45: 112809, 40: 62952, 46: 42932, 39: 24632, 47: 13001, 48: 2906, 38: 2857, 49: 406, 37: 309, 50: 12, 36: 8})}) 160 0\nper-far feasible ranges 3483 18173 union 20075\n{'batches': [{'ids': [0, 1, 11, 12], 'arrays': 9045, 'shards': 5, 'open': 0, 'steps': 477111975, 'largest': 12860992, 'tuples': 1470710, 'retries': 0, 'worker_cpu': 67.482, 'peak_kib': 845732}, {'ids': [2, 3, 13, 14], 'arrays': 11318, 'shards': 5, 'open': 0, 'steps': 700015685, 'largest': 16986989, 'tuples': 1625887, 'retries': 0, 'worker_cpu': 79.552, 'peak_kib': 923376}, {'ids': [6], 'arrays': 13426, 'shards': 6, 'open': 0, 'steps': 832083863, 'largest': 7184549, 'tuples': 949641, 'retries': 0, 'worker_cpu': 110.485, 'peak_kib': 1728508}, {'ids': [7, 8, 17, 18], 'arrays': 14843, 'shards': 6, 'open': 0, 'steps': 1591603035, 'largest': 13933362, 'tuples': 1311338, 'retries': 0, 'worker_cpu': 111.725, 'peak_kib': 1811056}, {'ids': [9, 10, 19, 20], 'arrays': 14032, 'shards': 5, 'open': 0, 'steps': 1995784460, 'largest': 46474676, 'tuples': 1235258, 'retries': 0, 'worker_cpu': 119.0, 'peak_kib': 1570008}, {'ids': [23, 24, 37, 38], 'arrays': 9856, 'shards': 5, 'open': 0, 'steps': 304421389, 'largest': 4353381, 'tuples': 167394, 'retries': 0, 'worker_cpu': 56.766, 'peak_kib': 697024}, {'ids': [25, 26, 39, 40], 'arrays': 11300, 'shards': 5, 'open': 0, 'steps': 544749198, 'largest': 14700175, 'tuples': 114359, 'retries': 0, 'worker_cpu': 74.001, 'peak_kib': 1102684}, {'ids': [29, 30, 43, 44], 'arrays': 12824, 'shards': 5, 'open': 0, 'steps': 989947290, 'largest': 8913480, 'tuples': 1320348, 'retries': 0, 'worker_cpu': 87.964, 'peak_kib': 1102684}, {'ids': [31, 32, 45, 46], 'arrays': 12502, 'shards': 6, 'open': 0, 'steps': 1881545051, 'largest': 32268254, 'tuples': 2796909, 'retries': 0, 'worker_cpu': 123.236, 'peak_kib': 1856348}, {'ids': [33, 34, 47, 48], 'arrays': 12390, 'shards': 5, 'open': 0, 'steps': 492480729, 'largest': 16612486, 'tuples': 123517, 'retries': 0, 'worker_cpu': 56.198, 'peak_kib': 1833548}, {'ids': [53, 54, 71, 72], 'arrays': 9730, 'shards': 5, 'open': 0, 'steps': 573951627, 'largest': 13769351, 'tuples': 1355594, 'retries': 0, 'worker_cpu': 72.561, 'peak_kib': 1051152}, {'ids': [55, 56, 73, 74], 'arrays': 12138, 'shards': 6, 'open': 0, 'steps': 1052277718, 'largest': 16535241, 'tuples': 1645793, 'retries': 0, 'worker_cpu': 113.021, 'peak_kib': 1728508}, {'ids': [57, 58, 75, 76], 'arrays': 13730, 'shards': 6, 'open': 0, 'steps': 1052013076, 'largest': 25378238, 'tuples': 596401, 'retries': 0, 'worker_cpu': 89.455, 'peak_kib': 1728508}, {'ids': [59, 60, 63, 64], 'arrays': 9695, 'shards': 6, 'open': 0, 'steps': 520170436, 'largest': 10444191, 'tuples': 92930, 'retries': 0, 'worker_cpu': 81.327, 'peak_kib': 1833548}, {'ids': [61, 62, 65, 66], 'arrays': 11957, 'shards': 5, 'open': 0, 'steps': 358337542, 'largest': 6141090, 'tuples': 149889, 'retries': 0, 'worker_cpu': 50.618, 'peak_kib': 1833548}], 'ordinary': 0, 'far': 0, 'pairs': 0, 'distinct': 0}",
+  "stderr": ""
+ }
+]

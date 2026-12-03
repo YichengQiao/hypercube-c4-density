@@ -1,0 +1,135 @@
+{
+  "prices": [
+    {
+      "cfg": [
+        12000,
+        19,
+        1,
+        4
+      ],
+      "tested": 80000,
+      "tail": 8432
+    },
+    {
+      "cfg": [
+        90000,
+        19,
+        1,
+        0
+      ],
+      "tested": 166924,
+      "tail": 9424
+    },
+    {
+      "cfg": [
+        160000,
+        21,
+        1,
+        0
+      ],
+      "tested": 17856,
+      "tail": 1259
+    },
+    {
+      "cfg": [
+        800000,
+        23,
+        1,
+        4
+      ],
+      "tested": 1259,
+      "tail": 40
+    },
+    {
+      "cfg": [
+        24000000,
+        23,
+        1,
+        4
+      ],
+      "tested": 40,
+      "tail": 8
+    },
+    {
+      "cfg": [
+        12000000,
+        23,
+        3,
+        2,
+        0
+      ],
+      "tested": 8,
+      "tail": 4
+    },
+    {
+      "cfg": [
+        20000000,
+        24,
+        1,
+        -2,
+        0
+      ],
+      "tested": 4,
+      "tail": 3
+    },
+    {
+      "cfg": [
+        40000000,
+        23,
+        1,
+        0,
+        0
+      ],
+      "tested": 3,
+      "tail": 2
+    },
+    {
+      "cfg": [
+        120000000,
+        23,
+        1,
+        2
+      ],
+      "tested": 2,
+      "tail": 0
+    }
+  ],
+  "closed": 246924,
+  "tail": [],
+  "sha256_plain": {
+    "first00.json.gz": "7d97349c7b7f994a035b7e7f3cf2b33e133cd96a5af516fb01908c498589e37f",
+    "first01.json.gz": "5d588f1df3adc4ed0a7c51874a70a002350f6e712bb3a0df77b8a28bb26beef0",
+    "first02.json.gz": "5dcebe67372da8f2b183f8dd87ad89734cc61a8cc629adb0a154510c30ba7961",
+    "first03.json.gz": "f6c5ba466f187130d04df603f9f69a45574338e7921f041a3738ac07cdae8cf7",
+    "first04.json.gz": "fb79ea6e7e3478bca6ff07fe22acbfb26230627bb9e7eeaf6eef1d18d1a242e4",
+    "first05.json.gz": "9b09f2ce21e54b5488856ac651964b6cb9bcf6b0c5f92ff1787d7390a60bb135",
+    "first06.json.gz": "0b34ee8ad2c2fd38f174c432eeaf0dea09cdc31a3322f80e09c51978ee76a6ea",
+    "first07.json.gz": "5d21ce9eb251164e4a7d43feea7bf69bc99a9b0c66326289e34da2f8dc02fc79",
+    "w00-00.gz": "22c283308e33513270a78087a15dfee468be503259ffa1df948df95e289e0c27",
+    "w00-01.gz": "83b2c84882ef41df7b2dd12a3bfa323209e33a2ba2ec65400ea2f83437dde587",
+    "w00-02.gz": "57b3f4df543518d0d2b6fc4d9e68e8616ec226dc47b46b1ede17eb9f2e972ce7",
+    "w00-03.gz": "758141000b5363d45c9570e6566668574e91b60d2afe914fafe9a5b62983e85e",
+    "w00-04.gz": "ae4c93bb5c6a341c6711d63783efa50aa4322b2006849ee0ce22a4593b67e931",
+    "w00-05.gz": "3982c6714f1af265c79fc72f0627f9ae86071a39d4dd1e8f581c4a3a53a0e5da",
+    "w00-06.gz": "975741a41d515c52cd4a86cbeaa070a13749f68318dfc7d514f28c49f10043d3",
+    "w00-07.gz": "47c18fbd2d0de8f7fc39b0a88cb0bc1d531c1c723574d8a895949594fbf77c1f",
+    "w00-08.gz": "ba9a09a323a1120d16a00312251e29e61d772150a3595ee8b1d47e57e07a7876",
+    "w00-09.gz": "8f18bc3888d5a63b3ab99bb5438437136c98cc05067ca321d4de98bb8b9f9c1d",
+    "w00-10.gz": "e9a599c86dff7f54c36f9ae938bae43e13a83b3970a790bed22fad802a03efa2",
+    "w00-11.gz": "9f3f5e141dcdddf6846942a3b6c4fbc80966e5f5289712bd421451035f40c752",
+    "w00-12.gz": "d50c73dec74f6f29063ff6f44031229a03338169d27851d6b8dbf807c7897ea9",
+    "w00-13.gz": "7380a7e5fae2dc118163241788322eb9e362c49f8fbc623395a63d2dda2b3bcd",
+    "w00-14.gz": "17011b40e6320c300ba72e83384689e8fcc685eb958f4aac5430cbba80a66594",
+    "w00-15.gz": "e5765377ea2ab093a0dec9aa01a89c20aaba1a5f4284358496ddb948170759b9",
+    "w00-16.gz": "a84b2a62da99bb25b6fba8455b5cd7d83f9305eee2cc3290e840ab4d56e4630d",
+    "w01-00.gz": "2c01806437a78c902b38a87eab6e8d4fbcaf1b9b0661e872ef6e9ff9a4df2cdf",
+    "w01-01.gz": "f7675fe57dacda7e860ed45e6660464dba845e1ca7606aac12bd98b8f4a765e1",
+    "w02-00.gz": "b32a60fd23a230b1823814d2a5cab9692dff99ae78377c78c444aa6d4d526363",
+    "w03-00.gz": "9d772b58d69cf2d1a41ff1dc9dc8f72e6b2ce3d5a89c7099cc1c86ecdc8f66e9",
+    "w04-00.gz": "3f40ba003b9d8bb632f5e6e045e4a3a9bc902ef975e9a516850fb4041192f298",
+    "w05-00.gz": "8a3a064d4eafe3e61c32ebf1e5de05821e4434ca6eaa1b222de61e55d36c9dfe",
+    "w06-00.gz": "0a09e2db329fc5ed419aea1807bdf0308e34b1f15a3b56df023bcf36634262dd",
+    "w07-00.gz": "522ae29da1665783b355c87c38603a027947be54810a5d0962fbed7e9f7aaf18"
+  },
+  "nodes": 2563289771
+}

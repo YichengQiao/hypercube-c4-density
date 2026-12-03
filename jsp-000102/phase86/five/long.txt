@@ -1,0 +1,3 @@
+literal 572 of 572
+verified 572 radius prices
+CPU seconds 7.237

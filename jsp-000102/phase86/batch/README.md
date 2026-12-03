@@ -1,0 +1,37 @@
+# Rectangle search by component
+
+**Result.** An eight-cube graph with no full square and directional counts $(88,85^7)$ has no facet normal to an ordinary axis with directional counts $(38,40,41,41,43,43,51)$, where 51 is the distinguished count. Equivalently, under any placement in a common coordinate system in which two square-free seven-cube graphs have this vector and the respective complementary vector $(47,45,44,44,42,42,37)$, their common graph has a matching of size at least 44. Indeed, a matching number at most 43 in that bipartite graph would give an independent set of size at least 85. Joining the facets at 85 such sites would build a square-free graph with the forbidden configuration. This excludes only the indicated facet spectrum.
+
+The inputs, coverage argument and trusted software are inherited from [the adjacent placement search](../links/README.md) and [phase 85](../../phase85/q5/README.md). This directory uses the accelerated implementation tested in two subdivisions of the preceding search. The component number is its smallest zero-based far-facet label. Each component is searched using every array from the union of its phase-85 survivors. The program checks that each chamber of the common graph agrees with the corresponding chamber of a member before using the minimum chamber price. For the singleton component 6, four identical copies fit the same input format.
+
+## Branch order
+
+In [focus.py](focus.py) the matching oracle identifies sites that belong to every maximum independent set of the current allowed sites for each of the eight joins. As before, whenever the aggregate slack of a quota is zero, none of these compulsory sites can be removed. Compute, for each forbidden rectangle at an unbanned site, which of its components may be removed. If there are none, reject this branch. Otherwise, choose a rectangle and branch over **every** possible removal on it. The recursive calls update the matching only for the changed join.
+
+We prefer a rectangle with one possible removal. Next we prefer rectangles for which every removal would reduce the capacity of its join, using the fewest choices first. At positive slack, a removal at a compulsory site is allowed. Such choices are never discarded on the basis of this preference. The property used for ordering is evaluated on bit sets of sites.
+
+On component 0 the initial run with the earlier order spent 236.39 CPU seconds, including compilation, and was interrupted after 3,051 of the 7,173 arrays in its first subdivision. It had reached the 250-million-step cap four times. That unfinished run contributes no exclusions. The new order needed 6.22 CPU seconds of search for all 7,173 arrays, after 3.85 seconds to build the chamber bank. All 9,045 arrays of the component took 73.74 CPU seconds including compilation and input preparation.
+
+## Accounting and reruns
+
+The final 15 components in this directory account for 57 far labels, 632,883 label–array pairs and 178,786 component–array pairs. All 81 shards finished with status 0 for every row. Six oversized banks were each split into two successful shards. No coherent-marking retry was needed. The workers recorded 13,366,493,074 steps and 14,955,968 completed tuples. The sum of successful worker CPU times is 1,293.39 seconds. Including compilation, input processing and allocation retries, the six [completed invocations](invocations.json) took 1,456.25 CPU seconds. The largest peak child RSS was 1,856,348 KiB.
+
+Together with the four component searches in the preceding directory, this exhausts all 747,664 surviving label–array pairs of phase 85. There are 209,195 component–array pairs across 19 components. The total is 14,805,907,926 search steps, 15,728,174 completed tuples and 1,951.93 CPU seconds for the final runs. Excluded from that time are the exploratory pilots, the discarded trial and independent controls.
+
+The five default subdivisions consist of the two-gap-one case and the four possible locations of the single gap-two chamber. The file names contain the component and a sequence number. Every file includes the exact input IDs, the SHA-256 of the numerical input and assembled C++ source, and decision records in input order. The fields of a decision are array ID, full chamber tuples, coherent marking tests, counted steps and status. A zero status is an exhaustive exclusion. Status 1 indicates potential feasibility requiring reconstruction and independent checking, 2 denotes a step cap, and 3 in the summary denotes an unvisited array. Nonzero process exits contribute no decisions. On an allocation failure the runner can divide the workload by the quota of the expensive chamber and retry. A step-limited row may be retried with a larger cap. Prior exclusions cannot be overwritten.
+
+To verify all sealed inputs, counts, digests and membership, run `python3 -B summary.py`. To repeat each physical search in the summary, run `python3 -B run.py n` for each component number `n`. Multiple numbers can be passed in one invocation. Without an explicit `--record`, all these commands are read-only. Source selection for each shard uses its recorded digest. `run.py` checks that every input array of each requested component has an exclusion, and returns an error if any are still open.
+
+The digest identifies a translation unit before preprocessing. In particular, the shared phase-80 C++ header and the previously established phase-85 tables and decision ledger remain dependencies. [summary.json](summary.json) counts a far label as closed only when all its own arrays have been excluded. It also subtracts the four labels closed in phase 85 and the sixteen closed in [the first four components](../links/README.md). The remaining pairs are an upper cover. The ledger-only command checks attribution and termination but does not replace a physical rerun.
+
+The summary and the decision driver also check the [dependency digests](dependencies.json), using LF line endings for text files. Run both summaries to check all 19 components. To repeat the 15 final physical searches from this directory run
+
+    python3 -B run.py 0 2 6 7 9 23 25 29 31 33 53 55 57 59 61
+
+The other four full runs are listed in the preceding directory. Every sealed shard has an explicit ID list, so a replay uses the smaller shards directly after an allocation failure in the initial run.
+
+The summary reports CPU time spent in the completed workers. It excludes compilation, reading the input, interrupted trials and optional controls. RSS is the maximum child high-water mark reported by the invoking Python process, which can include prior workers and compilation. Each worker has a 2,350 MiB address-space limit.
+
+## Controls
+
+Run `python3 -B control.py` and `python3 -B control.py --focus`. Each compares the matching capacity and compulsory-site set on all bipartite graphs with three sites on each shore and every subset of allowed sites. The alternative calculation that isolates banned sites and subtracts their number also agrees. They separately compare the cached and revised branchers with all 16-bit selections on 128 small sampled physical boards. There are 32,768 graph and allowed-site tests, 18,097 feasible rectangle queries and 10,703 infeasible queries in each control. The implementation, enumeration and earlier geometric bounds remain external inputs to any formal theorem using this ledger.

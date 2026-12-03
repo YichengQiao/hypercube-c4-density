@@ -1,0 +1,136 @@
+{
+ "checked": {
+  "sources": [
+   {
+    "name": "initial",
+    "sha": "8631b01f29e27382fe85bccb8314b145136827f286e96284bd17a21e35c7a7f1",
+    "cfg": [
+     42000,
+     19,
+     1,
+     4
+    ],
+    "count": 65536,
+    "kept": 8138,
+    "direct": 38537,
+    "cpu": 245.574957717
+   },
+   {
+    "name": "next",
+    "sha": "99ed59720ab35ac7843721d4d9adf457b1acab6ca687db284f7da0b4635490e4",
+    "cfg": [
+     42000,
+     19,
+     1,
+     4
+    ],
+    "count": 65536,
+    "kept": 8243,
+    "direct": 38283,
+    "cpu": 249.728938763
+   },
+   {
+    "name": "finish",
+    "sha": "5b1d46dc619dced52dd0188e5452ffb5badffbabd75f409a79fcaa629d129309",
+    "cfg": [
+     42000,
+     19,
+     1,
+     4
+    ],
+    "count": 112213,
+    "kept": 13146,
+    "direct": 68501,
+    "cpu": 237.146387303
+   },
+   {
+    "name": "w1",
+    "sha": "8d1ff741115885a8646f9d97322ab69a08aff6409f414c8d24d131c8b1cb937e",
+    "cfg": [
+     160000,
+     21,
+     1,
+     4
+    ],
+    "count": 29527,
+    "kept": 2973,
+    "direct": 18562,
+    "cpu": 154.661322212
+   },
+   {
+    "name": "w2",
+    "sha": "382d9f5d8dc2de4dd67e065c972e8198b8aed195044e0f68fe5b51a53ca8bbec",
+    "cfg": [
+     800000,
+     22,
+     1,
+     4
+    ],
+    "count": 2973,
+    "kept": 661,
+    "direct": 1744,
+    "cpu": 38.451020789999994
+   },
+   {
+    "name": "w3",
+    "sha": "50fa312e6d6552a3b081a77db3ed7f26cf8a260825698d5ee7429c0d87101a92",
+    "cfg": [
+     1600000,
+     24,
+     1,
+     4
+    ],
+    "count": 661,
+    "kept": 38,
+    "direct": 576,
+    "cpu": 23.585828983
+   },
+   {
+    "name": "w4",
+    "sha": "7424dab4042fdc956bcbd5de8e7fb6491bb15eb61c2be261695a2c181a21d7b2",
+    "cfg": [
+     24000000,
+     24,
+     1,
+     4
+    ],
+    "count": 38,
+    "kept": 10,
+    "direct": 0,
+    "cpu": 9.927907396
+   },
+   {
+    "name": "w5",
+    "sha": "21ffe2830ca21e8a076ca253bb6c1aa59ef3c69004b900fb0111892b1c451853",
+    "cfg": [
+     24000000,
+     23,
+     1,
+     0
+    ],
+    "count": 10,
+    "kept": 8,
+    "direct": 0,
+    "cpu": 4.36396831
+   },
+   {
+    "name": "w6",
+    "sha": "f52a0ced0346b49ce949c2b2c123a7af99aed79bdf2e8695577c7ae8160b5315",
+    "cfg": [
+     120000000,
+     24,
+     1,
+     2
+    ],
+    "count": 8,
+    "kept": 0,
+    "direct": 0,
+    "cpu": 3.802332171
+   }
+  ],
+  "tail": [],
+  "sample_count": 422,
+  "sample_sha": "84aec6892be6b327b0a8f70b251b196556f0cc52615b633edf8f1f5e8483792d"
+ },
+ "cpu": 37.411653308
+}

@@ -1,0 +1,8149 @@
+import Std
+-- Parity and the cost of a chosen direction in the eight-cube.
+
+-- phase86/Masks86.lean
+section
+namespace Masks86
+abbrev Group := Nat × List (Nat × Nat)
+def mask (c : Fin 4) := 48455914953040459369954920525866968956909424045821204018766013278709285874226528221746070047584215018559706711186847637261811324026880 <<< c.val
+def groups : List Group := [
+  (221776458385663576351154643556040006456856936464456374796912256861178879773952383743068174216916147450112640434610788869735775629473469, [(21, 222486261827358504955206717587180635884936664355752583840155899633816222828750623902566407664878807182105573822556947469504267913000637),
+     (22, 223196065269053433559258791618321265313016392247048792883399542406453565883548864062064641112841466914098505972563066783892485297403581),
+     (35, 222486261827358504955206717587180635884936664355752583840155899633816222828750623902566407664878807182105575060496986754884542812124861),
+     (36, 223196065269053433559258791618321265313016392247048792883399542406453565883548864062064641112841466914098507210503106069272760196527805)]),
+  (223196065269012117561209401080886770606264344057059031930901912109175521859298803688315049109327723721631766821296641403889921150153405, [(49, 223196065269053433559258791618321265313016392247048307223587179685380812409003454050267318568441798047284249026599615854641485110048445),
+     (50, 223196065269177381553406963230624749433272536817016133101642982413996684058117405136124126945784021024241695642508539206896176989730493),
+     (67, 223196065269053433559258791618321265313016392247048307223587179685380812409003454050267318568441798047284249026599615854641485110049469),
+     (68, 223196065269177381553406963230624749433272536817016133101642982413996684058117405136124126945784021024241695642508539206896176989731517)]),
+  (715999887044778489246135581370940068483907209964450907159608594181305380914334486376479734120143881080668042042216581288353546800853693, [(4, 715999887044819805244184971908374563190659258154440182452293861757510671464039136738432003579257955406320524247519555739105110760748733),
+     (5, 715999887044943753238333143520678047310915402724408008330349664486126543113153087824288811956600178383277970863428479091359802640430781),
+     (15, 715999887044819805244184971908374563190659258154440182452293861757510671464039136738432003579257955406320524247519555739105110760749757),
+     (16, 715999887044943753238333143520678047310915402724408008330349664486126543113153087824288811956600178383277970863428479091359802640431805)]),
+  (677466652431101595902905320515885173687246604025559001856378424443765320833574339121627616333579835917600064839687953746472355030889149, [(53, 677466652431142911900954711053319668393998652215548277149063692019970611383278989483579885792693910243252547044990928197223918990784189),
+     (54, 677466652431266859895102882665623152514254796785516103027119494748586483032392940569436694170036133220209993660899851549478610870466237),
+     (71, 677466652431142911900954711053319668393998652215548277149063692019970611383278989483579885792693910243252547044990928197223918990785213),
+     (72, 677466652431266859895102882665623152514254796785516103027119494748586483032392940569436694170036133220209993660899851549478610870467261)]),
+  (677465913740719830927510907687643373657918633564696839378152270435970985281516680476384302749984602829233109295931663880824423276475069, [(0, 677465913740761146925560298225077868364670681754686114670837538012176275831221330838336572209098677154885591501234638331575987236370109),
+     (1, 677465913740885094919708469837381352484926826324653940548893340740792147480335281924193380586440900131843038117143561683830679116052157),
+     (11, 677465913740761146925560298225077868364670681754686114670837538012176275831221330838336572209098677154885591501234638331575987236371133),
+     (12, 677465913740885094919708469837381352484926826324653940548893340740792147480335281924193380586440900131843038117143561683830679116053181)]),
+  (673218914528588489632328787143518446188955513061046401346832408458236546617299257962082880714205944791185423816132891395530263978571453, [(27, 673928717970283418236380861174659075617035240952342610390076051230873889672097498121581114162168604523178357204079049995298756262098621),
+     (28, 674638521411978346840432935205799705045114968843638819433319694003511232726895738281079347610131264255171289354085169309686973646501565),
+     (41, 673928717970283418236380861174659075617035240952342610390076051230873889672097498121581114162168604523178358442019089280679031161222845),
+     (42, 674638521411978346840432935205799705045114968843638819433319694003511232726895738281079347610131264255171290592025208595067248545625789)]),
+  (676047045547753054692850562991038409537839196432956344722388769195768678748227919176380741441168259646080938453002101212318209510209213, [(23, 676756848989447983296902637022179038965918924324252553765632411968406021803026159335878974889130919378073871840948259812086701793736381),
+     (24, 677466652431142911900954711053319668393998652215548762808876054741043364857824399495377208337093579110066803990954379126474919178139325),
+     (37, 676756848989447983296902637022179038965918924324252553765632411968406021803026159335878974889130919378073873078888299097466976692860605),
+     (38, 677466652431142911900954711053319668393998652215548762808876054741043364857824399495377208337093579110066805228894418411855194077263549)]),
+  (221778726037456524453348445334040339411419686097585795790894995887339972311114836201256910063979624509368457689993652995226754276128475, [(59, 222488529479151453057400519365180968839499413988882004834138638659977315365913076360755143511942284241361391077939811594995246559655643),
+     (60, 223198332920846381661452593396321598267579141880178213877382281432614658420711316520253376959904943973354323227945930909383463944058587),
+     (63, 222488529479151453057400519365180968839499413988882004834138638659977315365913076360755143511942284241361392315879850880375521458779867),
+     (64, 223198332920846381661452593396321598267579141880178213877382281432614658420711316520253376959904943973354324465885970194763738843182811)]),
+  (676047045547752409130380890957165698032719618901373473116315154918264658001732062006961480972456918868021363347985703056748382452709053, [(25, 676756848989447337734432964988306327460799346792669682159558797690902001056530302166459714420419578600014296735931861656516874736236221),
+     (26, 677466652431142266338485039019446956888879074683965891202802440463539344111328542325957947868382238332007228885937980970905092120639165),
+     (39, 676756848989447337734432964988306327460799346792669682159558797690902001056530302166459714420419578600014297973871900941897149635360445),
+     (40, 677466652431142266338485039019446956888879074683965891202802440463539344111328542325957947868382238332007230123878020256285367019763389)]),
+  (677465913740719185365041235653770662152799056033113967772078656158466964535020823306965042281273262051173534190915265725254596218974909, [(2, 677465913740760501363090626191205156859551104223103243064763923734672255084725473668917311740387336376826016396218240176006160178869949),
+     (3, 677465913740884449357238797803508640979807248793071068942819726463288126733839424754774120117729559353783463012127163528260852058551997),
+     (13, 677465913740760501363090626191205156859551104223103243064763923734672255084725473668917311740387336376826016396218240176006160178870973),
+     (14, 677465913740884449357238797803508640979807248793071068942819726463288126733839424754774120117729559353783463012127163528260852058553021)]),
+  (721474586822946457113504988065344644438053012439996778911522497774921601698623832860354486174911810807081143315979613153390311594522331, [(61, 722184390264641385717557062096485273866132740331292987954766140547558944753422073019852719622874470539074076703925771753158803878049499),
+     (62, 722894193706336314321609136127625903294212468222589196998009783320196287808220313179350953070837130271067008853931891067547021262452443),
+     (65, 722184390264641385717557062096485273866132740331292987954766140547558944753422073019852719622874470539074077941865811038539078777173723),
+     (66, 722894193706336314321609136127625903294212468222589196998009783320196287808220313179350953070837130271067010091871930352927296161576667)]),
+  (677466652431100950340435648482012462182127026493976130250304810166261300087078481952208355864868495139540489734671555590902527973388989, [(55, 677466652431142266338485039019446956888879074683965405542990077742466590636783132314160625323982569465192971939974530041654091933284029),
+     (56, 677466652431266214332633210631750441009135219253933231421045880471082462285897083400017433701324792442150418555883453393908783812966077),
+     (73, 677466652431142266338485039019446956888879074683965405542990077742466590636783132314160625323982569465192971939974530041654091933285053),
+     (74, 677466652431266214332633210631750441009135219253933231421045880471082462285897083400017433701324792442150418555883453393908783812967101)]),
+  (698761700021110517192734891216462181624533832575533813654596850850137757406638928201421668269495946241160435456385263016961724968859325, [(31, 699471503462805445796786965247602811052613560466830022697840493622775100461437168360919901717458605973153368844331421616730217252386493),
+     (32, 700181306904500374400839039278743440480693288358126231741084136395412443516235408520418135165421265705146300994337540931118434636789437),
+     (45, 699471503462805445796786965247602811052613560466830022697840493622775100461437168360919901717458605973153370082271460902110492151510717),
+     (46, 700181306904500374400839039278743440480693288358126231741084136395412443516235408520418135165421265705146302232277580216498709535913661)]),
+  (721475134445253647106320599967222818156212486173127284926656307763467512278612016650157773825738259874011856738571139014728800230962877, [(33, 722184937886948575710372673998363447584292214064423493969899950536104855333410256809656007273700919606004790126517297614497292514490045),
+     (34, 722894741328643504314424748029504077012371941955719703013143593308742198388208496969154240721663579337997722276523416928885509898892989),
+     (47, 722184937886948575710372673998363447584292214064423493969899950536104855333410256809656007273700919606004791364457336899877567413614269),
+     (48, 722894741328643504314424748029504077012371941955719703013143593308742198388208496969154240721663579337997723514463456214265784798017213)]),
+  (698694880272247289087888939436724328230106399875586469137123888219226798596296148127405318499440413576685008768579287585243786224596669, [(29, 699404683713942217691941013467864957658186127766882678180367530991864141651094388286903551947403073308677942156525446185012278508123837),
+     (30, 700114487155637146295993087499005587086265855658178887223611173764501484705892628446401785395365733040670874306531565499400495892526781),
+     (43, 699404683713942217691941013467864957658186127766882678180367530991864141651094388286903551947403073308677943394465485470392553407248061),
+     (44, 700114487155637146295993087499005587086265855658178887223611173764501484705892628446401785395365733040670875544471604784780770791651005)]),
+  (722895394726898636098734539148390694935382772189839828011811126897043240190982687683826809184204542794234915590540091850824239164551869, [(9, 722895394726939952096783929685825189642134820379829103304496394473248530740687338045779078643318617119887397795843066301575803124446909),
+     (10, 722895394727063900090932101298128673762390964949796929182552197201864402389801289131635887020660840096844844411751989653830495004128957),
+     (19, 722895394726939952096783929685825189642134820379829103304496394473248530740687338045779078643318617119887397795843066301575803124447933),
+     (20, 722895394727063900090932101298128673762390964949796929182552197201864402389801289131635887020660840096844844411751989653830495004129981)]),
+  (722894741328602188316375357492069582305619893765729942060645963011464154363958436595404648718149836145530983125256991548882945751642813, [(57, 722894741328643504314424748029504077012371941955719217353331230587669444913663086957356918177263910471183465330559965999634509711537853),
+     (58, 722894741328767452308572919641807561132628086525687043231387033316285316562777038043213726554606133448140911946468889351889201591219901),
+     (75, 722894741328643504314424748029504077012371941955719217353331230587669444913663086957356918177263910471183465330559965999634509711538877),
+     (76, 722894741328767452308572919641807561132628086525687043231387033316285316562777038043213726554606133448140911946468889351889201591220925)]),
+  (722895421631215456819021638674225362380478955375843922052616155133252541934875351613492222335513107558829379694797648627456153717961405, [(7, 722895421631256772817071029211659857087231003565833197345301422709457832484580001975444491794627181884481861900100623078207717677856445),
+     (8, 722895421631380720811219200823963341207487148135801023223357225438073704133693953061301300171969404861439308516009546430462409557538493),
+     (17, 722895421631256772817071029211659857087231003565833197345301422709457832484580001975444491794627181884481861900100623078207717677857469),
+     (18, 722895421631380720811219200823963341207487148135801023223357225438073704133693953061301300171969404861439308516009546430462409557539517)]),
+  (688933892422136998409993976773234664032270882755568847263689890030678165468842322649175423588404730312287983892202048893193096164931261, [(6, 688933892422136998409993976773234664032270882755568847263689890030678165468842322649175423588404730312287983892202048893193096164931261)]),
+  (673887293664338902263818743782785938028808607379327329820158298068313657104825528748082817967950677898844525160409494449235188200764093, [(51, 673887293664380218261868134320220432735560655569316605112843565644518947654530179110035087427064752224497007365712468899986752160659133),
+     (52, 673887293664504166256016305932523916855816800139284430990899368373134819303644130195891895804406975201454453981621392252241444040341181),
+     (69, 673887293664380218261868134320220432735560655569316605112843565644518947654530179110035087427064752224497007365712468899986752160660157),
+     (70, 673887293664504166256016305932523916855816800139284430990899368373134819303644130195891895804406975201454453981621392252241444040342205)])]
+end Masks86
+end
+
+-- phase75/Core75.lean
+section
+
+namespace Core75
+
+set_option maxHeartbeats 4000000
+set_option maxRecDepth 16000
+abbrev Axis := Fin 8
+abbrev Graph := Nat → Bool
+def axes := List.finRange 8
+def step (x : Nat) (a : Axis) := x ^^^ 2^a.val
+def addr (x : Nat) (a : Axis) := 8*min x (step x a)+a.val
+def on (g : Graph) (x : Nat) (a : Axis) := g (addr x a)
+def free (g : Graph) : Prop := ∀ x<256, ∀ i j : Axis, i≠j →
+  ¬(on g x i=true ∧ on g x j=true ∧ on g (step x i) j=true ∧ on g (step x j) i=true)
+def total (xs : List α) (f : α→Nat) := (xs.map f).sum
+def deg (g : Graph) (x : Nat) := total axes fun i=>(on g x i).toNat
+theorem totalCong (l : List α) (f g : α→Nat) (eq : ∀ x∈l,f x=g x) :
+    total l f=total l g := congrArg List.sum (List.map_congr_left eq)
+theorem totalLe (l : List α) (f g : α→Nat) (le : ∀ x∈l,f x≤g x) :
+    total l f≤total l g := by
+  induction l with
+  | nil=>exact Nat.le_refl _
+  | cons x xs ih=>
+    have a:=le x (by simp); have b:=ih (fun r hr=>le r (by simp [hr]))
+    change f x+total xs f≤g x+total xs g
+    omega
+theorem add (l : List α) (f g : α→Nat) :
+    total l (fun x=>f x+g x)=total l f+total l g := by
+  induction l with
+  | nil=>rfl
+  | cons x xs ih=>simp only [total,List.map_cons,List.sum_cons] at ih ⊢;omega
+theorem scale (l : List α) (a : Nat) (f : α→Nat) :
+    total l (fun x=>a*f x)=a*total l f := by
+  induction l with
+  | nil=>simp [total]
+  | cons x xs ih=>simp only [total,List.map_cons,List.sum_cons,Nat.mul_add] at ih ⊢;omega
+theorem const (l : List α) (a : Nat) : total l (fun _=>a)=l.length*a := by
+  induction l with
+  | nil=>simp [total]
+  | cons x xs ih=>simp only [total,List.map_cons,List.sum_cons,List.length_cons,Nat.succ_mul] at ih ⊢;omega
+theorem swapTotals (l : List α) (m : List β) (f : α→β→Nat) :
+    total l (fun x=>total m (f x))=total m (fun y=>total l (fun x=>f x y)) := by
+  induction l with
+  | nil=>change 0=total m (fun _=>0);simp [const]
+  | cons a t ih=>
+    change total m (f a)+total t _=total m (fun y=> f a y+total t (fun x=>f x y))
+    rw [add,ih]
+
+def V:=List.range 256
+def edgeCount (g : Graph) := total axes fun i=>
+  total (V.filter (fun x=> !x.testBit i.val)) (fun x=>(on g x i).toNat)
+
+theorem twice (x : Nat) (i : Axis) : step (step x i) i=x := by
+  simp [step,Nat.xor_assoc]
+theorem commute (x : Nat) (a b : Axis) : step (step x a) b=step (step x b) a := by
+  simp only [step,Nat.xor_assoc]; rw [Nat.xor_comm (2^a.val)]
+theorem small (x : Nat) (k : Axis) (hx : x∈V) : step x k∈V := by
+  have t : ∀ k : Axis, 2^k.val < 2^8 :=by decide +kernel
+  have u : x<2^8:=by simpa [V] using hx
+  exact List.mem_range.mpr (Nat.xor_lt_two_pow u (t k))
+theorem same (g : Graph) (x : Nat) (k : Axis) : on g (step x k) k=on g x k:=by
+  simp [on,addr,twice,Nat.min_comm]
+theorem pick (l : List α) [DecidableEq α] (nd : l.Nodup) (x : α) (f : α→Nat) :
+    total l (fun y=>if y=x then f y else 0) = if x∈l then f x else 0 :=by
+  induction l with
+  | nil=>simp [total]
+  | cons a l ih=>
+    have z:=List.nodup_cons.mp nd
+    change (if a=x then f a else 0)+total l _=_
+    rw [ih z.2]
+    by_cases e:a=x
+    · subst a;simp [z.1]
+    · simp [e,Ne.symm e]
+
+theorem repeatSum (f : Nat→Nat) (a : Axis) :
+    total V (fun x=>f (step x a))=total V f:=by
+  have hit (x y : Nat) : (y=step x a)=(x=step y a):=by
+    apply propext
+    constructor <;> intro e <;> rw [e,twice]
+  let F:=fun x y=>if y=step x a then f y else 0
+  have p : total V (fun x=>total V (F x))=total V (fun x=>f (step x a)):=by
+    apply totalCong;intro x hx
+    unfold F
+    rw [pick V List.nodup_range,if_pos (small x a hx)]
+  rw [←p,swapTotals]
+  apply totalCong;intro y hy
+  have eq : (fun x=>F x y)=(fun x=>if x=step y a then f y else 0):=by
+    funext x; unfold F; simp only [hit x y]
+  rw [eq,pick V List.nodup_range,if_pos (small y a hy)]
+
+theorem filtered (xs : List α) (p : α→Bool) (f : α→Nat) :
+    total (xs.filter p) f=total xs (fun x=>if p x then f x else 0) :=by
+  induction xs with
+  | nil=>rfl
+  | cons a l ih=>cases h:p a <;> simp [total,h] at * <;> omega
+
+theorem handshake (g : Graph) : total V (deg g)=2*edgeCount g:=by
+  unfold edgeCount deg
+  rw [swapTotals,←scale]
+  apply totalCong;intro k _
+  rw [filtered]
+  let f:=fun x=>if !x.testBit k.val then (on g x k).toNat else 0
+  change _=2*total V f
+  have a:=repeatSum f k
+  have z : total V (fun x=>(on g x k).toNat)=total V f+total V (fun x=>f (step x k)):=by
+    rw [←add];apply totalCong;intro x _
+    have e:(step x k).testBit k.val= !(x.testBit k.val):=by
+      simp [step,Nat.testBit_xor,Nat.testBit_two_pow]
+    cases b:x.testBit k.val <;> simp [f,b,e,same]
+  omega
+end Core75
+end
+
+-- phase85/q5/Rect85.lean
+section
+namespace Rect85
+-- Counting lemmas from Thin69.
+def endpoints : List (Nat × Nat) → List Nat
+  | [] => []
+  | p :: ps => p.1 :: p.2 :: endpoints ps
+
+def count (s : Nat → Bool) (v : List Nat) : Nat :=
+  (v.map fun x => (s x).toNat).sum
+
+theorem count_perm (s : Nat → Bool) {u v : List Nat} (h : u.Perm v) :
+    count s u = count s v := by
+  induction h with
+  | nil => rfl
+  | cons x h ih => simp [count] at *; omega
+  | swap x y l => simp [count]; omega
+  | trans h k ih ik => exact ih.trans ik
+
+theorem count_le (s : Nat → Bool) (u : List Nat) : count s u ≤ u.length := by
+  induction u with
+  | nil => simp [count]
+  | cons x u ih => cases h : s x <;> simp [count, h] at * <;> omega
+
+theorem match_charge (s : Nat → Bool) (ps : List (Nat × Nat)) (rest : List Nat)
+    (indep : ∀ p ∈ ps, ¬ (s p.1 = true ∧ s p.2 = true)) :
+    count s (endpoints ps ++ rest) ≤ ps.length + rest.length := by
+  induction ps with
+  | nil => simpa [endpoints] using count_le s rest
+  | cons p ps ih =>
+    have here := indep p (by simp)
+    have bound := ih (fun q h => indep q (by simp [h]))
+    cases h : s p.1 <;> cases k : s p.2 <;>
+      simp [endpoints, count, h, k] at * <;> omega
+
+theorem full (s : Nat → Bool) (v : List Nat) (h : v.length ≤ count s v) :
+    ∀ x ∈ v, s x = true := by
+  induction v with
+  | nil => simp
+  | cons a v ih =>
+    have bound := count_le s v
+    cases ha : s a
+    · simp [count,ha] at h bound
+      omega
+    · have under : v.length ≤ count s v := by simp [count,ha] at *; omega
+      intro x hx
+      rcases List.mem_cons.mp hx with rfl | hx
+      · exact ha
+      · exact ih under x hx
+
+/-- A partition by disjoint conflict edges proves the upper bound.
+    Equality forces every exposed site, for any such partition. -/
+theorem exposed (s : Nat → Bool) (sites rest : List Nat) (ps : List (Nat × Nat))
+    (h : (endpoints ps ++ rest).Perm sites)
+    (indep : ∀ p ∈ ps, ¬ (s p.1 = true ∧ s p.2 = true)) :
+    count s sites ≤ ps.length + rest.length ∧
+    (ps.length + rest.length ≤ count s sites → ∀ x ∈ rest, s x = true) := by
+  rw [← count_perm s h]
+  refine ⟨match_charge s ps rest indep, ?_⟩
+  intro sat
+  have bound := match_charge s ps [] indep
+  apply full s rest
+  have cat (u v : List Nat) : (u ++ v).sum = u.sum+v.sum := by
+    induction u with
+    | nil => simp
+    | cons x xs ih => simp [ih,Nat.add_assoc]
+  simp [count, cat] at *
+  omega
+
+/-- Force only when the whole quota group is saturated. -/
+theorem saturated (s : Nat → Bool) (sites rest : List Nat) (ps : List (Nat × Nat))
+    (h : (endpoints ps ++ rest).Perm sites)
+    (indep : ∀ p ∈ ps, ¬ (s p.1 = true ∧ s p.2 = true))
+    (quota other cap : Nat)
+    (total : quota ≤ other + count s sites) (upper : other ≤ cap)
+    (tight : cap + ps.length + rest.length ≤ quota) :
+    ∀ x ∈ rest, s x = true := by
+  apply (exposed s sites rest ps h indep).2
+  omega
+
+/-- A forbidden rectangle must have an omission outside the forced set. -/
+theorem branch (s f : Nat → Bool) (rect : List Nat)
+    (forced : ∀ x ∈ rect, f x = true → s x = true)
+    (conflict : ¬ (∀ x ∈ rect, s x = true)) :
+    ∃ x ∈ rect, f x = false ∧ s x = false := by
+  induction rect with
+  | nil => simp at conflict
+  | cons x r ih =>
+    cases e : s x
+    · have n : f x = false := by
+        cases u : f x
+        · rfl
+        · have v := forced x (by simp) u
+          simp [e] at v
+      exact ⟨x, by simp, n, e⟩
+    · have q : ¬ (∀ y ∈ r, s y = true) := by
+        intro a
+        apply conflict
+        intro y hy
+        rcases List.mem_cons.mp hy with rfl | hy
+        · exact e
+        · exact a y hy
+      obtain ⟨y, hy, fy, sy⟩ := ih (fun z a => forced z (by simp [a])) q
+      exact ⟨y, by simp [hy], fy, sy⟩
+
+
+def first (x : Fin 64) := (17102867562262475934 : Nat).testBit x.val
+def second (x : Fin 64) := (17102867562265621662 : Nat).testBit x.val
+def conflict (h : Fin 64 → Bool) (outer : Nat → Bool) (x : Fin 64) : Prop :=
+  h x = true ∧ outer x.val = true ∧ outer (x.val+64) = true
+
+set_option maxRecDepth 9000
+set_option maxHeartbeats 4000000
+theorem oneSite : ∀ x : Fin 64, first x = true → second x ≠ true → x = 20 := by
+  decide +kernel
+
+/-- The horizontal sheets coincide. The premise about the first marking
+    expresses its previously established exclusion for the given near facet. -/
+theorem compulsory (h : Fin 64 → Bool) (outer : Nat → Bool)
+    (noFirst : ∃ x, first x = true ∧ conflict h outer x)
+    (valid : ∀ x, second x = true → ¬conflict h outer x) :
+    h 20 = true ∧ outer 20 = true ∧ outer 84 = true := by
+  obtain ⟨x, f, c⟩ := noFirst
+  have k := oneSite x f (fun e => valid x e c)
+  subst x
+  exact c
+
+
+def closedJ (x : Fin 64) := (13687982909391633085 : Nat).testBit x.val
+def openJ (x : Fin 64) := (13687982909391632061 : Nat).testBit x.val
+def blockedJ (j : Fin 64 → Bool) (outer : Nat → Bool) (x : Fin 64) : Prop :=
+  j x = true ∧ outer (2*x.val) = true ∧ outer (2*x.val+1) = true
+
+theorem oneJ : ∀ x : Fin 64, closedJ x = true → openJ x ≠ true → x = 11 := by
+  decide +kernel
+
+theorem compulsoryJ (j : Fin 64 → Bool) (outer : Nat → Bool)
+    (noClosed : ∃ x, closedJ x = true ∧ blockedJ j outer x)
+    (valid : ∀ x, openJ x = true → ¬blockedJ j outer x) :
+    j 11 = true ∧ outer 22 = true ∧ outer 23 = true := by
+  obtain ⟨x, f, c⟩ := noClosed
+  have k := oneJ x f (fun e => valid x e c)
+  subst x
+  exact c
+
+end Rect85
+
+end
+
+-- phase85/Layers85.lean
+section
+namespace Layers85
+open Core75
+def internal (g:Graph)(i:Axis):Prop:=∀x<256,∀a b:Axis,a≠i→b≠i→a≠b→
+    ¬(on g x a=true ∧ on g x b=true ∧ on g (step x a) b=true ∧ on g (step x b) a=true)
+def common (g:Graph)(i:Axis)(x:Nat)(j:Axis):Prop:=
+    on g x j=true ∧ on g (step x i) j=true
+def joined (g:Graph)(i:Axis)(x:Nat)(j:Axis):Prop:=
+    on g x i=true ∧ on g (step x j) i=true
+def independent (g:Graph)(i:Axis):Prop:=∀x<256,∀j:Axis,j≠i→common g i x j→¬joined g i x j
+
+theorem split (g:Graph)(i:Axis):free g ↔ internal g i ∧ independent g i:=by
+  constructor
+  · intro h
+    exact ⟨fun x hx a b _ _ n=>h x hx a b n,fun x hx j n p q=>
+      h x hx i j (Ne.symm n) ⟨q.1,p.1,p.2,q.2⟩⟩
+  rintro ⟨s,t⟩ x hx a b n u
+  by_cases e:a=i
+  · subst a
+    exact t x hx b (Ne.symm n) ⟨u.2.1,u.2.2.1⟩ ⟨u.1,u.2.2.2⟩
+  by_cases f:b=i
+  · subst b
+    exact t x hx a n ⟨u.1,u.2.2.2⟩ ⟨u.2.1,u.2.2.1⟩
+  exact s x hx a b e f n u
+
+theorem transfer (g h:Graph)(i:Axis)(ok:free g)(s:internal h i)(no:¬free h)
+    (sameJoins:∀x<256,∀j:Axis,j≠i→joined h i x j→joined g i x j):
+    ∃x,x<256 ∧ ∃j:Axis,j≠i ∧ common h i x j ∧ ¬common g i x j ∧ joined g i x j:=by
+  apply Classical.byContradiction;intro reject
+  apply no
+  apply (split _ i).mpr
+  refine ⟨s,?_⟩
+  intro x hx j n p q
+  have z:=sameJoins x hx j n q
+  have t:=((split _ i).mp ok).2 x hx j n
+  exact reject ⟨x,hx,j,n,p,fun w=>t w z,z⟩
+open Rect85
+def sites (i:Axis):=V.filter (fun x=> !x.testBit i.val)
+set_option maxRecDepth 12000
+set_option maxHeartbeats 6000000
+theorem siteCount : ∀i:Axis,(sites i).length=128:=by decide +kernel
+theorem ends (ps:List (Nat × Nat)):(endpoints ps).length=2*ps.length:=by
+  induction ps with
+  | nil=>rfl
+  | cons _ _ ih=>simp only [endpoints,List.length_cons,ih];omega
+def actual (g:Graph)(i:Axis)(ps:List (Nat × Nat)):=∀p∈ps,
+  p.1<256 ∧ ∃j:Axis,j≠i ∧ p.2=step p.1 j ∧ common g i p.1 j
+theorem fortyThree (g:Graph)(i:Axis)(ok:free g)
+    (number:85≤count (fun x=>on g x i) (sites i))
+    (ps:List (Nat × Nat))(rest:List Nat)
+    (partition:(endpoints ps++rest).Perm (sites i))(pairs:actual g i ps):
+    ps.length≤43 ∧ (ps.length=43→∀x∈rest,on g x i=true):=by
+  have sz:=partition.length_eq
+  rw [List.length_append,ends,siteCount]at sz
+  have a:∀p∈ps,¬(on g p.1 i=true ∧ on g p.2 i=true):=by
+    intro p hp
+    obtain ⟨b,j,n,v,m⟩:=pairs p hp
+    rw [v]
+    exact ((split g i).mp ok).2 p.1 b j n m
+  obtain ⟨x,y⟩:=exposed (fun r=>on g r i) _ _ _ partition a
+  exact ⟨by omega,fun h=>y (by omega)⟩
+end Layers85
+end
+
+-- phase86/Groups86.lean
+section
+namespace Groups86
+open Masks86
+set_option maxRecDepth 12000
+set_option maxHeartbeats 3000000
+def tests (g:Group):Bool:=
+   g.2.all (fun m=>(m.2 &&& g.1)==g.1) &&
+   (List.finRange 4).all (fun c=>g.2.any (fun m=>(g.1 &&& mask c)==(m.2 &&& mask c)))
+theorem alignment : groups.all tests = true := by decide +kernel
+def ids:=groups.flatMap fun g=>g.2.map Prod.fst
+theorem covered : ids.Nodup ∧ ids.length=77 ∧ ∀i:Fin 77,i.val∈ids:=by decide +kernel
+def loc (c:Fin 4)(t:Fin 80):=128+4*t.val+c.val
+theorem membership : ∀c:Fin 4,∀t:Fin 80,(mask c).testBit (loc c t)=true:=by decide +kernel
+
+theorem inclusion (g:Group)(hg:g∈groups)(m:Nat×Nat)(hm:m∈g.2)(k:Nat)
+    (yes:g.1.testBit k=true):m.2.testBit k=true:=by
+  have t:=List.all_eq_true.mp alignment g hg
+  have h:=(Bool.and_eq_true_iff.mp t).1
+  have p:=eq_of_beq (List.all_eq_true.mp h m hm)
+  have h:=congrArg (fun v:Nat=>v.testBit k) p
+  simpa only [Nat.testBit_and,yes,Bool.and_true] using h
+
+def cell (word:Nat)(c:Fin 4)(t:Fin 80):=word.testBit (loc c t)
+theorem chamber (g:Group)(hg:g∈groups)(c:Fin 4):
+    ∃m∈g.2,cell g.1 c=cell m.2 c:=by
+  have t:=List.all_eq_true.mp alignment g hg
+  have h:=(Bool.and_eq_true_iff.mp t).2
+  have j:∀i:Fin 4,i∈List.finRange 4:=by decide +kernel
+  obtain ⟨m,hm,e⟩:=List.any_eq_true.mp (List.all_eq_true.mp h c (j c))
+  refine ⟨m,hm,?_⟩
+  funext u
+  have s:=congrArg (fun v:Nat=>v.testBit (loc c u)) (eq_of_beq e)
+  simpa only [cell,Nat.testBit_and,membership,Bool.and_true] using s
+open Core75
+def slice (x i:Nat):=x%2^i+(x/2^(i+1))*2^i
+def withFar (rest:Graph)(m:Nat):Graph:=fun e=>
+  let d:=e%8
+  let x:=e/8
+  if x≥128 ∧ d≠7 then m.testBit (64*d+slice (x%128) d) else rest e
+def lower (d:Fin 7)(k:Fin 64):=k.val%2^d.val + (k.val/2^d.val)*2^(d.val+1)
+def emb (d:Fin 7):Axis:=⟨d.val,by omega⟩
+theorem slots:∀ d:Fin 7,∀k:Fin 64,
+    let e:=addr (128+lower d k) (emb d)
+    e%8=d.val ∧ e/8≥128 ∧ slice (e/8%128) (e%8)=k.val:=by decide +kernel
+theorem physical (rest:Graph)(m:Nat)(d:Fin 7)(k:Fin 64):
+    on (withFar rest m) (128+lower d k) (emb d)=m.testBit (64*d.val+k.val):=by
+  obtain ⟨a,b,c⟩:=slots d k
+  unfold on withFar;dsimp only
+  rw [if_pos ⟨b,by omega⟩,c,a]
+def channel (t:Fin 80):Fin 7:=⟨2+t.val/16,by omega⟩
+def internalSite (c:Fin 4)(t:Fin 80):Fin 64:=⟨4*(t.val%16)+c.val,by omega⟩
+theorem physicalChamber (rest:Graph)(m:Nat)(c:Fin 4)(t:Fin 80):
+    let d:=channel t
+    let k:=internalSite c t
+    lower d k%4=c.val ∧
+     on (withFar rest m) (128+lower d k) (emb d)=cell m c t:=by
+  have test:∀u:Fin 4,∀v:Fin 80,lower (channel v) (internalSite u v)%4=u.val ∧
+       64*(channel v).val+(internalSite u v).val=loc u v:=by decide +kernel
+  obtain ⟨a,b⟩:=test c t
+  dsimp only
+  refine ⟨a,?_⟩
+  rw [physical,b];rfl
+def codes (g:Graph)(m:Nat):=∀d:Fin 7,∀k:Fin 64,
+   on g (128+lower d k) (emb d)=m.testBit (64*d.val+k.val)
+def toDir (d:Axis):Fin 7:=⟨d.val%7,by omega⟩
+def toSlot (e:Nat):Fin 64:=⟨slice (e/8%128) (e%8)%64,by omega⟩
+theorem reverse:∀x:Fin 256,∀d:Axis,
+    let e:=addr x d
+    e/8≥128 ∧ e%8≠7 → e=addr (128+lower (toDir d) (toSlot e)) (emb (toDir d)):=by decide +kernel
+theorem reconstruct (g:Graph)(m:Nat)(h:codes g m)(x:Nat)(hx:x<256)(d:Axis):
+    on (withFar g m) x d=on g x d:=by
+  by_cases e:(addr x d)/8≥128 ∧ (addr x d)%8≠7
+  · let a:=toDir d
+    let k:=toSlot (addr x d)
+    have t:addr x d=addr (128+lower a k) (emb a):=reverse ⟨x,hx⟩ d e
+    unfold on;rw [t];exact (physical g m a k).trans (h a k).symm
+  unfold on withFar;dsimp only;rw [if_neg e]
+theorem project (g:Group)(hg:g∈groups)(m:Nat×Nat)(hm:m∈g.2)(rest:Graph)
+    (ok:free (withFar rest m.2)):free (withFar rest g.1):=by
+  have keep(e:Nat):withFar rest g.1 e=true→withFar rest m.2 e=true:=by
+    unfold withFar;dsimp only;split
+    · exact inclusion _ hg m hm _
+    · exact id
+  intro x hx a b n u
+  exact ok x hx a b n ⟨keep _ u.1,keep _ u.2.1,keep _ u.2.2.1,keep _ u.2.2.2⟩
+theorem cheap (g:Group)(hg:g∈groups)(c:Fin 4)
+    (cost:(Fin 80→Bool)→Nat)(bound:Nat)
+    (valid:∀m∈g.2,bound≤cost (cell m.2 c)):bound≤cost (cell g.1 c):=by
+  obtain ⟨m,h,u⟩:=chamber _ hg c
+  rw [u];exact valid m h
+theorem exclusion (g:Group)(hg:g∈groups)(admissible:Nat→Graph→Prop)
+    (no:∀rest,(∃m∈g.2,admissible m.1 rest)→¬free (withFar rest g.1)):
+    ∀m∈g.2,∀rest,admissible m.1 rest→¬free (withFar rest m.2):=by
+  intro m hm rest h ok
+  exact no rest ⟨m,hm,h⟩ (project _ hg _ hm rest ok)
+theorem actual (G:Graph)(g:Group)(hg:g∈groups)(m:Nat×Nat)(hm:m∈g.2)
+    (h:codes G m.2)(ok:free G):free (withFar G g.1):=by
+  apply project g hg m hm
+  intro x hx a b n u
+  have t:∀x:Fin 256,∀i:Axis,step x i<256:=by decide +kernel
+  rw [reconstruct _ _ h x hx,reconstruct _ _ h x hx,
+      reconstruct _ _ h _ (t ⟨x,hx⟩ a),reconstruct _ _ h _ (t ⟨x,hx⟩ b)]at u
+  exact ok x hx a b n u
+end Groups86
+end
+
+-- phase75/Fold75.lean
+section
+namespace Fold75
+open Core75
+set_option maxRecDepth 8000
+set_option maxHeartbeats 3000000
+abbrev Lab := Nat→Axis→Bool
+def fold (E : Lab) (k : Axis) : Lab := fun x i =>
+  if i=k then E x i else if E x k=E (step x i) k then !(E x i) else E x i
+def steady (E : Lab) := ∀ x i,E (step x i) i=E x i
+
+theorem stay (E : Lab) (ok : steady E) (k : Axis) : steady (fold E k):=by
+  intro x i
+  simp [fold,twice,ok x i,eq_comm]
+
+abbrev Shape:=Bool×Bool×Bool×Bool
+def shape (E : Lab) (a b : Axis) (x : Nat) : Shape :=
+  (E x a,E (step x b) a,E x b,E (step x a) b)
+def even (q : Shape) := !(q.1 ^^ q.2.1 ^^ q.2.2.1 ^^ q.2.2.2)
+def up (q : Shape):= (q.1==q.2.1 && q.2.1==q.2.2.1 && q.2.2.1==q.2.2.2).toNat
+def dn (q : Shape):= (q.1==q.2.1 && q.2.1!=q.2.2.1 && q.2.2.1==q.2.2.2).toNat
+def solid (q : Shape):= (q.1 && q.2.1 && q.2.2.1 && q.2.2.2).toNat
+def twin (q : Shape):= (q.1 && q.2.1 && !q.2.2.1 && !q.2.2.2).toNat
+def corners (f : Bool→Bool→Nat) (q : Shape):=
+  f q.1 q.2.2.1 + f q.1 q.2.2.2 + f q.2.1 q.2.2.1 + f q.2.1 q.2.2.2
+def equal (a b : Bool):=(a==b).toNat
+def second (_ b : Bool):=b.toNat
+def eqs (E : Lab) (a b : Axis):=total V fun x=>equal (E x a) (E x b)
+def dir (E : Lab) (a : Axis):=total V fun x=>(E x a).toNat
+def census (E : Lab) (a b : Axis) (f : Shape→Nat):=total V fun x=>f (shape E a b x)
+
+theorem around (E : Lab) (s : steady E) (a b : Axis) (f : Bool→Bool→Nat) :
+    census E a b (corners f)=4*total V (fun x=>f (E x a) (E x b)):=by
+  let F:=fun x=>f (E x a) (E x b)
+  have p (x : Nat) : corners f (shape E a b x)=
+      F x+F (step x a)+F (step x b)+F (step (step x a) b):=by
+    have t:E (step (step x a) b) a=E (step x b) a:=by rw [commute,s]
+    simp only [corners,shape,F,t,s (step x a) b,s x a,s x b]
+  unfold census
+  simp only [p,add]
+  rw [repeatSum (fun y=>F (step y b)) a,repeatSum F a,repeatSum F b]
+  change _=4*total V F
+  omega
+
+theorem score (E : Lab) (s : steady E) (a b : Axis) :
+    2*eqs E a b+census E a b dn=256+census E a b up:=by
+  have val : ∀ x y u v : Bool, let z:=(x,y,u,v)
+    corners equal z+2*dn z=2+2*up z:=by decide +kernel
+  have h:=totalCong V _ _ (fun x _=>val (E x a) (E (step x b) a) (E x b) (E (step x a) b))
+  change total V (fun x=>corners equal (shape E a b x)+2*dn (shape E a b x))=
+    total V (fun x=>2+2*up (shape E a b x)) at h
+  simp only [add,scale,const] at h
+  change census E a b (corners equal)+2*census E a b dn=512+2*census E a b up at h
+  have z:=around E s a b equal
+  change _=4*eqs E a b at z
+  omega
+
+def invert (q : Shape):Shape:=if q.1=q.2.1 then
+    (q.1,q.2.1,!q.2.2.1,!q.2.2.2) else q
+
+theorem inverted (E : Lab) (s : steady E) (a b : Axis) (ne : b≠a) (x : Nat):
+    shape (fold E a) a b x=invert (shape E a b x):=by
+  have t:E (step (step x a) b) a=E (step x b) a:=by rw [commute,s]
+  by_cases c:E x a=E (step x b) a <;> simp [shape,invert,fold,ne,s x a,t,c]
+
+theorem normal (E : Lab) (s : steady E) (a b : Axis) (ne : b≠a) :
+    14*eqs E a b+2*eqs (fold E a) a b+6*dir E b+12*census E a b twin=
+    2048+6*dir (fold E a) b+12*census E a b solid:=by
+  let D:=fold E a
+  have val : ∀ x y u v : Bool, let z:=(x,y,u,v);let r:=invert z
+    14*corners equal z+2*corners equal r+6*corners second z+48*twin z=
+    32+6*corners second r+48*solid z:=by decide +kernel
+  have t (x:Nat): 14*corners equal (shape E a b x)+2*corners equal (shape D a b x)+
+      6*corners second (shape E a b x)+48*twin (shape E a b x)=
+      32+6*corners second (shape D a b x)+48*solid (shape E a b x):=by
+    unfold D
+    rw [inverted E s a b ne]
+    exact val _ _ _ _
+  have h:=totalCong V _ _ (fun x _=>t x)
+  simp only [add,scale,const] at h
+  change 14*census E a b (corners equal)+2*census D a b (corners equal)+
+      6*census E a b (corners second)+48*census E a b twin=
+      8192+6*census D a b (corners second)+48*census E a b solid at h
+  have f:steady D:=stay E s a
+  rw [around E s,around D f,around E s,around D f] at h
+  change 14*(4*eqs E a b)+2*(4*eqs D a b)+6*(4*dir E b)+48*census E a b twin=
+      8192+6*(4*dir D b)+48*census E a b solid at h
+  unfold D at h
+  omega
+end Fold75
+end
+
+-- phase75/Degree75.lean
+section
+namespace Degree75
+open Core75 Fold75
+set_option maxHeartbeats 3200000
+set_option maxRecDepth 6200
+
+def box (f : Axis→Axis→Nat):=total axes fun a=>total axes (f a)
+def atV (E : Lab) (x : Nat):=total axes fun i=>(E x i).toNat
+def charge (d : Nat):=(d-5)*(d-6)/2+(5-d)*(6-d)/2
+def Q (E : Lab):=total V fun x=>charge (atV E x)
+def totD (E : Lab):=total axes (dir E)
+def gross (E : Lab):=box (eqs E)
+theorem axLen : axes.length=8:=rfl
+theorem vLen : V.length=256:=rfl
+
+theorem splitCount (f : Axis→Bool) :
+    total axes (fun i=>(f i).toNat)+total axes (fun i=>(!(f i)).toNat)=8:=by
+  rw [←add]
+  have e: (fun i=>(f i).toNat+(!(f i)).toNat)=(fun _=>1):=by
+    funext i;cases f i <;> rfl
+  rw [e,const,axLen]
+
+theorem vertex (E : Lab) (x : Nat) :
+    box (fun a b=>equal (E x a) (E x b))=6*atV E x+4+4*charge (atV E x):=by
+  let p:=atV E x
+  let n:=total axes fun i=>(!(E x i)).toNat
+  have h:p+n=8:=splitCount (E x)
+  have part (a : Axis) : total axes (fun b=>equal (E x a) (E x b))=
+      p*(E x a).toNat+n*(!(E x a)).toNat:=by
+    cases e:E x a
+    · simp [n,equal]
+    · simp [p,atV,equal]
+  unfold box
+  simp only [part,add,scale]
+  change p*p+n*n=6*p+4+4*charge p
+  have aux : ∀ z : Fin 9,z.val*z.val+(8-z.val)*(8-z.val)=6*z.val+4+4*charge z.val:=by
+    decide +kernel
+  have q:=aux ⟨p,by omega⟩
+  rw [show n=8-p by omega]
+  exact q
+
+theorem swapBox (f : Nat→Axis→Axis→Nat):
+    box (fun a b=>total V fun x=>f x a b)=total V (fun x=>box (f x)):=by
+  unfold box
+  have u (a:Axis): total axes (fun b=>total V fun x=>f x a b)=
+      total V fun x=>total axes (f x a):=swapTotals _ _ _
+  simp only [u]
+  rw [swapTotals]
+theorem countV (E : Lab) : totD E=total V (atV E):=by
+  unfold totD atV dir
+  rw [swapTotals]
+theorem countG (g : Graph) : totD (on g)=2*edgeCount g:=(countV _).trans (handshake g)
+
+theorem measured (E : Lab) : gross E=6*totD E+1024+4*Q E:=by
+  unfold gross eqs
+  rw [swapBox (fun x a b=>equal (E x a) (E x b))]
+  simp only [vertex,add,scale,const,vLen,countV,Q]
+end Degree75
+end
+
+-- phase75/Balance75.lean
+section
+namespace Balance75
+open Core75 Fold75 Degree75
+set_option maxHeartbeats 3500000
+set_option maxRecDepth 8100
+
+abbrev Tile:=Axis→Axis→Nat
+def hor (k : Axis) (f : Tile) : Tile:= fun a b =>
+  if a=k ∨ b=k ∨ a=b then 0 else f a b
+def ver (k : Axis) (f : Axis→Nat) : Tile:=fun a b=>
+  (if a=k then (if b=k then 0 else f b) else 0)+
+  (if b=k then (if a=k then 0 else f a) else 0)
+def horFaces (E : Lab) (k : Axis) (f : Shape→Nat):=
+  box (hor k (fun a b=>census E a b f))
+def verFaces (E : Lab) (k : Axis) (f : Shape→Nat):=
+  box (ver k (fun b=>census E k b f))
+
+theorem plus (f g : Tile) : box (fun a b=>f a b+g a b)=box f+box g:=by
+  simp only [box,add]
+theorem times (j : Nat) (f : Tile) : box (fun a b=>j*f a b)=j*box f:=by
+  simp only [box,scale]
+theorem sym (E : Lab) (a b : Axis): eqs E a b=eqs E b a:=by
+  unfold eqs
+  apply totalCong;intro x _
+  cases E x a <;> cases E x b <;> rfl
+theorem diag (E : Lab) (a : Axis):eqs E a a=256:=by simp [eqs,equal,const,vLen]
+
+theorem verCount (f : Axis→Nat) (k : Axis):
+    box (ver k f)+2*f k=2*total axes f:=by
+  have h:∀ k:Axis,k∈axes:=by decide +kernel
+  have n:axes.Nodup:=by decide +kernel
+  let q:=fun i=>if i=k then 0 else f i
+  have p:total axes q+f k=total axes f:=by
+    have v:=pick axes n k f
+    rw [if_pos (h k)] at v
+    rw [←v,←add]
+    apply totalCong;intro x _;by_cases b:x=k <;>simp [q,b]
+  have v (a:Axis):total axes (fun b=> if b=k then q a else 0)=q a:=by
+    rw [pick axes n k,if_pos (h k)]
+  unfold ver box
+  change total axes (fun a=>total axes fun b=>(if a=k then q b else 0)+(if b=k then q a else 0))+2*f k=_
+  simp only [add]
+  rw [swapTotals axes axes (fun a b=>if a=k then q b else 0)]
+  simp only [v]
+  change total axes q+total axes q+2*f k=_
+  omega
+
+def base (a b : Axis):=if a=b then 4096 else 2048
+def hf (E : Lab) (k : Axis) (u : Shape→Nat):=hor k (fun a b=>census E a b u)
+def vf (E : Lab) (k : Axis) (u : Shape→Nat):=ver k (fun b=>census E k b u)
+
+theorem tile (E : Lab) (s : steady E) (k a b : Axis):
+    let D:=fold E k
+    14*eqs E a b+2*eqs D a b+7*hf E k dn a b+hf D k dn a b+12*vf E k twin a b+6*ver k (dir E) a b=
+    base a b+7*hf E k up a b+hf D k up a b+12*vf E k solid a b+6*ver k (dir D) a b:=by
+  dsimp only
+  by_cases ab:a=b
+  · subst b
+    by_cases e:a=k <;>simp [diag,hf,vf,hor,ver,base,e]
+  by_cases ak:a=k
+  · subst a
+    have t:=normal E s k b (Ne.symm ab)
+    simp [hf,vf,ver,hor,base,ab,Ne.symm ab]
+    omega
+  by_cases bk:b=k
+  · subst b
+    have t:=normal E s k a ak
+    rw [sym E a k,sym (fold E k) a k]
+    simp [hf,vf,ver,hor,base,ak]
+    omega
+  have t:=score E s a b
+  have z:=score (fold E k) (stay E s k) a b
+  simp [hf,vf,hor,ver,base,ak,bk,ab]
+  omega
+
+theorem raw (E : Lab) (s : steady E) (k : Axis):
+    let D:=fold E k
+    96*totD E+56*Q E+8*Q D+7*horFaces E k dn+horFaces D k dn+12*verFaces E k twin=
+    131072+7*horFaces E k up+horFaces D k up+12*verFaces E k solid:=by
+  let D:=fold E k
+  have cong (f g : Tile) (ok:∀ a b,f a b=g a b):box f=box g:=
+    congrArg box (funext fun a=>funext (ok a))
+  have e:=cong _ _ (tile E s k)
+  simp only [plus,times] at e
+  change 14*gross E+2*gross D+7*horFaces E k dn+horFaces D k dn+
+     12*verFaces E k twin+6*box (ver k (dir E))=
+     box base+7*horFaces E k up+horFaces D k up+12*verFaces E k solid+6*box (ver k (dir D)) at e
+  have b:box base=147456:=by decide +kernel
+  have v:=verCount (dir E) k
+  have u:=verCount (dir D) k
+  have x:dir E k=dir D k:=by simp [D,dir,fold]
+  rw [measured,measured,b] at e
+  change _+_=2*totD E at v
+  change _+_=2*totD D at u
+  dsimp only
+  unfold D at *
+  omega
+
+theorem identity (g : Graph) (k : Axis) :
+    let E:=on g
+    let D:=fold E k
+    192*edgeCount g+56*Q E+8*Q D+7*horFaces E k dn+horFaces D k dn+12*verFaces E k twin=
+    131072+7*horFaces E k up+horFaces D k up+12*verFaces E k solid:=by
+  have h:=raw (on g) (same g) k
+  dsimp only at *
+  rw [countG] at h
+  omega
+end Balance75
+end
+
+-- phase75/Bound75.lean
+section
+namespace Bound75
+open Core75 Fold75 Degree75 Balance75
+set_option maxHeartbeats 3000000
+set_option maxRecDepth 7200
+
+def blank (q : Shape):= (!q.1 && !q.2.1 && !q.2.2.1 && !q.2.2.2).toNat
+def adjacent (q : Shape):= (q.1!=q.2.1 && q.2.2.1!=q.2.2.2).toNat
+def changeSign (v a b : Bool):=if a=b then !v else v
+def square (r t : Shape) : Shape :=
+  (changeSign r.1 t.1 t.2.1,changeSign r.2.1 t.2.2.1 t.2.2.2,
+   changeSign r.2.2.1 t.1 t.2.2.1,changeSign r.2.2.2 t.2.1 t.2.2.2)
+
+theorem parity (E : Lab) (k a b : Axis) (ak:a≠k) (bk:b≠k) (x:Nat):
+    even (shape (fold E k) a b x)=even (shape E a b x):=by
+  have u : ∀ i j l m n p q r : Bool,
+      even (square (i,j,l,m) (n,p,q,r))=even (i,j,l,m):=by decide +kernel
+  have z:shape (fold E k) a b x=square (shape E a b x)
+      (E x k,E (step x a) k,E (step x b) k,E (step (step x a) b) k):=by
+    simp only [shape,square,changeSign,fold,if_neg ak,if_neg bk,commute x b a]
+  rw [z]
+  exact u _ _ _ _ _ _ _ _
+
+theorem noSolid (g : Graph) (ok : free g) (a b : Axis) (ne:a≠b) (x:Nat) (v:x∈V) :
+    solid (shape (on g) a b x)=0:=by
+  have q:=ok x (List.mem_range.mp v) a b ne
+  unfold solid shape
+  cases a₀:on g x a <;> cases a₁:on g (step x b) a <;>
+   cases b₀:on g x b <;> cases b₁:on g (step x a) b <;>simp_all
+
+theorem noVer (g : Graph) (ok : free g) (k : Axis) :
+    verFaces (on g) k solid=0:=by
+  have z (b : Axis) (m:k≠b): census (on g) k b solid=0:=by
+    unfold census
+    rw [totalCong _ _ (fun _=>0) (noSolid g ok k b m),const]
+    simp
+  have v:ver k (fun b=>census (on g) k b solid)=(fun _ _=>0):=by
+    funext a b
+    by_cases x:a=k <;>by_cases y:b=k <;> simp [ver,x,y,z,Ne.symm]
+  simp [verFaces,v,box,const]
+
+theorem monoBox (f l : Tile) (u:∀ a b, f a b≤l a b) : box f≤box l :=by
+  apply totalLe;intro a _
+  apply totalLe;intro b _
+  exact u a b
+
+theorem upper (g : Graph) (ok : free g) (k : Axis) :
+    let E:=on g
+    7*horFaces E k up+horFaces (fold E k) k up ≤
+      8*horFaces E k blank+horFaces E k adjacent+horFaces E k dn:=by
+  let E:=on g
+  have val : ∀ a b c d : Bool, let r:=(a,b,c,d)
+    solid r=0 → 7*up r+(even r).toNat=8*blank r+adjacent r+dn r:=by decide +kernel
+  have u : ∀ a b c d : Bool, up (a,b,c,d)≤(even (a,b,c,d)).toNat:=by decide +kernel
+  have w (a b:Axis):
+      7*hf E k up a b+hf (fold E k) k up a b ≤
+        8*hf E k blank a b+hf E k adjacent a b+hf E k dn a b:=by
+    by_cases skip:a=k∨b=k∨a=b
+    · simp [hf,hor,skip]
+    have ak:a≠k:=fun x=>skip (.inl x)
+    have bk:b≠k:=fun x=>skip (.inr (.inl x))
+    have ne:a≠b:=fun x=>skip (.inr (.inr x))
+    simp only [hf,hor,if_neg skip,census,←scale,←add]
+    apply totalLe;intro x hx
+    let r:=shape E a b x
+    let t:=shape (fold E k) a b x
+    have h:7*up r+(even r).toNat=8*blank r+adjacent r+dn r:=
+       val _ _ _ _ (noSolid g ok a b ne x hx)
+    have bnd:up t≤(even t).toNat:=u _ _ _ _
+    have eq:even t=even r:=parity E k a b ak bk x
+    rw [eq] at bnd
+    change 7*up r+up t ≤ 8*blank r+adjacent r+dn r
+    omega
+  have v:=monoBox _ _ w
+  simp only [plus,times] at v
+  exact v
+
+theorem bound (g : Graph) (ok : free g) (k : Axis) :
+    let E:=on g
+    192*edgeCount g+56*Q E+8*Q (fold E k)+6*horFaces E k dn+
+        horFaces (fold E k) k dn+12*verFaces E k twin ≤
+      131072+8*horFaces E k blank+horFaces E k adjacent:=by
+  have a:=identity g k
+  have b:=upper g ok k
+  have c:=noVer g ok k
+  dsimp only at *
+  omega
+
+def oddShores (g : Graph) (k : Axis) :=
+  ∀ x<256,∀ a b : Axis,a≠b → a≠k → b≠k → even (shape (on g) a b x)=false
+
+theorem clean (g:Graph) (k:Axis) (odd:oddShores g k) (f:Shape→Nat)
+    (cancel:∀ q,even q=false → f q=0) : horFaces (on g) k f=0:=by
+  have v:hor k (fun a b=>census (on g) a b f)=(fun _ _=>0):=by
+    funext a b
+    by_cases skip:a=k∨b=k∨a=b
+    · simp [hor,skip]
+    have ak:a≠k:=fun x=>skip (.inl x)
+    have bk:b≠k:=fun x=>skip (.inr (.inl x))
+    have ne:a≠b:=fun x=>skip (.inr (.inr x))
+    simp only [hor,if_neg skip,census]
+    have p:=totalCong V _ (fun _=>0) (fun x hx=>cancel _ (odd x (List.mem_range.mp hx) a b ne ak bk))
+    simpa only [const,Nat.mul_zero] using p
+  simp [horFaces,v,box,const]
+
+theorem twoOdd (g : Graph) (ok : free g) (k : Axis) (odd : oddShores g k) :
+    edgeCount g≤682:=by
+  have t: ∀ a b c d : Bool, even (a,b,c,d)=false →
+      blank (a,b,c,d)=0 ∧ adjacent (a,b,c,d)=0:=by decide +kernel
+  have z:=clean g k odd blank (fun q h=>(t _ _ _ _ h).1)
+  have y:=clean g k odd adjacent (fun q h=>(t _ _ _ _ h).2)
+  have h:=bound g ok k
+  dsimp only at h
+  omega
+
+end Bound75
+end
+
+-- phase75/Gauge75.lean
+section
+namespace Gauge75
+open Core75 Fold75 Bound75
+set_option maxRecDepth 8000
+set_option maxHeartbeats 3800000
+
+def shade (x : Nat) : Nat→Bool
+  | 0=>false
+  | y+1=>shade x y ^^ x.testBit y
+
+theorem shift (x : Nat) (a : Axis) (t : Nat) :
+    shade (step x a) t = (shade x t ^^ decide (a.val<t)):=by
+  induction t with
+  | zero=>simp [shade]
+  | succ t ih=>
+    rw [shade,ih,shade]
+    simp only [step,Nat.testBit_xor,Nat.testBit_two_pow]
+    by_cases y:a.val<t
+    · have p:a.val≠t:=by omega
+      have q:a.val<t+1:=by omega
+      simp [y,p,q]
+    · by_cases p:a.val=t
+      · subst t;simp
+      · have q:¬a.val<t+1:=by omega
+        simp [y,p,q]
+
+def labels (b : Nat→Bool) (x : Nat) (i : Axis):=
+  shade x i.val ^^ b x ^^ b (step x i)
+
+theorem proper (b : Nat→Bool):steady (labels b):=by
+  intro x i
+  simp only [labels,twice,shift]
+  cases b x <;>cases b (step x i) <;>simp
+
+def build (b : Nat→Bool) : Graph:=fun n=>labels b (n/8) ⟨n%8,by omega⟩
+theorem encode (b : Nat→Bool) (x : Nat) (i:Axis) :
+    on (build b) x i=labels b x i:=by
+  have hi:=i.isLt
+  have t:addr x i / 8=min x (step x i):=by unfold addr;omega
+  have v:(⟨addr x i %8,by omega⟩:Axis)=i:=by apply Fin.ext;unfold addr;dsimp;omega
+  unfold on build
+  rw [t,v]
+  by_cases p:x≤step x i
+  · rw [Nat.min_eq_left p]
+  · rw [Nat.min_eq_right (by omega)];exact proper b _ _
+
+theorem odd (b : Nat→Bool) (x:Nat) (a c:Axis) (ac:a≠c) :
+    even (shape (on (build b)) a c x)=false:=by
+  have z:∀ i j p q r s f : Bool,even
+      (i ^^ p ^^ q,i ^^ f ^^ r ^^ s,j ^^ p ^^ r,j ^^ (!f) ^^ q ^^ s)=false:=by
+    decide +kernel
+  have w:decide (a.val<c.val)= !(decide (c.val<a.val)):=by
+    have n:a.val≠c.val:=fun t=>ac (Fin.ext t)
+    by_cases t:a.val<c.val
+    · have h:¬c.val<a.val:=by omega
+      simp [t,h]
+    · have h:c.val<a.val:=by omega
+      simp [t,h]
+  simp only [shape,encode,labels,shift,commute x c a,w]
+  exact z _ _ _ _ _ _ _
+
+theorem good (b : Nat→Bool) : free (build b) ∧ ∀ k,oddShores (build b) k:=by
+  refine ⟨?_,fun _ x _ a c ac _ _=>odd b x a c ac⟩
+  intro x _ a c ac v
+  have h:=odd b x a c ac
+  simp [even,shape,v.1,v.2.1,v.2.2.1,v.2.2.2] at h
+end Gauge75
+end
+
+-- phase75/Witness75.lean
+section
+namespace Witness75
+open Core75 Fold75 Bound75 Gauge75
+set_option maxRecDepth 36000
+set_option maxHeartbeats 0
+
+/-- Gauge extracted from the original edge list by witness75.py. -/
+def word : Nat := 0xb03b3e56c1a95e45e61a5454abc4c4ad99b6a15ea1c0b69b2be3a9ca4a565eb6
+def graph := build word.testBit
+
+theorem size : edgeCount graph=682:=by
+  unfold edgeCount graph
+  simp only [encode]
+  decide +kernel
+
+theorem sharp (k : Axis) :
+    (∀ g,free g→oddShores g k→edgeCount g≤682) ∧
+    ∃ g,free g ∧ oddShores g k ∧ edgeCount g=682:=by
+  obtain ⟨ok,odd⟩:=good word.testBit
+  exact ⟨fun g f h=>twoOdd g f k h,graph,ok,odd k,size⟩
+end Witness75
+end
+
+-- phase75/Repair75.lean
+section
+namespace Repair75
+open Core75 Fold75 Degree75 Balance75 Bound75
+set_option maxHeartbeats 3000000
+set_option maxRecDepth 7600
+
+def extras (g r:Graph):Graph:=fun i=>r i && !g i
+def delta (g r:Graph):=edgeCount (extras g r)
+def agrees (g r:Graph) (k:Axis):=∀ x∈V,on r x k=on g x k
+
+theorem difference (g r:Graph):
+    edgeCount r+delta r g=edgeCount g+delta g r:=by
+  unfold delta edgeCount
+  rw [←add,←add]
+  apply totalCong;intro a _
+  rw [←add,←add]
+  apply totalCong;intro x _
+  unfold on extras
+  cases g (addr x a) <;>cases r (addr x a) <;> rfl
+
+theorem chargeFull (g r:Graph) (sq:free g) (k:Axis) (keep:agrees g r k):
+    verFaces (on r) k solid≤8*delta g r:=by
+  let e:=on (extras g r)
+  have point (a:Axis) (ne:k≠a) (x:Nat) (hx:x∈V):
+      solid (shape (on r) k a x)≤(e x a).toNat+(e (step x k) a).toNat:=by
+    have clean:=noSolid g sq k a ne x hx
+    have go:∀ p q u v z w : Bool, solid (p,q,u,v)=0 →
+        solid (p,q,z,w)≤(z && !u).toNat+(w && !v).toNat:=by decide +kernel
+    unfold shape
+    rw [keep x hx,keep _ (small x a hx)]
+    exact go _ _ _ _ _ _ clean
+  have bound (a:Axis) (ne:k≠a):census (on r) k a solid≤2*dir e a:=by
+    have u:=totalLe V _ _ (point a ne)
+    rw [add,repeatSum (fun x=>(e x a).toNat) k] at u
+    change census (on r) k a solid≤dir e a+dir e a at u
+    omega
+  have v (a b : Axis):vf (on r) k solid a b ≤ 2*ver k (dir e) a b:=by
+    by_cases x:a=k <;>by_cases y:b=k <;>simp [vf,ver,x,y,bound,Ne.symm]
+  have z:=monoBox _ _ v
+  rw [times] at z
+  change verFaces (on r) k solid≤2*box (ver k (dir e)) at z
+  have n:=verCount (dir e) k
+  change _+_=2*totD e at n
+  have d:totD e=2*delta g r:=countG _
+  omega
+
+theorem oddFold (r : Graph) (k : Axis) (ok : oddShores r k) :
+    horFaces (on r) k up=0 ∧ horFaces (fold (on r) k) k up=0:=by
+  have t:∀ a b c d : Bool, even (a,b,c,d)=false → up (a,b,c,d)=0:=by decide +kernel
+  refine ⟨clean r k ok up (fun q h=>t _ _ _ _ h),?_⟩
+  have v:hor k (fun a b=>census (fold (on r) k) a b up)=(fun _ _=>0):=by
+    funext a b
+    by_cases skip:a=k∨b=k∨a=b
+    · simp [hor,skip]
+    have ak:a≠k:=fun x=>skip (.inl x)
+    have bk:b≠k:=fun x=>skip (.inr (.inl x))
+    have ne:a≠b:=fun x=>skip (.inr (.inr x))
+    simp only [hor,if_neg skip,census]
+    have point (x : Nat) (h:x∈V) : up (shape (fold (on r) k) a b x)=0:=by
+      apply t
+      exact (parity _ k a b ak bk x).trans (ok x (List.mem_range.mp h) a b ne ak bk)
+    rw [totalCong _ _ (fun _=>0) point,const];simp
+  simp [horFaces,v,box,const]
+
+theorem cost (g r:Graph) (sq:free g) (k:Axis) (keep:agrees g r k) (odd:oddShores r k):
+    192*edgeCount g+96*delta g r+56*Q (on r)+8*Q (fold (on r) k)+
+      12*verFaces (on r) k twin ≤131072+192*delta r g:=by
+  have e:=identity r k
+  have z:=chargeFull g r sq k keep
+  have h:=oddFold r k odd
+  have l:=difference g r
+  dsimp only at e
+  omega
+
+def extendable (g : Graph) (k : Axis):= ∃ r,agrees g r k ∧ oddShores r k ∧ delta r g=0
+
+theorem sparseRepair (g r:Graph) (sq:free g) (big:683≤edgeCount g)
+    (k:Axis) (keep:agrees g r k) (odd:oddShores r k) :
+    delta g r < 2*delta r g:=by
+  have h:=cost g r sq k keep odd
+  omega
+
+theorem sharp (k : Axis) :
+    (∀ g,free g → extendable g k → edgeCount g≤682) ∧
+      ∃ g,free g ∧ extendable g k ∧ edgeCount g=682:=by
+  constructor
+  · rintro g sq ⟨r,p,q,z⟩
+    have h:=cost g r sq k p q
+    omega
+  · obtain ⟨g,ok,odd,wt⟩:=(Witness75.sharp k).2
+    refine ⟨g,ok,⟨g,fun _ _=>rfl,odd,?_⟩,wt⟩
+    simp [delta,edgeCount,on,extras,const]
+end Repair75
+end
+
+-- phase75/Sites75.lean
+section
+namespace Sites75
+open Core75 Fold75 Degree75 Balance75 Bound75 Repair75
+set_option maxHeartbeats 3000000
+set_option maxRecDepth 8500
+
+theorem pair (l : List α) [DecidableEq α] (nd:l.Nodup) (x y:α)
+    (hx:x∈l) (hy:y∈l) (ne:x≠y) (f:α→Nat): f x+f y≤total l f:=by
+  have z:=totalLe l (fun t=>(if t=x then f t else 0)+(if t=y then f t else 0)) f
+    (by intro w _;by_cases e:w=x <;>by_cases t:w=y <;>simp_all)
+  simpa only [add,pick l nd,if_pos hx,if_pos hy] using z
+
+theorem one (l : List α) [DecidableEq α] (nd:l.Nodup) (x:α)
+    (hx:x∈l) (f:α→Nat): f x≤total l f:=by
+  have z:=totalLe l (fun t=>if t=x then f t else 0) f
+    (by intro w _; by_cases h:w=x <;> simp [h])
+  simpa only [pick l nd,if_pos hx] using z
+
+theorem member : ∀ a:Axis,a∈axes :=by decide +kernel
+theorem nodup : axes.Nodup :=by decide +kernel
+
+theorem inject (x:Nat) (i j:Axis) (e:step x i=step x j):i=j:=by
+  have p:=congrArg (fun t=>x ^^^ t) e
+  simp [step,←Nat.xor_assoc] at p
+  have q:∀ i j:Axis,2^i.val=2^j.val→i=j:=by decide +kernel
+  exact q i j p
+theorem stepNe (x:Nat) (i:Axis):x≠step x i:=by
+  intro h
+  have q:=congrArg (fun t=>t.testBit i.val) h
+  cases e:x.testBit i.val <;>simp [step,Nat.testBit_xor,Nat.testBit_two_pow,e] at q
+
+theorem gather (f:Nat→Nat) (x:Nat) (hx:x∈V):
+    total axes (fun j=>f (step x j))≤total V f:=by
+  let M:=fun (j:Axis) y=>if y=step x j then f y else 0
+  have p (j:Axis):total V (M j)=f (step x j):=by
+    unfold M;rw [pick V List.nodup_range,if_pos (small x j hx)]
+  rw [←totalCong axes _ _ (fun j _=>p j),swapTotals]
+  apply totalLe;intro y _
+  by_cases hit:∃j,y=step x j
+  · obtain ⟨i,e⟩:=hit
+    have q(j:Axis):(y=step x j)=(j=i):=by
+      apply propext
+      exact ⟨fun u=>inject x j i (u.symm.trans e), fun t=>by rw [t];exact e⟩
+    simp only [M,q]
+    rw [pick axes nodup i,if_pos (member i)]; exact Nat.le_refl _
+  · have a(j:Axis):y≠step x j:=fun p=>hit ⟨j,p⟩
+    simp [M,a,const]
+
+def skip (f:Axis→Nat) (i:Axis):=total axes fun j=>if j=i then 0 else f j
+theorem off (f:Axis→Nat) (i:Axis):skip f i+f i=total axes f:=by
+  have e:=pick axes nodup i f
+  rw [if_pos (member i)] at e
+  unfold skip
+  rw [←e,←add];apply totalCong;intro j _;by_cases h:j=i <;>simp [h]
+
+theorem source (g r:Graph) (k:Axis) (keep:agrees g r k) (z:0<delta r g):
+    ∃ x∈V,∃ a,a≠k ∧ on g x a=true ∧ on r x a=false:=by
+  apply Classical.byContradiction
+  intro no
+  have p(x:Nat)(hx:x∈V)(a:Axis):on (extras r g) x a=false:=by
+    change (on g x a && !on r x a)=false
+    cases h:on g x a <;>cases u:on r x a <;>try rfl
+    by_cases e:a=k
+    · subst a;have t:=keep x hx;simp_all
+    · exact (no ⟨x,hx,a,e,h,u⟩).elim
+  have empty(a:Axis):dir (on (extras r g)) a=0:=by
+    have u:=totalCong V _ (fun _=>0) (fun x hx=>congrArg Bool.toNat (p x hx a))
+    simpa only [const,Nat.mul_zero,dir]using u
+  have w:totD (on (extras r g))=0:=by
+    unfold totD
+    rw [show dir (on (extras r g))=(fun _=>0) from funext empty,const]
+    simp
+  have t:totD (on (extras r g))=2*delta r g:=countG _
+  omega
+
+theorem costTwin (E:Lab) (s:steady E) (k a:Axis) (ne:a≠k) (x:Nat) (hx:x∈V):
+    4*twin (shape E k a x)≤verFaces E k twin:=by
+  have eq:twin (shape E k a (step x a))=twin (shape E k a x):=by
+    have u:E (step (step x a) k) a=E (step x k) a:=by rw [commute,s]
+    simp only [twin,shape,u,s x a,twice]
+    rw [Bool.and_comm (E (step x a) k)]
+  have q:=pair V List.nodup_range x (step x a) hx (small x a hx) (stepNe x a)
+    (fun y=>twin (shape E k a y))
+  rw [eq] at q
+  let F:=fun i=>census E k i twin
+  change _+_≤F a at q
+  have h:=pair axes nodup a k (member a) (member k) ne F
+  have b:=verCount F k
+  change _≤box (ver k F)
+  omega
+end Sites75
+end
+
+-- phase76/Edge76.lean
+section
+
+namespace Edge76
+open Core75 Fold75 Degree75 Sites75
+set_option maxHeartbeats 1400000
+abbrev Key:= Axis × Nat
+def slot (x:Nat) (i:Axis) : Key:=(i,if x.testBit i.val then step x i else x)
+def lower (d:Axis):=V.filter fun x=> !x.testBit d.val
+def valid (e:Key):=e.2∈lower e.1
+def value (g:Graph) (e:Key):=on g e.2 e.1
+def w (g:Graph) (e:Key):=(value g e).toNat
+def sum (f:Key→Nat):=total axes fun i=>total (lower i) fun x=>f (i,x)
+theorem mass (g:Graph):sum (w g)=edgeCount g:=rfl
+theorem bit (x:Nat) (i:Axis):(step x i).testBit i.val= !(x.testBit i.val):=by
+  simp [step,Nat.testBit_xor,Nat.testBit_two_pow]
+theorem stay (x:Nat) (i d:Axis) (ne:i≠d):(step x i).testBit d.val=x.testBit d.val:=by
+  have e:i.val≠d.val:=fun z=>ne (Fin.ext z)
+  simp [step,Nat.testBit_xor,Nat.testBit_two_pow,e]
+theorem get (g:Graph) (x:Nat) (i:Axis) : value g (slot x i)=on g x i:=by
+  cases h:x.testBit i.val <;>simp [value,slot,h,same]
+theorem ends (x:Nat) (i:Axis) : slot (step x i) i=slot x i:=by
+  cases h:x.testBit i.val <;>simp [slot,bit,h,twice]
+theorem good (x:Nat) (i:Axis) (v:x∈V):valid (slot x i):=by
+  cases h:x.testBit i.val <;>simp [valid,slot,lower,bit,h,v,small x i v]
+theorem site (p:Key) (h:valid p):p.2∈V:=(List.mem_filter.mp h).1
+theorem home (p:Key) (h:valid p):slot p.2 p.1=p:=by
+  obtain ⟨i,x⟩:=p
+  have e:x.testBit i.val=false:=by simpa using (List.mem_filter.mp h).2
+  simp [slot,e]
+theorem points (x y:Nat) (i j:Axis) (z:slot x i=slot y j):
+    i=j ∧ (x=y ∨ step x i=y):=by
+  have e:i=j:=congrArg Prod.fst z
+  subst j
+  have a:=congrArg Prod.snd z
+  cases p:x.testBit i.val <;>cases q:y.testBit i.val <;>simp [slot,p,q] at a
+  · exact ⟨rfl,.inl a⟩
+  · exact ⟨rfl,.inr (by rw [a,twice])⟩
+  · exact ⟨rfl,.inr a⟩
+  · exact ⟨rfl,.inl (by rw [←twice x i,a,twice])⟩
+
+theorem plus (f g:Key→Nat):sum (fun t=>f t+g t)=sum f+sum g:=by simp only [sum,add]
+theorem le (f g:Key→Nat) (h:∀ e,valid e → f e ≤ g e):sum f≤sum g:=by
+  apply totalLe; intro i _
+  apply totalLe; intro x hx;exact h (i,x) hx
+theorem eq (f g:Key→Nat) (h:∀ e,valid e → f e=g e):sum f=sum g:=by
+  apply totalCong;intro i _
+  apply totalCong;intro x hx;exact h (i,x) hx
+
+def single (e:Key) (n:Nat) : Key→Nat:=fun p=>if p=e then n else 0
+theorem singles (e:Key) (v:valid e) (n:Nat):sum (single e n)=n:=by
+  obtain ⟨i,x⟩:=e
+  have u (a:Axis) : total (lower a) (fun b=>single (i,x) n (a,b))= if a=i then n else 0:=by
+    by_cases t:a=i
+    · subst a
+      simp only [single,Prod.mk.injEq,true_and,if_true]
+      have nd:(lower i).Nodup:=List.nodup_range.filter _
+      change x∈lower i at v
+      rw [pick _ nd x,if_pos v]
+    · simp [single,t,const]
+  unfold sum; simp only [u]
+  rw [pick axes nodup i,if_pos (member i)]
+theorem pair (a b:Key) (u:valid a) (v:valid b) (diff:a≠b) (f:Key→Nat):f a+f b≤sum f:=by
+  have t:=le (fun x=>single a (f a) x+single b (f b) x) f
+    (by intro t _; by_cases p:t=a <;>by_cases q:t=b <;>simp_all [single])
+  rwa [plus,singles a u,singles b v] at t
+theorem second (g:Graph) (e:Key) (v:valid e) (size:2≤edgeCount g):
+    ∃ t,valid t ∧ t≠e ∧ value g t=true:=by
+  apply Classical.byContradiction
+  intro no
+  have s:=le (w g) (single e 1) (by
+    intro t z
+    by_cases p:t=e
+    · subst t;cases x:value g e <;>simp [single,w,x]
+    · have u:value g t=false:=by
+        cases h:value g t
+        · rfl
+        · exact (no ⟨t,z,p,h⟩).elim
+      simp [w,u])
+  rw [singles e v,mass] at s
+  omega
+
+theorem double (f:Key→Nat) :
+    total axes (fun i=>total V fun x=>f (slot x i))=2*sum f:=by
+  unfold sum
+  rw [←scale];apply totalCong;intro i _
+  unfold lower;rw [filtered]
+  let F:=fun x=>if !x.testBit i.val then f (i,x) else 0
+  have p:total V (fun x=>f (slot x i))=total V F + total V (fun x=>F (step x i)):=by
+    rw [←add];apply totalCong;intro x _
+    cases h:x.testBit i.val <;>simp [F,slot,bit,h]
+  rw [repeatSum] at p
+  change _=2*total V F
+  omega
+end Edge76
+end
+
+-- phase76/Budget76.lean
+section
+namespace Budget76
+open Core75 Fold75 Degree75 Balance75 Bound75 Repair75 Edge76
+set_option maxHeartbeats 1700000
+set_option maxRecDepth 6500
+
+def TT (r:Graph) (k:Axis) (e:Key):= on r e.2 k && on r (step e.2 e.1) k
+theorem tt (r:Graph) (k:Axis) (x:Nat) (a:Axis):
+    TT r k (slot x a) = (on r x k && on r (step x a) k):=by
+  cases h:x.testBit a.val <;>simp [TT,slot,h,twice,Bool.and_comm]
+
+def yes (r:Graph) (k:Axis) (q:Graph) (e:Key):= (TT r k e && value q e).toNat
+def uncharged (g r:Graph) (k:Axis) (e:Key):= (!(TT r k e) && value (extras g r) e).toNat
+def waste (g r:Graph) (k:Axis):=sum (uncharged g r k)+sum (yes r k (extras r g))
+
+theorem plusYes (g r:Graph) (k:Axis):
+    sum (yes r k (extras g r))+sum (uncharged g r k)=delta g r:=by
+  change _+_=sum (w (extras g r))
+  rw [←Edge76.plus]
+  apply Edge76.eq;intro t _
+  unfold uncharged yes
+  change _= (value (extras g r) t).toNat
+  cases TT r k t <;>simp
+
+def count (u:Key→Nat) (i:Axis):=total V fun x=>u (slot x i)
+theorem extra (a b:Graph) (x:Nat) (i:Axis):
+    on (extras a b) x i=(on b x i && !on a x i):=rfl
+
+theorem accounting (g r:Graph) (sq:free g) (k:Axis) (keep:agrees g r k):
+    verFaces (on r) k solid + 8*waste g r k ≤ verFaces (on r) k twin + 8*delta g r:=by
+  let A:=yes r k (extras g r)
+  let R:=yes r k (extras r g)
+  have point (j:Axis) (ne:j≠k) (x:Nat) (hx:x∈V):
+      solid (shape (on r) k j x)+R (slot x j)+R (slot (step x k) j) ≤
+      twin (shape (on r) k j x)+A (slot x j)+A (slot (step x k) j):=by
+    have t:on r (step (step x k) j) k=on r (step x j) k:=by rw [commute,same]
+    have z:=noSolid g sq k j (Ne.symm ne) x hx
+    unfold shape at z
+    rw [←keep x hx,←keep _ (small x j hx)] at z
+    have f:∀u v a b c d:Bool,solid (u,v,a,b)=0 →
+        solid (u,v,c,d)+((u&&v)&&(a&& !c)).toNat+((u&&v)&&(b&& !d)).toNat≤
+        twin (u,v,c,d)+((u&&v)&&(c&& !a)).toNat+((u&&v)&&(d&& !b)).toNat:=by decide +kernel
+    simp only [A,R,yes,shape,tt,get,extra,t,same]
+    exact f _ _ _ _ _ _ z
+  have q(j:Axis)(ne:j≠k):
+      census (on r) k j solid+2*count R j≤census (on r) k j twin+2*count A j:=by
+    have w:=totalLe V _ _ (point j ne)
+    simp only [add] at w
+    rw [repeatSum (fun x=>R (slot x j)) k,repeatSum (fun x=>A (slot x j)) k] at w
+    change census (on r) k j solid+count R j+count R j≤census (on r) k j twin+count A j+count A j at w
+    omega
+  have p (a b:Axis):
+      vf (on r) k solid a b + 2*ver k (count R) a b ≤
+      vf (on r) k twin a b + 2*ver k (count A) a b :=by
+    by_cases u:a=k <;>by_cases v:b=k <;>simp [vf,ver,u,v,q]
+  have z:=monoBox _ _ p
+  simp only [Balance75.plus,times] at z
+  change verFaces (on r) k solid+2*box (ver k (count R)) ≤ verFaces (on r) k twin+2*box (ver k (count A)) at z
+  have h:=verCount (count R) k
+  have i:=verCount (count A) k
+  have j:count R k=0:=by
+    have f(x:Nat)(hx:x∈V):R (slot x k)=0:=by
+      simp [R,yes,get,extra,keep x hx]
+    unfold count;rw [totalCong _ _ (fun _=>0) f,const];simp
+  have a:total axes (count A)=2*sum A:=double _
+  have b:total axes (count R)=2*sum R:=double _
+  have c:sum A+sum (uncharged g r k)=delta g r:=plusYes _ _ _
+  change _+8*(sum (uncharged g r k)+sum R)≤_
+  omega
+
+theorem cost (g r:Graph) (sq:free g) (k:Axis) (keep:agrees g r k) (odd:oddShores r k):
+    24*edgeCount g+12*delta g r+7*Q (on r)+Q (fold (on r) k)+
+      12*waste g r k ≤16384+24*delta r g:=by
+  have e:=identity r k
+  have z:=accounting g r sq k keep
+  have h:=oddFold r k odd
+  have l:=difference g r
+  dsimp only at e
+  omega
+
+end Budget76
+end
+
+-- phase77/five/Payers77.lean
+section
+namespace Payers77
+open Core75 Fold75 Degree75 Balance75 Bound75 Repair75 Edge76 Budget76
+set_option maxRecDepth 6000
+set_option maxHeartbeats 1500000
+
+set_option genInjectivity false in
+structure Instance where
+  g : Graph
+  r : Graph
+  k : Axis
+  sq : free g
+  large : 683≤edgeCount g
+  keep : agrees g r k
+  odd : oddShores r k
+  three : delta r g=3
+
+namespace Instance
+def E (p:Instance):=on p.r
+def F (p:Instance):=fold p.E p.k
+def fee (p:Instance)(x:Nat):=charge (atV p.E x)
+def a (p:Instance):=delta p.g p.r
+def W (p:Instance):=waste p.g p.r p.k
+def cut (p:Instance) (x:Nat) (i:Axis):=
+  x∈V ∧ i≠p.k ∧ on p.g x i=true ∧ p.E x i=false
+def buy (p:Instance) (e:Key):=valid e ∧ value (extras p.g p.r) e=true
+def mark (p:Instance) (x:Nat) (i:Axis):=(TT p.r p.k (slot x i)).toNat
+
+theorem limit (p:Instance):12*p.a+7*Q p.E+Q p.F+12*p.W ≤64:=by
+  have q:=Budget76.cost p.g p.r p.sq p.k p.keep p.odd
+  have n:=p.three
+  have l:=p.large
+  simp only [a,F,E,W]
+  omega
+
+theorem reverse (p:Instance) (c:p.cut x i): p.cut (step x i) i:=
+  ⟨small x i c.1,c.2.1,(same _ _ _).trans c.2.2.1,(same _ _ _).trans c.2.2.2⟩
+theorem debit (p:Instance) (c:p.cut x i):
+    yes p.r p.k (extras p.r p.g) (slot x i)=p.mark x i:=by
+  have n:on p.r x i=false:=c.2.2.2
+  simp [yes,get,extra,c.2.2.1,n,mark]
+
+theorem twoCuts (p:Instance):
+    ∃ x i y j,p.cut x i ∧ p.cut y j ∧ slot x i≠slot y j:=by
+  obtain ⟨x,h,i,a,b,c⟩:=Sites75.source p.g p.r p.k p.keep (by rw [p.three];decide)
+  obtain ⟨z,v,t,u⟩:=second (extras p.r p.g) (slot x i) (good _ _ h)
+    (show 2≤delta p.r p.g by rw [p.three];decide)
+  change (on p.g z.2 z.1 && !on p.r z.2 z.1)=true at u
+  have q:on p.g z.2 z.1=true ∧ p.E z.2 z.1=false:=by simpa [E] using u
+  have m:z.1≠p.k:=by
+    intro f
+    rw [f,p.keep _ (site z v)] at u
+    cases e:on p.g z.2 p.k <;>simp [e] at u
+  exact ⟨x,i,z.2,z.1,⟨h,a,b,c⟩,⟨site z v,m,q⟩,by rw [home z v];exact Ne.symm t⟩
+
+theorem doubleMark (p:Instance) (b:p.cut x i) (c:p.cut y j)(ne:slot x i≠slot y j):
+    p.mark x i+p.mark y j≤p.W:=by
+  have z:=pair _ _ (good _ _ b.1) (good _ _ c.1) ne (yes p.r p.k (extras p.r p.g))
+  rw [p.debit b,p.debit c]at z
+  unfold W waste;omega
+
+def overlap (p:Instance)(x:Nat)(i b:Axis):=
+   b≠i ∧ b≠p.k ∧ p.E x b=true ∧ p.E (step x i) b=true
+instance (p:Instance) (x i b):Decidable (p.overlap x i b):=by unfold overlap;infer_instance
+def hit (p:Instance)(x:Nat)(i b:Axis):= if p.overlap x i b then 1 else 0
+def hole (p:Instance)(x:Nat)(i b:Axis):=if b≠i ∧ b≠p.k ∧
+  p.E x b=false ∧ p.E (step x i) b=false then 1 else 0
+def arms (p:Instance)(x:Nat)(i:Axis):=total axes (p.hit x i)
+def nils (p:Instance)(x:Nat)(i:Axis):=total axes (p.hole x i)
+def cross (p:Instance)(x:Nat)(i:Axis):= (p.E x p.k).toNat+(p.E (step x i) p.k).toNat
+theorem sumDeg (p:Instance) (c:p.cut x i) :
+    atV p.E x+atV p.E (step x i)+p.nils x i=6+p.arms x i+p.cross x i:=by
+  have q(b:Axis):(p.E x b).toNat+(p.E (step x i) b).toNat+p.hole x i b+
+      (if b=i then 1 else 0)+(if b=p.k then 1 else 0)=
+      1+p.hit x i b+(if b=p.k then p.cross x i else 0):=by
+    by_cases t:b=i
+    · subst b;simp [hit,hole,overlap,c.2.2.2,(p.reverse c).2.2.2,c.2.1]
+    by_cases s:b=p.k
+    · subst b;simp [hit,hole,overlap,t,cross];omega
+    cases h:p.E x b <;>cases e:p.E (step x i) b <;>simp [hit,hole,overlap,s,t,h,e]
+  have m:=totalCong axes _ _ (fun b _=>q b)
+  simp only [add,const,axLen,pick axes Sites75.nodup,if_pos (Sites75.member _)]at m
+  change atV p.E x+atV p.E (step x i)+p.nils x i+1+1=8+p.arms x i+p.cross x i at m
+  omega
+
+theorem crossMark (p:Instance)(x:Nat)(i:Axis):
+    p.cross x i≤1+p.mark x i ∧ p.mark x i≤1:=by
+  unfold cross mark E
+  rw [tt];cases on p.r x p.k <;>cases on p.r (step x i) p.k <;>decide
+end Instance
+end Payers77
+
+
+
+namespace Payers77.Instance
+open Core75 Fold75 Degree75 Repair75 Edge76 Budget76
+set_option maxHeartbeats 1500000
+set_option maxRecDepth 5000
+
+def target (x:Nat)(i j:Axis)(e:Key) :=
+  e=slot x j ∨ e=slot (step x i) j ∨ e=slot (step x j) i
+theorem tag (x:Nat)(i j l:Axis)(e:Key)(ji:j≠i)(li:l≠i)
+    (u:target x i j e)(v:target x i l e):j=l:=by
+  have back (q:slot (step x j) i=slot (step x l) i):j=l:=by
+    obtain ⟨_,z|z⟩:=points _ _ _ _ q
+    · exact Sites75.inject _ _ _ z
+    · have h:=congrArg (fun t=>t.testBit i.val) z
+      simp only [bit,Edge76.stay x j i ji,Edge76.stay x l i li] at h
+      cases p:x.testBit i.val <;>simp [p] at h
+  rcases u with u|u|u <;>rcases v with v|v|v
+  all_goals first
+   | exact back (u.symm.trans v)
+   | have q:=congrArg Prod.fst (u.symm.trans v);simp only [slot] at q;first | exact q | exact (ji q).elim | exact (li q.symm).elim
+
+theorem forces (p:Instance)(c:p.cut x i)(u:p.overlap x i b):p.E (step x b) i=true:=by
+  have a:=p.odd x (List.mem_range.mp c.1) i b (Ne.symm u.1) c.2.1 u.2.1
+  change even (p.E x i,p.E (step x b) i,p.E x b,p.E (step x i) b)=false at a
+  cases z:p.E (step x b) i <;>simp [even,u.2.2.1,u.2.2.2,z,c.2.2.2] at *
+
+def payer (p:Instance)(x:Nat)(i b:Axis):Key:=
+  if on p.g x b=false then slot x b else
+  if on p.g (step x i) b=false then slot (step x i) b else slot (step x b) i
+
+theorem aimed (p:Instance)(x:Nat)(i b:Axis):target x i b (p.payer x i b):=by
+  unfold payer target
+  split
+  · exact .inl rfl
+  split
+  · exact .inr (.inl rfl)
+  · exact .inr (.inr rfl)
+
+theorem buys (p:Instance)(c:p.cut x i)(u:p.overlap x i b):p.buy (p.payer x i b):=by
+  have go (t:Nat)(ht:t∈V)(d:Axis)(v:p.E t d=true)(no:on p.g t d=false):
+      p.buy (slot t d):=by
+    refine ⟨good _ _ ht,?_⟩
+    change on p.r t d=true at v
+    simp [get,extra,no,v]
+  unfold payer
+  split
+  · exact go _ c.1 _ u.2.2.1 (by assumption)
+  split
+  · exact go _ (small _ _ c.1) _ u.2.2.2 (by assumption)
+  · refine go _ (small _ _ c.1) _ (p.forces c u) ?_
+    have t:=p.sq x (List.mem_range.mp c.1) i b (Ne.symm u.1)
+    cases z:on p.g (step x b) i <;>simp_all [c.2.2.1]
+
+def paid (p:Instance)(x:Nat)(i:Axis)(e:Key):=
+   ∃b,p.overlap x i b ∧ e=p.payer x i b
+def tally (p:Instance)(x:Nat)(i:Axis)(e:Key):=
+   total axes (fun b=>single (p.payer x i b) (p.hit x i b) e)
+
+theorem absent (p:Instance)(h:¬p.paid x i e):p.tally x i e=0:=by
+  have z(b:Axis):single (p.payer x i b) (p.hit x i b) e=0:=by
+    by_cases a:p.overlap x i b
+    · have t:e≠p.payer x i b:=fun r=>h ⟨b,a,r⟩
+      simp [single,t]
+    · simp [single,hit,a]
+  simp [tally,z,const]
+
+theorem once (p:Instance)(h:p.paid x i e):p.tally x i e=1:=by
+  obtain ⟨b,a,q⟩:=h
+  have z(j:Axis):single (p.payer x i j) (p.hit x i j) e=if j=b then 1 else 0:=by
+    by_cases s:j=b
+    · subst j;simp [single,hit,a,q]
+    by_cases u:p.overlap x i j
+    · have t:e≠p.payer x i j:=fun r=>s (tag x i j b e u.1 a.1
+           (by rw [r];exact p.aimed _ _ _) (by rw [q];exact p.aimed _ _ _))
+      simp [single,t,s]
+    · simp [single,s,hit,u]
+  unfold tally
+  simp only [z]
+  rw [pick axes Sites75.nodup,if_pos (Sites75.member b)]
+
+theorem flow (p:Instance)(c:p.cut x i):sum (p.tally x i)=p.arms x i:=by
+  have z (j:Axis):sum (single (p.payer x i j) (p.hit x i j))=p.hit x i j:=by
+    by_cases u:p.overlap x i j
+    · exact singles _ (p.buys c u).1 _
+    · simp [hit,u,single,sum,const]
+  have sw (f:Axis→Key→Nat) : sum (fun t=>total axes fun j=>f j t)=total axes (fun j=>sum (f j)):=by
+    unfold sum
+    have k (b:Axis):total (lower b) (fun x=>total axes fun j=>f j (b,x))=
+        total axes (fun j=>total (lower b) fun x=>f j (b,x)):=swapTotals _ _ _
+    simp only [k];rw [swapTotals]
+  unfold tally arms
+  rw [sw]
+  exact totalCong _ _ _ (fun j _=>z j)
+
+theorem pays (p:Instance)(c:p.cut x i):p.arms x i≤p.a ∧
+    (p.arms x i=p.a → ∀ e,p.buy e→p.paid x i e):=by
+  let f:=w (extras p.g p.r)
+  have v:sum f=p.a:=rfl
+  have cover (e:Key)(_:valid e):p.tally x i e≤f e:=by
+    by_cases h:p.paid x i e
+    · rw [p.once h]
+      obtain ⟨b,u,q⟩:=h
+      have z: value (extras p.g p.r) e=true:=by rw [q];exact (p.buys c u).2
+      simp [f,w,z]
+    · rw [p.absent h];omega
+  have h:=le _ _ cover
+  rw [v,p.flow c] at h
+  refine ⟨h,?_⟩
+  intro u e b
+  by_cases hit:p.paid x i e
+  · exact hit
+  have t:=le (fun z=>p.tally x i z+single e 1 z) f (by
+    intro z hz;by_cases m:z=e
+    · subst z;simp [p.absent hit,single,f,w,b.2]
+    · simpa only [single,if_neg m,Nat.add_zero] using cover z hz)
+  rw [Edge76.plus,singles e b.1,p.flow c,v,u] at t
+  omega
+
+end Payers77.Instance
+
+
+namespace Payers77.Instance
+open Core75 Fold75 Degree75 Repair75 Edge76 Budget76
+theorem meetNils (p : Instance) (u : p.cut x i) (v : p.cut x j) (ne : i ≠ j) :
+    1 ≤ p.nils x i + p.nils x j := by
+  have q := p.odd x (List.mem_range.mp u.1) i j ne u.2.1 v.2.1
+  change even (shape p.E i j x) = false at q
+  have s := Sites75.one axes Sites75.nodup j (Sites75.member j) (p.hole x i)
+  have t := Sites75.one axes Sites75.nodup i (Sites75.member i) (p.hole x j)
+  change p.hole x i j ≤ p.nils x i at s
+  change p.hole x j i ≤ p.nils x j at t
+  have r : p.hole x i j + p.hole x j i = 1 := by
+    cases a : p.E (step x i) j <;> cases b : p.E (step x j) i <;>
+      simp [Instance.hole, shape, even, a, b, ne, Ne.symm ne, u.2.1, v.2.1,
+        u.2.2.2,v.2.2.2] at q ⊢
+  omega
+
+
+theorem third (p:Instance)(c:p.cut x i)(d:p.cut y j):
+    ∃ z a,p.cut z a ∧ slot x i≠slot z a ∧ slot y j≠slot z a:=by
+  apply Classical.byContradiction;intro no
+  have v:=le (w (extras p.r p.g)) (fun e=>single (slot x i) 1 e+single (slot y j) 1 e) (by
+    intro e he
+    cases t:value (extras p.r p.g) e
+    · simp [w,t]
+    by_cases s:e=slot x i
+    · unfold single w;dsimp only;rw [if_pos s,t,Bool.toNat_true];omega
+    by_cases u:e=slot y j
+    · unfold single w;dsimp only;rw [if_pos u,t,Bool.toNat_true];omega
+    have q:on p.g e.2 e.1=true ∧ p.E e.2 e.1=false:=by
+      change (on p.g e.2 e.1 && !on p.r e.2 e.1)=true at t
+      simpa [E] using t
+    have a:e.1≠p.k:=by
+      intro f;rw [f] at q
+      have h:=p.keep _ (site e he);simp [E,h,q.1] at q
+    exact (no ⟨e.2,e.1,⟨site _ he,a,q⟩,by rw [home _ he];exact Ne.symm s,
+      by rw [home _ he];exact Ne.symm u⟩).elim)
+  rw [mass,Edge76.plus,singles _ (good _ _ c.1),singles _ (good _ _ d.1)] at v
+  change delta p.r p.g≤2 at v
+  have t:=p.three;omega
+
+theorem buyPaid (p:Instance)(c:p.cut x i)(h:p.paid x i e):p.buy e:=by
+  obtain ⟨b,t,rfl⟩:=h;exact p.buys c t
+
+theorem overlapCost (p:Instance)(c:p.cut x i)(d:p.cut y j)(f:Key→Nat)
+    (bd:∀ e,p.paid x i e→p.paid y j e→1≤f e):
+    p.arms x i+p.arms y j≤p.a+sum f:=by
+  have h:=le (fun e=>p.tally x i e+p.tally y j e) (fun e=>w (extras p.g p.r) e+f e) (by
+    intro e _
+    by_cases u:p.paid x i e <;>by_cases v:p.paid y j e
+    · have m:=bd e u v
+      simp only [p.once u,p.once v,w,(p.buyPaid c u).2,Bool.toNat_true];omega
+    · simp [p.once u,p.absent v,w,(p.buyPaid c u).2]
+    · simp [p.absent u,p.once v,w,(p.buyPaid d v).2]
+    · simp [p.absent u,p.absent v])
+  rw [plus,plus,p.flow c,p.flow d,mass] at h
+  exact h
+
+theorem common (p:Instance)(c:p.cut x i)(d:p.cut y j)(bd:p.a<p.arms x i+p.arms y j):
+    ∃ e,p.paid x i e∧p.paid y j e:=by
+  apply Classical.byContradiction;intro no
+  have v:=p.overlapCost c d (fun _=>0) (fun e h t=>(no ⟨e,h,t⟩).elim)
+  simp [sum,const] at v;omega
+
+theorem couple (p:Instance)(c:p.cut x i)(d:p.cut y j)(bd:p.a+1<p.arms x i+p.arms y j):
+    ∃ e f,e≠f ∧ p.paid x i e ∧ p.paid y j e ∧ p.paid x i f ∧ p.paid y j f:=by
+  obtain ⟨e,h,t⟩:=p.common c d (by omega)
+  apply Classical.byContradiction;intro no
+  have v:=p.overlapCost c d (single e 1) (by
+    intro f a b;by_cases eq:e=f
+    · simp [single,eq]
+    · exact (no ⟨e,f,eq,h,t,a,b⟩).elim)
+  rw [singles e (p.buyPaid c h).1] at v;omega
+
+theorem zeroBuy (p:Instance)(z:p.W=0)(h:p.buy e):TT p.r p.k e=true:=by
+  cases t:TT p.r p.k e
+  · have u:=le (single e 1) (uncharged p.g p.r p.k) (by
+      intro f _;by_cases eq:f=e <;>simp [single,uncharged,eq,t,h.2])
+    rw [singles _ h.1] at u
+    unfold W waste at z;omega
+  · rfl
+theorem smallCross (p:Instance)(z:p.W=0)(c:p.cut x i):p.cross x i≤1:=by
+  obtain ⟨y,j,d,ne,_⟩:=p.third c c
+  have l:=p.doubleMark c d ne
+  have t:=p.crossMark x i
+  omega
+theorem orient (p:Instance)(c:p.cut x i)(t:p.cross x i=1):
+    ∃ y,p.cut y i ∧ slot y i=slot x i ∧ p.E y p.k=true ∧ p.E (step y i) p.k=false:=by
+  unfold cross at t
+  cases u:p.E x p.k <;>cases v:p.E (step x i) p.k <;>simp [u,v] at t
+  · exact ⟨_,p.reverse c,ends _ _,v,by rw [twice];exact u⟩
+  · exact ⟨x,c,rfl,u,v⟩
+end Payers77.Instance
+
+end
+
+-- phase76/geometry/Geometry76.lean
+section
+namespace Geometry76
+open Core75 Fold75 Bound75 Edge76
+set_option maxHeartbeats 900000
+def pays (K:Graph)(k:Axis)(x:Nat)(i d:Axis)(a:Key):Prop:=
+  d≠k ∧ d≠i ∧ on K x d=true ∧ on K (step x i) d=true ∧ on K (step x d) i=true ∧
+  (a=slot x d ∨ a=slot (step x d) i)
+
+theorem back {x y:Nat}{d:Axis}(e:step x d=y):step y d=x:=by rw [←e,twice]
+theorem different (x:Nat)(a:Axis): step x a≠x:=by
+  intro h
+  have z:=bit x a
+  rw [h] at z
+  cases b:x.testBit a.val <;> simp [b] at z
+theorem one {x:Nat}{a b:Axis}(e:step x a=step x b):a=b:=by
+  by_cases t:a=b
+  · exact t
+  have z:=bit x a
+  rw [e,stay _ _ _ (Ne.symm t)] at z
+  cases h:x.testBit a.val <;> simp [h] at z
+theorem diagonal {x:Nat}{a b c:Axis}(ab:a≠b)(e:step (step x a) b=step x c):False:=by
+  by_cases t:c=a
+  · exact different (step x a) b (by simpa [t] using e)
+  have z:=congrArg (fun y:Nat=>y.testBit a.val) e
+  simp only [stay _ _ _ (Ne.symm ab),bit,stay _ _ _ t] at z
+  cases h:x.testBit a.val <;>simp [h] at z
+theorem diamond {x:Nat}{a b c d:Axis}(ab:a≠b)(ac:a≠c)
+    (e:step (step x a) b=step (step x c) d):a=d ∧ b=c:=by
+  have t:d=a:=by
+    by_cases s:d=a
+    · exact s
+    have z:=congrArg (fun y:Nat=>y.testBit a.val) e
+    simp only [stay _ _ _ (Ne.symm ab),bit,stay _ _ _ s,stay _ _ _ (Ne.symm ac)] at z
+    cases h:x.testBit a.val <;>simp [h] at z
+  rw [t,commute x a b] at e
+  exact ⟨t.symm,one (by rw [←twice (step x b) a,e,twice])⟩
+
+theorem common {K:Graph}{k:Axis}{x z:Nat}{i d f:Axis}{a:Key}
+    (ne:x≠z)(off:on K z i=false)
+    (p:pays K k x i d a)(q:pays K k z i f a):
+    step x d=step z f ∨ step x d=step (step z i) f:=by
+  obtain ⟨_,di,_,_,onx,h⟩:=p
+  obtain ⟨_,fi,_,_,_,u⟩:=q
+  rcases h with h|h <;>rcases u with u|u
+  all_goals have v:=points _ _ _ _ (h.symm.trans u)
+  · rcases v.2 with t|t
+    · exact (ne t).elim
+    · rw [t,off] at onx;contradiction
+  · exact (di v.1).elim
+  · exact (fi v.1.symm).elim
+  · rcases v.2 with e|e
+    · exact .inl e
+    · exact .inr ((back e).symm.trans (commute z f i))
+theorem sameBit {x z:Nat}{i d f:Axis}(di:d≠i)(fi:f≠i)(e:step x d=step z f):
+    x.testBit i.val=z.testBit i.val:=by rw [←stay x d i di, e,stay _ _ _ fi]
+theorem side {K:Graph}{k:Axis}{x z:Nat}{i d f:Axis}{a:Key}
+    (ne:x≠z)(off:on K z i=false)
+    (p:pays K k x i d a)(q:pays K k z i f a):
+    let t:=if x.testBit i.val=z.testBit i.val then z else step z i
+    step x d=step t f ∧ on K t f=true:=by
+  dsimp only
+  rcases common ne off p q with h|h
+  · rw [if_pos (sameBit p.2.1 q.2.1 h)]
+    exact ⟨h,q.2.2.1⟩
+  · have v:=sameBit p.2.1 q.2.1 h
+    rw [bit] at v
+    have w:x.testBit i.val≠z.testBit i.val:=by
+      rw [v];cases z.testBit i.val <;> decide
+    rw [if_neg w]
+    exact ⟨h,q.2.2.2.1⟩
+theorem parallel {K:Graph}{k:Axis}{x z:Nat}{i d e f l:Axis}{a b:Key}
+    (loc:x<256)(neq:x≠z)(other:x≠step z i)(off:on K z i=false)
+    (odd:oddShores K k)(de:d≠e)
+    (p:pays K k x i d a)(q:pays K k z i f a)
+    (r:pays K k x i e b)(s:pays K k z i l b):False:=by
+  let t:=if x.testBit i.val=z.testBit i.val then z else step z i
+  have ne:x≠t:=by unfold t;split <;>assumption
+  have h:step x d=step t f ∧ on K t f=true:=side neq off p q
+  have j:step x e=step t l ∧ on K t l=true:=side neq off r s
+  have df:d≠f:=by
+    intro eq
+    have w:=back h.1
+    rw [eq,twice] at w
+    exact ne w.symm
+  have u:step (step x d) f=step (step x e) l:=by rw [h.1,j.1,twice,twice]
+  obtain ⟨d1,e1⟩:=diamond df de u
+  subst f
+  subst l
+  have w:=odd x loc d e de p.1 r.1
+  have ha:on K (step x d) e=true:=by rw [h.1,same,h.2]
+  have hb:on K (step x e) d=true:=by rw [j.1,same,j.2]
+  simp [even,shape,p.2.2.1,r.2.2.1,ha,hb] at w
+
+def mixed (x z:Nat)(j f:Axis)(a:Key):Prop:=
+  a=slot x j ∧ (step z f=x ∨ step z f=step x j)
+
+theorem classify {K:Graph}{k:Axis}{x z:Nat}{i j d f:Axis}{a:Key}
+    (ne:x≠z)(ij:i≠j)(p:pays K k x i d a)(q:pays K k z j f a):
+    (step x d=z ∧ step z f=x) ∨ mixed x z j f a ∨ mixed z x i d a:=by
+  rcases p.2.2.2.2.2 with h|h <;>rcases q.2.2.2.2.2 with u|u
+  · obtain ⟨t,v|v⟩:=points _ _ _ _ (h.symm.trans u)
+    · exact (ne v).elim
+    · exact .inl ⟨v,by rw [←t,back v]⟩
+  · obtain ⟨t,v⟩:=points _ _ _ _ (h.symm.trans u)
+    subst d
+    exact .inr (.inl ⟨h,v.imp Eq.symm Eq.symm⟩)
+  · obtain ⟨t,v⟩:=points _ _ _ _ (u.symm.trans h)
+    subst f
+    exact .inr (.inr ⟨u,v.imp Eq.symm Eq.symm⟩)
+  · exact (ij (points _ _ _ _ (h.symm.trans u)).1).elim
+
+theorem sameBlock {x z:Nat}{d f j:Axis}{b:Key}
+    (s:step z d=x)(df:d≠f)(fj:f≠j)(mix:mixed x z j f b):False:=by
+  rcases mix.2 with h|h
+  · exact df (one (s.trans h.symm))
+  · have e:step (step z f) j=step z d:=by rw [h,twice,s]
+    exact diagonal fj e
+
+theorem noLink {K:Graph}{k:Axis}{x z:Nat}{i j d e f l:Axis}{b:Key}
+    (ne:x≠z)(ij:i≠j)(de:d≠e)(fl:f≠l)
+    (r:pays K k x i e b)(s:pays K k z j l b)
+    (t:step x d=z ∧ step z f=x):False:=by
+  rcases classify ne ij r s with v|v|v
+  · exact de (one (t.1.trans v.1.symm))
+  · exact sameBlock t.2 fl s.2.1 v
+  · exact sameBlock t.1 de r.2.1 v
+
+theorem adjacent {k:Axis}{x z:Nat}{i j d f:Axis}{a b:Key}
+    (other:x≠step z j)(end1:step x i≠z)(end2:step x i≠step z j)
+    (ij:i≠j)(dk:d≠k)(fk:f≠k)(fj:f≠j)
+    (p:mixed x z j f a)(q:mixed z x i d b):
+    ∃l,l≠i ∧ l≠j ∧ l≠k ∧ step x l=z:=by
+  have deliver (l:Axis)(lk:l≠k)(hx:step x l=z):
+      ∃l,l≠i ∧ l≠j ∧ l≠k ∧ step x l=z:=
+    ⟨l,fun e=>end1 (e ▸ hx),fun e=>other (back (e ▸ hx)).symm,lk,hx⟩
+  rcases p.2 with h|h
+  · exact deliver f fk (back h)
+  rcases q.2 with u|u
+  · exact deliver d dk u
+  have eqn:step (step x j) f=step (step x d) i:=by rw [←h,u,twice,twice]
+  by_cases jd:j=d
+  · subst d
+    exact (end2 (by rw [←twice z i,←u,commute (step x j) i j,twice])).elim
+  · exact (ij (diamond (Ne.symm fj) jd eqn).1.symm).elim
+
+theorem two {K:Graph}{k:Axis}{x z:Nat}{i j d e f l:Axis}{a b:Key}
+    (loc:x<256)(neq:x≠z)(other:x≠step z j)(end1:step x i≠z)(end2:step x i≠step z j)
+    (off:on K z j=false)(odd:oddShores K k)(ab:a≠b)(de:d≠e)(fl:f≠l)
+    (p:pays K k x i d a)(q:pays K k z j f a)
+    (r:pays K k x i e b)(s:pays K k z j l b):
+    i≠j ∧ ∃ c,c≠i ∧ c≠j ∧ c≠k ∧ step x c=z ∧
+      ((a=slot x j ∧ b=slot z i) ∨ (b=slot x j ∧ a=slot z i)):=by
+  have ij:i≠j:=by
+    intro eqn
+    subst j
+    exact parallel loc neq other off odd de p q r s
+  refine ⟨ij,?_⟩
+  have pa: mixed x z j f a ∨ mixed z x i d a:=by
+    cases classify neq ij p q with
+    | inl t=>exact (noLink neq ij de fl r s t).elim
+    | inr t=>exact t
+  have pb: mixed x z j l b ∨ mixed z x i e b:=by
+    cases classify neq ij r s with
+    | inl t=>exact (noLink neq ij (Ne.symm de) (Ne.symm fl) p q t).elim
+    | inr t=>exact t
+  rcases pa with h|h <;>rcases pb with u|u
+  · exact (ab (h.1.trans u.1.symm)).elim
+  · obtain ⟨c,ci,cj,ck,cz⟩:=adjacent other end1 end2 ij r.1 q.1 q.2.1 h u
+    exact ⟨c,ci,cj,ck,cz,.inl ⟨h.1,u.1⟩⟩
+  · obtain ⟨c,ci,cj,ck,cz⟩:=adjacent other end1 end2 ij p.1 s.1 s.2.1 u h
+    exact ⟨c,ci,cj,ck,cz,.inr ⟨u.1,h.1⟩⟩
+  · exact (ab (h.1.trans u.1.symm)).elim
+
+theorem noThird {K:Graph}{k:Axis}{x z:Nat}{i j d e f l g h:Axis}{a b c:Key}
+    (loc:x<256)(neq:x≠z)(other:x≠step z j)(end1:step x i≠z)(end2:step x i≠step z j)
+    (off:on K z j=false)(odd:oddShores K k)(ab:a≠b)(de:d≠e)(fl:f≠l)
+    (p:pays K k x i d a)(q:pays K k z j f a)
+    (r:pays K k x i e b)(s:pays K k z j l b)
+    (ac:a≠c)(dg:d≠g)(fh:f≠h)(v:pays K k x i g c)(w:pays K k z j h c):
+    b=c:=by
+  obtain ⟨ij,_,_,_,_,_,u⟩:=two loc neq other end1 end2 off odd ab de fl p q r s
+  obtain ⟨_,_,_,_,_,_,t⟩:=two loc neq other end1 end2 off odd ac dg fh p q v w
+  rcases u with u|u <;>rcases t with t|t
+  · exact u.2.trans t.2.symm
+  · exact (ab (t.2.trans u.2.symm)).elim
+  · exact (ab (t.1.trans u.1.symm)).elim
+  · exact u.1.trans t.1.symm
+end Geometry76
+end
+
+-- phase76/zero/Field76.lean
+section
+namespace Field76
+open Core75 Fold75 Degree75 Bound75 Sites75
+set_option maxRecDepth 4800
+set_option maxHeartbeats 700000
+
+def H (k:Axis):=axes.filter (fun a=>decide (a≠k))
+theorem HM {k a:Axis}:a∈H k ↔ a≠k:=by simp [H,member]
+theorem HL (k:Axis):(H k).length=7:=by
+  have u:∀ k:Axis,(H k).length=7:=by decide +kernel
+  exact u k
+theorem HN (k:Axis):(H k).Nodup:=List.filter_sublist.nodup nodup
+
+def degH (E:Lab)(k:Axis)(x:Nat):=total (H k) (fun a=>(E x a).toNat)
+def lack (E:Lab)(k:Axis)(x:Nat):=total (H k) (fun a=>(!E x a).toNat)
+theorem missing (E:Lab)(k:Axis)(x:Nat):lack E k x+degH E k x=7:=by
+  unfold lack degH
+  rw [←add]
+  have z:=totalCong (H k) (fun a=>(!E x a).toNat+(E x a).toNat)
+    (fun _=>1) (by intro a _; dsimp only;cases E x a <;>rfl)
+  rw [z,const,HL]
+theorem HV (E:Lab)(k:Axis)(x:Nat):degH E k x+(E x k).toNat=atV E x:=by
+  have h:=off (fun a=>(E x a).toNat) k
+  unfold degH H
+  rw [filtered]
+  have v:total axes (fun a=>if decide (a≠k) then (E x a).toNat else 0)=skip (fun a=>(E x a).toNat) k:=by
+    apply totalCong;intro a _;by_cases c:a=k <;>simp [c]
+  rw [v];exact h
+
+def Odd (E:Lab)(k:Axis)(x:Nat):=∀a∈H k,∀b∈H k,a≠b→even (shape E a b x)=false
+def value (E:Lab)(k:Axis)(x:Nat)(a:Axis):=
+  if E x a then degH E k (step x a) else lack E k (step x a)
+
+theorem field (E:Lab)(k:Axis)(x:Nat)(st:steady E)(odd:Odd E k x):
+    total (H k) (value E k x)=28:=by
+  let score:=fun a b=>equal (E x a) (E (step x a) b)
+  have eq(a:Axis):total (H k) (score a)=value E k x a:=by
+    cases c:E x a <;>simp [value,c,degH,lack,score,equal]
+  have v(a:Axis)(ha:a∈H k)(b:Axis)(hb:b∈H k):
+      score a b+score b a=1+(if b=a then 1 else 0):=by
+    by_cases e:b=a
+    · subst b;simp [score,equal,st x a]
+    have z:∀ p q r t:Bool,even (p,q,r,t)=false → equal p t+equal r q=1:=by decide +kernel
+    rw [if_neg e]
+    exact z _ _ _ _ (odd a ha b hb (Ne.symm e))
+  have m(a:Axis)(ha:a∈H k):total (H k) (score a)+total (H k) (fun b=>score b a)=8:=by
+    have t:=totalCong (H k) _ _ (v a ha)
+    simpa only [add,const,HL,pick (H k) (HN k),if_pos ha] using t
+  have t:=totalCong (H k) _ _ m
+  rw [add,const,HL,swapTotals (H k) (H k) (fun a b=>score b a)] at t
+  change total (H k) (fun a=>total (H k) (score a))+total (H k) (fun a=>total (H k) (score a))=56 at t
+  simp only [eq] at t
+  change total (H k) (value E k x)+total (H k) (value E k x)=56 at t
+  omega
+
+theorem sublist (f:α→Nat) {a b:List α} (h:a.Sublist b):total a f≤total b f:=by
+  induction h with
+  | slnil=>exact Nat.le_refl _
+  | cons _ _ ih=>simp only [total,List.map_cons,List.sum_cons] at *;omega
+  | cons₂ _ _ ih=>simp only [total,List.map_cons,List.sum_cons] at *;omega
+
+def bad (E:Lab)(x:Nat)(d a:Axis):=(!E (step x a) d).toNat
+theorem clique (E:Lab)(k:Axis)(x:Nat)(odd:Odd E k x)(i m:Axis)
+    (ik:i≠k)(mk:m≠k)(im:i≠m)(S:List Axis)(sub:S.Sublist (H k))
+    (side:∀a∈S,a≠i ∧ a≠m ∧ E x a=true):
+    2*(total S (bad E x i)+total S (bad E x m)+total S (fun a=>degH E k (step x a)))+
+    S.length*S.length≤15*S.length:=by
+  let c:=fun a b=>(!E (step x a) b).toNat
+  have cov(a:Axis)(ha:a∈S)(b:Axis)(hb:b∈S):
+      1 ≤ c a b+c b a+(if b=a then 1 else 0):=by
+    by_cases e:b=a
+    · rw [if_pos e];omega
+    have z:=odd a (sub.subset ha) b (sub.subset hb) (Ne.symm e)
+    simp only [shape,(side _ ha).2.2,(side _ hb).2.2] at z
+    have t:∀ p q:Bool,even (true,p,true,q)=false → 1≤(!q).toNat+(!p).toNat:=by decide +kernel
+    rw [if_neg e];exact t _ _ z
+  have n(a:Axis)(ha:a∈S):S.length≤total S (c a)+total S (fun b=>c b a)+1:=by
+    have t:=totalLe S _ _ (cov a ha)
+    simpa only [const,Nat.mul_one,add,pick S (sub.nodup (HN k)),if_pos ha] using t
+  have t:=totalLe S _ _ n
+  rw [const,add,add,const,Nat.mul_one,swapTotals S S (fun a b=>c b a)] at t
+  change S.length*S.length≤total S (fun a=>total S (c a))+total S (fun a=>total S (c a))+S.length at t
+  have row(a:Axis)(_:a∈S):total S (c a)+bad E x i a+bad E x m a+degH E k (step x a)≤7:=by
+    let w:=fun b=>if b=i ∨ b=m then 0 else c a b
+    have l:=sublist w sub
+    have g:total S w=total S (c a):=by
+      apply totalCong;intro b hb;simp [w,(side b hb).1,(side b hb).2.1]
+    have h(b:Axis):w b+(if b=i then c a b else 0)+(if b=m then c a b else 0)=c a b:=by
+      by_cases e:b=i <;>by_cases z:b=m <;>simp_all [w]
+    have v:=totalCong (H k) _ _ (fun b _=>h b)
+    simp only [add,pick (H k) (HN k),if_pos (HM.mpr ik),if_pos (HM.mpr mk)] at v
+    change total (H k) w+bad E x i a+bad E x m a=lack E k (step x a) at v
+    have q:=missing E k (step x a)
+    omega
+  have w:=totalLe S _ _ row
+  simp only [add,const] at w
+  omega
+end Field76
+
+end
+
+-- phase76/next/Sectors76.lean
+section
+namespace Sectors76
+open Core75 Fold75 Degree75 Sites75 Bound75 Field76
+set_option maxHeartbeats 800000
+set_option maxRecDepth 6000
+
+def wt (x:Nat):=total axes (fun i=>(x.testBit i.val).toNat)
+def label (x:Nat):Bool:=decide (wt x%2=1)
+def shore (k:Axis)(s:Bool):=V.filter (fun x=>x.testBit k.val==s)
+def part (k:Axis)(s b:Bool):=(shore k s).filter (fun x=>label x==b)
+
+theorem bit (x:Nat) (i:Axis):(step x i).testBit i.val= !(x.testBit i.val):=by
+  simp [step,Nat.testBit_xor,Nat.testBit_two_pow]
+theorem side (x:Nat) (i d:Axis) (ne:i≠d):(step x i).testBit d.val=x.testBit d.val:=by
+  have e:i.val≠d.val:=fun z=>ne (Fin.ext z)
+  simp [step,Nat.testBit_xor,Nat.testBit_two_pow,e]
+theorem other (x:Nat)(i:Axis):label (step x i)=(!label x):=by
+  let f:=fun x (a:Axis)=>(Nat.testBit x a.val).toNat
+  have g(y:Nat):skip (f y) i+f y i=wt y:=off _ _
+  have t:=g x;have v:=g (step x i)
+  have h:skip (f (step x i)) i=skip (f x) i:=by
+    apply totalCong;intro a _
+    by_cases c:a=i
+    · simp [c]
+    simp [c,f,side x i a (Ne.symm c)]
+  rw [h] at v
+  have n:f x i+f (step x i) i=1:=by unfold f;rw [bit];cases x.testBit i.val <;>rfl
+  unfold label
+  by_cases p:wt x%2=1
+  · have e:wt (step x i)%2≠1:=by omega
+    simp [p,e]
+  · have e:wt (step x i)%2=1:=by omega
+    simp [p,e]
+
+theorem split (l:List Nat)(p:Nat→Bool)(b:Bool)(f:Nat→Nat):
+    total (l.filter (fun x=>p x==b)) f+total (l.filter (fun x=>p x==(!b))) f=total l f:=by
+  rw [filtered,filtered,←add];apply totalCong;intro x _;dsimp only
+  cases p x <;>cases b <;>simp
+theorem splitShore (k:Axis)(s:Bool)(f:Nat→Nat):
+    total (shore k s) f+total (shore k (!s)) f=total V f:=split _ _ _ _
+theorem splitPart (k:Axis)(s b:Bool)(f:Nat→Nat):
+    total (part k s b) f+total (part k s (!b)) f=total (shore k s) f:=split _ _ _ _
+theorem partV {k:Axis}{s b:Bool}{x:Nat}(h:x∈part k s b):x∈V:=
+  (List.mem_filter.mp (List.mem_filter.mp h).1).1
+
+theorem exchange (k:Axis)(s:Bool)(f:Nat→Nat):
+    total (shore k s) (fun x=>f (step x k))=total (shore k (!s)) f:=by
+  unfold shore;rw [filtered,filtered,←repeatSum (fun x=>if x.testBit k.val==(!s) then f x else 0) k]
+  apply totalCong;intro x _;simp only [bit]
+  cases s <;>cases x.testBit k.val <;>rfl
+theorem turn (k a:Axis)(s b:Bool)(ak:a≠k)(f:Nat→Nat):
+    total (part k s b) (fun x=>f (step x a))=total (part k s (!b)) f:=by
+  unfold part shore;rw [filtered,filtered,filtered,filtered,
+    ←repeatSum (fun x=>if x.testBit k.val==s then (if label x==(!b) then f x else 0) else 0) a]
+  apply totalCong;intro x _;simp only [side x a k ak,other]
+  cases b <;>cases label x <;>rfl
+
+theorem length (k:Axis)(s b:Bool):(part k s b).length=64:=by
+  have h:=splitShore k s (fun _=>1)
+  have t:=exchange k s (fun _=>1)
+  have q:=splitPart k s b (fun _=>1)
+  have ex:∀k:Axis,∃a:Axis,a≠k:=by
+    intro i;by_cases q:i=0
+    · subst i;exact ⟨1,by decide⟩
+    · exact ⟨0,Ne.symm q⟩
+  obtain ⟨a,ak⟩:=ex k
+  have m:=turn k a s b ak (fun _=>1)
+  simp only [const,vLen] at h t q m
+  omega
+
+def matchN (E:Lab)(k:Axis)(x:Nat):=total (H k) (fun a=>equal (E x k) (E x a))
+def squares (E:Lab)(k:Axis)(x:Nat):=degH E k x*degH E k x+lack E k x*lack E k x
+theorem tally (E:Lab)(k:Axis)(x:Nat):
+    4*charge (atV E x)+6*atV E x+3=squares E k x+2*matchN E k x:=by
+  have h:=HV E k x
+  have n:=missing E k x
+  have c:matchN E k x=if E x k then degH E k x else lack E k x:=by
+    cases q:E x k <;>simp [matchN,q,degH,lack,equal]
+  have iden:∀ (t:Fin 8)(b:Bool),let d:=t.val+b.toNat
+      4*charge d+6*d+3=t.val*t.val+(7-t.val)*(7-t.val)+2*(if b then t.val else 7-t.val):=by decide +kernel
+  have u:=iden ⟨degH E k x,by omega⟩ (E x k)
+  rw [c,←h];unfold squares
+  rw [show lack E k x=7-degH E k x by omega]
+  exact u
+
+theorem transfer (k:Axis)(s b:Bool)(f:Nat→Axis→Nat):
+    total (part k s b) (fun x=>total (H k) (fun i=>f (step x i) i))=
+    total (part k s (!b)) (fun x=>total (H k) (f x)):=by
+  rw [swapTotals (part k s b),swapTotals (part k s (!b))]
+  apply totalCong;intro i hi
+  exact turn k i s b (HM.mp hi) (fun x=>f x i)
+
+theorem permDegree (E:Lab)(k:Axis)(s b:Bool)(st:steady E):
+    total (part k s b) (degH E k)=total (part k s (!b)) (degH E k):=by
+  have q:=transfer k s b (fun x i=>(E x i).toNat)
+  unfold steady at st; simp only [st] at q
+  exact q
+
+def OddAll (E:Lab)(k:Axis):=∀x∈V,Odd E k x
+theorem squareSum (E:Lab)(k:Axis)(s b:Bool)(st:steady E)(o:OddAll E k):
+    total (part k s b) (squares E k)=1792:=by
+  have point(x:Nat):total (H k) (fun a=>value E k (step x a) a)=squares E k x:=by
+    have h(a:Axis):value E k (step x a) a=
+        degH E k x*(E x a).toNat+lack E k x*(!E x a).toNat:=by
+      simp only [value,st x a,twice]
+      cases E x a <;>simp
+    simp only [h,add,scale]
+    rfl
+  have q:=transfer k s b (value E k)
+  have v:=totalCong (part k s (!b)) _ _ (fun x hx=>field E k x st (o x (partV hx)))
+  rw [v,const,length] at q
+  simp only [point] at q
+  exact q
+
+theorem matchSum (E:Lab)(k:Axis)(s b:Bool)(st:steady E):
+    total (part k s b) (matchN E k)+
+    total (part k s (!b)) (matchN (fold E k) k)=448:=by
+  let F:=fold E k
+  let c:=fun x a=>equal (F x k) (F x a)
+  have z:=transfer k s b c
+  change _=total (part k s (!b)) (matchN F k) at z
+  change _+total (part k s (!b)) (matchN F k)=448
+  rw [←z,←add]
+  have w(x:Nat):matchN E k x+total (H k) (fun i=>c (step x i) i)=7:=by
+    unfold matchN
+    rw [←add]
+    have p(a:Axis)(ha:a∈H k):equal (E x k) (E x a)+c (step x a) a=1:=by
+      have h:=stay E st k x a
+      change F (step x a) a=F x a at h
+      unfold c;rw [h]
+      simp only [F,fold,if_neg (HM.mp ha),↓reduceIte]
+      cases E x k <;>cases E x a <;>cases E (step x a) k <;>rfl
+    rw [totalCong _ _ _ p,const,HL]
+  simp only [w,const,length]
+
+def sectorQ (E:Lab)(k:Axis)(s b:Bool):=total (part k s b) (fun x=>charge (atV E x))
+def shoreQ (E:Lab)(k:Axis)(s:Bool):=total (shore k s) (fun x=>charge (atV E x))
+def horiz (E:Lab)(k:Axis)(s:Bool):=total (part k s false) (degH E k)
+def joins (E:Lab)(k:Axis)(s:Bool):=total (shore k s) (fun x=>(E x k).toNat)
+theorem size (E:Lab)(k:Axis)(s b:Bool)(st:steady E):
+    total (part k s b) (degH E k)=horiz E k s:=by
+  cases b
+  · rfl
+  · exact permDegree E k s true st
+
+theorem degreeSum (E:Lab)(k:Axis)(s b:Bool)(st:steady E):
+    total (part k s b) (atV E)+total (part k s (!b)) (atV (fold E k))=
+     horiz E k s+horiz (fold E k) k s+joins E k s:=by
+  have h(F:Lab)(j:Bool)(t:steady F):total (part k s j) (atV F)=
+     horiz F k s+total (part k s j) (fun x=>(F x k).toNat):=by
+    have p:=totalCong (part k s j) _ _ (fun x _=>HV F k x)
+    rw [add,size _ _ _ _ t] at p
+    exact p.symm
+  rw [h E b st,h (fold E k) (!b) (stay E st k)]
+  have f(x:Nat):fold E k x k=E x k:=by simp [fold]
+  simp only [f,joins]
+  rw [←splitPart k s b]
+  omega
+
+theorem chargeSum (E:Lab)(k:Axis)(s b:Bool)(st:steady E)(o:OddAll E k):
+    4*sectorQ E k s b+6*total (part k s b) (atV E)+192=
+      1792+2*total (part k s b) (matchN E k):=by
+  have p:=totalCong (part k s b) _ _ (fun x _=>tally E k x)
+  simp only [add,scale,const,length,squareSum _ _ _ _ st o] at p
+  exact p
+
+theorem identity (r:Graph)(k:Axis)(o:oddShores r k)(s b:Bool):
+    let E:=on r
+    let F:=fold E k
+    2*(sectorQ E k s b+sectorQ F k s (!b))+3*(horiz E k s+horiz F k s+joins E k s)=2048:=by
+  have od:OddAll (on r) k:=by
+    intro x hx a ha b hb ne;exact o x (List.mem_range.mp hx) a b ne (HM.mp ha) (HM.mp hb)
+  have fd:OddAll (fold (on r) k) k:=by
+    intro x hx a ha b hb ne
+    exact (parity (on r) k a b (HM.mp ha) (HM.mp hb) x).trans (od x hx a ha b hb ne)
+  have a:=chargeSum (on r) k s b (same r) od
+  have c:=chargeSum (fold (on r) k) k s (!b) (stay _ (same r) k) fd
+  have n:=matchSum (on r) k s b (same r)
+  have d:=degreeSum (on r) k s b (same r)
+  dsimp only;omega
+
+theorem bounds (r:Graph)(k:Axis)(o:oddShores r k)(s b:Bool):
+    let E:=on r
+    let F:=fold E k
+    let w:=sectorQ E k s b+sectorQ F k s (!b)
+    let q:=shoreQ E k s+shoreQ F k s
+    w%3=1 ∧ 1≤w ∧ 2*w=q ∧ q%6=2 ∧ 2≤q:=by
+  have a:=identity r k o s b
+  have c:=identity r k o s (!b)
+  dsimp only at a c ⊢
+  rw [Bool.not_not] at c
+  have both(E:Lab):sectorQ E k s b+sectorQ E k s (!b)=shoreQ E k s:=
+    splitPart _ _ _ _
+  have t:=both (on r);have u:=both (fold (on r) k)
+  omega
+
+theorem entire (r:Graph)(k:Axis)(o:oddShores r k):
+    let n:=Q (on r)+Q (fold (on r) k)
+    n%6=4 ∧ 4≤n:=by
+  have a:=bounds r k o true true
+  have b:=bounds r k o false true
+  have both(E:Lab):shoreQ E k true+shoreQ E k false=Q E:=splitShore _ true _
+  have t:=both (on r);have u:=both (fold (on r) k)
+  dsimp only at a b ⊢
+  omega
+end Sectors76
+
+end
+
+-- phase77/five/Flat77.lean
+section
+
+namespace Payers77.Instance
+open Core75 Fold75 Degree75 Budget76 Edge76 Repair75
+set_option maxHeartbeats 900000
+set_option maxRecDepth 5400
+
+theorem price0 (p:Instance)(q:Q p.E=0)(hx:x∈V):5≤atV p.E x:=by
+  have a:=Sites75.one V List.nodup_range x hx (fun v=>charge (atV p.E v))
+  change _≤Q p.E at a
+  have l:∀d:Fin 5,0<charge d.val:=by decide +kernel
+  by_cases h:atV p.E x<5
+  · have t:0<charge (atV p.E x):=l ⟨_,h⟩
+    omega
+  · omega
+
+theorem demand (p:Instance)(q:Q p.E=0)(c:p.cut x i):4+p.nils x i≤p.arms x i+p.cross x i:=by
+  have s:=p.sumDeg c
+  have a:=p.price0 q c.1
+  have b:=p.price0 q (small _ i c.1)
+  omega
+
+theorem located (p:Instance)(w:p.W=0)(c:p.cut x i)(v:p.E (step x i) p.k=false)
+    (u:p.paid x i e):∃d, Geometry76.pays p.r p.k x i d e ∧ e=p.payer x i d:=by
+  have t:=p.zeroBuy w (p.buyPaid c u)
+  obtain ⟨d,m,k⟩:=u
+  refine ⟨d,⟨m.2.1,m.1,m.2.2.1,m.2.2.2,p.forces c m,?_⟩,k⟩
+  have l:=p.aimed x i d;rw [←k] at l
+  rcases l with a|a|a
+  · exact .inl a
+  · rw [a,tt] at t
+    change (p.E (step x i) p.k && _)=true at t
+    simp [v] at t
+  · exact .inr a
+
+theorem tipU (p:Instance)(w:p.W=0)(c:p.cut x i):
+    ∃y,p.cut y i ∧ slot y i=slot x i ∧ p.E (step y i) p.k=false:=by
+  cases t:p.E (step x i) p.k
+  · exact ⟨x,c,rfl,t⟩
+  have q:=p.smallCross w c
+  have u:p.E x p.k=false:=by cases u:p.E x p.k <;>simp_all [cross]
+  exact ⟨_,p.reverse c,ends _ _,by rw [twice,u]⟩
+
+theorem axisUU (p:Instance)(w:p.W=0)(c:p.cut x i)(v:p.E (step x i) p.k=false)
+    (z:p.E x p.k=false)(u:p.paid x i e):e.1=i:=by
+  obtain ⟨_,q,_⟩:=p.located w c v u
+  have a:=p.zeroBuy w (p.buyPaid c u)
+  rcases q.2.2.2.2.2 with f|f
+  · rw [f,tt] at a
+    change (p.E x p.k && _)=true at a
+    simp [z] at a
+  · rw [f];rfl
+
+theorem crossOne (p:Instance)(w:p.W=0)(q:Q p.E=0)(c:p.cut x i):p.cross x i=1:=by
+  have z:=p.smallCross w c
+  by_cases h:p.cross x i=0
+  case neg=>omega
+  have u:p.E x p.k=false ∧ p.E (step x i) p.k=false:=by
+    cases a:p.E x p.k <;>cases b:p.E (step x i) p.k <;>simp_all [cross]
+  obtain ⟨y,j,cy,ny,_⟩:=p.third c c
+  obtain ⟨z,d,e,uz⟩:=p.tipU w cy
+  have ne:slot x i≠slot z j:=by rwa [e]
+  have t:=p.demand q c
+  have s:=p.demand q d
+  have b:=p.smallCross w d
+  have a:=p.limit
+  obtain ⟨A,B,ab,a₁,a₂,b₁,b₂⟩:=p.couple c d (by omega)
+  obtain ⟨a,h₁,h₂⟩:=p.located w c u.2 a₁
+  obtain ⟨b,k₁,k₂⟩:=p.located w d uz a₂
+  obtain ⟨f,l₁,l₂⟩:=p.located w c u.2 b₁
+  obtain ⟨g,m₁,m₂⟩:=p.located w d uz b₂
+  have af:a≠f:=by intro v;rw [v] at h₂;exact ab (h₂.trans l₂.symm)
+  by_cases parallel:j=i
+  · subst j
+    have xz:x≠z:=by intro v;exact ne (by rw [v])
+    have xp:x≠step z i:=by intro v;exact ne (by rw [v,ends])
+    exact (Geometry76.parallel (List.mem_range.mp c.1) xz xp d.2.2.2 p.odd af h₁ k₁ l₁ m₁).elim
+  have hA:=p.axisUU w c u.2 u.1 a₁
+  have hB:=p.axisUU w c u.2 u.1 b₁
+  have f (a:Key)(o:Axis)(ha:a.1=i)(t:Geometry76.pays p.r p.k z j o a):a=slot z i:=by
+    rcases t.2.2.2.2.2 with u|u
+    · rw [u] at ha;change o=i at ha;rw [u,ha]
+    · rw [u] at ha;exact (parallel ha).elim
+  exact (ab ((f _ _ hA k₁).trans (f _ _ hB m₁).symm)).elim
+
+theorem keySide (x:Nat)(i k:Axis)(ik:i≠k):(slot x i).2.testBit k.val=x.testBit k.val:=by
+  cases t:x.testBit i.val <;>simp [slot,t,Edge76.stay x i k ik]
+
+theorem payerSide (p:Instance)(c:p.cut x i)(q:p.paid x i e):
+    e.2.testBit p.k.val=x.testBit p.k.val:=by
+  obtain ⟨b,u,v⟩:=q
+  have f:=p.aimed x i b;rw [←v]at f
+  rcases f with e|e|e
+  · rw [e,keySide x _ _ u.2.1]
+  · rw [e,keySide _ _ _ u.2.1,Edge76.stay _ _ _ c.2.1]
+  · rw [e,keySide _ _ _ c.2.1,Edge76.stay _ _ _ u.2.1]
+
+theorem sameSide (p:Instance)(w:p.W=0)(q:Q p.E=0)(c:p.cut x i)(d:p.cut y j):
+    x.testBit p.k.val=y.testBit p.k.val:=by
+  have z:=p.smallCross w c
+  have t:=p.demand q c
+  have s:=p.demand q d
+  have b:=p.smallCross w d
+  have a:=p.limit
+  obtain ⟨_,u,v⟩:=p.common c d (by omega)
+  exact (p.payerSide c u).symm.trans (p.payerSide d v)
+end Payers77.Instance
+
+end
+
+-- phase77/five/Five77.lean
+section
+
+namespace Payers77.Instance
+open Core75 Fold75 Degree75 Budget76 Edge76 Repair75 Sectors76
+set_option maxHeartbeats 1000000
+set_option maxRecDepth 6400
+
+theorem dropArm (p:Instance)(t:p.E x p.k=true)(u:p.E (step x i) p.k=false)
+    (hit:p.overlap x i b)(ttP:TT p.r p.k (p.payer x i b)=true):p.F x b=false:=by
+  have a:p.E (step x b) p.k=true:=by
+    rcases p.aimed x i b with e|e|e <;>rw [e,tt] at ttP
+    · exact (Bool.and_eq_true_iff.mp ttP).2
+    · have z:p.E (step x i) p.k=true:=(Bool.and_eq_true_iff.mp ttP).1
+      rw [u] at z;cases z
+    · exact (Bool.and_eq_true_iff.mp ttP).1
+  simp [F,fold,hit.2.1,hit.2.2.1,t,a]
+
+theorem drop (p:Instance)(w:p.W=0)(c:p.cut x i)(t:p.E x p.k=true)(u:p.E (step x i) p.k=false):
+    atV p.F x + p.arms x i ≤ 7:=by
+  have v:p.F x i=false:=by simp [F,fold,t,u,c.2.1,c.2.2.2]
+  have pt(b:Axis):(p.F x b).toNat+p.hit x i b+(if b=i then 1 else 0)≤1:=by
+    by_cases j:b=i
+    · subst b;simp [v,hit,overlap]
+    by_cases h:p.overlap x i b
+    · have r:=p.dropArm t u h (p.zeroBuy w (p.buys c h))
+      simp [j,hit,h,r]
+    · simpa [j,hit,h] using Bool.toNat_le (p.F x b)
+  have e:=totalLe axes _ _ (fun b _=>pt b)
+  simp only [add,const,axLen,pick axes Sites75.nodup,if_pos (Sites75.member _)] at e
+  change atV p.F x+p.arms x i+1≤8*1 at e
+  omega
+
+theorem fiveLimit (p:Instance)(a:p.a=5):Q p.E=0 ∧ p.W=0 ∧ Q p.F=4:=by
+  have v:=p.limit
+  have n:4≤Q p.E+Q p.F:=(entire p.r p.k p.odd).2
+  omega
+
+theorem flatLimit (p:Instance)(q:Q p.E=0)(t:Q p.F≤4)(s:Bool):shoreQ p.F p.k s=2:=by
+  have u(b:Bool):2≤shoreQ p.E p.k b+shoreQ p.F p.k b:=(bounds p.r p.k p.odd b false).2.2.2.2
+  have h(L:Lab):shoreQ L p.k s+shoreQ L p.k (!s)=Q L:=splitShore _ _ _
+  have l:=h p.E;have f:=h p.F;have d:=u s;have c:=u (!s)
+  omega
+
+theorem homeSide (p:Instance)(h:x∈V):x∈shore p.k (x.testBit p.k.val):=by
+  exact List.mem_filter.mpr ⟨h,by simp⟩
+theorem tip (p:Instance)(w:p.W=0)(q:Q p.E=0)(l:Q p.F≤4)
+    (c:p.cut x i)(t:p.E x p.k=true)(u:p.E (step x i) p.k=false):
+    p.nils x i=0 ∧ charge (atV p.F x)=1:=by
+  have a:=p.flatLimit q l (x.testBit p.k.val)
+  have h:=Sites75.one _ (List.filter_sublist.nodup List.nodup_range) x (p.homeSide c.1)
+    (fun y=>charge (atV p.F y))
+  change charge (atV p.F x)≤shoreQ p.F p.k (x.testBit p.k.val) at h
+  have m:=p.demand q c
+  have v:=p.smallCross w c
+  have n:=p.drop w c t u
+  have b:∀d:Fin 5, charge d.val≤2 → d.val=4 ∧ charge d.val=1:=by decide +kernel
+  have z:atV p.F x=4 ∧ charge (atV p.F x)=1:=b ⟨atV p.F x,by omega⟩ (show charge (atV p.F x)≤2 by omega)
+  omega
+
+theorem unequal (p:Instance)(c:p.cut x i)(d:p.cut y j)(h:p.nils x i=0)
+    (k:p.nils y j=0)(n:slot x i≠slot y j):x≠y:=by
+  intro t;subst y
+  have neq:i≠j:=fun z=>n (by rw [z])
+  have v:=p.meetNils c d neq
+  omega
+
+theorem tripleBound (l:List Nat)(nd:l.Nodup)(x y z:Nat)(hx:x∈l)(hy:y∈l)(hz:z∈l)
+    (xy:x≠y)(xz:x≠z)(yz:y≠z)(f:Nat→Nat):f x+f y+f z≤total l f:=by
+  have h:=totalLe l (fun a=>(if a=x then f a else 0)+(if a=y then f a else 0)+
+     (if a=z then f a else 0)) f
+    (by intro a _;by_cases e:a=x <;>by_cases u:a=y <;>by_cases v:a=z <;>simp_all)
+  simpa only [add,pick l nd,if_pos hx,if_pos hy,if_pos hz] using h
+
+theorem flatImpossible (p:Instance)(w:p.W=0)(q:Q p.E=0)(l:Q p.F≤4):False:=by
+  obtain ⟨x,i,y,j,c,d,ne⟩:=p.twoCuts
+  obtain ⟨z,k,e,nx,ny⟩:=p.third c d
+  obtain ⟨u,cu,zu,tu,f₁⟩:=p.orient c (p.crossOne w q c)
+  obtain ⟨v,cv,zv,tv,f₂⟩:=p.orient d (p.crossOne w q d)
+  obtain ⟨t,ct,zt,tt,f₃⟩:=p.orient e (p.crossOne w q e)
+  obtain ⟨a,b⟩:=p.tip w q l cu tu f₁
+  obtain ⟨r,s⟩:=p.tip w q l cv tv f₂
+  obtain ⟨m,n⟩:=p.tip w q l ct tt f₃
+  have uv:=p.unequal cu cv a r (by rwa [zu,zv])
+  have ut:=p.unequal cu ct a m (by rwa [zu,zt])
+  have vt:=p.unequal cv ct r m (by rwa [zv,zt])
+  let f:=u.testBit p.k.val
+  have hw:u∈shore p.k f:=p.homeSide cu.1
+  have hv:v∈shore p.k f:=by unfold f;rw [p.sameSide w q cu cv];exact p.homeSide cv.1
+  have ht:t∈shore p.k f:=by unfold f;rw [p.sameSide w q cu ct];exact p.homeSide ct.1
+  have g:=tripleBound (shore p.k f) (List.filter_sublist.nodup List.nodup_range) u v t hw hv ht
+    uv ut vt (fun x=>charge (atV p.F x))
+  change charge (atV p.F u)+charge (atV p.F v)+charge (atV p.F t)≤shoreQ p.F p.k f at g
+  have h:=p.flatLimit q l f
+  omega
+
+theorem fourAdds (p:Instance):p.a≤4:=by
+  have h:=p.limit
+  by_cases t:p.a=5
+  · obtain ⟨q,w,v⟩:=p.fiveLimit t
+    exact (p.flatImpossible w q (by omega)).elim
+  · omega
+end Payers77.Instance
+
+namespace Five77
+open Core75 Repair75 Bound75
+theorem fourAdditions (g r:Graph)(sq:free g)(big:683≤edgeCount g)(k:Axis)
+    (keep:agrees g r k)(odd:oddShores r k)(three:delta r g=3):delta g r≤4:=by
+  let p:Payers77.Instance:=⟨g,r,k,sq,big,keep,odd,three⟩
+  exact p.fourAdds
+end Five77
+
+end
+
+-- phase77/five/Spread77.lean
+section
+namespace Spread77
+open Core75 Degree75 Bound75 Repair75 Payers77
+set_option maxHeartbeats 1000000
+
+def rot (b : Nat) := b % 4
+def sig (b : Fin 16) (i : Nat) := b.val.testBit (rot i)
+def tally (s : Nat → Bool) := (s 0).toNat + (s 1).toNat + (s 2).toNat + (s 3).toNat
+def removed (g r : Fin 16) (i : Nat) := sig g i && !sig r i
+def flips (g r : Fin 16) := tally (fun i => sig g i ^^ sig r i)
+def blockers (g r : Fin 16) := tally (fun i => removed g r i && sig r (i+1) && sig r (i+3))
+def nils (g r : Fin 16) := tally (fun i => removed g r i && !sig r (i+1) && !sig r (i+3))
+def meet (g r : Fin 16) := tally (fun i => removed g r i && removed g r (i+1))
+def defect (g : Fin 16) := 1 - tally (sig g) % 2
+
+theorem square : ∀g r : Fin 16, tally (sig g) ≤ 3 → defect r = 0 →
+    defect g + 2*blockers g r + 2*meet g r ≤ flips g r + 2*nils g r := by
+  decide +kernel
+
+theorem vertex : ∀m d : Fin 9,
+    5*m.val ≤ m.val*d.val + charge d.val + m.val*(m.val-1)/2 := by
+  decide +kernel
+
+-- B: blockers, N: nils, C: meetings, S: sum of repaired degrees with
+-- removal incidence multiplicities, J: crossing incidences at removals.
+structure Counts (r a w q h : Nat) where
+  B : Nat
+  N : Nat
+  C : Nat
+  S : Nat
+  J : Nat
+  squareSum : h + 2*B + 2*C ≤ 6*(r+a) + 2*N
+  vertexSum : 10*r ≤ S + q + C
+  edgeSum : S + N = 6*r + B + J
+  crossings : J ≤ r+w
+
+theorem horizontal {r a w q h : Nat} (v : Counts r a w q h) :
+    h ≤ 6*a + 2*w + 2*q := by
+  have b:=v.squareSum
+  have c:=v.vertexSum
+  have d:=v.edgeSum
+  have e:=v.crossings
+  omega
+
+theorem small (p : Instance) (h : Nat) (v : Counts 3 p.a p.W (Q p.E) h) :
+    h ≤ 28 ∧ 3+p.a ≤ 7 := by
+  have a:=p.fourAdds
+  have b:=p.limit
+  have c:4≤Q p.E+Q p.F:=(Sectors76.entire p.r p.k p.odd).2
+  have d:=horizontal v
+  omega
+
+theorem noThree (x y z : Instance) (D a b c I : Nat) (lower : 53 ≤ D)
+    (hx : Counts 3 x.a x.W (Q x.E) a)
+    (hy : Counts 3 y.a y.W (Q y.E) b)
+    (hz : Counts 3 z.a z.W (Q z.E) c)
+    (incidence : 2*D ≤ a+b+c+I)
+    (internal : I ≤ (3+x.a)+(3+y.a)+(3+z.a)) : False := by
+  have u:=small x a hx
+  have v:=small y b hy
+  have w:=small z c hz
+  omega
+end Spread77
+end
+
+-- phase77/five/Glue77.lean
+section
+namespace Glue77
+open Payers77
+set_option maxHeartbeats 1000000
+
+-- Smallest total size of a cut for 0, 1, 2, 3 minority sites on disjoint Q6.
+def profile (l : Nat) := if l=0 then 0 else if l=1 then 6 else if l=2 then 10 else if l=3 then 14 else 15
+theorem sumProfile (a b : Nat) : profile (a+b) ≤ profile a + profile b := by
+  by_cases sa:a≤3
+  · by_cases sb:b≤3
+    · have t:∀c d:Fin 4, profile (c.val+d.val) ≤ profile c.val + profile d.val:=by
+        decide +kernel
+      exact t ⟨a,by omega⟩ ⟨b,by omega⟩
+    · have t:profile b=15:=by simp [profile, show b≠0 by omega,show b≠1 by omega,
+        show b≠2 by omega,show b≠3 by omega]
+      rw [t]
+      have u:profile (a+b)=15:=by simp [profile, show a+b≠0 by omega,show a+b≠1 by omega,
+        show a+b≠2 by omega,show a+b≠3 by omega]
+      omega
+  · have t:profile a=15:=by simp [profile, show a≠0 by omega,show a≠1 by omega,
+      show a≠2 by omega,show a≠3 by omega]
+    have u:profile (a+b)=15:=by simp [profile, show a+b≠0 by omega,show a+b≠1 by omega,
+      show a+b≠2 by omega,show a+b≠3 by omega]
+    omega
+
+-- Full-odd repair via the same square and vertex sums in eight dimensions.
+theorem full (r a D Q B C N S k g : Nat) (big : 683 ≤ g)
+    (delta : k+r=g+a) (odd : Q+3*k=2048)
+    (squareSum : D+2*B+2*C ≤ 7*(r+a)+2*N)
+    (vertexSum : 10*r ≤ S+Q+C) (edgeSum : S+N=7*r+B) :
+    D+2 ≤ 7*r+a := by omega
+
+theorem noEven (x y : Instance) (l disc g ordinary dij : Nat)
+    (big : 683 ≤ g) (shares : ordinary ≤ 4*133+3)
+    (planar : g+dij ≤ ordinary+3*64)
+    (cut : profile l ≤ disc) (cap : disc ≤ 6+x.a+y.a)
+    (even : 64 ≤ dij+6+x.a+y.a+l) : False := by
+  have a:=x.fourAdds
+  have b:=y.fourAdds
+  unfold profile at cut
+  repeat' first | omega | split at cut
+
+-- Drop the higher weighted cost on the six shared directions.
+structure Weight (A l disc r a D : Nat) where
+  commonR : Nat
+  commonA : Nat
+  dropped : Nat
+  isop : profile l ≤ disc
+  common : disc ≤ commonR + commonA
+  rc : commonR ≤ 6
+  ac : commonA ≤ A
+  expensive : 7*commonR+commonA ≤ 2*dropped
+  repair : 7*r+a+dropped ≤ 42 + A + 7*l
+  bound : D+2 ≤ 7*r+a
+
+theorem maximum (A l disc r a D : Nat) (p : Weight A l disc r a D) (small : A ≤ 8) :
+    D ≤ 44+A := by
+  obtain ⟨u,v,t,i,c,f,g,h,j,k⟩:=p
+  unfold profile at i
+  repeat' first | omega | split at i
+
+theorem noPair (x y : Instance) (l disc r a D : Nat) (p : Weight (x.a+y.a) l disc r a D)
+    (lo : 53 ≤ D) : False := by
+  have u:=x.fourAdds
+  have v:=y.fourAdds
+  have w:=maximum _ _ _ _ _ _ p (by omega)
+  omega
+
+-- Alternatively drop the higher number of edits on the shared directions.
+theorem noPairDistance (x y : Instance) (l disc r a dropped : Nat)
+    (cut : profile l ≤ disc) (cap : disc ≤ 6+x.a+y.a)
+    (large : disc ≤ 2*dropped)
+    (stitch : r+a+dropped ≤ 6+x.a+y.a+l)
+    (removed : r ≤ 6+l) (odd : a+1 ≤ r) (distance : 13 ≤ r+a) : False := by
+  have u:=x.fourAdds
+  have v:=y.fourAdds
+  unfold profile at cut
+  repeat' first | omega | split at cut
+end Glue77
+end
+
+-- phase78/glue/Shared78.lean
+section
+namespace Shared78
+open Core75 Fold75 Bound75 Repair75
+def common (i j : Axis) := axes.filter fun a => a≠i ∧ a≠j
+def part (L : List Axis) (E : Lab) :=
+  total L (fun a => total (Edge76.lower a) (fun x => (E x a).toNat))
+def diff (g h : Graph) : Lab := fun x a => on g x a ^^ on h x a
+def slope (f : Nat → Bool) : Lab := fun x a => f x ^^ f (step x a)
+def volume (f : Nat → Bool) := total V (fun x => (f x).toNat)
+def potential (i j : Axis) (E : Lab) (f : Nat → Bool) :=
+  ∀ x∈V, ∀a∈common i j, E x a = slope f x a
+def allOdd (h : Graph) := ∀x∈V, ∀a b : Axis, a≠b → even (shape (on h) a b x)=false
+def distance (g h : Graph) := delta g h + delta h g
+def Shrink := ∀ (i j : Axis), i≠j → ∀ f : Nat → Bool,
+  part (common i j) (slope f) ≤ 14 →
+  ∃ t, potential i j (slope f) t ∧ Glue77.profile (volume t) ≤ part (common i j) (slope f)
+def NoEven := ∀ (g r h : Graph) (i j : Axis), i≠j → free g → 683≤edgeCount g →
+  oddShores r i → delta r g=3 → distance g h ≤ 17 →
+  (∀x∈V, even (shape (on h) i j x)=true) → False
+def FullLimit := ∀h:Graph, allOdd h → edgeCount h≤682
+end Shared78
+end
+
+-- phase78/glue/Integrate78.lean
+section
+namespace Shared78
+open Core75 Fold75 Bound75 Repair75
+set_option maxHeartbeats 900000
+
+@[simp] theorem memCommon (i j a : Axis) : a∈common i j ↔ a≠i ∧ a≠j := by
+  simp [common,Sites75.member]
+
+def extend (E : Lab) (f : Nat → Bool) (a : Axis) (x : Nat) :=
+  if x.testBit a.val then f (step x a) ^^ E x a else f x
+
+theorem along (E : Lab) (st : steady E) (f : Nat → Bool) (a : Axis) (x : Nat) :
+    E x a = slope (extend E f a) x a := by
+  simp only [slope,extend,Edge76.bit,twice,st x a]
+  cases x.testBit a.val <;> cases f x <;> cases f (step x a) <;> cases E x a <;> rfl
+
+theorem across (E : Lab) (f : Nat → Bool) (a b : Axis) (x : Nat) (ne:a≠b)
+    (flat:even (shape E a b x)=true)
+    (base:E x b=slope f x b) (up:E (step x a) b=slope f (step x a) b) :
+    E x b=slope (extend E f a) x b := by
+  have h:∀n m u v w z : Bool,
+    even (u,v,w,z)=true → z=(n ^^ m) → w=((n ^^ u) ^^ (m ^^ v)):=by decide +kernel
+  simp only [slope,extend,Edge76.stay x b a (Ne.symm ne),commute x b a]
+  cases x.testBit a.val
+  · exact base
+  · exact h _ _ _ _ _ _ flat up
+
+def closed (E : Lab) (L : List Axis) :=
+  ∀x∈V, ∀a∈L, ∀b∈L, a≠b → even (shape E a b x)=true
+
+theorem integrate (E : Lab) (st:steady E) (L:List Axis) (f:closed E L) :
+    ∃t,∀x∈V,∀a∈L,E x a=slope t x a:=by
+  induction L with
+  | nil=>exact ⟨fun _ => false, by simp⟩
+  | cons a L ih=>
+    obtain ⟨t,h⟩:=ih (by
+      intro x hx c hc b hb cb
+      exact f x hx c (by simp [hc]) b (by simp [hb]) cb)
+    refine ⟨extend E t a,?_⟩
+    intro x hx b hb
+    by_cases eq:a=b
+    · subst b; exact along E st t a x
+    have v:b∈L:=by simpa [Ne.symm eq] using hb
+    exact across E t a b x eq (f x hx a (by simp) b hb eq)
+      (h x hx b v) (h _ (small x a hx) b v)
+
+theorem discrepancy (r s:Graph) (i j:Axis) (u:oddShores r i) (v:oddShores s j) :
+    ∃t,potential i j (diff r s) t:=by
+  apply integrate
+  · intro x a; simp [diff,same]
+  intro x hx a ha b hb ne
+  simp only [memCommon] at ha hb
+  have t:∀a b c d w x y z:Bool,even (a,b,c,d)=false → even (w,x,y,z)=false →
+      even (a ^^ w,b ^^ x,c ^^ y,d ^^ z)=true:=by decide +kernel
+  exact t _ _ _ _ _ _ _ _ (u x (List.mem_range.mp hx) a b ne ha.1 hb.1) (v x (List.mem_range.mp hx) a b ne ha.2 hb.2)
+end Shared78
+end
+
+-- phase78/glue/Uniform78.lean
+section
+namespace Shared78
+open Core75 Fold75 Bound75 Repair75
+set_option maxRecDepth 6800
+set_option maxHeartbeats 1300000
+
+theorem sym (h:Graph)(a b:Axis)(x:Nat):
+    even (shape (on h) a b x)=even (shape (on h) b a x):=by
+  have w:∀p q r s:Bool,even (p,q,r,s)=even (r,s,p,q):=by decide +kernel
+  exact w _ _ _ _
+theorem alongPlane (h:Graph)(a b:Axis)(x:Nat):
+    even (shape (on h) a b (step x a))=even (shape (on h) a b x):=by
+  have w:∀p q r s:Bool,even (p,q,r,s)=even (p,q,s,r):=by decide +kernel
+  simp only [shape,same,twice,commute x a b]
+  exact w _ _ _ _
+
+theorem sides (h:Graph)(i j:Axis)(ne:i≠j)(u:oddShores h i)(v:oddShores h j)
+    (x:Nat)(hx:x∈V)(k:Axis):
+    even (shape (on h) i j (step x k))=even (shape (on h) i j x):=by
+  by_cases a:k=i
+  · subst k;exact alongPlane _ _ _ _
+  by_cases b:k=j
+  · subst k;rw [sym,alongPlane,sym]
+  have t:∀p q r s:Bool,even (p,q,r,s)=false → q= (!(p ^^ r ^^ s)):=by decide +kernel
+  have s (z:Nat)(hz:z∈V)(l m:Axis)(lk:l≠k)(lm:l≠m)(km:k≠m)(o:oddShores h m):
+      on h (step z k) l= (!(on h z l ^^ on h z k ^^ on h (step z l) k)) :=
+    t _ _ _ _ (o _ (List.mem_range.mp hz) _ _ lk lm km)
+  have c(z:Nat)(hz:z∈V):=s z hz i j (Ne.symm a) ne b v
+  have d(z:Nat)(hz:z∈V):=s z hz j i (Ne.symm b) (Ne.symm ne) a u
+  simp only [shape, commute x k j,commute x k i,c x hx,c _ (small x j hx),
+    d x hx,d _ (small x i hx),commute x j i]
+  have w:∀p q r s a b c d:Bool,
+    even (!(p ^^ a ^^ b),!(q ^^ c ^^ d),!(r ^^ a ^^ c),!(s ^^ b ^^ d))=
+    even (p,q,r,s):=by decide +kernel
+  exact w _ _ _ _ _ _ _ _
+
+theorem descent : ∀x:Fin 256, x.val=0 ∨ ∃i:Axis,step x.val i<x.val:=by
+  have p:∀x:Fin 256,x.val=0 ∨ axes.any (fun i=>step x.val i<x.val)=true:=by decide +kernel
+  intro x
+  rcases p x with z|d
+  · exact .inl z
+  obtain ⟨i,_,h⟩:= List.any_eq_true.mp d
+  exact .inr ⟨i,of_decide_eq_true h⟩
+
+theorem constantOn (f:Nat→Bool)(st:∀x∈V,∀i:Axis,f (step x i)=f x)
+    (x:Nat)(hx:x∈V):f x=f 0:=by
+  induction x using Nat.strongRecOn with
+  | ind n ih =>
+    rcases descent ⟨n,List.mem_range.mp hx⟩ with e|⟨i,v⟩
+    · change n=0 at e;subst n;rfl
+    · exact (st _ hx i).symm.trans (ih _ v (small _ i hx))
+
+theorem uniform (h:Graph)(i j:Axis)(ij:i≠j)(u:oddShores h i)(v:oddShores h j):
+    allOdd h ∨ (∀x∈V,even (shape (on h) i j x)=true):=by
+  have t:=constantOn (fun x=>even (shape (on h) i j x)) (sides h i j ij u v)
+  cases w:even (shape (on h) i j 0)
+  · left;intro x hx a b ab
+    have l:=List.mem_range.mp hx
+    have z:= (t x hx).trans w
+    by_cases e:a=i
+    · subst a
+      by_cases f:b=j
+      · subst b;exact z
+      · exact v x l i b ab ij f
+    by_cases f:b=i
+    · subst b
+      by_cases g:a=j
+      · subst a;rw [sym];exact z
+      · exact v x l a i ab g ij
+    exact u x l a b ab e f
+  · exact .inr (fun x hx=>(t x hx).trans w)
+end Shared78
+end
+
+-- phase78/glue/Stitch78.lean
+section
+namespace Shared78
+open Core75 Fold75 Bound75 Repair75
+set_option maxRecDepth 5600
+set_option maxHeartbeats 1000000
+
+def joined (r s : Graph)(j : Axis)(f : Nat → Bool) : Lab := fun x a =>
+  if a=j then on r x a ^^ slope f x a else on s x a
+def stitch (r s : Graph)(j : Axis)(f : Nat → Bool) : Graph :=fun n=>
+  joined r s j f (n/8) ⟨n%8,by omega⟩
+
+theorem steadyJoin (r s:Graph)(j:Axis)(f:Nat → Bool) :steady (joined r s j f):=by
+  intro x a
+  simp only [joined,same,slope,twice,Bool.xor_comm]
+theorem stitched (r s:Graph)(j:Axis)(f:Nat → Bool)(x:Nat)(i:Axis) :
+    on (stitch r s j f) x i=joined r s j f x i:=by
+  have hi:=i.isLt
+  have t:addr x i / 8=min x (step x i):=by unfold addr;omega
+  have u:(⟨addr x i %8,by omega⟩:Axis)=i:=by apply Fin.ext;unfold addr;dsimp;omega
+  change joined r s j f (addr x i /8) ⟨addr x i%8,_⟩=_
+  rw [t,u]
+  by_cases p:x≤step x i
+  · rw [Nat.min_eq_left p]
+  · rw [Nat.min_eq_right (by omega)];exact steadyJoin _ _ _ _ _ _
+
+theorem joinedR (r s:Graph)(i j:Axis)(f:Nat → Bool)(z:potential i j (diff r s) f)
+    (x:Nat)(hx:x∈V)(a:Axis)(ai:a≠i):
+    on (stitch r s j f) x a=(on r x a ^^ slope f x a):=by
+  rw [stitched,joined]
+  by_cases aj:a=j
+  · rw [if_pos aj]
+  · rw [if_neg aj,←z x hx a (memCommon i j a|>.mpr ⟨ai,aj⟩)]
+    unfold diff
+    cases on r x a <;>cases on s x a <;>rfl
+
+theorem shores (r s:Graph)(i j:Axis)(f:Nat → Bool)(z:potential i j (diff r s) f)
+    (u:oddShores r i)(v:oddShores s j):
+    oddShores (stitch r s j f) i ∧ oddShores (stitch r s j f) j:=by
+  constructor
+  · intro x h a b ne ai bi
+    have hx:x∈V:=List.mem_range.mpr h
+    have q:=joinedR r s i j f z
+    have p:∀a b c d x y u v:Bool,
+      even (a ^^ (x ^^ y),b ^^ (u ^^ v),c ^^ (x ^^ u),d ^^ (y ^^ v))=
+      even (a,b,c,d):=by decide +kernel
+    simp only [shape,q x hx a ai,q _ (small x b hx) a ai,q x hx b bi,
+      q _ (small x a hx) b bi,slope,commute x b a,p]
+    exact u x h a b ne ai bi
+  · intro x h a b ne aj bj
+    simp only [shape,stitched,joined,if_neg aj,if_neg bj]
+    exact v x h a b ne aj bj
+end Shared78
+end
+
+-- phase78/glue/Loss78.lean
+section
+namespace Shared78
+open Core75 Fold75 Bound75 Repair75
+set_option maxHeartbeats 900000
+
+theorem commC (i j:Axis):common i j=common j i:=by simp [common,and_comm]
+theorem eqC (i j:Axis)(E F:Lab)(p:∀x∈V,∀a∈common i j,E x a=F x a):
+    part (common i j) E=part (common i j) F:=by
+  apply totalCong;intro a ha;apply totalCong;intro x hx;rw [p x (List.mem_filter.mp hx).1 a ha]
+theorem leAll (i j:Axis)(E:Lab): part (common i j) E≤part axes E:=by
+  unfold part common;rw [filtered];apply totalLe;intro a _
+  split <;>omega
+theorem distEq (g h:Graph):part axes (diff g h)=distance g h:=by
+  unfold part diff distance delta edgeCount
+  rw [←add];apply totalCong;intro a _
+  rw [←add];apply totalCong;intro x _
+  change (_ ^^ _).toNat=(on h x a && !on g x a).toNat+(on g x a && !on h x a).toNat
+  cases on g x a <;>cases on h x a <;>rfl
+
+theorem triangle (r s g:Graph)(L:List Axis):
+    part L (diff r s) ≤ part L (diff g r)+part L (diff g s):=by
+  unfold part diff
+  rw [←add];apply totalLe;intro a _
+  rw [←add];apply totalLe;intro x _
+  cases on r x a <;>cases on s x a <;>cases on g x a <;>decide
+
+theorem slopeLe (f:Nat→Bool)(j:Axis):
+    total (Edge76.lower j) (fun x=>(slope f x j).toNat) ≤ volume f:=by
+  let p:=fun x:Nat=>if !x.testBit j.val then (slope f x j).toNat else 0
+  unfold Edge76.lower;rw [filtered];change total V p≤volume f
+  have h(x:Nat):p x+p (step x j)≤(f x).toNat+(f (step x j)).toNat:=by
+    simp only [p,Edge76.bit,slope,twice]
+    cases x.testBit j.val <;>cases f x <;>cases f (step x j) <;>decide
+  have t:=totalLe V _ _ (fun x _=>h x)
+  rw [add,add,repeatSum p j,repeatSum (fun x=>(f x).toNat) j] at t
+  unfold volume;omega
+
+def cmp (m:Bool→Bool→Bool)(g h:Graph):Lab:=fun x a=>m (on g x a) (on h x a)
+theorem loss (m:Bool→Bool→Bool)(g r s:Graph)(i j:Axis)(f:Nat→Bool):
+    part axes (cmp m g (stitch r s j f))+part (common i j) (cmp m g r) ≤
+    part axes (cmp m g r)+part axes (cmp m g s)+volume f:=by
+  let w:=fun p:Graph=>fun a:Axis=>total (Edge76.lower a) (fun x=>(cmp m g p x a).toNat)
+  have one (a:Axis)(ne:a≠j):w (stitch r s j f) a=w s a:=by
+    unfold w cmp;simp only [stitched,joined,if_neg ne]
+  have two:w (stitch r s j f) j≤w r j+volume f:=by
+    have point(x:Nat):(cmp m g (stitch r s j f) x j).toNat ≤
+        (cmp m g r x j).toNat + (slope f x j).toNat:=by
+      simp only [cmp,stitched,joined,↓reduceIte]
+      cases slope f x j
+      · simp
+      · have t:=Bool.toNat_le (m (on g x j) (on r x j ^^ true))
+        simp only [Bool.toNat_true];omega
+    have t:=totalLe (Edge76.lower j) _ _ (fun x _=>point x)
+    rw [add] at t
+    have a:=slopeLe f j
+    unfold w;omega
+  have point(a:Axis):w (stitch r s j f) a+(if decide (a≠i ∧ a≠j) then w r a else 0)
+      ≤ w r a+w s a+(if a=j then volume f else 0):=by
+    by_cases eq:a=j
+    · subst a;simp;omega
+    · rw [one a eq];split <;>omega
+  have t:=totalLe axes _ _ (fun a _=>point a)
+  simp only [add,pick axes Sites75.nodup,if_pos (Sites75.member j)] at t
+  unfold part common;rw [filtered];exact t
+
+theorem cost (g r s:Graph)(i j:Axis)(f:Nat→Bool):
+    distance g (stitch r s j f)+part (common i j) (diff g r) ≤ distance g r+distance g s+volume f := by
+  have w:=loss Bool.xor g r s i j f
+  change part axes (diff g _)+part (common i j) (diff g r)≤part axes (diff g r)+part axes (diff g s)+_ at w
+  simpa only [distEq] using w
+
+theorem outCost (g r s:Graph)(i j:Axis)(f:Nat→Bool):
+    delta (stitch r s j f) g ≤ delta r g+delta s g+volume f := by
+  have w:=loss (fun a b=>a && !b) g r s i j f
+  change delta (stitch r s j f) g + _ ≤ delta r g+delta s g+volume f at w
+  omega
+end Shared78
+end
+
+-- phase78/glue/Distance78.lean
+section
+namespace Shared78
+open Core75 Fold75 Bound75 Repair75
+set_option maxRecDepth 5800
+set_option maxHeartbeats 1100000
+
+def Repair3 (g r:Graph)(i:Axis):=agrees g r i ∧ oddShores r i ∧ delta r g=3
+
+theorem oriented (cut:Shrink)(evenOff:NoEven)(oddLimit:FullLimit)
+    (g r s:Graph)(sq:free g)(big:683≤edgeCount g)
+    (i j:Axis)(ne:i≠j)(u:Repair3 g r i)(v:Repair3 g s j)
+    (ord:part (common i j) (diff g s) ≤ part (common i j) (diff g r)):
+    ∃h,allOdd h ∧ distance g h≤12:=by
+  have d₁:distance g r≤7:=by
+    have t:=Five77.fourAdditions _ _ sq big i u.1 u.2.1 u.2.2
+    unfold distance;rw [u.2.2];omega
+  have d₂:distance g s≤7:=by
+    have t:=Five77.fourAdditions _ _ sq big j v.1 v.2.1 v.2.2
+    unfold distance;rw [v.2.2];omega
+  let disc:=part (common i j) (diff r s)
+  let dropped:=part (common i j) (diff g r)
+  have t:=triangle r s g (common i j)
+  have v₁:=leAll i j (diff g r)
+  rw [distEq] at v₁
+  have v₂:=leAll i j (diff g s)
+  rw [distEq] at v₂
+  have cap:disc≤14:=by unfold disc;omega
+  have bigDrop:disc≤2*dropped:=by unfold dropped disc;omega
+  obtain ⟨w,hw⟩:=discrepancy _ _ _ _ u.2.1 v.2.1
+  have c:disc=part (common i j) (slope w):=eqC _ _ _ _ hw
+  obtain ⟨f,hf,smallCut⟩:=cut i j ne w (c ▸ cap)
+  rw [←c] at smallCut
+  have pot:potential i j (diff r s) f:=fun x hx a ha=>(hw _ hx _ ha).trans (hf _ hx _ ha)
+  let h:=stitch r s j f
+  have b:=cost g r s i j f
+  change distance g h+dropped≤_ at b
+  have sh:=shores r s i j f pot u.2.1 v.2.1
+  have little:volume f=0 ∨ volume f+2≤dropped:=by
+    unfold Glue77.profile at smallCut
+    repeat' first | omega | split at smallCut
+  have D:distance g h≤14:=by omega
+  have hO:allOdd h:=by
+    rcases uniform h i j ne sh.1 sh.2 with yes|no
+    · exact yes
+    · exact (evenOff g r h i j ne sq big u.2.1 u.2.2 (by omega) no).elim
+  refine ⟨h,hO,?_⟩
+  rcases little with zero|pos
+  · have R:=outCost g r s i j f
+    change delta h g≤_ at R
+    rw [u.2.2,v.2.2,zero] at R
+    have lim:=oddLimit _ hO
+    have e:=difference g h
+    unfold distance;omega
+  · omega
+
+theorem glued (cut:Shrink)(evenOff:NoEven)(oddLimit:FullLimit)
+    (g r s:Graph)(sq:free g)(big:683≤edgeCount g)
+    (i j:Axis)(ne:i≠j)(u:Repair3 g r i)(v:Repair3 g s j):
+    ∃h,allOdd h ∧ distance g h≤12:=by
+  by_cases t:part (common i j) (diff g s)≤part (common i j) (diff g r)
+  · exact oriented cut evenOff oddLimit g r s sq big i j ne u v t
+  · apply oriented cut evenOff oddLimit g s r sq big j i (Ne.symm ne) v u
+    rw [commC];omega
+
+theorem uniqueAxis (cut:Shrink)(evenOff:NoEven)(oddLimit:FullLimit)
+    (g r s:Graph)(sq:free g)(big:683≤edgeCount g)
+    (prior:∀h,allOdd h → 13≤distance g h)
+    (i j:Axis)(u:Repair3 g r i)(v:Repair3 g s j):i=j:=by
+  by_cases ne:i=j
+  · exact ne
+  obtain ⟨h,ho,d⟩:=glued cut evenOff oddLimit g r s sq big i j ne u v
+  have t:=prior _ ho
+  omega
+end Shared78
+end
+
+-- phase78/Common78.lean
+section
+namespace Common78
+open Shared78 Core75 Fold75 Degree75 Bound75 Repair75
+set_option maxHeartbeats 1000000
+set_option maxRecDepth 5000
+theorem full :FullLimit:=by
+  intro h o
+  have sq:free h:=by
+    intro x hx a b ab p
+    have f:=o x (List.mem_range.mpr hx) a b ab
+    simp [even,shape,p.1,p.2.1,p.2.2.1,p.2.2.2] at f
+  exact twoOdd h sq 0 (fun x v a b t _ _=>o x (List.mem_range.mpr v) a b t)
+theorem size (i j:Axis)(ne:i≠j):(common i j).length=6:=by
+  have q:∀a b:Axis,a≠b→(common a b).length=6:=by decide +kernel
+  exact q i j ne
+theorem split (i j:Axis)(ne:i≠j)(f:Axis→Nat):
+    total (common i j) f+f i+f j=total axes f:=by
+  have m:=totalCong axes _ _ (fun a _=>show
+    (if decide (a≠i ∧ a≠j) then f a else 0)+(if a=i then f a else 0)+(if a=j then f a else 0)=f a by
+    by_cases x:a=i <;>by_cases y:a=j <;> simp [x,y,ne,Ne.symm ne])
+  unfold common;rw [filtered]
+  simp only [add,pick axes Sites75.nodup,if_pos (Sites75.member _)] at m
+  exact m
+theorem vertex (L:List Axis)(hn:L.length=6)(f:Axis→Bool):
+    6*total L (fun a=>(f a).toNat)≤4+total L (fun a=>total L (fun b=>equal (f a) (f b))):=by
+  let u:=total L (fun a=>(f a).toNat)
+  let n:=total L (fun a=>(!f a).toNat)
+  have w:u+n=6:=by
+    unfold u n;rw [←add]
+    have a(x:Axis):(f x).toNat+(!f x).toNat=1:=by cases f x <;>rfl
+    simp [a,const,hn]
+  have t (a:Axis):total L (fun b=>equal (f a) (f b))=u*(f a).toNat+n*(!f a).toNat:=by
+    cases e:f a
+    · simp [n,equal]
+    · simp [u,equal]
+  simp only [t,add,scale]
+  change 6*u≤4+(u*u+n*n)
+  have b:∀x:Fin 7,6*x.val≤4+(x.val*x.val+(6-x.val)*(6-x.val)):=by decide +kernel
+  rw [show n=6-u by omega]
+  exact b ⟨u,by omega⟩
+theorem oddPair (g:Graph)(a b:Axis)(o:∀x∈V,even (shape (on g) a b x)=false):
+    eqs (on g) a b=128:=by
+  have w:∀u v s t:Bool,even (u,v,s,t)=false→corners equal (u,v,s,t)=2:=by decide +kernel
+  have d:=around (on g) (same g) a b equal
+  have m:census (on g) a b (corners equal)=512:=by
+    unfold census
+    have p(x:Nat)(v:x∈V):corners equal (shape (on g) a b x)=2:=w _ _ _ _ (o x v)
+    rw [totalCong _ _ _ p,const,vLen]
+  change _=4*eqs (on g) a b at d
+  omega
+theorem commonCost (g:Graph)(i j:Axis)(ne:i≠j)(odd:oddShores g i):
+    total (common i j) (dir (on g))≤1066:=by
+  let L:=common i j
+  have z:L.length=6:=size i j ne
+  have mem(a:Axis)(q:a∈L):a≠i:=by
+    have b:decide (a≠i∧a≠j)=true:=(List.mem_filter.mp q).2
+    exact (of_decide_eq_true b).1
+  have b(a:Axis)(u:a∈L):total L (eqs (on g) a)=896:=by
+    have c(d:Axis)(v:d∈L):eqs (on g) a d=128+(if d=a then 128 else 0):=by
+      by_cases t:d=a
+      · subst d;simp [eqs,equal,const,vLen]
+      rw [if_neg t,Nat.add_zero]
+      exact oddPair g a d (fun x hx=>odd x (List.mem_range.mp hx) a d (Ne.symm t) (mem a u) (mem d v))
+    have nd:L.Nodup:=List.filter_sublist.nodup Sites75.nodup
+    rw [totalCong _ _ _ c, add,const,z,pick L nd a (fun _=>128),if_pos u]
+  let f:=fun (x:Nat)(a b:Axis)=>equal (on g x a) (on g x b)
+  have r(a:Axis):total V (fun x=>total L (f x a))=total L (eqs (on g) a):=swapTotals _ _ _
+  have q:=totalLe V _ _ (fun x _=>vertex L z (on g x))
+  simp only [scale,add,const,vLen] at q
+  rw [swapTotals V L,swapTotals V L] at q
+  change 6*total L (dir (on g))≤256*4+total L (fun a=>total V (fun x=>total L (f x a))) at q
+  simp only [r] at q
+  rw [totalCong _ _ _ b,const,z] at q
+  change total L (dir (on g))≤1066
+  omega
+end Common78
+end
+
+-- phase78/Orbit78.lean
+section
+namespace Orbit78
+open Core75 Degree75 Shared78
+set_option maxHeartbeats 650000
+set_option maxRecDepth 4800
+def walk :List Axis→(Nat→Nat)→Nat→Nat
+  | [],w,x=>w x
+  | a::l,w,x=>walk l w x+walk l w (step x a)
+
+theorem shift (l:List Axis)(w:Nat→Nat)(x:Nat)(a:Axis):
+    walk l (fun y=>w (step y a)) x=walk l w (step x a):=by
+  induction l generalizing x with
+  | nil=>rfl
+  | cons b l ih=>simp only [walk,ih,commute x b a]
+theorem invariant (l:List Axis)(w:Nat→Nat)(x:Nat)(a:Axis)(h:a∈l):
+    walk l w (step x a)=walk l w x:=by
+  induction l generalizing x with
+  | nil=>simp at h
+  | cons b l ih=>
+    rcases List.mem_cons.mp h with e|e
+    · subst b;simp only [walk,twice];omega
+    simp only [walk,commute x a b,ih _ e]
+
+theorem uniform (l:List Axis)(u x:Nat):walk l (fun _=>u) x=2^l.length*u:=by
+  induction l generalizing x with
+  | nil=>simp [walk]
+  | cons _ _ ih=>simp only [walk,ih,List.length_cons,Nat.pow_succ,Nat.mul_two,Nat.add_mul]
+theorem mix (l:List Axis)(f g:Nat→Nat)(x:Nat):
+    walk l (fun y=>f y+g y) x=walk l f x+walk l g x:=by
+  induction l generalizing x with
+  | nil=>rfl
+  | cons _ _ ih=>simp only [walk,ih];omega
+theorem mono (l:List Axis)(f g:Nat→Nat)(bound:∀x,f x≤g x)(x:Nat):walk l f x≤walk l g x:=by
+  induction l generalizing x with
+  | nil=>exact bound x
+  | cons _ _ ih=>exact Nat.add_le_add (ih _) (ih _)
+theorem act (l:List Axis)(f g:Nat→Nat)(ok:∀x∈V,f x=g x)(x:Nat)(h:x∈V):walk l f x=walk l g x:=by
+  induction l generalizing x with
+  | nil=>exact ok x h
+  | cons a _ ih=>simp only [walk,ih _ h,ih _ (small x a h)]
+theorem times (l:List Axis)(f:Nat→Nat):
+    total V (walk l f)=2^l.length*total V f:=by
+  induction l with
+  | nil=>simp [walk]
+  | cons a l ih=>
+    change total V (fun x=>walk l f x+walk l f (step x a))=_
+    rw [add,repeatSum,ih,List.length_cons,Nat.pow_succ,Nat.mul_right_comm,Nat.mul_two]
+theorem commuteSum (l:List Axis)(f:Nat→Nat→Nat)(x:Nat):
+    walk l (fun w=>total V (fun y=>f y w)) x=total V (fun y=>walk l (f y) x):=by
+  induction l generalizing x with
+  | nil=>rfl
+  | cons a l ih=>simp only [walk,ih,add]
+def item (y u x:Nat):=if x=y then u else 0
+theorem gap (l:List Axis)(a:Axis)(h:a∉l)(x y u:Nat)(ne:x.testBit a.val≠y.testBit a.val):
+    walk l (item y u) x=0:=by
+  induction l generalizing x with
+  | nil=>simp [walk,item,show x≠y from fun c=>ne (by rw [c])]
+  | cons b l ih=>
+    have v:a∉l:=fun e=>h (List.mem_cons_of_mem _ e)
+    have t:b≠a:=fun e=>h (by simp [e])
+    have m:(step x b).testBit a.val≠y.testBit a.val:=by rw [Edge76.stay x b a t];exact ne
+    rw [walk,ih v _ ne,ih v _ m]
+theorem once (l:List Axis)(nd:l.Nodup)(x y u:Nat):walk l (item y u) x≤u:=by
+  induction l generalizing x with
+  | nil=>unfold walk item;split <;>omega
+  | cons a l ih=>
+    obtain ⟨v,n⟩:=List.nodup_cons.mp nd
+    by_cases c:x.testBit a.val=y.testBit a.val
+    · have m:(step x a).testBit a.val≠y.testBit a.val:=by rw [Edge76.bit,c];simp
+      rw [walk,gap l a v _ _ _ m,Nat.add_zero];exact ih n x
+    rw [walk,gap l a v _ _ _ c,Nat.zero_add];exact ih n _
+theorem limited (l:List Axis)(nd:l.Nodup)(x:Nat)(h:x∈V)(f:Nat→Nat):walk l f x≤total V f:=by
+  have un(y:Nat)(v:y∈V):f y=total V (fun t=>item t (f t) y):=by
+    simp only [item,eq_comm (a:=y),pick V List.nodup_range,if_pos v]
+  rw [act l _ _ un x h,commuteSum l (fun t=>item t (f t))]
+  exact totalLe _ _ _ (fun y _=>once l nd x y _)
+end Orbit78
+end
+
+-- phase78/Price78.lean
+section
+namespace Price78
+set_option maxRecDepth 11500
+set_option maxHeartbeats 5000000
+def table : Nat→ List Nat
+  | 0=>[0,0]
+  | 1=>[0,1,0]
+  | 2=>[0,2,2,2,0]
+  | 3=>[0,3,4,5,4,5,4,3,0]
+  | 4=>[0,4,6,8,8,10,10,10,8,10,10,10,8,8,6,4,0]
+  | 5=>[0,5,8,11,12,15,16,17,16,19,20,21,20,21,20,19,16,19,20,21,20,21,20,19,16,17,16,15,12,11,8,5,0]
+  | 6=>[0,6,10,14,16,20,22,24,24,28,30,32,32,34,34,34,32,36,38,40,40,42,42,42,40,42,42,42,40,40,38,36,32,36,38,40,40,42,42,42,40,42,42,42,40,40,38,36,32,34,34,34,32,32,30,28,24,24,22,20,16,14,10,6,0]
+  | _=>[]
+def p (n u:Nat):=(table n)[u]?.getD 0
+theorem recurrence (n a b:Nat)(six:n<6)(a0:a≤2^n)(b0:b≤2^n):
+    p (n+1) (a+b)≤p n a+p n b+(a-b)+(b-a):=by
+  have k:∀d:Fin 6,∀u v:Fin (2^d.val+1),
+     p (d.val+1) (u.val+v.val)≤p d.val u.val+p d.val v.val+(u.val-v.val)+(v.val-u.val):=by decide +kernel
+  exact k ⟨n,six⟩ ⟨a,Nat.lt_succ_of_le a0⟩ ⟨b,Nat.lt_succ_of_le b0⟩
+theorem small (u:Nat)(s:u≤64)(b:p 6 u ≤ 14):
+    let v:=min u (64-u)
+    14*v≤3*p 6 u ∧ (0<v→6≤p 6 u):=by
+  have k:∀x:Fin 65,p 6 x.val≤14 →
+     14*min x.val (64-x.val)≤3*p 6 x.val ∧ (0<min x.val (64-x.val)→6≤p 6 x.val):=by decide +kernel
+  exact k ⟨u,by omega⟩ b
+theorem medium (u:Nat)(s:u≤64)(b:p 6 u ≤ 26):
+    3*min u (64-u)≤p 6 u:=by
+  have k:∀x:Fin 65,p 6 x.val≤26 → 3*min x.val (64-x.val)≤p 6 x.val:=by decide +kernel
+  exact k ⟨u,by omega⟩ b
+end Price78
+end
+
+-- phase78/Boundary78.lean
+section
+namespace Boundary78
+open Core75 Degree75 Shared78 Orbit78
+set_option maxHeartbeats 900000
+set_option maxRecDepth 4900
+def ct (l:List Axis)(f:Nat→Bool):=walk l (fun y=>(f y).toNat)
+def rate (l:List Axis)(f:Nat→Bool)(y:Nat):=total l (fun i=>(slope f y i).toNat)
+def bd (l:List Axis)(f:Nat→Bool):=walk l (rate l f)
+theorem size (l:List Axis)(f:Nat→Bool)(x:Nat):ct l f x≤2^l.length:=by
+  have j:=mono l _ (fun _=>1) (fun y=>show (f y).toNat≤1 by cases f y <;>decide) x
+  rw [Orbit78.uniform,Nat.mul_one] at j
+  exact j
+theorem gap (l:List Axis)(f:Nat→Bool)(i:Axis)(x:Nat):
+    ct l f x≤ct l f (step x i)+walk l (fun y=>(slope f y i).toNat) x:=by
+  have h(y:Nat):(f y).toNat≤(f (step y i)).toNat+(slope f y i).toNat:=by
+    unfold slope;cases f y <;>cases f (step y i) <;>decide
+  have t:=mono l _ _ h x
+  rw [mix,shift l (fun y=>(f y).toNat)] at t
+  exact t
+theorem symmetric (l:List Axis)(f:Nat→Bool)(i:Axis)(x:Nat):
+    walk l (fun y=>(slope f y i).toNat) (step x i)=walk l (fun y=>(slope f y i).toNat) x:=by
+  rw [←shift]
+  simp only [slope,twice,Bool.xor_comm]
+theorem lower (l:List Axis)(f:Nat→Bool)(n:l.length≤6)(x:Nat):
+    2*Price78.p l.length (ct l f x)≤bd l f x:=by
+  induction l generalizing x with
+  | nil=>cases t:f x <;>simp [bd,ct,walk,t,Price78.p,Price78.table]
+  | cons a l ih=>
+    rw [List.length_cons] at n
+    have h:=ih (by omega) x
+    have j:=ih (by omega) (step x a)
+    have z:=gap l f a x
+    have b:=gap l f a (step x a)
+    rw [twice,symmetric] at b
+    let e:=fun y=>(slope f y a).toNat
+    have eq:rate (a::l) f=(fun y=>e y+rate l f y):=rfl
+    have s:bd (a::l) f x=bd l f x+bd l f (step x a)+2*walk l e x:=by
+      unfold bd;rw [walk,eq,mix,mix]
+      have v:walk l e (step x a)=walk l e x:=symmetric _ _ _ _
+      omega
+    have p:=Price78.recurrence l.length (ct l f x) (ct l f (step x a)) (by omega) (size _ _ _) (size _ _ _)
+    rw [s,List.length_cons]
+    change 2*Price78.p (l.length+1) (ct l f x+ct l f (step x a))≤_
+    unfold e
+    omega
+
+theorem double (l:List Axis)(f:Nat→Bool):total V (rate l f)=2*part l (slope f):=by
+  unfold rate part
+  rw [swapTotals,←scale]
+  apply totalCong;intro i _
+  unfold Edge76.lower;rw [filtered]
+  let p:=fun x=>if !x.testBit i.val then (slope f x i).toNat else 0
+  have q(x:Nat):(slope f x i).toNat=p x+p (step x i):=by
+    unfold p
+    rw [Edge76.bit]
+    cases x.testBit i.val <;>simp [slope,twice,Bool.xor_comm]
+  rw [totalCong _ _ _ (fun x _=>q x),add,repeatSum]
+  change _=2*total V p
+  omega
+end Boundary78
+end
+
+-- phase78/Shrink78.lean
+section
+namespace Shrink78
+open Core75 Degree75 Shared78 Orbit78 Boundary78
+set_option maxHeartbeats 700000
+set_option maxRecDepth 4200
+def select (l:List Axis)(f:Nat→Bool)(x:Nat):=if ct l f x≤32 then f x else !f x
+theorem stable (l:List Axis)(f:Nat→Bool)(a:Axis)(h:a∈l)(x:Nat):
+    slope f x a=slope (select l f) x a:=by
+  have q:ct l f (step x a)=ct l f x:=invariant l _ x a h
+  unfold slope select;rw [q]
+  by_cases t:ct l f x≤32
+  · simp [t]
+  simp only [if_neg t]
+  cases f x <;>cases f (step x a) <;>rfl
+theorem counted (l:List Axis)(f:Nat→Bool)(n:l.length=6)(x:Nat):
+    ct l (select l f) x=min (ct l f x) (64-ct l f x):=by
+  have z(k:List Axis)(p:∀a∈k,a∈l)(y:Nat):ct k (select l f) y=
+      if ct l f y≤32 then ct k f y else ct k (fun a=> !f a) y:=by
+    induction k generalizing y with
+    | nil=>
+      change (select l f y).toNat=if ct l f y≤32 then (f y).toNat else (!f y).toNat
+      unfold select;split <;>rfl
+    | cons a k ih=>
+      have h:ct l f (step y a)=ct l f y:=invariant l _ _ a (p _ (by simp))
+      have w:=ih (fun b hb=>p b (List.mem_cons_of_mem _ hb))
+      have r(f':Nat→Bool):ct (a::k) f' y=ct k f' y+ct k f' (step y a):=rfl
+      simp only [r,w,h];split <;>rfl
+  have j:ct l f x+ct l (fun a=> !f a) x=64:=by
+    unfold ct;rw [←mix]
+    have t(u:Nat):(f u).toNat+(!f u).toNat=1:=by cases f u <;>rfl
+    simp only [t,Orbit78.uniform,n]
+  rw [z l (fun _ h=>h) x]
+  split <;>omega
+theorem aggregate (l:List Axis)(nd:l.Nodup)(six:l.length=6)(f:Nat→Bool)
+    (a b:Nat)(c:∀u≤64,Price78.p 6 u≤part l (slope f) → a*min u (64-u)≤b*Price78.p 6 u):
+    a*volume (select l f)≤b*part l (slope f):=by
+  have bound(x:Nat)(hx:x∈V):2*(a*ct l (select l f) x)≤b*bd l f x:=by
+    have z:=Boundary78.lower l f (by omega) x
+    have u:=limited l nd x hx (rate l f)
+    rw [double] at u
+    change bd l f x≤_ at u
+    rw [six] at z
+    have s:=Boundary78.size l f x
+    rw [six]at s
+    have q:=c (ct l f x) s (by omega)
+    rw [←counted l f six x] at q
+    have e:=Nat.mul_le_mul_left b z
+    rw [Nat.mul_left_comm b 2] at e
+    omega
+  have v:=totalLe V _ _ bound
+  simp only [scale,ct,bd,times,six,double] at v
+  change 2*(a*(64*volume (select l f)))≤b*(64*(2*part l (slope f))) at v
+  rw [Nat.mul_left_comm a 64, Nat.mul_left_comm b 64,Nat.mul_left_comm b 2] at v
+  omega
+theorem general (i j:Axis)(ne:i≠j)(f:Nat→Bool)(q:part (common i j) (slope f)≤26):
+    ∃ t,potential i j (slope f) t ∧ Glue77.profile (volume t)≤part (common i j) (slope f) ∧
+      (volume t=0 ∨ 2*volume t+4≤part (common i j) (slope f)):=by
+  let L:=common i j
+  have nd:L.Nodup:=List.filter_sublist.nodup Sites75.nodup
+  have n:L.length=6:=Common78.size i j ne
+  refine ⟨select L f,fun x _ a p=>stable L f a p x,?_⟩
+  change part L _ ≤26 at q
+  change Glue77.profile (volume (select L f))≤part L _ ∧ (volume (select L f)=0 ∨ 2*volume (select L f)+4≤part L _)
+  have b:=aggregate L nd n f
+  by_cases sm:part L (slope f)≤14
+  · have h:=b 14 3 (fun u v e=>(Price78.small u v (by omega)).1)
+    by_cases m:part L (slope f)<6
+    · have w:=b 1 0 (fun u v e=>by have t:=(Price78.small u v (by omega)).2;omega)
+      have t:volume (select L f)=0:=by omega
+      simp [t,Glue77.profile]
+    unfold Glue77.profile;repeat' first | omega | split
+  have h:=b 3 1 (fun u v e=>by have p:=Price78.medium u v (by omega);omega)
+  unfold Glue77.profile;repeat' first | omega | split
+theorem shrink:Shrink:=by
+  intro i j ne f q
+  obtain ⟨t,a,b,_⟩:=general i j ne f (by omega)
+  exact ⟨t,a,b⟩
+end Shrink78
+end
+
+-- phase78/Join78.lean
+section
+namespace Join78
+open Shared78 Core75 Fold75 Degree75 Bound75 Repair75
+set_option maxHeartbeats 950000
+set_option maxRecDepth 4900
+def mass (u:Shape):=u.1.toNat+u.2.1.toNat+u.2.2.1.toNat+u.2.2.2.toNat
+theorem massSum (E:Lab)(i j:Axis):census E i j mass=2*dir E i+2*dir E j:=by
+  unfold census mass shape dir
+  simp only [add]
+  rw [repeatSum (fun x=>(E x i).toNat) j,repeatSum (fun x=>(E x j).toNat) i]
+  omega
+theorem low (g r:Graph)(i j:Axis)(ne:i≠j)(big:683≤edgeCount g)
+    (odd:oddShores r i)(few:delta r g=3):294≤dir (on g) i+dir (on g) j:=by
+  have h:=Common78.commonCost r i j ne odd
+  have b:=Common78.split i j ne (dir (on g))
+  have c:=Common78.split i j ne (dir (on (extras r g)))
+  have z(t:Graph):total axes (dir (on t))=2*edgeCount t:=countG _
+  rw [z] at b c
+  have f(i:Axis):dir (on g) i≤dir (on r) i+dir (on (extras r g)) i:=by
+    unfold dir;rw [←add];apply totalLe;intro x _
+    rw [Budget76.extra]
+    cases on g x i <;>cases on r x i <;>decide
+  have m:=totalLe (common i j) _ _ (fun a _=> f a)
+  rw [add]at m
+  unfold delta at few
+  omega
+theorem diffCount (g h:Graph):total axes (dir (diff g h))=2*distance g h:=by
+  have z(i:Axis):dir (diff g h) i= dir (on (extras g h)) i+dir (on (extras h g)) i:=by
+    unfold dir;rw [←add];apply totalCong;intro x _
+    simp only [diff,Budget76.extra];cases on g x i <;>cases on h x i <;>rfl
+  rw [totalCong _ _ _ (fun a _=>z a),add]
+  change totD _+totD _=_
+  rw [countG,countG];unfold distance delta;omega
+theorem noEven:NoEven:=by
+  intro g r h i j ne sq big odd few dist evenH
+  have t:=low g r i j ne big odd few
+  have key:∀a b c d u v w z:Bool,solid (a,b,c,d)=0 → even (u,v,w,z)=true →
+      mass (a,b,c,d)≤2+mass (a^^u,b^^v,c^^w,d^^z):=by decide +kernel
+  have p(x:Nat)(hx:x∈V):mass (shape (on g) i j x)≤2+mass (shape (diff g h) i j x):=
+      key _ _ _ _ _ _ _ _ (noSolid g sq i j ne x hx) (evenH x hx)
+  have u:=totalLe _ _ _ p
+  simp only [add,const,vLen]at u
+  change census (on g) i j mass≤256*2+census (diff g h) i j mass at u
+  rw [massSum,massSum]at u
+  have e:=Common78.split i j ne (dir (diff g h))
+  rw [diffCount]at e
+  omega
+end Join78
+end
+
+-- phase78/Unique78.lean
+section
+namespace Unique78
+open Shared78 Core75 Fold75 Bound75 Repair75
+theorem close (g r s:Graph)(sq:free g)(big:683≤edgeCount g)
+    (i j:Axis)(ne:i≠j)(u:Repair3 g r i)(v:Repair3 g s j):
+    ∃h,allOdd h ∧ distance g h≤12:=
+  glued Shrink78.shrink Join78.noEven Common78.full g r s sq big i j ne u v
+theorem unique (g r s:Graph)(sq:free g)(big:683≤edgeCount g)
+    (prior:∀h,allOdd h→13≤distance g h)
+    (i j:Axis)(u:Repair3 g r i)(v:Repair3 g s j):i=j:=
+  uniqueAxis Shrink78.shrink Join78.noEven Common78.full g r s sq big prior i j u v
+end Unique78
+end
+
+-- phase78/Fiber78.lean
+section
+namespace Fiber78
+open Core75 Degree75 Fold75 Orbit78
+set_option maxHeartbeats 700000
+set_option maxRecDepth 3900
+def weight (b:Bool)(f:Nat→Nat)(x:Nat):=if Sectors76.label x=b then f x else 0
+def sum (l:List Axis)(x:Nat)(b:Bool)(f:Nat→Nat):=walk l (weight b f) x
+theorem addW (l:List Axis)(x:Nat)(b:Bool)(f g:Nat→Nat):
+    sum l x b (fun y=>f y+g y)=sum l x b f+sum l x b g:=by
+  unfold sum;rw [←mix];congr 1;funext y;unfold weight;split <;>simp
+theorem turned (l:List Axis)(x:Nat)(b:Bool)(f:Nat→Nat)(a:Axis)(ha:a∈l):
+    sum l x b (fun y=>f (step y a))=sum l x (!b) f:=by
+  unfold sum
+  rw [←invariant l (weight (!b) f) x a ha,←shift]
+  congr 1;funext y
+  unfold weight;rw [Sectors76.other]
+  cases Sectors76.label y <;>cases b <;>rfl
+theorem whole (l:List Axis)(x:Nat)(f:Nat→Nat):
+    sum l x true f+sum l x false f=walk l f x:=by
+  unfold sum;rw [←mix];congr 1;funext y;unfold weight;cases Sectors76.label y <;>simp
+theorem length (l:List Axis)(x:Nat)(b:Bool)(n:l.length=6):
+    sum l x b (fun _=>1)=32:=by
+  have ex:∃a,a∈l:=by cases l with
+    | nil=>simp at n
+    | cons a _=>exact ⟨a,by simp⟩
+  obtain ⟨a,ha⟩:=ex
+  have s:=turned l x true (fun _=>1) a ha
+  have z:=whole l x (fun _=>1)
+  rw [uniform,n] at z
+  change sum l x true (fun _=>1)=sum l x false (fun _=>1) at s
+  cases b <;>omega
+theorem factor (l:List Axis)(x:Nat)(b:Bool)(f:Nat→Nat)(m:Nat):
+    sum l x b (fun y=>m*f y)=m*sum l x b f:=by
+  induction l generalizing x with
+  | nil=>simp [sum,weight,walk];split <;>simp
+  | cons a l ih=>
+    change sum l x b _+sum l (step x a) b _=m*(sum l x b _+sum l (step x a) b _)
+    rw [ih,ih,Nat.mul_add]
+theorem constant (l:List Axis)(x:Nat)(b:Bool)(n:l.length=6)(m:Nat):
+    sum l x b (fun _=>m)=m*32:=by
+  simpa only [Nat.mul_one,length _ _ _ n] using factor l x b (fun _=>1) m
+theorem congrW (l:List Axis)(x:Nat)(b:Bool)(h:x∈V)(f g:Nat→Nat)(eq:∀y∈V,f y=g y):
+    sum l x b f=sum l x b g:=by
+  exact act l _ _ (fun y v=>by unfold weight;rw [eq y v]) x h
+theorem switch (l:List Axis)(x:Nat)(b:Bool)(n:l.length=6)(k:List Axis)(f:Nat→Axis→Nat):
+    sum l x b (fun y=>total k (f y))=total k (fun a=>sum l x b (fun y=>f y a)):=by
+  induction k with
+  | nil=>exact constant l x b n 0
+  | cons a k ih=>
+    change sum l x b (fun y=>f y a+total k (f y))=sum l x b (fun y=>f y a)+total k (fun a=>sum l x b (fun y=>f y a))
+    rw [addW,ih]
+theorem pair (l:List Axis)(n:l.length=6)(g:Graph)(a c:Axis)(ha:a∈l)(hc:c∈l)
+    (odd:∀y∈V,even (shape (on g) a c y)=false)(x:Nat)(h:x∈V)(b:Bool):
+    sum l x b (fun y=>equal (on g y a) (on g y c))=16:=by
+  let f:=fun y=>equal (on g y a) (on g y c)
+  have t(y:Nat)(v:y∈V):f y+f (step (step y a) c)=1:=by
+    have d:∀u v w z:Bool,even (u,v,w,z)=false→equal u w+equal v z=1:=by decide +kernel
+    unfold f;rw [same g (step y a) c,commute y a c,same]
+    exact d _ _ _ _ (odd y v)
+  have q:=congrW l x b h _ _ t
+  rw [addW,turned l x b (fun y=>f (step y c)) a ha,turned l x (!b) f c hc,Bool.not_not,constant _ _ _ n] at q
+  change sum l x b f=16;omega
+end Fiber78
+end
+
+-- phase78/Six78.lean
+section
+namespace Six78
+open Core75 Degree75 Fold75 Orbit78 Shared78 Bound75
+open Fiber78
+set_option maxRecDepth 5400
+set_option maxHeartbeats 900000
+def w (l:List Axis)(g:Graph)(x:Nat):=total l fun i=>(on g x i).toNat
+theorem vertex (L:List Axis)(hn:L.length=6)(f:Axis→Bool):
+    6*total L (fun a=>(f a).toNat)+4*charge (total L (fun a=>(f a).toNat)+1)=4+total L (fun a=>total L (fun b=>equal (f a) (f b))):=by
+  let u:=total L (fun a=>(f a).toNat)
+  let n:=total L (fun a=>(!f a).toNat)
+  have w:u+n=6:=by
+    unfold u n;rw [←add]
+    have a(x:Axis):(f x).toNat+(!f x).toNat=1:=by cases f x <;>rfl
+    simp [a,const,hn]
+  have t (a:Axis):total L (fun b=>equal (f a) (f b))=u*(f a).toNat+n*(!f a).toNat:=by
+    cases e:f a
+    · simp [n,equal]
+    · simp [u,equal]
+  simp only [t,add,scale]
+  change 6*u+4*charge (u+1)=4+(u*u+n*n)
+  have b:∀x:Fin 7,6*x.val+4*charge (x.val+1)=4+(x.val*x.val+(6-x.val)*(6-x.val)):=by decide +kernel
+  rw [show n=6-u by omega]
+  exact b ⟨u,by omega⟩
+
+theorem incidence (g:Graph)(l:List Axis)(nd:l.Nodup)(n:l.length=6)
+    (odd:∀x∈V,∀a∈l,∀c∈l,a≠c→even (shape (on g) a c x)=false)
+    (x:Nat)(hx:x∈V)(b:Bool):
+    3*sum l x b (w l g)+2*sum l x b (fun y=>charge (w l g y+1))=400:=by
+  let eq:=fun y a c=>equal (on g y a) (on g y c)
+  have e(a:Axis)(ha:a∈l)(c:Axis)(hc:c∈l):
+      sum l x b (fun y=>eq y a c)=16+if c=a then 16 else 0:=by
+    by_cases h:c=a
+    · subst c;simp [eq,equal,constant _ _ _ n]
+    rw [if_neg h,Nat.add_zero]
+    exact Fiber78.pair l n g a c ha hc (fun y h'=>odd y h' a ha c hc (Ne.symm h)) x hx b
+  have v(a:Axis)(ha:a∈l):sum l x b (fun y=>total l (eq y a))=112:=by
+    rw [switch l x b n,totalCong _ _ _ (e a ha),add,const,n,pick _ nd a (fun _=>16),if_pos ha]
+  have m:sum l x b (fun y=>total l (fun a=>total l (eq y a)))=672:=by
+    rw [switch l x b n,totalCong _ _ _ v,const,n]
+  have t:=congrW l x b hx _ _ (fun y _=>vertex l n (on g y))
+  change sum l x b (fun y=>6*w l g y+4*charge (w l g y+1))=
+     sum l x b (fun y=>4+total l (fun a=>total l (eq y a))) at t
+  simp only [addW,factor,constant _ _ _ n,m] at t
+  omega
+theorem cap (g:Graph)(i j:Axis)(ne:i≠j)(o:oddShores g i):
+    total (common i j) (dir (on g))≤1056:=by
+  let L:=common i j
+  have nd:L.Nodup:=List.filter_sublist.nodup Sites75.nodup
+  have n:L.length=6:=Common78.size i j ne
+  have mem(a:Axis)(q:a∈L):a≠i:=by
+    have b:decide (a≠i∧a≠j)=true:=(List.mem_filter.mp q).2
+    exact (of_decide_eq_true b).1
+  have lim(x:Nat)(hx:x∈V):walk L (w L g) x≤264:=by
+    have b:=incidence g L nd n (fun u v a h c k d=>o u (List.mem_range.mp v) a c d (mem a h) (mem c k)) x hx
+    have t:=b true;have z:=b false
+    have u:=whole L x (w L g)
+    omega
+  have y:=totalLe _ _ _ lim
+  rw [times,n,const,vLen]at y
+  unfold w at y
+  rw [swapTotals V L]at y
+  change 64*total (common i j) (dir (on g))≤_ at y
+  omega
+end Six78
+end
+
+-- phase78/glue/PairBase78.lean
+section
+namespace PairBase78
+open Shared78 Core75 Fold75 Bound75 Repair75
+
+def ShrinkN (n:Nat) := ∀ (i j : Axis), i≠j → ∀ f : Nat → Bool,
+  part (common i j) (slope f) ≤ n →
+  ∃ t, potential i j (slope f) t ∧
+    (volume t=0 ∨ 2*volume t+4 ≤ part (common i j) (slope f))
+
+def NoEvenN (n:Nat) := ∀ (g h : Graph) (i j : Axis), i≠j → free g → 683≤edgeCount g →
+  oddShores h i → distance g h ≤ n →
+  (∀x∈V, even (shape (on h) i j x)=true) → False
+
+abbrev Shrink16 := ShrinkN 16
+abbrev NoEven16 := NoEvenN 16
+
+def col (g : Graph) (a:Axis) := total (Edge76.lower a) (fun x=>(on g x a).toNat)
+def polarity (g:Graph) (i j:Axis) (v:Nat) :=
+  total (common i j) (fun a=> if col g a%2=v then 1 else 0)
+def minority (g:Graph)(i j:Axis) := min (polarity g i j 0) (polarity g i j 1)
+end PairBase78
+end
+
+-- phase78/glue/Parity78.lean
+section
+namespace PairBase78
+open Core75 Fold75 Degree75 Repair75 Bound75 Shared78
+set_option maxHeartbeats 800000
+def half (f:Nat→Nat)(i:Axis)(x:Nat):=if !x.testBit i.val then f x else 0
+theorem double (f:Nat→Nat)(i:Axis)(h:∀x,f (step x i)=f x):
+    total V f=2*total V (half f i):=by
+  have key(x:Nat):f x=half f i x+half f i (step x i):=by
+    simp only [half,Edge76.bit,h]
+    cases x.testBit i.val <;>simp
+  have w:=totalCong V _ _ (fun x _=>key x)
+  rw [add,repeatSum (half f i) i]at w
+  omega
+theorem four (f:Nat→Nat)(i j:Axis)(ne:i≠j)(a:∀x,f (step x i)=f x)
+    (b:∀x,f (step x j)=f x):∃w,total V f=4*w:=by
+  have u:=double f i a
+  have v:=double (half f i) j (by intro x;simp [half,Edge76.stay x j i (Ne.symm ne),b])
+  exact ⟨total V (half (half f i) j), by omega⟩
+theorem dc (g:Graph)(i:Axis):dir (on g) i=2*col g i:=by
+  unfold dir col Edge76.lower;rw [filtered]
+  exact double (fun x=>(on g x i).toNat) i (fun x=>by simp [same])
+def m (g:Graph)(i j:Axis)(x:Nat):=(on g x i).toNat+(on g (step x j) i).toNat+
+  (on g x j).toNat+(on g (step x i) j).toNat
+theorem commonParity (g:Graph)(i j:Axis)(ne:i≠j)
+    (odd:∀x∈V,even (shape (on g) i j x)=false): col g i%2=col g j%2:=by
+  let f:=fun x => m g i j x / 2
+  have a(x:Nat):f (step x i)=f x:=by
+    simp only [f,m,commute x i j,twice,same]
+    omega
+  have b(x:Nat):f (step x j)=f x:=by
+    simp only [f,m,commute x j i,twice,same]
+    omega
+  obtain ⟨w,size⟩:=four f i j ne a b
+  have key:∀a b c d:Bool,even (a,b,c,d)=false →
+      let y:=a.toNat+b.toNat+c.toNat+d.toNat; y=1+2*(y/2):=by decide +kernel
+  have p(x:Nat)(hx:x∈V):m g i j x=1+2*f x:=key _ _ _ _ (odd _ hx)
+  have u:=totalCong V _ _ p
+  rw [add,const,vLen,scale,size] at u
+  unfold m at u
+  simp only [add] at u
+  rw [repeatSum (fun x=>(on g x i).toNat) j,repeatSum (fun x=>(on g x j).toNat) i] at u
+  change dir (on g) i+dir (on g) i+dir (on g) j+dir (on g) j=_ at u
+  rw [dc,dc] at u;omega
+
+theorem oddSame (g:Graph)(k:Axis)(ho:oddShores g k)(i j:Axis)(ik:i≠k)(jk:j≠k):
+    col g i%2=col g j%2:=by
+  by_cases ne:i=j
+  · rw [ne]
+  exact commonParity g i j ne (fun x hx=>ho x (List.mem_range.mp hx) i j ne ik jk)
+
+theorem equalCol (g h:Graph)(i:Axis)
+    (e:total (Edge76.lower i) (fun x=>(diff g h x i).toNat)=0):col g i=col h i:=by
+  have key:∀a b:Bool,a.toNat≤b.toNat+(a ^^ b).toNat ∧ b.toNat≤a.toNat+(a ^^ b).toNat:=by decide +kernel
+  have u:=totalLe (Edge76.lower i) _ _ (fun x _=>(key (on g x i) (on h x i)).1)
+  have v:=totalLe (Edge76.lower i) _ _ (fun x _=>(key (on g x i) (on h x i)).2)
+  unfold diff at e
+  rw [add,e] at u v
+  unfold col;omega
+
+theorem necessary (g h:Graph)(i j:Axis)(ne:i≠j)(ho:oddShores h i):
+    minority g i j≤part (common i j) (diff g h):=by
+  let v:=1-(col h j%2)
+  have ult:v≤1:=by unfold v;omega
+  have hlow:minority g i j≤polarity g i j v:=by
+    unfold minority
+    by_cases t:v=0
+    · rw [t];omega
+    · rw [show v=1 by omega];omega
+  apply Nat.le_trans hlow
+  unfold polarity part
+  apply totalLe;intro a ha
+  have sym:=oddSame h i ho a j ((memCommon _ _ _).mp ha).1 (Ne.symm ne)
+  split
+  · by_cases z:total (Edge76.lower a) (fun x=>(diff g h x a).toNat)=0
+    · have e:=equalCol g h a z;unfold v at *;omega
+    · omega
+  · exact Nat.zero_le _
+end PairBase78
+end
+
+-- phase78/glue/Pair78.lean
+section
+namespace PairBase78
+open Shared78 Core75 Fold75 Repair75 Bound75
+set_option maxHeartbeats 900000
+theorem ordered (n:Nat)(cut:ShrinkN n)(evenOff:NoEvenN n)
+    (g r s:Graph)(sq:free g)(big:683≤edgeCount g)
+    (i j:Axis)(ne:i≠j)(u:oddShores r i)(v:oddShores s j)
+    (upper:distance g r+distance g s≤n)
+    (ord:part (common i j) (diff g s) ≤ part (common i j) (diff g r)):
+    ∃h,allOdd h ∧ distance g h+min 2 (part (common i j) (diff g r))≤distance g r+distance g s:=by
+  let disc:=part (common i j) (diff r s)
+  let dropped:=part (common i j) (diff g r)
+  have t:=triangle r s g (common i j)
+  have v₁:=leAll i j (diff g r)
+  rw [distEq] at v₁
+  have v₂:=leAll i j (diff g s)
+  rw [distEq] at v₂
+  have cap:disc≤n:=by unfold disc;omega
+  have bigDrop:disc≤2*dropped:=by unfold dropped disc;omega
+  obtain ⟨w,hw⟩:=discrepancy _ _ _ _ u v
+  have c:disc=part (common i j) (slope w):=eqC _ _ _ _ hw
+  obtain ⟨f,hf,smallCut⟩:=cut i j ne w (c ▸ cap)
+  rw [←c] at smallCut
+  have pot:potential i j (diff r s) f:=fun x hx a ha=>(hw _ hx _ ha).trans (hf _ hx _ ha)
+  let h:=stitch r s j f
+  have b:=cost g r s i j f
+  change distance g h+dropped≤_ at b
+  have sh:=shores r s i j f pot u v
+  have D:distance g h+min 2 dropped≤distance g r+distance g s:=by omega
+  rcases uniform h i j ne sh.1 sh.2 with yes|no
+  · exact ⟨h,yes,D⟩
+  · exact (evenOff g h i j ne sq big sh.1 (by omega) no).elim
+
+def more (g r s:Graph)(i j:Axis):=
+  max (part (common i j) (diff g r)) (part (common i j) (diff g s))
+theorem paired (n:Nat)(cut:ShrinkN n)(evenOff:NoEvenN n)
+    (g r s:Graph)(sq:free g)(big:683≤edgeCount g)
+    (i j:Axis)(ne:i≠j)(u:oddShores r i)(v:oddShores s j)
+    (upper:distance g r+distance g s≤n):
+    ∃h,allOdd h ∧ distance g h+min 2 (more g r s i j)≤distance g r+distance g s:=by
+  unfold more
+  by_cases t:part (common i j) (diff g s)≤part (common i j) (diff g r)
+  · rw [Nat.max_eq_left t]
+    exact ordered n cut evenOff g r s sq big i j ne u v upper t
+  · have z:part (common j i) (diff g r)≤part (common j i) (diff g s):=by rw [commC];omega
+    obtain ⟨h,a,b⟩:=ordered n cut evenOff g s r sq big j i (Ne.symm ne) v u (by omega) z
+    rw [commC] at b
+    exact ⟨h,a,by omega⟩
+
+theorem pair (n:Nat)(cut:ShrinkN n)(evenOff:NoEvenN n)
+    (g r s:Graph)(sq:free g)(big:683≤edgeCount g)(tau:Nat)(prior:∀h,allOdd h → tau≤distance g h)
+    (i j:Axis)(ne:i≠j)(u:oddShores r i)(v:oddShores s j):
+    min (n+1) (tau+min 2 (minority g i j)) ≤ distance g r+distance g s:=by
+  by_cases cap:distance g r+distance g s≤n
+  · obtain ⟨h,ho,t⟩:=paired n cut evenOff g r s sq big i j ne u v cap
+    have lower:=prior _ ho
+    have p:=necessary g r i j ne u
+    unfold more at t
+    omega
+  · omega
+
+theorem equality (n:Nat)(cut:ShrinkN n)(evenOff:NoEvenN n)
+    (g r s:Graph)(sq:free g)(big:683≤edgeCount g)(tau:Nat)(prior:∀h,allOdd h → tau≤distance g h)
+    (i j:Axis)(ne:i≠j)(u:oddShores r i)(v:oddShores s j)
+    (eq:distance g r+distance g s=tau)(bound:tau≤n):
+    part (common i j) (diff g r)=0 ∧ part (common i j) (diff g s)=0 ∧
+      ∃h,allOdd h ∧ distance g h=tau:=by
+  obtain ⟨h,a,b⟩:=paired n cut evenOff g r s sq big i j ne u v (by omega)
+  have p:=prior _ a
+  unfold more at b
+  exact ⟨by omega, by omega, h,a,by omega⟩
+
+end PairBase78
+end
+
+-- phase78/glue/Profile78.lean
+section
+namespace PairBase78
+open Core75 Shared78 Fold75 Bound75
+set_option maxHeartbeats 850000
+theorem length (i j:Axis)(ne:i≠j):(common i j).length=6:=by
+  have h:∀i j:Axis,i≠j → (common i j).length=6:=by decide +kernel
+  exact h i j ne
+
+theorem paritySplit (g:Graph)(i j:Axis)(ne:i≠j):
+    polarity g i j 0+polarity g i j 1=6:=by
+  unfold polarity;rw [←add]
+  have t(a:Axis):(if col g a%2=0 then 1 else 0)+(if col g a%2=1 then 1 else 0)=1:=by
+    split <;>split <;>omega
+  rw [totalCong _ _ _ (fun a _=>t a),const,length _ _ ne]
+
+def isA (g:Graph)(k:Axis):=col g k=88 ∧ ∀a,a≠k→col g a=85
+
+theorem aLight (g:Graph)(k i j:Axis)(A:isA g k)(ne:i≠j)(ik:i≠k)(jk:j≠k):
+    minority g i j=1:=by
+  have v(a:Axis):(if col g a%2=0 then 1 else 0)=(if a=k then 1 else 0):=by
+    by_cases h:a=k
+    · subst a;simp [A.1]
+    · simp [h,A.2 a h]
+  have p:polarity g i j 0=1:=by
+    unfold polarity
+    rw [totalCong _ _ _ (fun a _=>v a),pick (common i j) (List.filter_sublist.nodup Sites75.nodup) k (fun _=>1)]
+    rw [if_pos ((memCommon _ _ _).mpr ⟨Ne.symm ik,Ne.symm jk⟩)]
+  have t:=paritySplit g i j ne
+  unfold minority;omega
+
+theorem light (n:Nat)(cut:ShrinkN n)(evenOff:NoEvenN n)(lower:15≤n)
+    (g r s:Graph)(sq:free g)(big:683≤edgeCount g)(prior:∀h,allOdd h → 15≤distance g h)
+    (k i j:Axis)(A:isA g k)(ne:i≠j)(ik:i≠k)(jk:j≠k)(u:oddShores r i)(v:oddShores s j):
+    16 ≤ distance g r+distance g s:=by
+  have h:=pair n cut evenOff g r s sq big 15 prior i j ne u v
+  rw [aLight g k i j A ne ik jk] at h
+  omega
+end PairBase78
+end
+
+-- phase78/Twin78.lean
+section
+namespace Twin78
+open Shared78 Core75 Degree75 Fold75 Repair75 Bound75 PairBase78 Join78
+set_option maxHeartbeats 720000
+set_option maxRecDepth 4300
+theorem trim:ShrinkN 26:=by
+  intro i j ne f h
+  obtain ⟨t,k,_,q⟩:=Shrink78.general i j ne f h
+  exact ⟨t,k,q⟩
+theorem excludeEven:NoEvenN 26:=by
+  intro g h i j ne sq big odd dist evenH
+  have c:=Six78.cap h i j ne odd
+  have part:=Common78.split i j ne (dir (on g))
+  have z:total axes (dir (on g))=2*edgeCount g:=countG g
+  have cmp(k:Axis):dir (on g) k≤dir (on h) k+dir (diff g h) k:=by
+    unfold dir;rw [←add];apply totalLe;intro x _
+    unfold diff;cases on g x k <;>cases on h x k <;>decide
+  have d:=totalLe (common i j) _ _ (fun k _=>cmp k)
+  rw [add] at d
+  have key:∀a b c d u v w z:Bool,solid (a,b,c,d)=0 → even (u,v,w,z)=true →
+      mass (a,b,c,d)≤2+mass (a^^u,b^^v,c^^w,d^^z):=by decide +kernel
+  have p(x:Nat)(hx:x∈V):mass (shape (on g) i j x)≤2+mass (shape (diff g h) i j x):=
+      key _ _ _ _ _ _ _ _ (noSolid g sq i j ne x hx) (evenH x hx)
+  have u:=totalLe _ _ _ p
+  simp only [add,const,vLen]at u
+  change census (on g) i j mass≤256*2+census (diff g h) i j mass at u
+  rw [massSum,massSum]at u
+  have e:=Common78.split i j ne (dir (diff g h))
+  rw [diffCount]at e
+  omega
+
+theorem stitch (g r s:Graph)(sq:free g)(big:683≤edgeCount g)
+    (i j:Axis)(ne:i≠j)(u:oddShores r i)(v:oddShores s j)
+    (upper:distance g r+distance g s≤26):
+    ∃h,allOdd h ∧ distance g h+min 2 (more g r s i j)≤distance g r+distance g s:=
+  paired 26 trim excludeEven g r s sq big i j ne u v upper
+theorem pair (g r s:Graph)(sq:free g)(big:683≤edgeCount g)
+    (tau:Nat)(prior:∀h,allOdd h → tau≤distance g h)
+    (i j:Axis)(ne:i≠j)(u:oddShores r i)(v:oddShores s j):
+    min 27 (tau+min 2 (minority g i j)) ≤ distance g r+distance g s:=
+  PairBase78.pair 26 trim excludeEven g r s sq big tau prior i j ne u v
+theorem light (g r s:Graph)(sq:free g)(big:683≤edgeCount g)
+    (prior:∀h,allOdd h → 15≤distance g h)
+    (k i j:Axis)(A:isA g k)(ne:i≠j)(ik:i≠k)(jk:j≠k)(u:oddShores r i)(v:oddShores s j):
+    16 ≤ distance g r+distance g s:=
+  PairBase78.light 26 trim excludeEven (by decide) g r s sq big prior k i j A ne ik jk u v
+theorem equality (g r s:Graph)(sq:free g)(big:683≤edgeCount g)
+    (tau:Nat)(prior:∀h,allOdd h → tau≤distance g h)
+    (i j:Axis)(ne:i≠j)(u:oddShores r i)(v:oddShores s j)
+    (eq:distance g r+distance g s=tau)(bound:tau≤26):
+    part (common i j) (diff g r)=0 ∧ part (common i j) (diff g s)=0 ∧
+      ∃h,allOdd h ∧ distance g h=tau:=
+  PairBase78.equality 26 trim excludeEven g r s sq big tau prior i j ne u v eq bound
+end Twin78
+end
+
+-- phase78/Refine78.lean
+section
+namespace Refine78
+open Shared78 Core75 Fold75 Degree75 PairBase78
+set_option maxRecDepth 4200
+set_option maxHeartbeats 950000
+def p (u:Nat):=Price78.p 6 u
+theorem tariffs (u:Nat)(h:u≤64):
+    let c:=p u
+    let v:=min u (64-u)
+    (c≤15 → 14*v≤3*c) ∧ (c≤21 → 4*v≤c) ∧ (c≤23 → 11*v≤3*c):=by
+  have z:∀k:Fin 65,let c:=p k.val
+            let v:=min k.val (64-k.val)
+            (c≤15 → 14*v≤3*c) ∧ (c≤21 → 4*v≤c) ∧ (c≤23 → 11*v≤3*c):=by decide +kernel
+  exact z ⟨u,by omega⟩
+theorem price (l d:Nat)(d0:d≤26)(a:3*l≤d)(b:d≤23→11*l≤3*d)(c:d≤21→4*l≤d)
+    (e:d≤15→14*l≤3*d)(f:d<6→l=0):p l≤d:=by
+  have z:∀x:Fin 9,∀y:Fin 27,let l:=x.val;let d:=y.val
+         3*l≤d → (d≤23→11*l≤3*d)→(d≤21→4*l≤d)→(d≤15→14*l≤3*d)→(d<6→l=0)→ p l≤d:=by
+    decide +kernel
+  exact z ⟨l,by omega⟩ ⟨d,by omega⟩ a b c e f
+theorem select (i j:Axis)(ne:i≠j)(f:Nat→Bool)(q:part (common i j) (slope f)≤26):
+    ∃ t,potential i j (slope f) t ∧ volume t≤8 ∧
+      3*volume t≤part (common i j) (slope f) ∧ p (volume t)≤part (common i j) (slope f):=by
+  let L:=common i j
+  have nd:L.Nodup:=List.filter_sublist.nodup Sites75.nodup
+  have n:L.length=6:=Common78.size i j ne
+  have b:=Shrink78.aggregate L nd n f
+  change part L _≤26 at q
+  have h:=b 3 1 (fun u v e=>by have t:=Price78.medium u v (by omega);omega)
+  have q0:3*volume (Shrink78.select L f)≤part L (slope f):=by omega
+  refine ⟨Shrink78.select L f,fun x _ a m=>Shrink78.stable L f a m x,by omega,q0,?_⟩
+  change _ ≤ part L (slope f)
+  refine price _ _ q q0 ?_ ?_ ?_ ?_
+  · intro m
+    exact b 11 3 (fun u v e=>(tariffs u v).2.2 (Nat.le_trans e m))
+  · intro m
+    have t:=b 4 1 (fun u v e=>by have h:4*min u (64-u)≤Price78.p 6 u:=(tariffs u v).2.1 (Nat.le_trans e m);omega)
+    omega
+  · intro m
+    exact b 14 3 (fun u v e=>(tariffs u v).1 (Nat.le_trans e m))
+  · intro m
+    have w:=b 1 0 (fun u v e=>by have t:=(Price78.small u v (by omega)).2;omega)
+    omega
+end Refine78
+end
+
+-- phase78/BaseTri78.lean
+section
+namespace BaseTri78
+open Core75 Fold75 Repair75 Shared78 Bound75
+set_option maxHeartbeats 800000
+set_option maxRecDepth 3900
+def single (E:Lab)(a:Axis):=total (Edge76.lower a) fun x=>(E x a).toNat
+def extra (i j k:Axis):=(common i j).filter (fun a=>a≠k)
+def outside (i j k:Axis)(g r:Graph):=
+  distance g r-single (diff g r) i-single (diff g r) j-single (diff g r) k
+theorem parts (i j:Axis)(ne:i≠j)(g r:Graph):
+    part (common i j) (diff g r)+single (diff g r) i+single (diff g r) j=distance g r:=by
+  rw [←distEq];exact Common78.split i j ne _
+theorem split (i j k:Axis)(ki:k≠i)(kj:k≠j)(E:Lab):
+    part (extra i j k) E+single E k=part (common i j) E:=by
+  let l:=common i j
+  have nd:l.Nodup:=List.filter_sublist.nodup Sites75.nodup
+  have t:k∈l:=(memCommon _ _ _).mpr ⟨ki,kj⟩
+  have s:total l (fun i=>if i=k then single E i else 0)=single E k:=by rw [pick _ nd,if_pos t]
+  rw [←s]
+  unfold part extra
+  rw [filtered,←add]
+  apply totalCong; intro a _;by_cases e:a=k <;>simp [single,e]
+theorem extraPart (i j k:Axis)(ne:i≠j)(ki:k≠i)(kj:k≠j)(g r:Graph):
+    part (extra i j k) (diff g r)=outside i j k g r:=by
+  have a:=split i j k ki kj (diff g r)
+  have b:=parts i j ne g r
+  unfold outside;omega
+theorem restore (i j k:Axis)(ne:i≠j)(ki:k≠i)(kj:k≠j)(g r:Graph):
+    outside i j k g r+single (diff g r) k+single (diff g r) i+single (diff g r) j=distance g r:=by
+  rw [←extraPart i j k ne ki kj,split i j k ki kj,parts i j ne]
+theorem kept (g r:Graph)(i:Axis)(keep:agrees g r i):single (diff g r) i=0:=by
+  unfold single
+  have z(x:Nat)(h:x∈Edge76.lower i):(diff g r x i).toNat=0:=by
+    simp [diff,keep x (List.mem_filter.mp h).1]
+  rw [totalCong _ _ _ z,const,Nat.mul_zero]
+
+def require (u:Nat):=max (Refine78.p u) (15+Refine78.p u/2-u)
+structure Link (i j k:Axis)(g r s:Graph)(u:Nat):Prop where
+  small:u≤8
+  high:require u≤distance g r+distance g s
+  left:15≤distance g s+single (diff g r) j+u
+  right:15≤distance g r+single (diff g s) i+u
+  spread:Refine78.p u≤outside i j k g r+outside i j k g s+u
+
+theorem link (i j k:Axis)(ne:i≠j)(ki:k≠i)(kj:k≠j)(g r s:Graph)
+    (sq:free g)(big:683≤edgeCount g)(prior:∀h,allOdd h→15≤distance g h)
+    (u:oddShores r i)(v:oddShores s j)(keep:agrees g r i)(keep':agrees g s j)
+    (cap:distance g r+distance g s≤26):∃l, Link i j k g r s l:=by
+  let C:=common i j
+  have t:=triangle r s g C
+  have a:=parts i j ne g r
+  have b:=parts i j ne g s
+  rw [kept _ _ _ keep] at a
+  rw [kept _ _ _ keep'] at b
+  unfold C at t
+  obtain ⟨w,hw⟩:=discrepancy _ _ _ _ u v
+  have c:=eqC _ _ _ _ hw
+  obtain ⟨f,hf,size,bd,lo⟩:=Refine78.select i j ne w (by omega)
+  rw [←c] at bd lo
+  have pot:potential i j (diff r s) f:=fun x hx d hd=>(hw _ hx _ hd).trans (hf _ hx _ hd)
+  have rev:potential j i (diff s r) f:=by
+    intro x hx d hd
+    rw [commC] at hd
+    simpa only [diff,Bool.xor_comm] using pot x hx d hd
+  have e(x y:Axis)(st:x≠y)(R S:Graph)(o:oddShores R x)(q:oddShores S y)
+      (p:potential x y (diff R S) f):
+      15+part (common x y) (diff g R)≤distance g R+distance g S+volume f:=by
+    have d:=cost g R S x y f
+    have h:=shores R S x y f p o q
+    rcases uniform _ _ _ st h.1 h.2 with ok|no
+    · have l:=prior _ ok;omega
+    by_cases short:distance g (stitch R S y f)≤26
+    · exact (Twin78.excludeEven g _ x y st sq big h.1 short no).elim
+    omega
+  have l:=e i j ne r s u v pot
+  have m:=e j i (Ne.symm ne) s r v u rev
+  rw [commC]at m
+  have cut:single (diff r s) k≤volume f:=by
+    have eq:single (diff r s) k=single (slope f) k:=by
+      apply totalCong;intro x hx
+      rw [pot _ (List.mem_filter.mp hx).1 _ ((memCommon _ _ _).mpr ⟨ki,kj⟩)]
+    rw [eq];exact slopeLe _ _
+  have h:=triangle r s g (extra i j k)
+  rw [extraPart i j k ne ki kj g r,extraPart i j k ne ki kj g s]at h
+  have splitC:=split i j k ki kj (diff r s)
+  refine ⟨volume f,size,?_,by omega,by omega,by omega⟩
+  unfold require
+  omega
+end BaseTri78
+end
+
+-- phase79/Cut79.lean
+section
+namespace Cut79
+open Core75 Fold75 Bound75 Repair75 Shared78
+set_option maxRecDepth 4800
+set_option maxHeartbeats 700000
+theorem bound (i j:Axis)(ne:i≠j)(g r s:Graph):
+    part (common i j) (diff r s) ≤ distance g r+distance g s:=by
+  have n:=triangle r s g (common i j)
+  have a:=BaseTri78.parts i j ne g r
+  have b:=BaseTri78.parts i j ne g s
+  omega
+theorem choose (i j:Axis)(ne:i≠j)(r s:Graph)(u:oddShores r i)(v:oddShores s j)
+    (cap:part (common i j) (diff r s)≤31):
+    ∃f,potential i j (diff r s) f ∧ volume f≤10 ∧ 3*volume f≤part (common i j) (diff r s):=by
+  obtain ⟨w,hw⟩:=discrepancy _ _ _ _ u v
+  have c:=eqC _ _ _ _ hw
+  let L:=common i j
+  have nd:L.Nodup:=List.filter_sublist.nodup Sites75.nodup
+  have six:L.length=6:=Common78.size i j ne
+  have test:∀m:Fin 65,Price78.p 6 m.val≤31→3*min m.val (64-m.val)≤Price78.p 6 m.val:=by decide +kernel
+  have q:part L (slope w)≤31:=by unfold L;omega
+  have h:=Shrink78.aggregate L nd six w 3 1 (fun n a b=>by
+    have z:3*min n (64-n)≤Price78.p 6 n:=test ⟨n,by omega⟩ (Nat.le_trans b q)
+    omega)
+  refine ⟨Shrink78.select L w,fun x hx a m=>(hw x hx a m).trans (Shrink78.stable L w a m x),by omega,?_⟩
+  rw [c]
+  change _ ≤ part L (slope w)
+  omega
+end Cut79
+end
+
+-- phase78/triangle/Gauge78.lean
+section
+namespace Gauge78
+
+-- Charge twice the edge contribution to L - 2 (mean gauge distance).
+-- t counts the three gauges in which this edge switches.
+def cost (n changed t : Int) (edited : Bool) : Int :=
+  if edited then 2*(n-changed)-(4-t) else 2*changed-t
+
+theorem common (t:Int)(h:0≤t ∧ t≤2)(b:Bool):
+    0≤cost 3 t t b ∧ (t=1 → cost 3 t t b=1) ∧
+    (t=0 → cost 3 t t b=0 → b=false) ∧ (t=2 → cost 3 t t b=0 → b=true):=by
+  cases b <;> simp [cost] <;> omega
+
+theorem distinguished (t owner sites:Int)(b:Bool)(h:0≤owner ∧ owner≤t)
+    (occ:t≤sites ∧ sites≤2):
+    -sites≤cost 2 (t-owner) t b ∧
+    (sites=1 → t=1 → cost 2 (t-owner) t b = -1 →
+      ((owner=1 ∧ b=false) ∨ (owner=0 ∧ b=true))):=by
+  cases b <;> simp [cost] <;> omega
+
+def E (s:Nat):Nat:=
+  [0,0,1,2,4,5,7,9,12,13,15,17,20,22,25,28,32,33,35,37,40,42,45,48,
+   52,54,57,60,64,67,71,75,80][s]?.getD 0
+
+theorem edgeRec (u v:Nat)(h:u+v≤32):
+    E u + E v + min u v ≤ E (u+v):=by
+  have test : ∀ a b :Fin 33, a.val+b.val≤32 →
+       E a.val+E b.val+min a.val b.val≤E (a.val+b.val):=by decide +kernel
+  exact test ⟨u,by omega⟩ ⟨v,by omega⟩ h
+
+theorem sixCap (s:Nat)(z:s≤32)(low:6*s≤31+2*E s):
+   s≤10 ∧ 3*s+2*E s≤6*s:=by
+  have h:∀ x:Fin 33,6*x.val≤31+2*E x.val →
+     x.val≤10 ∧ 3*x.val+2*E x.val≤6*x.val:=by decide +kernel
+  exact h ⟨s,by omega⟩ low
+
+theorem residual (s L tau E5 E8:Nat)(h:s≤15)(short:L≤32)(bad:L<2*tau)
+    (inc:E5≤E8)(maxedges:E8≤E s)
+    (price:2*tau+s≤L+E5)(separate:7*s≤L+2*E8):
+    s=6 ∨ s=7 ∨ s=8:=by
+  have test:∀ u:Fin 16,u.val<E u.val → 7*u.val≤32+2*E u.val →
+      u.val=6 ∨ u.val=7 ∨ u.val=8:=by decide +kernel
+  have l:s<E s:=by omega
+  have b:7*s≤32+2*E s:=by omega
+  exact test ⟨s,by omega⟩ l b
+
+theorem equalSix (L tau changed exterior : Int)
+    (equality:L+1=2*tau)
+    (swaps:0=48-2*(7-changed)-2*(12+2*changed+exterior))
+    (full:12+changed+exterior≤tau):33≤L:=by omega
+
+theorem other (s E8 diff L tau : Nat) (size:s=7 ∨ s=8)
+    (mx:E8≤E s)(sep:7*s+diff≤L+2*E8)(bad:L<2*tau)
+    (colors:E8≤E (s-1)+diff ∨ 48+tau≤2*L):33≤L:=by
+  rcases size with h|h <;> subst s <;> simp [E] at * <;>omega
+end Gauge78
+end
+
+-- phase79/Inside79.lean
+section
+namespace Inside79
+open Core75 Shared78 Orbit78 Boundary78 Gauge78
+set_option maxHeartbeats 650000
+set_option maxRecDepth 4300
+abbrev Mark := Nat→Bool
+def twiceIn (m:Mark)(a:Axis)(x:Nat):=(m x && m (step x a)).toNat
+def sizeIn (l:List Axis)(m:Mark)(x:Nat):=total l (fun a=>twiceIn m a x)
+def countIn (l:List Axis)(m:Mark):=walk l (sizeIn l m)
+theorem side (l:List Axis)(m:Mark)(x:Nat)(a:Axis):
+    walk l (twiceIn m a) x≤ct l m x:=by
+  apply mono;intro y
+  unfold twiceIn;cases m y <;>cases m (step y a) <;>decide
+theorem one (l:List Axis)(m:Mark)(x:Nat)(a:Axis):
+    walk l (twiceIn m a) (step x a)=walk l (twiceIn m a) x:=by
+  rw [←shift]
+  have t(y:Nat):twiceIn m a (step y a)=twiceIn m a y:=by simp [twiceIn,twice,Bool.and_comm]
+  simp only [t]
+theorem localBd (l:List Axis)(m:Mark)(x:Nat)(h:ct l m x≤32):
+    countIn l m x≤2*E (ct l m x):=by
+  induction l generalizing x with
+  | nil=>exact Nat.zero_le _
+  | cons a l ih=>
+    change ct l m x+ct l m (step x a)≤32 at h
+    have w:=ih x (by omega)
+    have z:=ih (step x a) (by omega)
+    have d:=side l m x a
+    have f:=side l m (step x a) a
+    rw [one] at f
+    have q:=edgeRec _ _ h
+    have t:sizeIn (a::l) m=(fun x=>twiceIn m a x+sizeIn l m x):=rfl
+    unfold countIn at *
+    rw [walk,t,mix,mix,one]
+    change _ ≤ 2*E (ct l m x+ct l m (step x a))
+    omega
+theorem increasing (a b:Nat)(ab:a≤b)(small:b≤32):E a≤E b:=by
+  have z:=edgeRec a (b-a) (by omega)
+  rw [show a+(b-a)=b by omega] at z
+  omega
+theorem internal (m:Mark)(h:volume m≤32):
+    total V (sizeIn axes m)≤2*E (volume m):=by
+  have bd(x:Nat)(hx:x∈V):countIn axes m x≤2*E (volume m):=by
+    have b:ct axes m x≤volume m:=limited axes Sites75.nodup x hx (fun y=>(m y).toNat)
+    have q:=increasing _ _ b h
+    have y:=localBd axes m x (by omega)
+    omega
+  have w:=totalLe V _ _ bd
+  rw [countIn,times,const] at w
+  change 256*total V (sizeIn axes m)≤256*(2*E (volume m)) at w
+  omega
+end Inside79
+end
+
+-- phase80/Boundary80.lean
+section
+namespace Boundary80
+open Core75 Degree75 Shared78 Orbit78 Boundary78
+set_option maxRecDepth 18500
+set_option maxHeartbeats 8000000
+def p (u:Nat) := ([0,7,12,17,20,25,28,31,32,37,40,43,44,47,48,49,48,53,56,59,60,63,64,65,64,67,68,69,68,69,68,67,64,69,72,75,76,79,80,81,80,83,84,85,84,85,84,83,80,83,84,85,84,85,84,83,80,81,80,79,76,75,72,69,64,69,72,75,76,79,80,81,80,83,84,85,84,85,84,83,80,83,84,85,84,85,84,83,80,81,80,79,76,75,72,69,64,67,68,69,68,69,68,67,64,65,64,63,60,59,56,53,48,49,48,47,44,43,40,37,32,31,28,25,20,17,12,7,0] : List Nat)[u]?.getD 0
+theorem recurrence (a b:Nat)(va:a≤64)(vb:b≤64):
+    p (a+b)≤Price78.p 6 a+Price78.p 6 b+(a-b)+(b-a):=by
+  have test:∀x y:Fin 65,p (x.val+y.val)≤Price78.p 6 x.val+Price78.p 6 y.val+
+    (x.val-y.val)+(y.val-x.val):=by decide +kernel
+  exact test ⟨a,by omega⟩ ⟨b,by omega⟩
+theorem lower7 (l:List Axis)(f:Nat→Bool)(n:l.length=7)(x:Nat):
+    2*p (ct l f x)≤bd l f x:=by
+  cases l with
+  | nil=>simp at n
+  | cons a l=>
+    have len:l.length=6:=by simp only [List.length_cons]at n;omega
+    have h:=lower l f (by omega) x
+    have j:=lower l f (by omega) (step x a)
+    have z:=Boundary78.gap l f a x
+    have b:=Boundary78.gap l f a (step x a)
+    rw [twice,symmetric] at b
+    let e:=fun y=>(slope f y a).toNat
+    have eq:rate (a::l) f=(fun y=>e y+rate l f y):=rfl
+    have s:bd (a::l) f x=bd l f x+bd l f (step x a)+2*walk l e x:=by
+      unfold bd;rw [walk,eq,mix,mix]
+      have v:walk l e (step x a)=walk l e x:=symmetric _ _ _ _
+      omega
+    have v:=size l f x
+    have w:=size l f (step x a)
+    rw [len]at h j v w
+    have pp:=recurrence _ _ v w
+    rw [s]
+    change 2*p (ct l f x+ct l f (step x a))≤_
+    unfold e;omega
+def select (l:List Axis)(f:Nat→Bool)(x:Nat):=if ct l f x≤64 then f x else !f x
+theorem stable (l:List Axis)(f:Nat→Bool)(a:Axis)(h:a∈l)(x:Nat):
+    slope f x a=slope (select l f) x a:=by
+  have q:ct l f (step x a)=ct l f x:=invariant l _ x a h
+  unfold slope select;rw [q]
+  by_cases t:ct l f x≤64
+  · simp [t]
+  simp only [if_neg t]
+  cases f x <;>cases f (step x a) <;>rfl
+theorem counted (l:List Axis)(f:Nat→Bool)(n:l.length=7)(x:Nat):
+    ct l (select l f) x=min (ct l f x) (128-ct l f x):=by
+  have z(k:List Axis)(p:∀a∈k,a∈l)(y:Nat):ct k (select l f) y=
+      if ct l f y≤64 then ct k f y else ct k (fun a=> !f a) y:=by
+    induction k generalizing y with
+    | nil=>
+      change (select l f y).toNat=if ct l f y≤64 then (f y).toNat else (!f y).toNat
+      unfold select;split <;>rfl
+    | cons a k ih=>
+      have h:ct l f (step y a)=ct l f y:=invariant l _ _ a (p _ (by simp))
+      have w:=ih (fun b hb=>p b (List.mem_cons_of_mem _ hb))
+      have r(f':Nat→Bool):ct (a::k) f' y=ct k f' y+ct k f' (step y a):=rfl
+      simp only [r,w,h];split <;>rfl
+  have j:ct l f x+ct l (fun a=> !f a) x=128:=by
+    unfold ct;rw [←mix]
+    have t(u:Nat):(f u).toNat+(!f u).toNat=1:=by cases f u <;>rfl
+    simp only [t,Orbit78.uniform,n]
+  rw [z l (fun _ h=>h) x]
+  split <;>omega
+theorem aggregate (l:List Axis)(nd:l.Nodup)(seven:l.length=7)(f:Nat→Bool)
+    (a b:Nat)(c:∀u≤128,p u≤part l (slope f) → a*min u (128-u)≤b*p u):
+    a*volume (select l f)≤b*part l (slope f):=by
+  have bound(x:Nat)(hx:x∈V):2*(a*ct l (select l f) x)≤b*bd l f x:=by
+    have z:=lower7 l f seven x
+    have u:=limited l nd x hx (rate l f)
+    rw [double] at u
+    change bd l f x≤_ at u
+    have s:=Boundary78.size l f x
+    rw [seven]at s
+    have q:=c (ct l f x) s (by omega)
+    rw [←counted l f seven x] at q
+    have e:=Nat.mul_le_mul_left b z
+    rw [Nat.mul_left_comm b 2] at e
+    omega
+  have v:=totalLe V _ _ bound
+  simp only [scale,ct,bd,times,seven,double] at v
+  change 2*(a*(128*volume (select l f)))≤b*(128*(2*part l (slope f))) at v
+  rw [Nat.mul_left_comm a 128, Nat.mul_left_comm b 128,Nat.mul_left_comm b 2] at v
+  omega
+theorem short (l:List Axis)(nd:l.Nodup)(seven:l.length=7)(f:Nat→Bool)
+    (short:part l (slope f)≤29):
+    14*volume (select l f)≤3*part l (slope f):=by
+  have test:∀u:Fin 129,p u.val≤29→14*min u.val (128-u.val)≤3*p u.val:=by decide +kernel
+  exact aggregate l nd seven f 14 3 (fun u v h=>test ⟨u,by omega⟩ (Nat.le_trans h short))
+end Boundary80
+end
+
+-- phase79/Charge79.lean
+section
+namespace Charge79
+open Core75 Fold75 Degree75 Shared78 Inside79
+set_option maxRecDepth 5500
+set_option maxHeartbeats 1250000
+def exclusive (x y z:Bool):Prop := x.toNat+y.toNat+z.toNat≤1
+instance(x y z:Bool):Decidable (exclusive x y z):=inferInstanceAs (Decidable (_≤1))
+def unite (a b c:Mark):Mark:=fun x=>a x || b x || c x
+def move (d a b:Bool):Nat:=(d ^^ (a ^^ b)).toNat
+theorem edge : ∀x y z u v w a b c d:Bool,
+    exclusive x y z → exclusive u v w → exclusive a b c →
+    let l:=x || y || z
+    let r:=u || v || w
+    let n:=l.toNat+r.toNat
+    let e:=(l && r).toNat
+    let k:=if a || b || c then n else 0
+    let X:=move d x u
+    let Y:=move d y v
+    let Z:=move d z w
+    let h:=(if a then 0 else X)+(if b then 0 else Y)+(if c then 0 else Z)
+    d.toNat+X+Y+Z+n ≤ 2*h+2*e+2*k ∧
+    2*d.toNat+2*n ≤ 2*h+4*e+2*k:=by decide +kernel
+def N (m:Mark)(a:Axis)(x:Nat):=(m x).toNat+(m (step x a)).toNat
+def D (g r:Graph)(a:Axis)(x:Nat):=(diff g r x a).toNat
+def K (m:Mark)(i j k a:Axis)(x:Nat):=if a=i ∨ a=j ∨ a=k then N m a x else 0
+def sum (t:Axis→Nat→Nat):=total axes fun a=>total V (t a)
+theorem totalD (g r:Graph):sum (D g r)=2*distance g r:=by
+  rw [←distEq];unfold sum part
+  rw [←scale];apply totalCong;intro a _
+  unfold Edge76.lower;rw [filtered]
+  exact PairBase78.double (D g r a) a (by intro x;simp [D,diff,same])
+theorem totalI (m:Mark)(h:volume m≤32):sum (twiceIn m)≤2*Gauge78.E (volume m):=by
+  unfold sum;rw [swapTotals];exact internal m h
+theorem both (m:Mark)(a:Axis):total V (N m a)=2*volume m:=by
+  unfold N;rw [add,repeatSum (fun x=>(m x).toNat) a]
+  unfold volume;omega
+theorem totalN (m:Mark):sum (N m)=16*volume m:=by
+  unfold sum;simp only [both,const]
+  change 8*(2*volume m)=_
+  omega
+theorem totalK (m:Mark)(i j k:Axis):sum (K m i j k)≤6*volume m:=by
+  let t:=fun i a:Axis=> if a=i then 2*volume m else 0
+  have one(b:Axis):total axes (t b)=2*volume m:=by
+    unfold t;rw [pick _ Sites75.nodup,if_pos (Sites75.member b)]
+  have bd(a:Axis):total V (K m i j k a)≤t i a+t j a+t k a:=by
+    unfold K t
+    by_cases h:a=i ∨ a=j ∨ a=k
+    · simp only [if_pos h,both]
+      rcases h with h|h|h <;>rw [if_pos h] <;> omega
+    simp only [if_neg h,const,Nat.mul_zero,Nat.zero_le]
+  have h:=totalLe axes _ _ (fun a _=>bd a)
+  rw [add,add,one,one,one] at h
+  unfold sum;omega
+theorem le (f h:Axis→Nat→Nat)(ht:∀a x,x∈V→f a x≤h a x):sum f≤sum h:=
+  totalLe _ _ _ (fun a _=>totalLe _ _ _ (ht a))
+theorem plus (f h:Axis→Nat→Nat):sum (fun a x=>f a x+h a x)=sum f+sum h:=by
+  simp only [sum,add]
+theorem times (n:Nat)(f:Axis→Nat→Nat):sum (fun a x=>n*f a x)=n*sum f:=by
+  simp only [sum,scale]
+end Charge79
+end
+
+-- phase79/gauge/Pivot79.lean
+section
+
+namespace Pivot79
+open Shared78 Core75 Fold75 Degree75 Bound75 Repair75
+open PairBase78 (half)
+set_option maxRecDepth 6000
+set_option maxHeartbeats 1100000
+
+abbrev Mark := Nat → Bool
+def meet (f g:Mark) : Mark := fun x=> f x && g x
+def outside (i j k:Axis) := axes.filter fun a => a≠i ∧ a≠j ∧ a≠k
+
+private theorem double (f:Nat→Nat)(i:Axis)(h:∀x∈V,f (step x i)=f x):
+    total V f=2*total V (half f i):=by
+  have key(x:Nat)(hx:x∈V):f x=half f i x+half f i (step x i):=by
+    simp only [half,Edge76.bit,h x hx]
+    cases x.testBit i.val <;>simp
+  have w:=totalCong V _ _ key
+  rw [add,repeatSum (half f i) i] at w
+  omega
+
+theorem orbitMass (L:List Axis) (nd:L.Nodup) (f:Nat→Nat)
+    (inv:∀a∈L,∀x∈V,f (step x a)=f x):
+    ∃w,total V f=2^L.length*w:=by
+  induction L generalizing f with
+  | nil => exact ⟨total V f,by simp⟩
+  | cons k l ih =>
+    have v:=double f k (inv k (by simp))
+    obtain ⟨w,u⟩:=ih (List.nodup_cons.mp nd).2 (half f k) (by
+      intro a ha x hx
+      have neq:a≠k:= by intro eq;subst a;exact (List.nodup_cons.mp nd).1 ha
+      simp only [half,Edge76.stay x a k neq,inv a (by simp [ha]) x hx])
+    refine ⟨w,?_⟩
+    rw [v,u,List.length_cons,Nat.pow_succ,Nat.mul_comm (2^l.length) 2,Nat.mul_assoc]
+
+private theorem five : ∀i j k:Axis,i≠j → i≠k → j≠k → (outside i j k).length=5:=by
+  decide +kernel
+
+def synchronized (f g h : Mark) := ∀x∈V, ((f x ^^ g x) ^^ h x)=false
+
+theorem synchronize (i j k:Axis) (ij:i≠j) (ik:i≠k) (jk:j≠k)
+    (r s t:Graph) (f g h:Mark)
+    (a:potential i j (diff r s) f) (b:potential i k (diff r t) g)
+    (c:potential j k (diff s t) h)
+    (u:volume f≤10) (v:volume g≤10) (w:volume h≤10) :
+    synchronized f g h := by
+  let n:Mark:= fun x=>(f x ^^ g x) ^^ h x
+  have inv:∀d∈outside i j k,∀x∈V,n (step x d)=n x:=by
+    intro d hd x hx
+    have dd:d≠i ∧ d≠j ∧ d≠k:=by simpa [outside,Sites75.member] using hd
+    have A:=a x hx d ((memCommon _ _ _).mpr ⟨dd.1,dd.2.1⟩)
+    have B:=b x hx d ((memCommon _ _ _).mpr ⟨dd.1,dd.2.2⟩)
+    have C:=c x hx d ((memCommon _ _ _).mpr dd.2)
+    unfold diff slope at A B C
+    have key: ∀p q r f g h F G H:Bool,
+      (p ^^ q)=(f ^^ F) → (p ^^ r)=(g ^^ G) → (q ^^ r)=(h ^^ H) →
+      ((F ^^ G) ^^ H)=((f ^^ g) ^^ h):=by decide +kernel
+    exact key _ _ _ _ _ _ _ _ _ A B C
+  obtain ⟨m,hm⟩:=orbitMass (outside i j k) (Sites75.nodup.filter _) (fun x=>(n x).toNat)
+    (fun d hd x hx => congrArg Bool.toNat (inv d hd x hx))
+  rw [five i j k ij ik jk] at hm
+  change volume n=32*m at hm
+  have le:volume n≤volume f +volume g+volume h:=by
+    unfold volume
+    rw [←add,←add]
+    apply totalLe
+    intro x _
+    unfold n
+    cases f x <;> cases g x <;> cases h x <;>decide
+  have z:volume n=0:=by omega
+  intro x hx
+  have lower (l:List Nat) (m:Nat) (a:m∈l):m≤l.sum:=by
+    induction l with
+    | nil=>simp at a
+    | cons y l ih=>
+      rw [List.sum_cons]
+      rcases List.mem_cons.mp a with a|a
+      · omega
+      · have r:=ih a
+        omega
+  have ll: (n x).toNat≤volume n:=lower _ _ (List.mem_map.mpr ⟨x,hx,rfl⟩)
+  change n x=false
+  cases nn:n x
+  · rfl
+  · simp [nn,z] at ll
+def switch (r:Graph) (f:Mark) :Graph := fun n=>
+  let a:Axis:= ⟨n%8,by omega⟩
+  on r (n/8) a ^^ slope f (n/8) a
+
+theorem onSwitch (r:Graph) (f:Mark) (x:Nat) (a:Axis) :
+    on (switch r f) x a=(on r x a ^^ slope f x a):=by
+  have m:=a.isLt
+  have t:addr x a / 8=min x (step x a):=by unfold addr;omega
+  have u:(⟨addr x a %8,by omega⟩:Axis)=a:=by apply Fin.ext;unfold addr;dsimp;omega
+  change (on r (addr x a/8) ⟨addr x a%8,_⟩ ^^ slope f (addr x a/8) ⟨addr x a%8,_⟩)=_
+  rw [t,u]
+  by_cases p:x≤step x a
+  · rw [Nat.min_eq_left p]
+  · rw [Nat.min_eq_right (by omega),same]
+    simp only [slope,twice,Bool.xor_comm]
+
+theorem switchSquare (r:Graph) (f:Mark) (x:Nat) (a b:Axis) :
+    even (shape (on (switch r f)) a b x)=even (shape (on r) a b x):=by
+  have p:∀a b c d x y u v:Bool,
+    even (a ^^ (x ^^ y),b ^^ (u ^^ v),c ^^ (x ^^ u),d ^^ (y ^^ v))=
+    even (a,b,c,d):=by decide +kernel
+  simp only [shape,onSwitch,slope,commute x b a,p]
+
+theorem oddSwitch (r:Graph) (f:Mark) (o:allOdd r) : allOdd (switch r f):=by
+  intro x hx a b n
+  rw [switchSquare]
+  exact o x hx a b n
+
+theorem switchShore (r:Graph) (f:Mark) (i:Axis) (o:oddShores r i) :
+    oddShores (switch r f) i:=by
+  intro x hx a b n u v
+  rw [switchSquare]
+  exact o x hx a b n u v
+
+def colors (f g h u v w:Mark):=∀ x∈V,
+  (u x && v x)=false ∧ (u x && w x)=false ∧ (v x && w x)=false ∧
+  f x=(u x ^^ v x) ∧ g x=(u x ^^ w x) ∧ h x=(v x ^^ w x)
+
+theorem color (f g h:Mark) (z:synchronized f g h) :
+    colors f g h (meet f g) (meet f h) (meet g h):=by
+  intro x hx
+  have key:=z x hx
+  unfold meet
+  cases a:f x <;>cases b:g x <;>cases c:h x <;>simp [a,b,c] at *
+
+def fit (H r:Graph) (i:Axis) (u:Mark):=
+  ∀x∈V,∀a:Axis,a≠i→ on H x a=(on r x a ^^ slope u x a)
+
+theorem fitOdd (H r:Graph) (i:Axis) (u:Mark) (q:fit H r i u) (o:oddShores r i) :
+    oddShores H i:=by
+  intro x hx a b n ai bi
+  have vx:x∈V:=List.mem_range.mpr hx
+  have p:=switchShore r u i o x hx a b n ai bi
+  simp only [shape,onSwitch] at p
+  simp only [shape,q x vx a ai,q _ (small x b vx) a ai,q x vx b bi,q _ (small x a vx) b bi]
+  exact p
+
+theorem agree (r s:Graph) (i j:Axis) (f u v:Mark) (z:potential i j (diff r s) f)
+    (eq:∀x∈V,f x=(u x ^^ v x)) (x:Nat) (hx:x∈V) (a:Axis) (ai:a≠i) (aj:a≠j):
+    on (switch r u) x a = on (switch s v) x a:=by
+  have e:=z x hx a ((memCommon i j a).mpr ⟨ai,aj⟩)
+  simp only [diff,slope,eq x hx,eq _ (small x a hx)] at e
+  simp only [onSwitch,slope]
+  have key:∀r s u v U W:Bool, (r ^^ s)=((u ^^ v) ^^ (U ^^ W)) →
+     (r ^^ (u ^^ U))=(s ^^ (v ^^ W)):=by decide +kernel
+  exact key _ _ _ _ _ _ e
+
+theorem assemble (i j k:Axis) (ij:i≠j) (ik:i≠k) (jk:j≠k)
+    (r s t:Graph) (f g h u v w:Mark)
+    (a:potential i j (diff r s) f) (b:potential i k (diff r t) g)
+    (c:potential j k (diff s t) h) (z:colors f g h u v w)
+    (ro:oddShores r i) (so:oddShores s j) (to':oddShores t k) :
+    ∃H,allOdd H ∧ fit H r i u ∧ fit H s j v ∧ fit H t k w :=by
+  let H:=stitch (switch r u) (switch s v) j (fun _=>false)
+  have e(x:Nat)(d:Axis):on H x d=if d=j then on (switch r u) x d else on (switch s v) x d:=by
+    simp [H,stitched,joined,slope]
+  have R:fit H r i u:=by
+    intro x hx d di
+    rw [e,←onSwitch]
+    by_cases dj:d=j
+    · rw [if_pos dj]
+    · rw [if_neg dj]
+      exact (agree r s i j f u v a (fun x h=>(z x h).2.2.2.1) x hx d di dj).symm
+  have S:fit H s j v:=by
+    intro x _ d dj
+    rw [e,if_neg dj,onSwitch]
+  have T:fit H t k w:=by
+    intro x hx d dk
+    rw [e,←onSwitch]
+    by_cases dj:d=j
+    · rw [if_pos dj]
+      exact agree r t i k g u w b (fun x h=>(z x h).2.2.2.2.1) x hx d (dj ▸ Ne.symm ij) dk
+    · rw [if_neg dj]
+      exact agree s t j k h v w c (fun x h=>(z x h).2.2.2.2.2) x hx d dj dk
+  refine ⟨H,?_,R,S,T⟩
+  intro x hx d l dl
+  have vx:x<256:=List.mem_range.mp hx
+  by_cases hi:d≠i ∧ l≠i
+  · exact fitOdd _ _ _ _ R ro x vx d l dl hi.1 hi.2
+  by_cases hj:d≠j ∧ l≠j
+  · exact fitOdd _ _ _ _ S so x vx d l dl hj.1 hj.2
+  have dk:d≠k:=by
+    intro q
+    have li:l=i:=Classical.byContradiction (fun ne=>hi ⟨q ▸ Ne.symm ik,ne⟩)
+    exact hj ⟨q ▸ Ne.symm jk,li ▸ ij⟩
+  have lk:l≠k:=by
+    intro q
+    have di:d=i:=Classical.byContradiction (fun ne=>hi ⟨ne,q ▸ Ne.symm ik⟩)
+    exact hj ⟨di ▸ ij,q ▸ Ne.symm jk⟩
+  exact fitOdd _ _ _ _ T to' x vx d l dl dk lk
+
+theorem gauge (i j k:Axis) (ij:i≠j) (ik:i≠k) (jk:j≠k)
+    (r s t:Graph) (f g h:Mark)
+    (a:potential i j (diff r s) f) (b:potential i k (diff r t) g)
+    (c:potential j k (diff s t) h)
+    (u:volume f≤10) (v:volume g≤10) (w:volume h≤10)
+    (ro:oddShores r i) (so:oddShores s j) (to':oddShores t k) :
+    colors f g h (meet f g) (meet f h) (meet g h) ∧
+    ∃H,allOdd H ∧ fit H r i (meet f g) ∧ fit H s j (meet f h) ∧ fit H t k (meet g h) :=by
+  have d:=color f g h (synchronize i j k ij ik jk r s t f g h a b c u v w)
+  exact ⟨d,assemble i j k ij ik jk r s t f g h _ _ _ a b c d ro so to'⟩
+end Pivot79
+end
+
+-- phase79/Budget79.lean
+section
+namespace Budget79
+open Core75 Fold75 Degree75 Shared78 Inside79 Charge79
+open Pivot79 (switch onSwitch)
+set_option maxRecDepth 4800
+set_option maxHeartbeats 1250000
+def matched (r H:Graph)(p:Mark)(i:Axis):=∀x∈V,∀a,a≠i→on r x a=on (switch H p) x a
+theorem cost (g H:Graph)(p:Mark)(a:Axis)(x:Nat):
+    D g (switch H p) a x=move (diff g H x a) (p x) (p (step x a)):=by
+  simp [D,diff,move,onSwitch,slope,Bool.xor_assoc]
+theorem limit (g H r:Graph)(p:Mark)(i a:Axis)(x:Nat)(hx:x∈V)(r0:matched r H p i):
+    (if decide (a=i) then 0 else D g (switch H p) a x)≤D g r a x:=by
+  by_cases p:a=i
+  · simp [p]
+  simp [p,D,diff,r0 x hx a p]
+theorem tally (g H r s t:Graph)(p q w:Mark)(i j k:Axis)
+    (ij:i≠j)(ik:i≠k)(jk:j≠k)(col:∀x∈V,exclusive (p x) (q x) (w x))
+    (r0:matched r H p i)(s0:matched s H q j)(t0:matched t H w k)
+    (a:Axis)(x:Nat)(hx:x∈V):
+    let m:=unite p q w
+    let T:=D g r a x+D g s a x+D g t a x
+    D g H a x+D g (switch H p) a x+D g (switch H q) a x+D g (switch H w) a x+N m a x
+      ≤ 2*T+2*twiceIn m a x+2*K m i j k a x ∧
+    2*D g H a x+2*N m a x≤2*T+4*twiceIn m a x+2*K m i j k a x:=by
+  have ex:exclusive (decide (a=i)) (decide (a=j)) (decide (a=k)):=by
+    by_cases u:a=i
+    · simp [exclusive,u,ij,ik]
+    by_cases v:a=j
+    · simp [exclusive,v,Ne.symm ij,jk]
+    by_cases y:a=k
+    · simp [exclusive,y,Ne.symm ik,Ne.symm jk]
+    simp [exclusive,u,v,y]
+  let m:=unite p q w
+  have key:(if decide (a=i) || decide (a=j) || decide (a=k) then N m a x else 0)=K m i j k a x:=by
+    simp [K,or_assoc]
+  have e:=edge _ _ _ _ _ _ _ _ _ (diff g H x a) (col x hx) (col _ (small x a hx)) ex
+  dsimp only at e
+  rw [←cost,←cost,←cost] at e
+  let B:=(if decide (a=i) then 0 else D g (switch H p) a x)+
+         (if decide (a=j) then 0 else D g (switch H q) a x)+
+         (if decide (a=k) then 0 else D g (switch H w) a x)
+  let z:=if decide (a=i) || decide (a=j) || decide (a=k) then N m a x else 0
+  change D g H a x+D g (switch H p) a x+D g (switch H q) a x+D g (switch H w) a x+N m a x
+      ≤ 2*B+2*twiceIn m a x+2*z ∧
+    2*D g H a x+2*N m a x≤2*B+4*twiceIn m a x+2*z at e
+  have h:B≤D g r a x+D g s a x+D g t a x:=Nat.add_le_add
+    (Nat.add_le_add (limit g H r p i a x hx r0) (limit g H s q j a x hx s0))
+    (limit g H t w k a x hx t0)
+  unfold z at e;rw [key] at e;unfold m at e
+  dsimp only;omega
+theorem total (g H r s t:Graph)(p q w:Mark)(i j k:Axis)
+    (ij:i≠j)(ik:i≠k)(jk:j≠k)(col:∀x∈V,exclusive (p x) (q x) (w x))
+    (r0:matched r H p i)(s0:matched s H q j)(t0:matched t H w k)
+    (size:volume (unite p q w)≤32):
+    let n:=volume (unite p q w)
+    let L:=distance g r+distance g s+distance g t
+    distance g H+distance g (switch H p)+distance g (switch H q)+distance g (switch H w)+2*n
+      ≤ 2*L+2*Gauge78.E n ∧
+    distance g H+5*n≤L+2*Gauge78.E n:=by
+  have v:=tally g H r s t p q w i j k ij ik jk col r0 s0 t0
+  have a:=Charge79.le _ _ (fun a x hx=>(v a x hx).1)
+  have b:=Charge79.le _ _ (fun a x hx=>(v a x hx).2)
+  simp only [plus,Charge79.times,totalD,totalN] at a b
+  have c:=totalI _ size
+  have d:=totalK (unite p q w) i j k
+  dsimp only;omega
+end Budget79
+end
+
+-- phase79/Positive79.lean
+section
+namespace Positive79
+open Core75 Fold75 Bound75 Repair75 Shared78 Charge79 Inside79 Gauge78
+open Pivot79 (colors switch fit)
+set_option maxRecDepth 5400
+set_option maxHeartbeats 950000
+theorem recover (H r:Graph)(p:Mark)(i:Axis)(h:fit H r i p):Budget79.matched r H p i:=by
+  intro x hx a ne
+  rw [Pivot79.onSwitch,h x hx a ne]
+  cases on r x a <;>cases slope p x a <;>decide
+theorem count (u v w p q b:Mark)(h:colors u v w p q b):
+    (∀x∈V,exclusive (p x) (q x) (b x)) ∧
+    2*volume (unite p q b)=volume u+volume v+volume w:=by
+  have test:∀a b c:Bool,(a && b)=false →(a && c)=false→(b && c)=false →
+       exclusive a b c ∧ 2*(a||b||c).toNat=(a^^b).toNat+(a^^c).toNat+(b^^c).toNat:=by decide +kernel
+  have aux(x:Nat)(hx:x∈V):exclusive (p x) (q x) (b x) ∧
+      2*(unite p q b x).toNat=(u x).toNat+(v x).toNat+(w x).toNat:=by
+    obtain ⟨a,b',c,d,e,f⟩:=h x hx
+    rw [d,e,f];exact test _ _ _ a b' c
+  refine ⟨fun x hx=>(aux x hx).1,?_⟩
+  have eq:=totalCong V _ _ (fun x hx=>(aux x hx).2)
+  rw [scale,add,add] at eq
+  exact eq
+structure Data (i j k:Axis)(g r s t H:Graph)(p q w:Mark) : Prop where
+  odd:allOdd H
+  ex:∀x∈V,exclusive (p x) (q x) (w x)
+  fit1:fit H r i p
+  fit2:fit H s j q
+  fit3:fit H t k w
+  cap:volume (unite p q w)≤15
+  localCost:3*volume (unite p q w)≤distance g r+distance g s+distance g t
+  first:distance g H+distance g (switch H p)+distance g (switch H q)+distance g (switch H w)+
+      2*volume (unite p q w)≤2*(distance g r+distance g s+distance g t)+2*E (volume (unite p q w))
+  second:distance g H+5*volume (unite p q w)≤distance g r+distance g s+distance g t+
+      2*E (volume (unite p q w))
+theorem data (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(g r s t:Graph)
+    (ro:oddShores r i)(so:oddShores s j)(to':oddShores t k)
+    (short1:part (common i j) (diff r s)≤31)
+    (short2:part (common i k) (diff r t)≤31)
+    (short3:part (common j k) (diff s t)≤31):
+    ∃H p q w,Data i j k g r s t H p q w:=by
+  obtain ⟨u,a1,b1,c1⟩:=Cut79.choose _ _ ij r s ro so short1
+  obtain ⟨v,a2,b2,c2⟩:=Cut79.choose _ _ ik r t ro to' short2
+  obtain ⟨w,a3,b3,c3⟩:=Cut79.choose _ _ jk s t so to' short3
+  obtain ⟨col,H,o,x,y,z⟩:=Pivot79.gauge i j k ij ik jk r s t u v w a1 a2 a3 b1 b2 b3 ro so to'
+  obtain ⟨e,f⟩:=count _ _ _ _ _ _ col
+  have l:=Cut79.bound _ _ ij g r s
+  have m:=Cut79.bound _ _ ik g r t
+  have n:=Cut79.bound _ _ jk g s t
+  obtain ⟨c,d⟩:=Budget79.total g H r s t _ _ _ i j k ij ik jk e (recover _ _ _ _ x)
+     (recover _ _ _ _ y) (recover _ _ _ _ z) (by omega)
+  exact ⟨H,_,_,_,o,e,x,y,z,by omega,by omega,c,d⟩
+theorem compare (n:Nat)(cap:n≤15):E n≤n ∨ 2*E n+16≤5*n:=by
+  have test:∀u:Fin 16,E u.val≤u.val ∨ 2*E u.val+16≤5*u.val:=by decide +kernel
+  exact test ⟨n,by omega⟩
+theorem bound (i j k:Axis)(g r s t H:Graph)(p q w:Mark)
+    (d:Data i j k g r s t H p q w)(tau:Nat)(low:∀h,allOdd h→tau≤distance g h):
+    min (2*tau) (tau+16)≤distance g r+distance g s+distance g t:=by
+  have a:=low H d.odd
+  have b:=low _ (Pivot79.oddSwitch H p d.odd)
+  have c:=low _ (Pivot79.oddSwitch H q d.odd)
+  have e:=low _ (Pivot79.oddSwitch H w d.odd)
+  have v:=compare _ d.cap
+  have f:=d.first
+  have h:=d.second
+  omega
+end Positive79
+end
+
+-- phase79/gauge/Zero79.lean
+section
+namespace Zero79
+open Shared78 Core75 Fold75 Degree75 Bound75 Repair75
+open Join78 (mass massSum diffCount)
+set_option maxRecDepth 6000
+set_option maxHeartbeats 900000
+
+/-- Two graphs differing in parity on every ij square differ on at least 64 physical edges. -/
+theorem opposite (i j:Axis) (ij:i≠j) (r s:Graph)
+    (u:∀x∈V,even (shape (on r) i j x)=true)
+    (v:∀x∈V,even (shape (on s) i j x)=false) : 64≤distance r s:=by
+  have key:∀a b c d x y w z:Bool,even (a,b,c,d)=true → even (x,y,w,z)=false →
+      1≤mass (a^^x,b^^y,c^^w,d^^z):=by decide +kernel
+  have q(x:Nat)(h:x∈V):1≤mass (shape (diff r s) i j x):=
+    key _ _ _ _ _ _ _ _ (u x h) (v x h)
+  have ll:=totalLe V _ _ q
+  rw [const,vLen] at ll
+  change 256*1≤census (diff r s) i j mass at ll
+  rw [massSum] at ll
+  have ss:=Common78.split i j ij (dir (diff r s))
+  rw [diffCount] at ss
+  omega
+
+/-- The other costs may sum to as much as 63. -/
+theorem oriented (i j k:Axis) (ij:i≠j) (ik:i≠k) (jk:j≠k)
+    (g r s t:Graph) (ro:oddShores r i) (so:oddShores s j) (to':oddShores t k)
+    (h0:distance g r=0) (order:distance g s≤distance g t)
+    (sum63:distance g s+distance g t≤63) :
+    ∃H,allOdd H ∧ distance g H≤distance g s:=by
+  have ji:=Ne.symm ij
+  have z:=Cut79.bound j i ji g s r
+  obtain ⟨f,hf,_,cut⟩:=Cut79.choose j i ji s r so ro (by omega)
+  let H:=stitch s r i f
+  have len:distance g H≤distance g s:=by
+    have fst:=triangle s r g (common j i)
+    have snd:=BaseTri78.parts j i ji g r
+    have thd:=cost g s r j i f
+    unfold H
+    omega
+  obtain ⟨a,b⟩:=shores s r j i f hf so ro
+  rcases uniform H i j ij b a with odd|evenH
+  · exact ⟨H,odd,len⟩
+  · have h:=opposite i j ij H t evenH
+      (fun x hx=>to' x (List.mem_range.mp hx) i j ij ik jk)
+    have l:=triangle H t g axes
+    simp only [distEq] at l
+    omega
+
+theorem stronger (i j k:Axis) (ij:i≠j) (ik:i≠k) (jk:j≠k)
+    (g r s t:Graph) (ro:oddShores r i) (so:oddShores s j) (to':oddShores t k)
+    (h0:distance g r=0) (sum63:distance g s+distance g t≤63) :
+    ∃H,allOdd H ∧ distance g H≤min (distance g s) (distance g t):=by
+  rcases Nat.le_total (distance g s) (distance g t) with h|h
+  · rw [Nat.min_eq_left h]
+    exact oriented i j k ij ik jk g r s t ro so to' h0 h sum63
+  · rw [Nat.min_eq_right h]
+    exact oriented i k j ik ij (Ne.symm jk) g r t s ro to' so h0 h (by omega)
+
+theorem short (i j k:Axis) (ij:i≠j) (ik:i≠k) (jk:j≠k)
+    (g r s t:Graph) (ro:oddShores r i) (so:oddShores s j) (to':oddShores t k)
+    (h0:distance g r=0) (sum32:distance g s+distance g t≤32) :
+    ∃H,allOdd H ∧ 2*distance g H≤distance g s+distance g t:=by
+  obtain ⟨H,u,v⟩:=stronger i j k ij ik jk g r s t ro so to' h0 (by omega)
+  exact ⟨H,u,by omega⟩
+end Zero79
+end
+
+-- phase79/gauge/One79.lean
+section
+namespace One79
+open Shared78 Core75 Fold75 Degree75 Bound75 Repair75
+set_option maxRecDepth 6000
+set_option maxHeartbeats 900000
+
+/-- Discard the larger of the two shared edit sets in stitching. -/
+theorem oriented (i j k:Axis) (ij:i≠j) (ik:i≠k) (jk:j≠k)
+    (g r s t:Graph) (ro:oddShores r i) (so:oddShores s j) (to':oddShores t k)
+    (small:part (common i j) (diff r s)≤31)
+    (total:distance g r+distance g s+distance g t<64)
+    (order:part (common i j) (diff g s)≤part (common i j) (diff g r)) :
+    ∃H,allOdd H ∧ distance g H≤distance g r+distance g s:=by
+  obtain ⟨f,hf,_,cut⟩:=Cut79.choose i j ij r s ro so small
+  let H:=stitch r s j f
+  have len:distance g H≤distance g r+distance g s:=by
+    have fst:=triangle r s g (common i j)
+    have snd:=cost g r s i j f
+    unfold H
+    omega
+  obtain ⟨a,b⟩:=shores r s i j f hf ro so
+  rcases uniform H i j ij a b with odd|evenH
+  · exact ⟨H,odd,len⟩
+  · have h:=Zero79.opposite i j ij H t evenH
+      (fun x hx=>to' x (List.mem_range.mp hx) i j ij ik jk)
+    have l:=triangle H t g axes
+    simp only [distEq] at l
+    omega
+
+theorem cheaper (i j k:Axis) (ij:i≠j) (ik:i≠k) (jk:j≠k)
+    (g r s t:Graph) (ro:oddShores r i) (so:oddShores s j) (to':oddShores t k)
+    (small:part (common i j) (diff r s)≤31)
+    (total:distance g r+distance g s+distance g t<64) :
+    ∃H,allOdd H ∧ distance g H≤distance g r+distance g s:=by
+  rcases Nat.le_total (part (common i j) (diff g s)) (part (common i j) (diff g r)) with h|h
+  · exact oriented i j k ij ik jk g r s t ro so to' small total h
+  · have rev:diff s r=diff r s:=by funext x a;exact Bool.xor_comm _ _
+    have small':part (common j i) (diff s r)≤31:=by rw [commC,rev];exact small
+    rw [commC i j] at h
+    obtain ⟨H,o,z⟩:= oriented j i k (Ne.symm ij) jk ik g s r t so ro to' small' (by omega) h
+    exact ⟨H,o,by omega⟩
+end One79
+end
+
+-- phase79/Threshold79.lean
+section
+namespace Threshold79
+open Core75 Bound75 Shared78
+set_option maxHeartbeats 800000
+set_option maxRecDepth 4100
+theorem triple (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(g r s t:Graph)
+    (ro:oddShores r i)(so:oddShores s j)(to':oddShores t k)
+    (tau:Nat)(low:∀h,allOdd h→tau≤distance g h):
+    min (min (2*tau) (tau+16)) 48 ≤ distance g r+distance g s+distance g t:=by
+  by_cases high:48≤distance g r+distance g s+distance g t
+  · omega
+  have a:=Cut79.bound i j ij g r s
+  have b:=Cut79.bound i k ik g r t
+  have c:=Cut79.bound j k jk g s t
+  by_cases p:16≤distance g r
+  · obtain ⟨H,h,v⟩:=One79.cheaper j k i jk (Ne.symm ij) (Ne.symm ik) g s t r so to' ro (by omega) (by omega)
+    have l:=low H h;omega
+  by_cases q:16≤distance g s
+  · obtain ⟨H,h,v⟩:=One79.cheaper i k j ik ij (Ne.symm jk) g r t s ro to' so (by omega) (by omega)
+    have l:=low H h;omega
+  by_cases u:16≤distance g t
+  · obtain ⟨H,h,v⟩:=One79.cheaper i j k ij ik jk g r s t ro so to' (by omega) (by omega)
+    have l:=low H h;omega
+  obtain ⟨H,x,y,z,v⟩:=Positive79.data i j k ij ik jk g r s t ro so to' (by omega) (by omega) (by omega)
+  have l:=Positive79.bound i j k g r s t H x y z v tau low
+  omega
+theorem sharp (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(g r s t:Graph)
+    (ro:oddShores r i)(so:oddShores s j)(to':oddShores t k)
+    (tau:Nat)(low:∀h,allOdd h→tau≤distance g h):
+    min (2*tau) 33 ≤ distance g r+distance g s+distance g t:=by
+  have v:=triple i j k ij ik jk g r s t ro so to' tau low
+  omega
+theorem half (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(g r s t:Graph)
+    (ro:oddShores r i)(so:oddShores s j)(to':oddShores t k)
+    (small:distance g r+distance g s+distance g t≤32):
+    ∃H,allOdd H ∧ 2*distance g H≤distance g r+distance g s+distance g t:=by
+  apply Classical.byContradiction
+  intro bad
+  let L:=distance g r+distance g s+distance g t
+  have low(h:Graph)(ho:allOdd h):L/2+1≤distance g h:=by
+    have a:¬2*distance g h≤L:=fun z=>bad ⟨h,ho,z⟩
+    omega
+  have v:=sharp i j k ij ik jk g r s t ro so to' (L/2+1) low
+  unfold L at v
+  omega
+theorem thirty (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(g r s t:Graph)
+    (ro:oddShores r i)(so:oddShores s j)(to':oddShores t k)
+    (low:∀h,allOdd h→15≤distance g h):
+    30≤distance g r+distance g s+distance g t:=
+  sharp i j k ij ik jk g r s t ro so to' 15 low
+end Threshold79
+end
+
+-- phase79/Tight79.lean
+section
+namespace Tight79
+open Core75 Bound75 Shared78 Gauge78 Charge79 Inside79
+open Pivot79 (switch)
+set_option maxRecDepth 4600
+set_option maxHeartbeats 900000
+theorem small (n:Nat)(h:n≤15)(a:n≤E n)(b:5*n≤15+2*E n):
+    (n=0 ∨ n=4 ∨ n=5) ∧ E n=n:=by
+  have k:∀u:Fin 16,u.val≤E u.val→5*u.val≤15+2*E u.val →
+      (u.val=0 ∨ u.val=4 ∨ u.val=5) ∧ E u.val=u.val:=by decide +kernel
+  exact k ⟨n,by omega⟩ a b
+structure Precise (i j k:Axis)(g r s t H:Graph)(p q w:Mark):Prop extends
+    Positive79.Data i j k g r s t H p q w where
+  shapes:let n:=volume (unite p q w);n=0 ∨ n=4 ∨ n=5
+  internal:sum (twiceIn (unite p q w))=2*volume (unite p q w)
+  h0:distance g H=15
+  h1:distance g (switch H p)=15
+  h2:distance g (switch H q)=15
+  h3:distance g (switch H w)=15
+theorem equality (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(g r s t:Graph)
+    (ro:oddShores r i)(so:oddShores s j)(to':oddShores t k)
+    (low:∀h,allOdd h→15≤distance g h)
+    (tie:distance g r+distance g s+distance g t=30):
+    ∃H p q w,Precise i j k g r s t H p q w:=by
+  have a:=Cut79.bound i j ij g r s
+  have b:=Cut79.bound i k ik g r t
+  have c:=Cut79.bound j k jk g s t
+  obtain ⟨H,p,q,w,d⟩:=Positive79.data i j k ij ik jk g r s t ro so to' (by omega) (by omega) (by omega)
+  have B:=low H d.odd
+  have C:=low _ (Pivot79.oddSwitch H p d.odd)
+  have F:=low _ (Pivot79.oddSwitch H q d.odd)
+  have G:=low _ (Pivot79.oddSwitch H w d.odd)
+  have x:=d.first
+  have y:=d.second
+  obtain ⟨sh,same⟩:=small _ d.cap (by omega) (by omega)
+  refine ⟨H,p,q,w,d,sh,?_,by omega,by omega,by omega,by omega⟩
+  have v:=Budget79.tally g H r s t p q w i j k ij ik jk d.ex (Positive79.recover _ _ _ _ d.fit1)
+    (Positive79.recover _ _ _ _ d.fit2) (Positive79.recover _ _ _ _ d.fit3)
+  have z:=Charge79.le _ _ (fun a x hx=>(v a x hx).1)
+  simp only [plus,Charge79.times,totalD,totalN] at z
+  have cap:=d.cap
+  have e:=totalI (unite p q w) (by omega)
+  have f:=totalK (unite p q w) i j k
+  omega
+end Tight79
+end
+
+-- phase79/Fine79.lean
+section
+namespace Fine79
+open Core75 Bound75 Shared78 Inside79 Charge79
+open Pivot79 (switch)
+set_option maxHeartbeats 1400000
+set_option maxRecDepth 6000
+theorem saturated (l:List α)(f h:α→Nat)(pt:∀x∈l,f x≤h x)
+    (eq:total l h≤total l f):∀x∈l,f x=h x:=by
+  induction l with
+  | nil=>simp
+  | cons a l ih=>
+    have e:=pt a (by simp)
+    have q:∀x∈l,f x≤h x:=fun x hx=>pt x (List.mem_cons_of_mem _ hx)
+    have w:=totalLe _ _ _ q
+    change h a+total l h≤f a+total l f at eq
+    intro x m
+    rcases List.mem_cons.mp m with m|m
+    · subst x;omega
+    exact ih q (by omega) x m
+theorem points (f h:Axis→Nat→Nat)(pt:∀a x,x∈V→f a x≤h a x)
+    (eq:sum h≤sum f)(a:Axis)(x:Nat)(hx:x∈V):f a x=h a x:=by
+  have q:=saturated axes _ _ (fun a _=>totalLe V _ _ (pt a)) eq a (Sites75.member a)
+  exact saturated V _ _ (pt a) (Nat.le_of_eq q.symm) x hx
+theorem exact (g H r s t:Graph)(p q w:Mark)(i j k:Axis)
+    (ij:i≠j)(ik:i≠k)(jk:j≠k)(d:Tight79.Precise i j k g r s t H p q w)
+    (tie:distance g r+distance g s+distance g t=30)
+    (a:Axis)(x:Nat)(hx:x∈V):
+    let m:=unite p q w
+    let T:=D g r a x+D g s a x+D g t a x
+    D g H a x+D g (switch H p) a x+D g (switch H q) a x+D g (switch H w) a x+N m a x
+      = 2*T+2*twiceIn m a x+2*K m i j k a x:=by
+  have v:=Budget79.tally g H r s t p q w i j k ij ik jk d.ex (Positive79.recover _ _ _ _ d.fit1)
+    (Positive79.recover _ _ _ _ d.fit2) (Positive79.recover _ _ _ _ d.fit3)
+  refine points _ _ (fun a x hx=>(v a x hx).1) ?_ a x hx
+  simp only [plus,Charge79.times,totalD,totalN,d.h0,d.h1,d.h2,d.h3,d.internal]
+  have f:=totalK (unite p q w) i j k
+  omega
+theorem role : ∀x y z u v w a b c d:Bool,
+    exclusive x y z → exclusive u v w → exclusive a b c →
+    let l:=x || y || z
+    let r:=u || v || w
+    let n:=l.toNat+r.toNat
+    let e:=(l && r).toNat
+    let k:=if a || b || c then n else 0
+    let X:=move d x u
+    let Y:=move d y v
+    let Z:=move d z w
+    let h:=(if a then 0 else X)+(if b then 0 else Y)+(if c then 0 else Z)
+    2*h+2*e+2*k≤d.toNat+X+Y+Z+n →
+      (a=false ∧ b=false ∧ c=false →
+         (n=0 → d=false) ∧ (n=2 → d=((x^^u)||(y^^v)||(z^^w)))) ∧
+      (a=true ∨ b=true ∨ c=true → n≤1 ∧
+         (n=1 → d=(!( (a && (x^^u)) || (b && (y^^v)) || (c && (z^^w)) )))):=by decide +kernel
+theorem localRule (g H r s t:Graph)(p q w:Mark)(i j k:Axis)
+    (ij:i≠j)(ik:i≠k)(jk:j≠k)(d:Tight79.Precise i j k g r s t H p q w)
+    (tie:distance g r+distance g s+distance g t=30)
+    (a:Axis)(x:Nat)(hx:x∈V):
+    let m:=unite p q w
+    let n:=N m a x
+    let b:=diff g H x a
+    (a≠i ∧ a≠j ∧ a≠k → (n=0 → b=false) ∧ (n=2 → b=(slope p x a||slope q x a||slope w x a))) ∧
+    (a=i ∨ a=j ∨ a=k → n≤1 ∧
+      (n=1 → b=(!( (decide (a=i) && slope p x a) ||
+                   (decide (a=j) && slope q x a) || (decide (a=k) && slope w x a) )))):=by
+  have r0:=Positive79.recover _ _ _ _ d.fit1
+  have s0:=Positive79.recover _ _ _ _ d.fit2
+  have t0:=Positive79.recover _ _ _ _ d.fit3
+  have ex:exclusive (decide (a=i)) (decide (a=j)) (decide (a=k)):=by
+    by_cases u:a=i
+    · simp [exclusive,u,ij,ik]
+    by_cases v:a=j
+    · simp [exclusive,v,Ne.symm ij,jk]
+    by_cases y:a=k
+    · simp [exclusive,y,Ne.symm ik,Ne.symm jk]
+    simp [exclusive,u,v,y]
+  let m:=unite p q w
+  have key:(if decide (a=i) || decide (a=j) || decide (a=k) then N m a x else 0)=K m i j k a x:=by
+    simp [K,or_assoc]
+  have e:=role _ _ _ _ _ _ _ _ _ (diff g H x a) (d.ex x hx) (d.ex _ (small x a hx)) ex
+  dsimp only at e
+  rw [←Budget79.cost,←Budget79.cost,←Budget79.cost] at e
+  let B:=(if decide (a=i) then 0 else D g (switch H p) a x)+
+         (if decide (a=j) then 0 else D g (switch H q) a x)+
+         (if decide (a=k) then 0 else D g (switch H w) a x)
+  let z:=if decide (a=i) || decide (a=j) || decide (a=k) then N m a x else 0
+  have h:B≤D g r a x+D g s a x+D g t a x:=Nat.add_le_add
+    (Nat.add_le_add (Budget79.limit g H r p i a x hx r0) (Budget79.limit g H s q j a x hx s0))
+    (Budget79.limit g H t w k a x hx t0)
+  have z0:=exact g H r s t p q w i j k ij ik jk d tie a x hx
+  dsimp only at z0
+  have rev:2*B+2*twiceIn m a x+2*z ≤
+      D g H a x+D g (switch H p) a x+D g (switch H q) a x+D g (switch H w) a x+N m a x:=by
+    unfold z;rw [key];unfold m;omega
+  have fin:=e rev
+  constructor
+  · intro h
+    exact fin.1 ⟨by simp [h.1],by simp [h.2.1],by simp [h.2.2]⟩
+  · intro h
+    exact fin.2 (by simpa only [decide_eq_true_eq] using h)
+end Fine79
+end
+
+-- phase79/Slot79.lean
+section
+namespace Slot79
+open Core75 Fold75 Bound75 Repair75 Shared78 Inside79 Charge79
+open Pivot79 (switch)
+set_option maxHeartbeats 900000
+set_option maxRecDepth 4300
+def edits (g H:Graph)(i:Axis):=total V (D g H i)
+def distant (g H:Graph)(m:Mark)(i:Axis)(x:Nat):=if N m i x=0 then D g H i x else 0
+def rule (g H:Graph)(m p:Mark)(i:Axis):=∀x∈V, N m i x≤1 ∧
+    (N m i x=1 → diff g H x i=(!slope p x i))
+theorem slot (g H:Graph)(m p:Mark)(i:Axis)(sub:∀x∈V,p x=true→m x=true)
+    (r:rule g H m p i):
+    edits g (switch H p) i=2*volume m+total V (distant g H m i) ∧
+    edits g H i+2*volume p=edits g (switch H p) i:=by
+  have test:∀u v a b d:Bool,(a=true→u=true)→(b=true→v=true)→
+      let n:=u.toNat+v.toNat
+      n≤1 → (n=1 → d=(!(a^^b))) →
+      move d a b=n+(if n=0 then d.toNat else 0) ∧
+      d.toNat+(a.toNat+b.toNat)=move d a b:=by decide +kernel
+  have z(x:Nat)(hx:x∈V):D g (switch H p) i x=N m i x+distant g H m i x ∧
+      D g H i x+N p i x=D g (switch H p) i x:=by
+    rw [Budget79.cost]
+    exact test _ _ _ _ _ (sub x hx) (sub _ (small x i hx)) (r x hx).1 (r x hx).2
+  have a:=totalCong V _ _ (fun x hx=>(z x hx).1)
+  have b:=totalCong V _ _ (fun x hx=>(z x hx).2)
+  simp only [add,both] at a b
+  exact ⟨a,b⟩
+theorem horizontal (g r H:Graph)(p:Mark)(i:Axis)
+    (match0:Pivot79.fit H r i p)(keep:agrees g r i):
+    2*distance g r+edits g (switch H p) i=2*distance g (switch H p):=by
+  have k:=Positive79.recover H r p i match0
+  have q(a:Axis):edits g r a+(if a=i then edits g (switch H p) a else 0)=edits g (switch H p) a:=by
+    by_cases same:a=i
+    · subst a
+      have z:edits g r i=0:=by
+        unfold edits;rw [totalCong V _ (fun _=>0) (by intro x hx;simp [D,diff,keep x hx]),const];omega
+      simp [z]
+    rw [if_neg same,Nat.add_zero]
+    apply totalCong;intro x hx
+    simp only [D,diff,k x hx a same]
+  have v:=totalCong axes _ _ (fun a _=>q a)
+  rw [add,pick _ Sites75.nodup,if_pos (Sites75.member i)] at v
+  change sum (D g r)+edits g (switch H p) i=sum (D g (switch H p)) at v
+  rw [totalD,totalD] at v
+  exact v
+theorem fullCost (g r H:Graph)(m p:Mark)(i:Axis)
+    (match0:Pivot79.fit H r i p)(keep:agrees g r i)(eq:distance g (switch H p)=15)
+    (sub:∀x∈V,p x=true→m x=true)(rd:rule g H m p i):
+    distance g r+volume m≤15 ∧ 2*distance g r+2*volume p+edits g H i=30:=by
+  have z:=slot g H m p i sub rd
+  have h:=horizontal g r H p i match0 keep
+  omega
+end Slot79
+end
+
+-- phase79/gauge/Large79.lean
+section
+namespace Large79
+open Shared78 Core75 Fold75 Degree75 Bound75 Repair75 Boundary78 Orbit78
+set_option maxRecDepth 7000
+set_option maxHeartbeats 2500000
+
+theorem endpoint (a b:Nat) (lo:22≤a+b) (hi:a+b≤32):
+    (16-Price78.p 5 a)+(16-Price78.p 5 b)≤(a-b)+(b-a):=by
+  have table:∀x y:Fin 33,22≤x.val+y.val → x.val+y.val≤32 →
+      (16-Price78.p 5 x.val)+(16-Price78.p 5 y.val)≤(x.val-y.val)+(y.val-x.val):=by
+    decide +kernel
+  exact table ⟨a,by omega⟩ ⟨b,by omega⟩ lo hi
+
+abbrev Ledger:=Axis→Nat→Nat
+def T (l:List Axis) (w:Ledger) (x:Nat):=total l (fun d=>w d x)
+def bill (w:Ledger)(a:Axis):=total V (w a)
+def heat (l:List Axis)(w:Ledger)(x:Nat):=walk l (T l w) x
+def paid (l:List Axis)(w:Ledger)(a:Axis):= ∃x∈V,
+    (32-heat l w x)+(32-heat l w (step x a))≤ bill w a
+
+private theorem localMono (l:List Axis)(f g:Nat→Nat)(p:∀x∈V,f x≤g x)(x:Nat)(hx:x∈V):
+    walk l f x≤walk l g x:=by
+  induction l generalizing x with
+  | nil=>exact p x hx
+  | cons d l ih=>exact Nat.add_le_add (ih x hx) (ih _ (small x d hx))
+
+theorem payment (l:List Axis)(w:Ledger)(a:Axis)(f:Nat→Bool)
+    (nd:(a::l).Nodup) (five:l.length=5)
+    (cover:∀x∈V,∀d∈a::l,(slope f x d).toNat≤w d x)
+    (x:Nat)(hx:x∈V) (lo:22≤ct (a::l) f x) (hi:ct (a::l) f x≤32) : paid l w a:=by
+  have here(y:Nat)(hy:y∈V):2*Price78.p 5 (ct l f y)≤heat l w y:=by
+    have b:=lower l f (by omega) y
+    rw [five] at b
+    exact Nat.le_trans b (localMono l _ _ (fun x h=>totalLe _ _ _ (fun d hd=>cover x h d (List.mem_cons_of_mem _ hd))) y hy)
+  have u:=here x hx
+  have v:=here _ (small x a hx)
+  have budget:=limited (a::l) nd x hx (fun y=>(slope f y a).toNat)
+  rw [walk,symmetric] at budget
+  have wbound:total V (fun y=>(slope f y a).toNat)≤bill w a:=
+    totalLe _ _ _ (fun y h=>cover y h a (by simp))
+  have p:=Boundary78.gap l f a x
+  have q:=Boundary78.gap l f a (step x a)
+  rw [twice,symmetric] at q
+  have p5:=endpoint (ct l f x) (ct l f (step x a)) lo hi
+  exact ⟨x,hx,by omega⟩
+
+abbrev Tag:=Bool×Bool×Bool
+def tag (i j k:Axis)(x:Nat):Tag:=(x.testBit i.val,x.testBit j.val,x.testBit k.val)
+def piece (z:Nat→Tag)(a:Tag)(f:Nat→Nat)(x:Nat):=if z x=a then f x else 0
+def weight (z:Nat→Tag)(f:Nat→Nat)(a:Tag):=total V (piece z a f)
+theorem region (l:List Axis)(nd:l.Nodup)(z:Nat→Tag)(f:Nat→Nat)
+    (constant:∀a∈l,∀x,z (step x a)=z x)(x:Nat)(hx:x∈V):
+    walk l f x≤weight z f (z x):=by
+  have key (ls:List Axis)(sub:∀a∈ls,a∈l)(y:Nat):walk ls (piece z (z y) f) y=walk ls f y:=by
+    induction ls generalizing y with
+    | nil=>simp [walk,piece]
+    | cons b v ih=>
+      have aux:=ih (fun a h=>sub a (List.mem_cons_of_mem _ h))
+      have e:=constant b (sub _ (by simp)) y
+      have t:=aux (step y b)
+      rw [e] at t
+      rw [walk,walk,aux,t]
+  rw [←key l (fun _ h=>h) x]
+  exact limited l nd x hx _
+
+theorem four (z:Nat→Tag)(f:Nat→Nat)(a b c d:Tag)
+    (ab:a≠b)(ac:a≠c)(ad:a≠d)(bc:b≠c)(bd:b≠d)(cd:c≠d):
+    weight z f a+weight z f b+weight z f c+weight z f d≤total V f:=by
+  unfold weight
+  rw [←add,←add,←add]
+  apply totalLe
+  intro y _
+  unfold piece
+  by_cases A:z y=a
+  · simp [A,ab,ac,ad]
+  rw [if_neg A]
+  by_cases B:z y=b
+  · simp [B,bc,bd]
+  rw [if_neg B]
+  by_cases C:z y=c
+  · simp [C,cd]
+  rw [if_neg C]
+  split <;>omega
+
+theorem full (l:List Axis)(perm:l.Perm axes)(f:Nat→Nat)(x:Nat)(hx:x∈V):
+    walk l f x=total V f:=by
+  have sz:l.length=8:=perm.length_eq
+  have ac(y:Nat)(hy:y∈V):walk l f y=walk l f 0:=by
+    induction y using Nat.strongRecOn with
+    | ind n ih=>
+      rcases descent ⟨n,List.mem_range.mp hy⟩ with e|⟨a,v⟩
+      · change n=0 at e;subst n;rfl
+      · have z:=invariant l f n a (perm.mem_iff.mpr (Sites75.member a))
+        exact z.symm.trans (ih _ v (small _ a hy))
+  have q:=totalCong V (walk l f) (fun _=>walk l f 0) ac
+  rw [times,sz,const,vLen,ac x hx] at *
+  omega
+
+theorem regions (l:List Axis)(w:Ledger)(i j k:Axis)(perm:(i::j::k::l).Perm axes)
+    (x:Nat)(hx:x∈V):
+    walk [i,j,k] (heat l w) x=total V (T l w):=
+  full (i::j::k::l) perm (T l w) x hx
+
+theorem reordering {l m:List Axis}(p:l.Perm m)(f:Axis→Nat):
+    total l f=total m f:=by
+  induction p with
+  | nil=>rfl
+  | cons a _ ih=>exact congrArg (fun n=>f a+n) ih
+  | swap a b l=>simp [total];omega
+  | trans _ _ p q=>exact p.trans q
+
+theorem directions (w:Ledger)(i j k:Axis)(l:List Axis)(perm:(i::j::k::l).Perm axes):
+    total V (T l w)+bill w i+bill w j+bill w k=total axes (bill w):=by
+  have z:=reordering perm (bill w)
+  change bill w i+(bill w j+(bill w k+total l (bill w)))=total axes (bill w) at z
+  have q:total V (T l w)=total l (bill w):=swapTotals V l (fun x d=>w d x)
+  omega
+theorem belowHeat (l:List Axis)(w:Ledger)(f:Nat→Bool)
+    (cover:∀x∈V,∀d∈l,(slope f x d).toNat≤w d x)(x:Nat)(hx:x∈V):
+    bd l f x≤heat l w x:=
+  localMono l _ _ (fun x h=>totalLe _ _ _ (cover x h)) x hx
+
+theorem belowLine (l:List Axis)(w:Ledger)(d:Axis)(f:Nat→Bool)
+    (cover:∀x∈V,(slope f x d).toNat≤w d x)(x:Nat)(hx:x∈V):
+    walk l (fun y=>(slope f y d).toNat) x≤walk l (w d) x:=
+  localMono l _ _ cover x hx
+
+theorem splitAxes : ∀i j k:Axis, i≠j → i≠k → j≠k →
+    let l:=Pivot79.outside i j k
+    (k::l).Perm (common i j) ∧ (j::l).Perm (common i k) ∧
+    (i::l).Perm (common j k) ∧ (i::j::k::l).Perm axes:=by
+  decide +kernel
+end Large79
+end
+
+-- phase79/Rigidity79.lean
+section
+namespace Rigidity79
+open Core75 Fold75 Bound75 Repair75 Shared78 Inside79 Charge79 Slot79
+open Pivot79 (switch)
+set_option maxRecDepth 5000
+set_option maxHeartbeats 1400000
+theorem share (p q w:Mark)(col:∀x∈V,exclusive (p x) (q x) (w x)):
+    volume (unite p q w)=volume p+volume q+volume w:=by
+  have test:∀x y z:Bool,exclusive x y z→(x||y||z).toNat=x.toNat+y.toNat+z.toNat:=by decide +kernel
+  unfold volume;rw [←add,←add]
+  exact totalCong V _ _ (fun x hx=>test _ _ _ (col x hx))
+theorem forced (g H r s t:Graph)(p q w:Mark)(i j k:Axis)
+    (ij:i≠j)(ik:i≠k)(jk:j≠k)(d:Tight79.Precise i j k g r s t H p q w)
+    (tie:distance g r+distance g s+distance g t=30)
+    (r0:agrees g r i)(s0:agrees g s j)(t0:agrees g t k):
+    let m:=unite p q w
+    let n:=volume m
+    distance g r+n≤15 ∧ distance g s+n≤15 ∧ distance g t+n≤15 ∧
+      total (Pivot79.outside i j k) (edits g H)=2*n:=by
+  let m:=unite p q w
+  have cuts:=Fine79.localRule g H r s t p q w i j k ij ik jk d tie
+  have ri:rule g H m p i:=by
+    intro x hx
+    have z:=(cuts i x hx).2 (by simp)
+    simpa [ij,ik] using z
+  have rB:=fullCost g r H m p i d.fit1 r0 d.h1
+    (fun x _ hx=>by simp [m,unite,hx]) ri
+  have rj:rule g H m q j:=by
+    intro x hx
+    have z:=(cuts j x hx).2 (by simp)
+    simpa [Ne.symm ij,jk] using z
+  have sB:=fullCost g s H m q j d.fit2 s0 d.h2
+    (fun x _ hx=>by simp [m,unite,hx]) rj
+  have rk:rule g H m w k:=by
+    intro x hx
+    have z:=(cuts k x hx).2 (by simp)
+    simpa [Ne.symm ik,Ne.symm jk] using z
+  have tB:=fullCost g t H m w k d.fit3 t0 d.h3
+    (fun x _ hx=>by simp [m,unite,hx]) rk
+  have e:=share p q w d.ex
+  have A:=(Large79.splitAxes i j k ij ik jk).2.2.2
+  have J:=Large79.reordering A (edits g H)
+  change edits g H i+(edits g H j+(edits g H k+total (Pivot79.outside i j k) (edits g H)))=sum (D g H) at J
+  rw [totalD,d.h0] at J
+  unfold m at rB sB tB
+  dsimp only
+  omega
+end Rigidity79
+end
+
+-- phase79/Columns79.lean
+section
+namespace Columns79
+open Core75 Bound75 Shared78 PairBase78 Slot79
+set_option maxRecDepth 4800
+set_option maxHeartbeats 900000
+def colCost (g h:Graph)(i:Axis):=BaseTri78.single (diff g h) i
+theorem price (g h:Graph)(i:Axis):edits g h i=2*colCost g h i:=by
+  unfold edits colCost BaseTri78.single Edge76.lower
+  rw [filtered]
+  exact double (Charge79.D g h i) i (by intro x;simp [Charge79.D,diff,same])
+theorem parity (g h:Graph)(i:Axis):(colCost g h i+col g i)%2=col h i%2:=by
+  have t:∀p q:Bool,(p^^q).toNat+p.toNat=q.toNat+2*(p && !q).toNat:=by decide +kernel
+  have u:=totalCong (Edge76.lower i) _ _ (fun x _=>t (on g x i) (on h x i))
+  rw [add,add,scale]at u
+  change colCost g h i+col g i=col h i+2*_ at u
+  omega
+theorem allParity (H:Graph)(o:allOdd H)(i j:Axis):col H i%2=col H j%2:=by
+  by_cases h:i=j
+  · simp [h]
+  exact commonParity H i j h (fun x hx=>o x hx _ _ h)
+theorem tally (l:List Axis)(len:l.length=5)(nd:l.Nodup)(g H:Graph)
+    (o:allOdd H)(h:Axis)(mem:h∈l)(A:isA g h)(n:Nat)
+    (shapes:n=0 ∨ n=4 ∨ n=5)(ed:total l (edits g H)=2*n):
+    (n=4 ∧ col H h%2=0 ∧ ∀a∈l,colCost g H a=if a=h then 0 else 1) ∨
+    (n=5 ∧ col H h%2=1):=by
+  have n0:total l (colCost g H)=n:=by
+    rw [totalCong _ _ _ (fun i _=>price g H i),scale] at ed
+    omega
+  let base:=fun a:Axis=>if a=h then col H h%2 else 1-col H h%2
+  let over:=fun a:Axis=>colCost g H a/2
+  have pt(a:Axis):colCost g H a=base a+2*over a:=by
+    have v:=parity g H a
+    have u:=allParity H o a h
+    unfold base over;by_cases e:a=h
+    · subst a;rw [A.1]at v;rw [if_pos rfl];omega
+    rw [A.2 a e] at v;rw [if_neg e];omega
+  have total0:total l base=(if col H h%2=0 then 4 else 1):=by
+    have u:total l (fun a=>if a=h then 1 else 0)=1:=by rw [pick _ nd,if_pos mem]
+    by_cases even0:col H h%2=0
+    · have z(a:Axis):base a+(if a=h then 1 else 0)=1:=by unfold base;split <;>omega
+      have eq:=totalCong l _ _ (fun a _=>z a)
+      rw [add,const,len,u] at eq
+      rw [if_pos even0];omega
+    have z(a:Axis):base a=(if a=h then 1 else 0):=by unfold base;split <;>omega
+    rw [if_neg even0,totalCong l _ _ (fun a _=>z a),u]
+  have v:=totalCong l _ _ (fun a _=>pt a)
+  rw [add,scale,n0] at v
+  by_cases hz:col H h%2=0
+  · rw [if_pos hz]at total0
+    have nn:n=4:=by omega
+    left;refine ⟨nn,hz,?_⟩
+    have e:=Fine79.saturated l base (colCost g H) (fun a _=>by have b:=pt a;omega) (by omega)
+    intro a ha;rw [←e a ha];simp [base,hz]
+  rw [if_neg hz]at total0
+  right;omega
+end Columns79
+end
+
+-- phase79/Square79.lean
+section
+namespace Square79
+open Core75 Bound75 Inside79 Shared78 Charge79
+set_option maxHeartbeats 900000
+set_option maxRecDepth 4600
+def arm (m:Mark)(a:Axis):=total V (twiceIn m a)
+def side (m:Mark)(a:Axis)(v:Bool):Mark:=fun x=>m x && (x.testBit a.val == v)
+theorem halves (m:Mark)(a:Axis):volume (side m a true)+volume (side m a false)=volume m:=by
+  unfold volume;rw [←add]
+  apply totalCong;intro x _
+  unfold side;cases m x <;>cases x.testBit a.val <;>decide
+theorem cross (m:Mark)(a:Axis)(v:Bool):arm m a≤2*volume (side m a v):=by
+  rw [←both _ a]
+  apply totalLe; intro x _
+  unfold twiceIn N side;rw [Edge76.bit]
+  cases m x <;>cases m (step x a) <;>cases x.testBit a.val <;>cases v <;>decide
+theorem addUp (m:Mark)(a:Axis):
+    sum (twiceIn m)=sum (twiceIn (side m a true))+sum (twiceIn (side m a false))+arm m a:=by
+  have q(d:Axis)(x:Nat):twiceIn m d x=twiceIn (side m a true) d x+twiceIn (side m a false) d x+
+      (if d=a then twiceIn m d x else 0):=by
+    unfold twiceIn side
+    by_cases e:d=a
+    · subst d;rw [if_pos rfl,Edge76.bit];cases m x <;>cases m (step x a) <;>cases x.testBit a.val <;>decide
+    rw [if_neg e,Edge76.stay x d a e];cases m x <;>cases m (step x d) <;>cases x.testBit a.val <;>decide
+  have e(d:Axis):arm m d=arm (side m a true) d+arm (side m a false) d+(if d=a then arm m d else 0):=by
+    have k:=totalCong V _ _ (fun x _=>q d x)
+    rw [add,add]at k;by_cases f:d=a <;>simpa [arm,f,const] using k
+  have t:=totalCong axes _ _ (fun d _=>e d)
+  rw [add,add,pick _ Sites75.nodup,if_pos (Sites75.member a)]at t
+  exact t
+theorem square (m:Mark)(four:volume m=4)(all:sum (twiceIn m)=8)(a:Axis)(pos:arm m a≠0):
+    arm m a=4 ∧ ∀x∈V,m (step x a)=m x:=by
+  have eq:=halves m a
+  have b:=cross m a true
+  have c:=cross m a false
+  have t:=addUp m a
+  have l:=totalI (side m a true) (by omega)
+  have r:=totalI (side m a false) (by omega)
+  have test:∀u v:Fin 5,u.val+v.val=4→0<u.val→0<v.val→Gauge78.E u.val+Gauge78.E v.val≤2:=by decide +kernel
+  have z:Gauge78.E (volume (side m a true))+Gauge78.E (volume (side m a false))≤2:=
+    by
+      have a1:volume (side m a true)<5:=by omega
+      have a2:volume (side m a false)<5:=by omega
+      have t1:volume (side m a true)>0:=by omega
+      have t2:volume (side m a false)>0:=by omega
+      exact test ⟨_,a1⟩ ⟨_,a2⟩ (eq.trans four) t1 t2
+  have vz:arm m a=4:=by omega
+  have pt(x:Nat):2*twiceIn m a x≤N m a x:=by
+    unfold twiceIn N;cases m x <;>cases m (step x a) <;>decide
+  have q:total V (N m a)≤total V (fun x=>2*twiceIn m a x):=by
+    rw [both,scale];change 2*volume m≤2*arm m a;omega
+  have sat:=Fine79.saturated V _ _ (fun x _=>pt x) q
+  refine ⟨vz,?_⟩
+  intro x hx
+  have pp:=sat x hx
+  unfold twiceIn N at pp
+  cases h:m x <;>cases h':m (step x a) <;>simp [h,h'] at *
+end Square79
+end
+
+-- phase79/Shade79.lean
+section
+namespace Shade79
+open Core75 Bound75 Shared78 Charge79 Inside79 Square79
+set_option maxRecDepth 5000
+set_option maxHeartbeats 700000
+theorem still (u:Mark)(even0:volume u%2=0)(a:Axis)(short:total V (fun x=>(slope u x a).toNat)≤2):
+    ∀x∈V,slope u x a=false:=by
+  have v(x:Nat):(slope u x a).toNat+2*twiceIn u a x=N u a x:=by
+    unfold slope twiceIn N;cases u x <;>cases u (step x a) <;>decide
+  have z:=totalCong V _ _ (fun x _=>v x)
+  rw [add,scale,both] at z
+  have e:=PairBase78.double (twiceIn u a) a (by intro x;simp [twiceIn,twice,Bool.and_comm])
+  intro x hx
+  have b:=Sites75.one V List.nodup_range x hx (fun x=>(slope u x a).toNat)
+  have no:(slope u x a).toNat=0:=by omega
+  cases h:slope u x a <;>simp [h] at *
+theorem armLight (m:Mark)(h:Axis)(four:volume m=4)(all:sum (twiceIn m)=8):
+    ∃a,a≠h ∧ arm m a≠0:=by
+  apply Classical.byContradiction;intro fail
+  have test(a:Axis):arm m a≤if a=h then 4 else 0:=by
+    by_cases z:arm m a=0
+    · simp [z]
+    have e:¬a≠h:=fun u=>fail ⟨a,u,z⟩
+    have y: a=h:=Classical.byContradiction e
+    rw [if_pos y,(square m four all a z).1];decide
+  have v:=totalLe axes _ _ (fun a _=>test a)
+  rw [pick _ Sites75.nodup,if_pos (Sites75.member h)]at v
+  change sum (twiceIn m)≤4 at v
+  omega
+theorem none (m:Mark)(a:Axis)(never:∀x∈V,N m a x≤1):arm m a=0:=by
+  have t(x:Nat)(hx:x∈V):twiceIn m a x=0:=by
+    have b:=never x hx
+    unfold N at b;unfold twiceIn
+    cases h:m x <;>cases u:m (step x a) <;>simp [h,u] at *
+  unfold arm;rw [totalCong _ _ _ t,const,Nat.mul_zero]
+theorem oddColor (g H:Graph)(a:Axis)(p q w:Mark)
+    (cost:Slot79.edits g H a=2)
+    (same:∀x∈V,unite p q w (step x a)=unite p q w x)
+    (rule:∀x∈V, (N (unite p q w) a x=0 → diff g H x a=false) ∧
+       (N (unite p q w) a x=2 → diff g H x a=(slope p x a||slope q x a||slope w x a))):
+    volume p%2=1 ∨ volume q%2=1 ∨ volume w%2=1:=by
+  have key(x:Nat)(hx:x∈V):diff g H x a=(slope p x a||slope q x a||slope w x a):=by
+    cases e:unite p q w x
+    · have f:unite p q w (step x a)=false:=(same x hx).trans e
+      rw [(rule x hx).1 (by simp [N,e,f])]
+      simp [unite] at e f
+      simp [slope,e,f]
+    exact (rule x hx).2 (by simp [N,same x hx,e])
+  apply Classical.byContradiction;intro n
+  have no(u:Mark)(even0:volume u%2=0)(le:∀x∈V,(slope u x a).toNat≤D g H a x):
+      ∀x∈V,slope u x a=false:=by
+    have z:=totalLe V _ _ le
+    change _ ≤ Slot79.edits g H a at z
+    exact still u even0 a (by omega)
+  have test:∀a b c:Bool,a.toNat≤(a||b||c).toNat ∧ b.toNat≤(a||b||c).toNat ∧
+      c.toNat≤(a||b||c).toNat:=by decide +kernel
+  have u:=no p (by omega) (by intro x hx;rw [D,key x hx];exact (test _ _ _).1)
+  have v:=no q (by omega) (by intro x hx;rw [D,key x hx];exact (test _ _ _).2.1)
+  have z:=no w (by omega) (by intro x hx;rw [D,key x hx];exact (test _ _ _).2.2)
+  have b(x:Nat)(hx:x∈V):D g H a x=0:=by simp [D,key x hx,u x hx,v x hx,z x hx]
+  unfold Slot79.edits at cost
+  rw [totalCong V _ _ b,const]at cost
+  omega
+end Shade79
+end
+
+-- phase79/Light79.lean
+section
+namespace Light79
+open Core75 Fold75 Bound75 Repair75 Shared78 Inside79 Charge79 Slot79 Columns79
+open PairBase78 (col isA)
+set_option maxRecDepth 5300
+set_option maxHeartbeats 1200000
+theorem hues (g H r s t:Graph)(p q w:Mark)(i j k:Axis)
+    (ij:i≠j)(ik:i≠k)(jk:j≠k)(d:Tight79.Precise i j k g r s t H p q w)
+    (tie:distance g r+distance g s+distance g t=30)
+    (r0:agrees g r i)(s0:agrees g s j)(t0:agrees g t k)
+    (h:Axis)(A:isA g h)(u:i≠h)(v:j≠h)(z:k≠h):
+    (distance g r+volume p)%2=col H h%2 ∧
+    (distance g s+volume q)%2=col H h%2 ∧
+    (distance g t+volume w)%2=col H h%2:=by
+  let m:=unite p q w
+  have cuts:=Fine79.localRule g H r s t p q w i j k ij ik jk d tie
+  have ri:rule g H m p i:=by
+    intro x hx
+    have z:=(cuts i x hx).2 (by simp)
+    simpa [ij,ik] using z
+  have rB:=fullCost g r H m p i d.fit1 r0 d.h1
+    (fun x _ hx=>by simp [m,unite,hx]) ri
+  have rj:rule g H m q j:=by
+    intro x hx
+    have z:=(cuts j x hx).2 (by simp)
+    simpa [Ne.symm ij,jk] using z
+  have sB:=fullCost g s H m q j d.fit2 s0 d.h2
+    (fun x _ hx=>by simp [m,unite,hx]) rj
+  have rk:rule g H m w k:=by
+    intro x hx
+    have z:=(cuts k x hx).2 (by simp)
+    simpa [Ne.symm ik,Ne.symm jk] using z
+  have tB:=fullCost g t H m w k d.fit3 t0 d.h3
+    (fun x _ hx=>by simp [m,unite,hx]) rk
+  have p0:=parity g H i
+  have q0:=price g H i
+  rw [A.2 _ u,allParity H d.odd i h] at p0
+  have p1:=parity g H j
+  have q1:=price g H j
+  rw [A.2 _ v,allParity H d.odd j h] at p1
+  have p2:=parity g H k
+  have q2:=price g H k
+  rw [A.2 _ z,allParity H d.odd k h] at p2
+  omega
+def shape4 (x y z:Nat):=x+y+z=30 ∧ x≤11 ∧ y≤11 ∧ z≤11 ∧ (x≠10 ∨ y≠10 ∨ z≠10)
+theorem profile (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(g r s t:Graph)
+    (ro:oddShores r i)(so:oddShores s j)(to':oddShores t k)
+    (r0:agrees g r i)(s0:agrees g s j)(t0:agrees g t k)
+    (low:∀h,allOdd h→15≤distance g h)
+    (tie:distance g r+distance g s+distance g t=30)
+    (h:Axis)(A:isA g h)(u:i≠h)(v:j≠h)(z:k≠h):
+    ∃H p q w,Tight79.Precise i j k g r s t H p q w ∧
+     ((volume (unite p q w)=4 ∧ shape4 (distance g r) (distance g s) (distance g t)) ∨
+      (volume (unite p q w)=5 ∧ distance g r=10 ∧ distance g s=10 ∧ distance g t=10 ∧
+         volume p%2=1 ∧ volume q%2=1 ∧ volume w%2=1)):=by
+  obtain ⟨H,p,q,w,d⟩:=Tight79.equality _ _ _ ij ik jk _ _ _ _ ro so to' low tie
+  refine ⟨H,p,q,w,d,?_⟩
+  let l:=Pivot79.outside i j k
+  let m:=unite p q w
+  have same:(k::l).Perm (common i j):=(Large79.splitAxes _ _ _ ij ik jk).1
+  have len:l.length=5:=by
+    have e:=same.length_eq
+    rw [List.length_cons,Common78.size _ _ ij] at e;omega
+  have nd:l.Nodup:=Sites75.nodup.filter _
+  have member(a:Axis)(ok:a≠i∧a≠j∧a≠k):a∈l:=by simp [l,Pivot79.outside,Sites75.member,ok]
+  have hb:=Rigidity79.forced _ _ _ _ _ _ _ _ _ _ _ ij ik jk d tie r0 s0 t0
+  have hs:=hues _ _ _ _ _ _ _ _ _ _ _ ij ik jk d tie r0 s0 t0 h A u v z
+  rcases tally l len nd g H d.odd h (member _ ⟨Ne.symm u,Ne.symm v,Ne.symm z⟩) A _ d.shapes hb.2.2.2
+    with ⟨four,even0,slots⟩|⟨five,odd⟩
+  · have ev:sum (twiceIn m)=8:=by unfold m;rw [d.internal,four]
+    obtain ⟨a,light,pos⟩:=Shade79.armLight m h four ev
+    have inv:∀x∈V,m (step x a)=m x:=(Square79.square m four ev a pos).2
+    have rules:=Fine79.localRule _ _ _ _ _ _ _ _ _ _ _ ij ik jk d tie a
+    have cool:a≠i∧a≠j∧a≠k:=by
+      have no:a=i ∨ a=j ∨ a=k→False:=fun e=>pos (Shade79.none _ _ (fun x hx=>((rules x hx).2 e).1))
+      exact ⟨fun e=>no (.inl e),fun e=>no (.inr (.inl e)),fun e=>no (.inr (.inr e))⟩
+    have fee:edits g H a=2:=by rw [price,slots a (member a cool),if_neg light]
+    have flag:=Shade79.oddColor g H a p q w fee inv (fun x hx=>(rules x hx).1 cool)
+    left;unfold shape4;dsimp only at hb;omega
+  right;dsimp only at hb;omega
+end Light79
+end
+
+-- phase79/Empty79.lean
+section
+namespace Empty79
+open Core75 Fold75 Bound75 Repair75 Shared78 Inside79 Charge79 Slot79 Columns79
+open PairBase78 (col isA)
+set_option maxRecDepth 5700
+set_option maxHeartbeats 1250000
+def repairs (g:Graph)(R:Axis→Graph):=∀a,agrees g (R a) a ∧ oddShores (R a) a
+def d (g:Graph)(R:Axis→Graph)(a:Axis):=distance g (R a)
+def low (g:Graph):=∀h,allOdd h→15≤distance g h
+def ties (g:Graph)(R:Axis→Graph)(i j k:Axis):=d g R i+d g R j+d g R k=30
+def excluded (g:Graph)(R:Axis→Graph):=∀i j k:Axis,i≠j→i≠k→j≠k→ties g R i j k→
+  ∀H p q w,Tight79.Precise i j k g (R i) (R j) (R k) H p q w→
+  volume (unite p q w)≠4 ∧ volume (unite p q w)≠5
+theorem nullMark (p:Mark)(z:volume p=0)(x:Nat)(hx:x∈V):p x=false:=by
+  have e:=Sites75.one V List.nodup_range x hx (fun y=>(p y).toNat)
+  change (p x).toNat≤volume p at e
+  rw [z] at e
+  cases h:p x <;>simp [h] at *
+theorem matched (g H r:Graph)(p:Mark)(a:Axis)(z:volume p=0)
+    (fit:Pivot79.fit H r a p)(keep:agrees g r a)(len:distance g (Pivot79.switch H p)=15):
+    (∀b,b≠a→colCost g H b=colCost g r b) ∧ distance g r+colCost g H a=15:=by
+  have u(x:Nat)(hx:x∈V)(b:Axis):slope p x b=false:=by
+    simp [slope,nullMark p z x hx,nullMark p z _ (small x b hx)]
+  constructor
+  · intro b hb;apply totalCong;intro x hx
+    have v:x∈V:=(List.mem_filter.mp hx).1
+    simp [diff,fit x v b hb,u x v]
+  have y:=horizontal g r H p a fit keep
+  have eq:edits g (Pivot79.switch H p) a=edits g H a:=by
+    apply totalCong;intro x hx;simp [D,diff,Pivot79.onSwitch,u x hx]
+  rw [eq,price,len] at y
+  omega
+structure Result (g:Graph)(R:Axis→Graph)(i j k:Axis)(H:Graph):Prop where
+  odd:allOdd H
+  dist:distance g H=15
+  ci:d g R i+colCost g H i=15
+  cj:d g R j+colCost g H j=15
+  ck:d g R k+colCost g H k=15
+  shared:∀a,a≠i→colCost g H a=colCost g (R i) a
+  out:∀a,a≠i→a≠j→a≠k→colCost g H a=0
+theorem support (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)(ext:excluded g R)
+    (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(tie:ties g R i j k):
+    ∃H,Result g R i j k H:=by
+  obtain ⟨H,a,b,c,v⟩:=Tight79.equality _ _ _ ij ik jk _ _ _ _ (q i).2 (q j).2 (q k).2 prior tie
+  have f:=ext i j k ij ik jk tie H a b c v
+  have e:=v.shapes
+  dsimp only at e
+  have z:volume (unite a b c)=0:=by omega
+  have w:=Rigidity79.share _ _ _ v.ex
+  have x:=matched _ _ _ _ _ (show volume a=0 by omega) v.fit1 (q i).1 v.h1
+  have y:=matched _ _ _ _ _ (show volume b=0 by omega) v.fit2 (q j).1 v.h2
+  have t:=matched _ _ _ _ _ (show volume c=0 by omega) v.fit3 (q k).1 v.h3
+  refine ⟨H,v.odd,v.h0,x.2,y.2,t.2,x.1,?_⟩
+  intro u h1 h2 h3
+  let l:=Pivot79.outside i j k
+  have m:u∈l:=by simp [l,Pivot79.outside,h1,h2,h3,Sites75.member]
+  have u0:=Sites75.one l (Sites75.nodup.filter _) u m (edits g H)
+  have rr:total l (edits g H)=2*volume (unite a b c):=
+    (Rigidity79.forced _ _ _ _ _ _ _ _ _ _ _ ij ik jk v tie (q i).1 (q j).1 (q k).1).2.2.2
+  rw [rr,z,price]at u0
+  omega
+theorem overlap (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)(ext:excluded g R)
+    (i j k l:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(il:i≠l)(jl:j≠l)(kl:k≠l)
+    (a:ties g R i j k)(b:ties g R i j l):d g R k=15 ∧ d g R l=15:=by
+  obtain ⟨H,h⟩:=support g R q prior ext _ _ _ ij ik jk a
+  obtain ⟨J,j0⟩:=support g R q prior ext _ _ _ ij il jl b
+  have H0:=h.ck
+  have a1:=h.shared k (Ne.symm ik)
+  have b1:=j0.shared k (Ne.symm ik)
+  have c1:=j0.out k (Ne.symm ik) (Ne.symm jk) kl
+  unfold ties at *;omega
+end Empty79
+end
+
+-- phase79/Sum79.lean
+section
+namespace Sum79
+open Core75 Bound75 Shared78 Empty79 Columns79
+open PairBase78 (col)
+set_option maxHeartbeats 900000
+set_option maxRecDepth 5000
+def oneEven (g:Graph)(h:Axis):=col g h%2=0 ∧ ∀a,a≠h→col g a%2=1
+theorem outside4 (i j k h:Axis):∃a:Axis,a≠i∧a≠j∧a≠k∧a≠h:=by
+  apply Classical.byContradiction
+  intro fail
+  let u:=fun i a:Axis=>if a=i then 1 else 0
+  have e(a:Axis):1≤u i a+u j a+u k a+u h a:=by
+    by_cases x:a=i
+    · unfold u;rw [if_pos x];omega
+    by_cases y:a=j
+    · unfold u;rw [if_pos y];omega
+    by_cases z:a=k
+    · unfold u;rw [if_pos z];omega
+    by_cases w:a=h
+    · unfold u;rw [if_pos w];omega
+    exact (fail ⟨a,x,y,z,w⟩).elim
+  have v(a:Axis):total axes (u a)=1:=by unfold u;rw [pick _ Sites75.nodup,if_pos (Sites75.member a)]
+  have b:=totalLe axes _ _ (fun a _=>e a)
+  rw [const,add,add,add,v,v,v,v]at b
+  change 8≤4 at b
+  omega
+theorem mix (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)(ext:excluded g R)
+    (h:Axis)(prof:oneEven g h)(i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(tie:ties g R i j k):
+    (i=h ∨ j=h ∨ k=h) ∧ (11≤d g R i ∨ 11≤d g R j ∨ 11≤d g R k):=by
+  obtain ⟨H,m⟩:=support _ _ q prior ext _ _ _ ij ik jk tie
+  obtain ⟨a,ai,aj,ak,ah⟩:=outside4 i j k h
+  have z:=parity g H a
+  rw [m.out _ ai aj ak,Nat.zero_add,prof.2 _ ah]at z
+  have key(b:Axis):col H b%2=1:=(allParity H m.odd b a).trans z.symm
+  constructor
+  · by_cases f:i=h
+    · exact .inl f
+    by_cases s:j=h
+    · exact .inr (.inl s)
+    by_cases t:k=h
+    · exact .inr (.inr t)
+    have b:=parity g H h
+    rw [m.out h (Ne.symm f) (Ne.symm s) (Ne.symm t),Nat.zero_add,prof.1,key]at b
+    omega
+  have v(b:Axis)(ne:b≠h):colCost g H b%2=0:=by
+    have e:=parity g H b
+    have o:=prof.2 _ ne
+    rw [key]at e;omega
+  unfold ties at tie
+  have e:=m.ci;have f:=m.cj
+  by_cases y:i=h
+  · have u:=v j (by rw [←y];exact Ne.symm ij)
+    omega
+  have u:=v i y
+  omega
+theorem collect (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(w:Axis→Nat)(n:Nat)
+    (rest:∀a,a≠i→a≠j→a≠k→n≤w a):
+    w i+w j+w k+5*n≤total axes w:=by
+  let l:=Pivot79.outside i j k
+  have p:(i::j::k::l).Perm axes:=(Large79.splitAxes _ _ _ ij ik jk).2.2.2
+  have e:=p.length_eq
+  change l.length+1+1+1=8 at e
+  have u:=totalLe l (fun _=>n) w (by
+    intro a m
+    have b:a≠i∧a≠j∧a≠k:=by simpa [l,Pivot79.outside,Sites75.member] using m
+    exact rest a b.1 b.2.1 b.2.2)
+  rw [const,show l.length=5 by omega]at u
+  rw [←Large79.reordering p w]
+  change _ ≤ w i+(w j+(w k+total l w));omega
+theorem thirty (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)
+    (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k):30≤d g R i+d g R j+d g R k:=
+  Threshold79.thirty i j k ij ik jk _ _ _ _ (q i).2 (q j).2 (q k).2 prior
+theorem anyTie (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)(ext:excluded g R)
+    (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(tie:ties g R i j k)(n:Nat)(n0:n≤14)
+    (big:n≤d g R i ∨ n≤d g R j ∨ n≤d g R k):
+    30+5*(n+1)≤total axes (d g R):=by
+  have aux(i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(tie:ties g R i j k)(cap:n≤d g R k):
+      30+5*(n+1)≤total axes (d g R):=by
+    have b:=collect i j k ij ik jk (d g R) (n+1) (by
+      intro a ai aj ak
+      have t:=thirty g R q prior _ _ _ ij (Ne.symm ai) (Ne.symm aj)
+      by_cases y:ties g R i j a
+      · have v:=overlap _ _ q prior ext _ _ _ _ ij ik jk (Ne.symm ai) (Ne.symm aj) (Ne.symm ak) tie y
+        omega
+      unfold ties at y tie
+      omega)
+    unfold ties at tie;omega
+  rcases big with m|m|m
+  · exact aux j k i jk (Ne.symm ij) (Ne.symm ik) (by unfold ties at *;omega) m
+  · exact aux i k j ik ij (Ne.symm jk) (by unfold ties at *;omega) m
+  exact aux i j k ij ik jk tie m
+theorem ninety (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)(ext:excluded g R)
+    (h:Axis)(prof:oneEven g h)(i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(tie:ties g R i j k):
+    90≤total axes (d g R):=
+  anyTie _ _ q prior ext _ _ _ ij ik jk tie 11 (by decide) (mix _ _ q prior ext _ prof _ _ _ ij ik jk tie).2
+end Sum79
+end
+
+-- phase79/Totals79.lean
+section
+namespace Totals79
+open Core75 Bound75 Shared78 Empty79 Sum79
+set_option maxHeartbeats 800000
+theorem groups (w:Axis→Nat)(p:Nat)(lo:∀i j k:Axis,i≠j→i≠k→j≠k→p≤w i+w j+w k):
+    p+5*((p+2)/3)≤total axes w:=by
+  let n:=(p+2)/3
+  have pickTwo:∃i j:Axis,i≠j∧∀a,a≠i→a≠j→n≤w a:=by
+    by_cases a:∃i:Axis,w i<n
+    · obtain ⟨i,hi⟩:=a
+      by_cases b:∃j:Axis,i≠j∧w j<n
+      · obtain ⟨j,hj,z⟩:=b
+        exact ⟨i,j,hj,fun a h0 h1=>by
+          have x:=lo i j a hj (Ne.symm h0) (Ne.symm h1)
+          unfold n at *;omega⟩
+      obtain ⟨j,hj,_⟩:=outside4 i i i i
+      exact ⟨i,j,Ne.symm hj,fun a h0 _=>Nat.le_of_not_gt (fun v=>b ⟨a,Ne.symm h0,v⟩)⟩
+    exact ⟨0,1,by decide,fun x _ _=>Nat.le_of_not_gt (fun v=>a ⟨x,v⟩)⟩
+  obtain ⟨i,j,ij,okay⟩:=pickTwo
+  obtain ⟨k,ki,kj,_⟩:=outside4 i j i j
+  have v:=lo _ _ _ ij (Ne.symm ki) (Ne.symm kj)
+  have t:=collect _ _ _ ij (Ne.symm ki) (Ne.symm kj) w n (fun a h0 h1 _=>okay a h0 h1)
+  unfold n at t;omega
+def someTie (g:Graph)(R:Axis→Graph):=∃i j k:Axis,i≠j∧i≠k∧j≠k∧ties g R i j k
+theorem without (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)(no:¬someTie g R):
+    86≤total axes (d g R):=by
+  refine groups (d g R) 31 ?_
+  intro i j k ij ik jk
+  have v:=Sum79.thirty _ _ q prior _ _ _ ij ik jk
+  have t:¬ties g R i j k:=fun h=>no ⟨i,j,k,ij,ik,jk,h⟩
+  unfold ties at t;omega
+theorem generic (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)(ext:excluded g R):
+    85≤total axes (d g R):=by
+  by_cases h:someTie g R
+  · obtain ⟨i,j,k,ij,ik,jk,t⟩:=h
+    exact anyTie _ _ q prior ext _ _ _ ij ik jk t 10 (by decide) (by unfold ties at t;omega)
+  have b:=without _ _ q prior h;omega
+theorem evenOne (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)(ext:excluded g R)
+    (h:Axis)(profile:oneEven g h):86≤total axes (d g R) ∧ (someTie g R→90≤total axes (d g R)):=by
+  have z(v:someTie g R):90≤total axes (d g R):=by
+    obtain ⟨i,j,k,ij,ik,jk,t⟩:=v
+    exact ninety _ _ q prior ext _ profile _ _ _ ij ik jk t
+  refine ⟨?_,z⟩
+  by_cases a:someTie g R
+  · have b:=z a;omega
+  exact without _ _ q prior a
+theorem light (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)(ext:excluded g R)
+    (h:Axis)(profile:oneEven g h)(i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)
+    (u:i≠h)(v:j≠h)(w:k≠h):31≤d g R i+d g R j+d g R k:=by
+  have p:=Sum79.thirty _ _ q prior _ _ _ ij ik jk
+  by_cases b:ties g R i j k
+  · rcases (mix _ _ q prior ext _ profile _ _ _ ij ik jk b).1 with c|c|c
+    · exact (u c).elim
+    · exact (v c).elim
+    · exact (w c).elim
+  unfold ties at b;omega
+theorem profileA (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)(ext:excluded g R)
+    (h:Axis)(prof:PairBase78.isA g h):86≤total axes (d g R) ∧ (someTie g R→90≤total axes (d g R)):=by
+  apply evenOne g R q prior ext h
+  exact ⟨by simp [prof.1],fun a ha=>by simp [prof.2 a ha]⟩
+end Totals79
+end
+
+-- phase80/Project80.lean
+section
+namespace Project80
+open Core75 Fold75 Degree75 Bound75 Shared78 Columns79 Inside79
+open BaseTri78 (single)
+set_option maxHeartbeats 650000
+set_option maxRecDepth 4300
+abbrev plane (i:Axis):=common i i
+theorem seven (i:Axis):(plane i).length=7:=by
+  have h:∀j:Axis,(plane j).length=7:=by decide +kernel
+  exact h i
+theorem separate (f:Axis→Nat)(i:Axis):total (plane i) f+f i=total axes f:=by
+  have z:total axes (fun a=>if a=i then f a else 0)=f i:=by
+    rw [pick _ Sites75.nodup,if_pos (Sites75.member i)]
+  unfold plane common;rw [filtered,←z,←add]
+  apply totalCong;intro a _;by_cases h:a=i <;>simp [h]
+theorem parts (g H:Graph)(i:Axis):part (plane i) (diff g H)+colCost g H i=distance g H:=by
+  rw [←distEq];exact separate (single (diff g H)) i
+def inside (f:Mark):Lab:=fun x a=>f x && f (step x a)
+def both (u v:Lab):Lab:=fun x a=>u x a && v x a
+theorem arm (f:Mark)(a:Axis):Square79.arm f a=2*single (inside f) a:=by
+  unfold single Edge76.lower;rw [filtered]
+  exact PairBase78.double (twiceIn f a) a (by intro x;simp [twiceIn,twice,Bool.and_comm])
+theorem measure (f:Mark)(l:List Axis):
+    part l (slope f)+2*part l (inside f)=l.length*volume f:=by
+  have t(a:Axis):single (slope f) a+2*single (inside f) a=volume f:=by
+    have e(x:Nat):(slope f x a).toNat+2*twiceIn f a x=Charge79.N f a x:=by
+      unfold Charge79.N slope twiceIn;cases f x <;>cases f (step x a) <;>decide
+    have c:=totalCong V _ _ (fun x _=>e x)
+    rw [add,scale,Charge79.both] at c
+    have v:=Boundary78.double [a] f
+    have k:=arm f a
+    simp only [Boundary78.rate,part,total,List.map_cons,List.sum_cons,List.map_nil,List.sum_nil,Nat.add_zero] at v
+    change total V (fun x=>(slope f x a).toNat)=2*single (slope f) a at v
+    change _ + 2*Square79.arm f a=_ at c
+    omega
+  have e:=totalCong l _ _ (fun a _=>t a)
+  rw [add,scale,const] at e
+  exact e
+theorem inner (i:Axis)(f:Mark)(z:volume f≤32):part (plane i) (inside f)≤Gauge78.E (volume f):=by
+  have b:=leAll i i (inside f)
+  have c:=Charge79.totalI f z
+  have u:=totalCong axes _ _ (fun a _=>arm f a)
+  rw [scale] at u
+  change Charge79.sum (twiceIn f)=2*part axes (inside f) at u
+  unfold plane;omega
+theorem charge (l:List Axis)(g H r:Graph)(f:Mark)
+    (eq:∀x∈V,∀a∈l,diff H r x a=slope f x a):
+    part l (diff g r)+2*part l (both (diff g H) (slope f))=
+    part l (diff g H)+part l (slope f):=by
+  have test:∀a b c:Bool,(a^^c).toNat+2*((a^^b)&&(b^^c)).toNat=
+      (a^^b).toNat+(b^^c).toNat:=by decide +kernel
+  unfold part;rw [←scale,←add,←add]
+  apply totalCong;intro a ha;rw [←scale,←add,←add]
+  apply totalCong;intro x hx
+  simp only [both,←eq _ (List.mem_filter.mp hx).1 a ha,diff]
+  exact test _ _ _
+theorem toward (i:Axis)(g H r:Graph)(f:Mark)(eq:potential i i (diff H r) f):
+    distance g (Pivot79.switch H f)≤distance g r+colCost g H i+volume f:=by
+  let B:=Pivot79.switch H f
+  have t:=parts g B i
+  have j:=parts g r i
+  have v:part (plane i) (diff g B)=part (plane i) (diff g r):=by
+    apply eqC;intro x hx a ha
+    simp only [diff,B,Pivot79.onSwitch,←eq x hx a ha]
+    cases on g x a <;>cases on H x a <;>cases on r x a <;>rfl
+  have q:colCost g B i≤colCost g H i+single (slope f) i:=by
+    unfold colCost single;rw [←add]
+    apply totalLe;intro x _
+    simp only [diff,B,Pivot79.onSwitch]
+    cases on g x i <;>cases on H x i <;>cases slope f x i <;>decide
+  have z:single (slope f) i≤volume f:=slopeLe _ _
+  change distance g B≤_
+  omega
+end Project80
+end
+
+-- phase80/Savings80.lean
+section
+namespace Savings80
+open Core75 Fold75 Bound75 Repair75 Shared78 Columns79 Inside79 Project80
+open BaseTri78 (single)
+set_option maxHeartbeats 800000
+set_option maxRecDepth 5000
+def hits (g H:Graph)(i:Axis)(f:Mark):=part (plane i) (both (diff g H) (slope f))
+def links (i:Axis)(f:Mark):=part (plane i) (inside f)
+theorem perColumn (g H:Graph)(a:Axis)(f:Mark):
+    single (both (diff g H) (slope f)) a≤min (colCost g H a) (volume f):=by
+  have test:∀a b:Bool,(a&&b).toNat≤a.toNat ∧ (a&&b).toNat≤b.toNat:=by decide +kernel
+  have x:=totalLe (Edge76.lower a) _ _ (fun y _=>(test (diff g H y a) (slope f y a)).1)
+  have z:=totalLe (Edge76.lower a) _ _ (fun y _=>(test (diff g H y a) (slope f y a)).2)
+  have b:=slopeLe f a
+  unfold single colCost both BaseTri78.single
+  omega
+structure Price (g H r:Graph)(i:Axis)(f:Mark):Prop where
+  cut:potential i i (diff H r) f
+  small:volume f≤6
+  tariff:14*volume f≤3*(distance g H-colCost g H i+distance g r)
+  cap:links i f≤Gauge78.E (volume f)
+  saved:distance g H≤distance g r+colCost g H i+volume f
+  rate:distance g r+2*hits g H i f+2*links i f+colCost g H i=distance g H+7*volume f
+  slots:hits g H i f≤total (plane i) (fun a=>min (colCost g H a) (volume f))
+  harm:hits g H i f+colCost g H i≤distance g H
+theorem price (g H r:Graph)(i:Axis)(ho:allOdd H)
+    (closest:∀h,allOdd h→distance g H≤distance g h)
+    (ok:oddShores r i)(keep:agrees g r i)
+    (cap:distance g H-colCost g H i+distance g r≤29):
+    ∃f,Price g H r i f:=by
+  let l:=plane i
+  have oh:oddShores H i:=fun x hx a b ne _ _=>ho x (List.mem_range.mpr hx) a b ne
+  obtain ⟨w,hw⟩:=discrepancy H r i i oh ok
+  have u:part l (diff g H)+colCost g H i=distance g H:=parts g H i
+  have v:part l (diff g r)=distance g r:=by
+    have e:=parts g r i
+    have m:colCost g r i=0:=BaseTri78.kept g r i keep
+    rw [m,Nat.add_zero] at e;exact e
+  have t:=triangle H r g l
+  have a:part l (diff H r)=part l (slope w):=eqC _ _ _ _ hw
+  let f:=Boundary80.select l w
+  have e:potential i i (diff H r) f:=fun x hx y hy=>
+    (hw x hx y hy).trans (Boundary80.stable l w y hy x)
+  have n:l.length=7:=seven i
+  have size:14*volume f≤3*part l (slope w):=Boundary80.short l (Sites75.nodup.filter _) n w (by omega)
+  have q:volume f≤6:=by omega
+  have c:=closest _ (Pivot79.oddSwitch H f ho)
+  have pr:=toward i g H r f e
+  have h:=charge l g H r f e
+  have m:=measure f l
+  rw [n] at m
+  have z:hits g H i f≤total (plane i) (fun a=>min (colCost g H a) (volume f)):=
+    totalLe _ _ _ (fun a _=>perColumn g H a f)
+  have y:total (plane i) (fun a=>min (colCost g H a) (volume f))≤part l (diff g H):=
+    totalLe _ _ _ (fun a _=>Nat.min_le_left (colCost g H a) (volume f))
+  refine ⟨f,e,q,by omega,inner _ _ (by omega),by omega,?_,z,by omega⟩
+  unfold hits links;unfold l at h m u v
+  omega
+end Savings80
+end
+
+-- phase80/Sites80.lean
+section
+namespace Sites80
+open Core75 Fold75 Bound75 Repair75 Shared78 Columns79 Inside79 Project80 Savings80
+set_option maxHeartbeats 850000
+set_option maxRecDepth 4200
+def confined (g H:Graph)(i j k:Axis):=∀a:Axis,a≠i→a≠j→a≠k→colCost g H a=0
+theorem confinedMax (g H:Graph)(i j k:Axis)(ct:confined g H i j k)(n:Nat)(b:Axis):
+    total (plane b) (fun a=>min (colCost g H a) n)≤3*n:=by
+  let u:=fun d a:Axis=>if a=d then n else 0
+  have t(d:Axis):total axes (u d)=n:=by unfold u;rw [pick _ Sites75.nodup,if_pos (Sites75.member d)]
+  have e(a:Axis):min (colCost g H a) n≤u i a+u j a+u k a:=by
+    by_cases v:a=i
+    · unfold u;rw [if_pos v];omega
+    by_cases x:a=j
+    · unfold u;rw [if_pos x];omega
+    by_cases y:a=k
+    · unfold u;rw [if_pos y];omega
+    rw [ct _ v x y];omega
+  let M:=fun a:Axis=>min (colCost g H a) n
+  have a:=totalLe axes M _ (fun a _=>e a)
+  rw [add,add,t,t,t]at a
+  have z:=separate M b
+  change total (plane b) M≤3*n
+  omega
+def short (n e a:Nat):=(n=4∧e=4∧a=12) ∨
+  (n=5∧e=4∧a=15) ∨ (n=5∧e=5∧(a=14∨a=15))
+def two (n e a:Nat):=(n=4∧e=3∧a=12) ∨ (n=4∧e=4∧a=11) ∨ (n=6∧e=7∧a=15)
+def one (n e a:Nat):=(n=3∧e=2∧a=9) ∨ (n=5 ∧ 3≤e ∧ e≤5 ∧ a+e=18)
+theorem classify (d n e a:Nat)(h:d≤14)(z:n≤6)(cap:e≤Gauge78.E n)
+    (ed:a≤15)(sub:a≤3*n)(rate:d+2*a+2*e=15+7*n):
+    (d≤12∧short n e a) ∨ (d=13∧two n e a) ∨ (d=14∧one n e a):=by
+  have v:n=0∨n=1∨n=2∨n=3∨n=4∨n=5∨n=6:=by omega
+  unfold short one two
+  rcases v with t|t|t|t|t|t|t <;>subst n <;>simp [Gauge78.E] at cap <;>omega
+def features (g H:Graph)(a:Axis)(P:Nat→Nat→Nat→Prop)(f:Mark):=
+  P (volume f) (links a f) (hits g H a f)
+theorem physical (g H r:Graph)(i j k b:Axis)(u:b≠i)(v:b≠j)(w:b≠k)
+    (ct:confined g H i j k)(o:allOdd H)(eq:distance g H=15)(low:Empty79.low g)
+    (ok:oddShores r b)(keep:agrees g r b)(limit:distance g r≤14):
+    ∃f,Price g H r b f ∧
+    ((distance g r≤12 ∧ features g H b short f) ∨
+     (distance g r=13 ∧ features g H b two f) ∨
+     (distance g r=14 ∧ features g H b one f)):=by
+  have z:=ct b u v w
+  obtain ⟨f,x⟩:=Savings80.price g H r b o (by rw [eq];exact low) ok keep (by omega)
+  have n:=confinedMax g H i j k ct (volume f) b
+  have s:=x.slots;have h:=x.harm;have e:=x.rate
+  exact ⟨f,x,classify (distance g r) (volume f) (links b f) (hits g H b f)
+    limit x.small x.cap (by omega) (by omega) (by omega)⟩
+end Sites80
+end
+
+-- phase80/Tied80.lean
+section
+namespace Tied80
+open Core75 Bound75 Shared78 Inside79 Sites80 Empty79
+set_option maxRecDepth 5200
+set_option maxHeartbeats 800000
+def lacks (g H:Graph)(a:Axis)(P:Nat→Nat→Nat→Prop):=∀m:Mark,¬features g H a P m
+def overlap (g H:Graph)(l:List Axis):=
+  (∃a∈l,∃b∈l,∃c∈l,a≠b∧a≠c∧b≠c∧lacks g H a two∧lacks g H b two∧lacks g H c two) ∨
+  (∃a∈l,∃b∈l,a≠b∧lacks g H a two∧lacks g H a one∧lacks g H b two∧lacks g H b one)
+def scarce (g:Graph):=∀H i j k, i≠j→i≠k→j≠k→allOdd H→distance g H=15→confined g H i j k→
+   (∀a∈Pivot79.outside i j k,lacks g H a short) ∧ overlap g H (Pivot79.outside i j k)
+theorem addThree (l:List Axis)(nd:l.Nodup)(A B C:Axis)(a:A∈l)(b:B∈l)(c:C∈l)
+    (ab:A≠B)(ac:A≠C)(bc:B≠C)(w:Axis→Nat):
+    w A+w B+w C≤total l w:=by
+  let f:=fun a x:Axis=>if x=a then w x else 0
+  have one(a:Axis)(h:a∈l):total l (f a)=w a:=by unfold f;rw [pick l nd,if_pos h]
+  have t(x:Axis):f A x+f B x+f C x≤w x:=by
+    unfold f
+    by_cases u:x=A
+    · simp [u,ab,ac]
+    by_cases v:x=B
+    · simp [v,Ne.symm ab,bc]
+    simp only [if_neg u,if_neg v];split <;>omega
+  have z:=totalLe l _ _ (fun x _=>t x)
+  rw [add,add,one A a,one B b,one C c]at z;exact z
+theorem five (g H:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)(lim:scarce g)
+    (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(o:allOdd H)(z:distance g H=15)(ct:confined g H i j k):
+    (∀a∈Pivot79.outside i j k,13≤d g R a) ∧ 68≤total (Pivot79.outside i j k) (d g R):=by
+  let l:=Pivot79.outside i j k
+  have nd:l.Nodup:=Sites75.nodup.filter _
+  have perm:(i::j::k::l).Perm axes:=(Large79.splitAxes _ _ _ ij ik jk).2.2.2
+  have size:=perm.length_eq
+  change l.length+1+1+1=8 at size
+  have len:l.length=5:=by omega
+  obtain ⟨v,b⟩:=lim H i j k ij ik jk o z ct
+  let w:=fun x=>d g R x-13
+  have t(x:Axis)(hx:x∈l):13≤d g R x ∧ (lacks g H x two→1≤w x) ∧
+      (lacks g H x two→lacks g H x one→2≤w x):=by
+    unfold w d
+    by_cases k0:distance g (R x)≤14
+    · have u:x≠i∧x≠j∧x≠k:=by simpa [l,Pivot79.outside,Sites75.member] using hx
+      obtain ⟨f,_,s⟩:=physical g H (R x) i j k x u.1 u.2.1 u.2.2 ct o z prior (q x).2 (q x).1 k0
+      rcases s with h|h|h
+      · exact (v x hx f h.2).elim
+      · exact ⟨by omega,fun w=>(w f h.2).elim,fun w _=>(w f h.2).elim⟩
+      exact ⟨by omega,fun _=>by omega,fun _ w=>(w f h.2).elim⟩
+    exact ⟨by omega,fun _=>by omega,fun _ _=>by omega⟩
+  refine ⟨fun x hx=>(t x hx).1,?_⟩
+  have eq:=totalCong l (d g R) (fun x=>13+w x) (by intro x hx;have u:=(t x hx).1;dsimp only [w];omega)
+  rw [add,const,len] at eq
+  change 68≤total l (d g R)
+  rcases b with ⟨a,ha,b,hb,c,hc,ab,ac,bc,m,n,r⟩|⟨a,ha,b,hb,ab,u,v,y,z⟩
+  · have a0:=(t a ha).2.1 m
+    have b0:=(t b hb).2.1 n
+    have c0:=(t c hc).2.1 r
+    have cap:=addThree l nd _ _ _ ha hb hc ab ac bc w
+    omega
+  have a0:=(t a ha).2.2 u v
+  have b0:=(t b hb).2.2 y z
+  have cap:=Sites75.pair l nd _ _ ha hb ab w
+  omega
+theorem tied (g:Graph)(R:Axis→Graph)(q:repairs g R)(prior:low g)
+    (ext:excluded g R)(lim:scarce g)(v:Totals79.someTie g R):
+    98≤total axes (d g R):=by
+  obtain ⟨i,j,k,ij,ik,jk,tie⟩:=v
+  obtain ⟨H,a⟩:=support g R q prior ext _ _ _ ij ik jk tie
+  have m:=(five g H R q prior lim _ _ _ ij ik jk a.odd a.dist a.out).2
+  have p:=(Large79.splitAxes _ _ _ ij ik jk).2.2.2
+  rw [←Large79.reordering p (d g R)]
+  change _≤d g R i+(d g R j+(d g R k+total (Pivot79.outside i j k) (d g R)))
+  unfold ties at tie;omega
+end Tied80
+end
+
+-- phase80/Local80.lean
+section
+namespace Local80
+open Core75 Fold75 Degree75 Shared78 Inside79 Charge79
+open Pivot79 (switch)
+open Budget79 (matched cost limit)
+set_option maxRecDepth 5500
+set_option maxHeartbeats 1250000
+def cross (m:Mark)(i j k a:Axis)(x:Nat):=if a=i ∨ a=j ∨ a=k then 0 else twiceIn m a x
+theorem localBound : ∀x y z u v w a b c d:Bool,
+    exclusive x y z → exclusive u v w → exclusive a b c →
+    let l:=x || y || z
+    let r:=u || v || w
+    let n:=l.toNat+r.toNat
+    let e:=(l && r).toNat
+    let k:=if a || b || c then n else 0
+    let c0:=if a || b || c then 0 else e
+    let X:=move d x u
+    let Y:=move d y v
+    let Z:=move d z w
+    let h:=(if a then 0 else X)+(if b then 0 else Y)+(if c then 0 else Z)
+    d.toNat+X+Y+Z+n ≤ 2*h+2*c0+2*k ∧
+    2*d.toNat+2*n ≤ 2*h+2*e+2*c0+2*k:=by decide +kernel
+theorem tally (g H r s t:Graph)(p q w:Mark)(i j k:Axis)
+    (ij:i≠j)(ik:i≠k)(jk:j≠k)(col:∀x∈V,exclusive (p x) (q x) (w x))
+    (r0:matched r H p i)(s0:matched s H q j)(t0:matched t H w k)
+    (a:Axis)(x:Nat)(hx:x∈V):
+    let m:=unite p q w
+    let T:=D g r a x+D g s a x+D g t a x
+    D g H a x+D g (switch H p) a x+D g (switch H q) a x+D g (switch H w) a x+N m a x
+      ≤ 2*T+2*cross m i j k a x+2*K m i j k a x ∧
+    2*D g H a x+2*N m a x≤2*T+2*twiceIn m a x+2*cross m i j k a x+2*K m i j k a x:=by
+  have ex:exclusive (decide (a=i)) (decide (a=j)) (decide (a=k)):=by
+    by_cases u:a=i
+    · simp [exclusive,u,ij,ik]
+    by_cases v:a=j
+    · simp [exclusive,v,Ne.symm ij,jk]
+    by_cases y:a=k
+    · simp [exclusive,y,Ne.symm ik,Ne.symm jk]
+    simp [exclusive,u,v,y]
+  let m:=unite p q w
+  have key:(if decide (a=i) || decide (a=j) || decide (a=k) then N m a x else 0)=K m i j k a x:=by
+    simp [K,or_assoc]
+  let G:=if decide (a=i) || decide (a=j) || decide (a=k) then 0 else twiceIn m a x
+  have tt:G=cross m i j k a x:=by simp [G,cross,or_assoc]
+  have e:=localBound _ _ _ _ _ _ _ _ _ (diff g H x a) (col x hx) (col _ (small x a hx)) ex
+  dsimp only at e
+  rw [←Budget79.cost,←Budget79.cost,←Budget79.cost] at e
+  let B:=(if decide (a=i) then 0 else D g (switch H p) a x)+
+         (if decide (a=j) then 0 else D g (switch H q) a x)+
+         (if decide (a=k) then 0 else D g (switch H w) a x)
+  let z:=if decide (a=i) || decide (a=j) || decide (a=k) then N m a x else 0
+  change D g H a x+D g (switch H p) a x+D g (switch H q) a x+D g (switch H w) a x+N m a x
+      ≤ 2*B+2*G+2*z ∧
+    2*D g H a x+2*N m a x≤2*B+2*twiceIn m a x+2*G+2*z at e
+  have h:B≤D g r a x+D g s a x+D g t a x:=Nat.add_le_add
+    (Nat.add_le_add (limit g H r p i a x hx r0) (limit g H s q j a x hx s0))
+    (limit g H t w k a x hx t0)
+  unfold z at e;rw [key,tt] at e;unfold m at e
+  dsimp only;omega
+end Local80
+end
+
+-- phase80/Pair80.lean
+section
+namespace Pair80
+open Core75 Shared78 Inside79 Charge79
+open Pivot79 (switch)
+open Budget79 (matched)
+open Local80 (cross tally)
+set_option maxRecDepth 5000
+set_option maxHeartbeats 980000
+theorem sums (g H r s t:Graph)(p q w:Mark)(i j k:Axis)
+    (ij:i≠j)(ik:i≠k)(jk:j≠k)(col:∀x∈V,exclusive (p x) (q x) (w x))
+    (r0:matched r H p i)(s0:matched s H q j)(t0:matched t H w k):
+    let n:=volume (unite p q w)
+    let L:=distance g r+distance g s+distance g t
+    distance g H+distance g (switch H p)+distance g (switch H q)+distance g (switch H w)+2*n
+      ≤ 2*L+sum (cross (unite p q w) i j k) ∧
+    2*distance g H+10*n≤2*L+sum (cross (unite p q w) i j k)+sum (twiceIn (unite p q w)):=by
+  have v:=tally g H r s t p q w i j k ij ik jk col r0 s0 t0
+  have a:=Charge79.le _ _ (fun a x hx=>(v a x hx).1)
+  have b:=Charge79.le _ _ (fun a x hx=>(v a x hx).2)
+  simp only [plus,Charge79.times,totalD,totalN] at a b
+  have d:=totalK (unite p q w) i j k
+  dsimp only;omega
+theorem separate (m:Mark)(i j k b:Axis)(axis:b=i∨b=j∨b=k):
+    sum (cross m i j k)+Square79.arm m b≤sum (twiceIn m):=by
+  have a(d:Axis):total V (cross m i j k d)+(if d=b then Square79.arm m b else 0)≤Square79.arm m d:=by
+    by_cases z:d=b
+    · subst d;unfold cross;simp [axis,const]
+    rw [if_neg z,Nat.add_zero]
+    unfold cross Square79.arm
+    exact totalLe V _ _ (by intro x _;split <;>omega)
+  have z:=totalLe axes _ _ (fun d _=>a d)
+  rw [add,pick _ Sites75.nodup,if_pos (Sites75.member b)]at z
+  exact z
+theorem split (m:Mark)(i j k b:Axis)(axis:b=i∨b=j∨b=k)(cap:volume m≤32):
+    sum (cross m i j k)≤2*(Gauge78.E (volume (Square79.side m b true))+
+                          Gauge78.E (volume (Square79.side m b false))):=by
+  have v:=Square79.halves m b
+  have a:=totalI (Square79.side m b true) (by omega)
+  have c:=totalI (Square79.side m b false) (by omega)
+  have u:=Square79.addUp m b
+  have t:=separate m i j k b axis
+  omega
+end Pair80
+end
+
+-- phase80/Split80.lean
+section
+namespace Split80
+open Core75 Bound75 Shared78 Inside79 Charge79 Local80 Gauge78
+open Pivot79 (switch)
+set_option maxHeartbeats 1100000
+set_option maxRecDepth 5300
+def varies (m:Mark)(b:Axis):=0<volume (Square79.side m b true) ∧ 0<volume (Square79.side m b false)
+theorem at32 (a b:Nat)(ha:0<a)(hb:0<b)(cap:a+b≤10)
+    (h:a+b≤2+E a+E b)(v:5*(a+b)≤17+E (a+b)+E a+E b):a+b≤5:=by
+  have test:∀x y:Fin 11,let a:=x.val;let b:=y.val
+      0<a→0<b→a+b≤10→a+b≤2+E a+E b→5*(a+b)≤17+E (a+b)+E a+E b →a+b≤5:=by decide +kernel
+  exact test ⟨a,by omega⟩ ⟨b,by omega⟩ ha hb cap h v
+theorem at31 (a b:Nat)(ha:0<a)(hb:0<b)(cap:a+b≤5)(h:a+b≤1+E a+E b):
+    a+b=5 ∧ min a b=1 ∧ E a+E b=4:=by
+  have test:∀x y:Fin 6,let a:=x.val;let b:=y.val
+      0<a→0<b→a+b≤5→a+b≤1+E a+E b→a+b=5 ∧ min a b=1 ∧ E a+E b=4:=by decide +kernel
+  exact test ⟨a,by omega⟩ ⟨b,by omega⟩ ha hb cap h
+structure Pendant (g H:Graph)(p q w:Mark)(i j k b:Axis):Prop where
+  count:volume (unite p q w)=5
+  minority:min (volume (Square79.side (unite p q w) b true))
+      (volume (Square79.side (unite p q w) b false))=1
+  five:sum (twiceIn (unite p q w))=10
+  common:sum (cross (unite p q w) i j k)=8
+  odd:allOdd H
+  h0:distance g H=15
+  h1:distance g (switch H p)=15
+  h2:distance g (switch H q)=15
+  h3:distance g (switch H w)=15
+theorem variation (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(g r s t H:Graph)(p q w:Mark)
+    (d:Positive79.Data i j k g r s t H p q w)(low:Empty79.low g)
+    (short:distance g r+distance g s+distance g t≤32)
+    (b:Axis)(dist:b=i∨b=j∨b=k)(change0:varies (unite p q w) b):
+    volume (unite p q w)≤5 ∧ (distance g r+distance g s+distance g t≤31 →
+      Pendant g H p q w i j k b):=by
+  have m:=d.localCost
+  have z:=Pair80.sums g H r s t p q w i j k ij ik jk d.ex (Positive79.recover _ _ _ _ d.fit1)
+    (Positive79.recover _ _ _ _ d.fit2) (Positive79.recover _ _ _ _ d.fit3)
+  dsimp only at z
+  have v:=totalI (unite p q w) (by omega)
+  have eq:=Square79.halves (unite p q w) b
+  have bound:=Pair80.split (unite p q w) i j k b dist (by omega)
+  have l:=low H d.odd
+  have l1:=low _ (Pivot79.oddSwitch H p d.odd)
+  have l2:=low _ (Pivot79.oddSwitch H q d.odd)
+  have l3:=low _ (Pivot79.oddSwitch H w d.odd)
+  obtain ⟨a,c⟩:=change0
+  have n:=at32 _ _ a c (by omega) (by omega) (by rw [eq];omega)
+  refine ⟨by omega,?_⟩
+  intro weak
+  obtain ⟨q0,v0,e0⟩:=at31 _ _ a c n (by omega)
+  have five:volume (unite p q w)=5:=by omega
+  rw [five] at v
+  change sum (twiceIn (unite p q w))≤10 at v
+  exact ⟨five,v0,by omega,by omega,d.odd,by omega,by omega,by omega,by omega⟩
+end Split80
+end
+
+-- phase80/Confine80.lean
+section
+namespace Confine80
+open Core75 Fold75 Repair75 Bound75 Shared78 Charge79 Inside79 Gauge78 Positive79
+set_option maxRecDepth 5800
+set_option maxHeartbeats 890000
+theorem data (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(g r s t:Graph)
+    (ro:oddShores r i)(so:oddShores s j)(to':oddShores t k)
+    (u:Mark)(a1:potential i j (diff r s) u)(b1:volume u≤10)
+    (c1:3*volume u≤part (common i j) (diff r s))
+    (short2:part (common i k) (diff r t)≤31)
+    (short3:part (common j k) (diff s t)≤31):
+    ∃H p q w,Data i j k g r s t H p q w ∧
+      (∀x∈V,u x=true→unite p q w x=true):=by
+  obtain ⟨v,a2,b2,c2⟩:=Cut79.choose _ _ ik r t ro to' short2
+  obtain ⟨w,a3,b3,c3⟩:=Cut79.choose _ _ jk s t so to' short3
+  obtain ⟨col,H,o,x,y,z⟩:=Pivot79.gauge i j k ij ik jk r s t u v w a1 a2 a3 b1 b2 b3 ro so to'
+  obtain ⟨e,f⟩:=count _ _ _ _ _ _ col
+  have l:=Cut79.bound _ _ ij g r s
+  have m:=Cut79.bound _ _ ik g r t
+  have n:=Cut79.bound _ _ jk g s t
+  obtain ⟨c,d⟩:=Budget79.total g H r s t _ _ _ i j k ij ik jk e (recover _ _ _ _ x)
+     (recover _ _ _ _ y) (recover _ _ _ _ z) (by omega)
+  refine ⟨H,_,_,_,⟨o,e,x,y,z,by omega,by omega,c,d⟩,?_⟩
+  intro y hY hit
+  have h:=(col y hY).2.2.2.1
+  rw [hit]at h
+  have test:∀a b c:Bool,true=(a^^b)→(a||b||c)=true:=by decide +kernel
+  exact test _ _ _ h
+def stable (m:Mark)(b:Axis):=∀x∈V,m x=true→∀y∈V,m y=true→x.testBit b.val=y.testBit b.val
+theorem fix (m:Mark)(b:Axis)(fixed:¬Split80.varies m b):stable m b:=by
+  have z(x:Nat)(hx:x∈V)(mx:m x=true):0<volume (Square79.side m b (x.testBit b.val)):=by
+    have t:=Sites75.one V List.nodup_range x hx (fun y=>(Square79.side m b (x.testBit b.val) y).toNat)
+    change _ ≤ volume (Square79.side m b (x.testBit b.val)) at t
+    simp only [Square79.side,mx,beq_self_eq_true,Bool.true_and,Bool.toNat_true] at t
+    omega
+  intro x vx px y vy py
+  have l:=z x vx px
+  have r:=z y vy py
+  unfold Split80.varies at fixed
+  cases h:x.testBit b.val <;>cases e:y.testBit b.val <;> simp only [h,e] at * <;>omega
+def noPendant (g:Graph)(R:Axis→Graph):=∀i j k,i≠j→i≠k→j≠k→
+  distance g (R i)+distance g (R j)+distance g (R k)=31→
+  ∀H p q w,Data i j k g (R i) (R j) (R k) H p q w →
+  ∀b,b=i∨b=j∨b=k→¬Split80.Pendant g H p q w i j k b
+theorem confine (g:Graph)(R:Axis→Graph)(rp:Empty79.repairs g R)(lo:Empty79.low g)(obs:noPendant g R)
+    (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)
+    (L:distance g (R i)+distance g (R j)+distance g (R k)=31)
+    (f:Mark)(pf:potential i j (diff (R i) (R j)) f)(small:volume f≤10)
+    (size:3*volume f≤part (common i j) (diff (R i) (R j))):
+    ∀b,b=i∨b=j∨b=k→stable f b:=by
+  have c:=Cut79.bound _ _ ik g (R i) (R k)
+  have d:=Cut79.bound _ _ jk g (R j) (R k)
+  obtain ⟨H,p,q,w,z,sub⟩:=data _ _ _ ij ik jk g _ _ _ (rp i).2 (rp j).2 (rp k).2
+    f pf small size (by omega) (by omega)
+  intro b hb
+  have no:¬Split80.varies (unite p q w) b:=by
+    intro vary
+    have v:=Split80.variation _ _ _ ij ik jk _ _ _ _ _ _ _ _ z lo (by omega) b hb vary
+    exact obs _ _ _ ij ik jk L _ _ _ _ z b hb (v.2 (by omega))
+  intro x hx p0 y hy q0
+  exact fix _ _ no _ hx (sub _ hx p0) _ hy (sub _ hy q0)
+end Confine80
+end
+
+-- phase80/Dim80.lean
+section
+namespace Dim80
+open Core75 Bound75 Shared78 Inside79 Confine80
+theorem bits(x y:Nat)(hx:x∈V)(hy:y∈V)(all:∀a:Axis,x.testBit a.val=y.testBit a.val):x=y:=by
+  apply Nat.eq_of_testBit_eq
+  intro a;by_cases z:a<8
+  · exact all ⟨a,z⟩
+  have b:256≤2^a:=Nat.pow_le_pow_right (by decide :0<2) (show 8≤a by omega)
+  have v:x<256:=List.mem_range.mp hx
+  have w:y<256:=List.mem_range.mp hy
+  have t(o:Nat)(h:o<2^a):o.testBit a=false:=Nat.testBit_lt_two_pow h
+  rw [t x (by omega),t y (by omega)]
+theorem singleton (m:Mark)(st:∀a,stable m a):volume m≤1:=by
+  by_cases z:∃x∈V,m x=true
+  · obtain ⟨x,hx,mx⟩:=z
+    have q(y:Nat)(hy:y∈V):(m y).toNat≤if y=x then 1 else 0:=by
+      cases p:m y
+      · exact Nat.zero_le _
+      have eq:=bits y x hy hx (fun a=>st a y hy p x hx mx)
+      simp [eq]
+    have e:=totalLe V _ _ q
+    rw [pick V List.nodup_range,if_pos hx]at e
+    exact e
+  have eq(y:Nat)(hy:y∈V):(m y).toNat=0:=by
+    cases p:m y
+    · rfl
+    exact (z ⟨y,hy,p⟩).elim
+  unfold volume;rw [totalCong _ _ _ eq,const];omega
+theorem two (m:Mark)(b:Axis)(st:∀a,a≠b→stable m a):volume m≤2:=by
+  have q(t:Bool):volume (Square79.side m b t)≤1:=by
+    apply singleton
+    intro a x hx hit y hy hiy
+    have u:m x=true∧x.testBit b.val=t:=by simpa [Square79.side]using hit
+    have v:m y=true∧y.testBit b.val=t:=by simpa [Square79.side]using hiy
+    by_cases e:a=b
+    · subst a;exact u.2.trans v.2.symm
+    exact st a e _ hx u.1 _ hy v.1
+  have z:=Square79.halves m b
+  have x:=q true;have y:=q false;omega
+end Dim80
+end
+
+-- phase80/Nine80.lean
+section
+namespace Nine80
+open Core75 Bound75 Repair75 Inside79 Shared78 Columns79 Empty79 Confine80
+set_option maxHeartbeats 900000
+set_option maxRecDepth 5700
+theorem compare (g:Graph)(R:Axis→Graph)(rp:repairs g R)(lo:low g)
+    (i j k:Axis)(ij:i≠j)(ik:i≠k)(jk:j≠k)(f:Mark)
+    (pf:potential i j (diff (R i) (R j)) f)
+    (h:d g R i+d g R j+d g R k+volume f<64):15≤d g R j+colCost g (R i) j+volume f:=by
+  let B:=stitch (R i) (R j) j f
+  obtain ⟨s,t⟩:=shores _ _ _ _ _ pf (rp i).2 (rp j).2
+  have x:=cost g (R i) (R j) i j f
+  have e:=BaseTri78.parts i j ij g (R i)
+  rw [BaseTri78.kept _ _ _ (rp i).1]at e
+  unfold d colCost at *
+  rcases uniform B i j ij s t with odd|evenH
+  · have z:=lo B odd;unfold B at z;omega
+  have op:=Zero79.opposite i j ij B (R k) evenH (fun x hx=>(rp k).2 _ (List.mem_range.mp hx) i j ij ik jk)
+  have l:=triangle B (R k) g axes
+  simp only [distEq]at l
+  unfold B at op l
+  omega
+theorem few (g:Graph)(R:Axis→Graph)(rp:repairs g R)(lo:low g)(obs:noPendant g R)
+    (i j b:Axis)(ij:i≠j)(same:∀k,k≠i→k≠j→k≠b→d g R i+d g R j+d g R k=31):
+    ∃f,potential i j (diff (R i) (R j)) f ∧ volume f≤2 ∧
+      (∀a,a≠b→stable f a) ∧ 15≤d g R j+colCost g (R i) j+volume f:=by
+  obtain ⟨k,ki,kj,kb,_⟩:=Sum79.outside4 i j b b
+  have hits:=same k ki kj kb
+  have c:=Cut79.bound _ _ ij g (R i) (R j)
+  obtain ⟨f,h,size,cap⟩:=Cut79.choose i j ij _ _ (rp i).2 (rp j).2 (by unfold d at hits;omega)
+  have fix(a:Axis)(t:a≠i)(u:a≠j)(v:a≠b):=confine g R rp lo obs i j a ij (Ne.symm t) (Ne.symm u)
+    (same a t u v) f h size cap
+  have z(a:Axis)(ab:a≠b):stable f a:=by
+    by_cases e:a=i
+    · exact fix k ki kj kb a (.inl e)
+    by_cases q:a=j
+    · exact fix k ki kj kb a (.inr (.inl q))
+    exact fix a e q ab a (.inr (.inr rfl))
+  exact ⟨f,h,Dim80.two _ _ z,z,compare g R rp lo _ _ _ ij (Ne.symm ki) (Ne.symm kj) f h (by omega)⟩
+theorem nine (g:Graph)(R:Axis→Graph)(rp:repairs g R)(lo:low g)(obs:noPendant g R)
+    (i b:Axis)(ib:i≠b)(scores:∀a,a≠i→a≠b→d g R a=11):d g R i≠9:=by
+  intro nine
+  have each(a:Axis)(ha:a∈common i b):2≤colCost g (R i) a:=by
+    obtain ⟨ai,ab⟩:=(memCommon _ _ _).mp ha
+    have x:=scores a ai ab
+    obtain ⟨f,_,v,_,y⟩:=few g R rp lo obs _ _ b (Ne.symm ai) (by
+      intro c ci _ cb;rw [nine,x,scores c ci cb])
+    omega
+  have t:=totalLe _ _ _ each
+  rw [const,Common78.size _ _ ib]at t
+  change 6*2≤part (common i b) (diff g (R i)) at t
+  have q:=BaseTri78.parts i b ib g (R i)
+  unfold d at nine
+  omega
+end Nine80
+end
+
+-- phase80/Pattern80.lean
+section
+namespace Pattern80
+open Core75 Bound75 Shared78 Sum79
+set_option maxHeartbeats 800000
+def all31(w:Axis→Nat):=∀i j k:Axis,i≠j→i≠k→j≠k→31≤w i+w j+w k
+def one10(w:Axis→Nat):=∃i:Axis,w i=10 ∧ ∀a,a≠i→w a=11
+def two10(w:Axis→Nat):=∃i j b:Axis,i≠j∧i≠b∧j≠b∧w i=10∧w j=10∧
+    11≤w b∧w b≤12∧∀a,a≠i→a≠j→a≠b→w a=11
+def one9(w:Axis→Nat):=∃i b:Axis,i≠b∧w i=9∧∀a,a≠i→a≠b→w a=11
+theorem classify (w:Axis→Nat)(minima:all31 w)(cap:total axes w≤87):
+    one9 w ∨ one10 w ∨ two10 w:=by
+  have some:∃i:Axis,w i≤10:=by
+    apply Classical.byContradiction;intro no
+    have m(a:Axis):11≤w a:=by
+      have t:¬w a≤10:=fun v=>no ⟨a,v⟩
+      omega
+    have q:=totalLe axes _ _ (fun a _=>m a)
+    rw [const]at q;change 8*11≤total axes w at q;omega
+  obtain ⟨i,hi⟩:=some
+  have short(j:Axis)(ij:i≠j)(heavy:∀a,a≠i→a≠j→12≤w a):False:=by
+    obtain ⟨k,ki,kj,_⟩:=outside4 i j i j
+    have v:=minima _ _ _ ij (Ne.symm ki) (Ne.symm kj)
+    have h:=collect _ _ _ ij (Ne.symm ki) (Ne.symm kj) w 12 (fun a ai aj _=>heavy a ai aj)
+    omega
+  have sec:∃j:Axis,i≠j∧w j≤11∧(∀a,a≠i→a≠j→11≤w a):=by
+    by_cases p:∃j:Axis,i≠j∧w j≤10
+    · obtain ⟨j,ij,hj⟩:=p
+      exact ⟨j,ij,by omega,fun a ai aj=>by have z:=minima i j a ij (Ne.symm ai) (Ne.symm aj);omega⟩
+    have t(a:Axis)(ai:a≠i):11≤w a:=by
+      have :¬w a≤10:=fun z=>p ⟨a,Ne.symm ai,z⟩
+      omega
+    by_cases u:∃j:Axis,i≠j∧w j≤11
+    · obtain ⟨j,ij,hj⟩:=u
+      exact ⟨j,ij,hj,fun a ai _=>t a ai⟩
+    obtain ⟨j,ji,_⟩:=outside4 i i i i
+    exact (short j (Ne.symm ji) (fun a ai _=>by
+      have :¬w a≤11:=fun z=>u ⟨a,Ne.symm ai,z⟩
+      omega)).elim
+  obtain ⟨j,ij,hj,lower⟩:=sec
+  have both:20≤w i+w j:=by
+    by_cases s:20≤w i+w j
+    · exact s
+    exact (short j ij (fun a ai aj=>by have t:=minima _ _ _ ij (Ne.symm ai) (Ne.symm aj);omega)).elim
+  have bd(a:Axis)(ai:a≠i)(aj:a≠j):w i+w j+w a≤32:=by
+    have e:=collect _ _ _ ij (Ne.symm ai) (Ne.symm aj) w 11 (fun b u v _=>lower b u v)
+    omega
+  have special:∃b:Axis,b≠i∧b≠j∧∀a,a≠i→a≠j→a≠b→w a=11:=by
+    by_cases p:∃b:Axis,b≠i∧b≠j∧12≤w b
+    · obtain ⟨b,bi,bj,hb⟩:=p
+      let L:=Pivot79.outside i j b
+      have q:(i::j::b::L).Perm axes:=(Large79.splitAxes _ _ _ ij (Ne.symm bi) (Ne.symm bj)).2.2.2
+      have e:=Large79.reordering q w
+      change w i+(w j+(w b+total L w))=total axes w at e
+      have len:=q.length_eq
+      change L.length+1+1+1=8 at len
+      have low(a:Axis)(ah:a∈L):11≤w a:=by
+        have f:a≠i∧a≠j∧a≠b:=by simpa [L,Pivot79.outside,Sites75.member]using ah
+        exact lower _ f.1 f.2.1
+      refine ⟨b,bi,bj,fun a ai aj ab=>?_⟩
+      have mem:a∈L:=by simp [L,Pivot79.outside,Sites75.member,ai,aj,ab]
+      exact (Fine79.saturated L _ _ low (by rw [const];omega) a mem).symm
+    obtain ⟨b,bi,bj,_⟩:=outside4 i j i j
+    exact ⟨b,bi,bj,fun a ai aj _=>by
+      have m:=lower a ai aj
+      have z:¬12≤w a:=fun u=>p ⟨a,ai,aj,u⟩
+      omega⟩
+  obtain ⟨b,bi,bj,hb⟩:=special
+  by_cases nine:w i=9
+  · left;refine ⟨i,b,Ne.symm bi,nine,fun a ai ab=>?_⟩
+    by_cases z:a=j
+    · rw [z];omega
+    exact hb a ai z ab
+  right
+  have z:=bd b bi bj
+  have l:=lower b bi bj
+  by_cases ten:w j=10
+  · exact .inr ⟨i,j,b,ij,Ne.symm bi,Ne.symm bj,by omega,ten,l,by omega,hb⟩
+  left
+  refine ⟨i,by omega,fun a ai=>?_⟩
+  by_cases eq:a=j
+  · rw [eq];omega
+  have t:=lower a ai eq
+  have h:=bd a ai eq
+  omega
+end Pattern80
+end
+
+-- phase80/Total80.lean
+section
+namespace Total80
+open Core75 Bound75 Shared78 Inside79 Empty79 Columns79 Project80 Confine80
+set_option maxHeartbeats 880000
+set_option maxRecDepth 4800
+def sole (g:Graph)(R:Axis→Graph)(i:Axis):=d g R i=10 ∧ ∀a,a≠i→d g R a=11
+def singles (g:Graph)(R:Axis→Graph)(i:Axis):=
+  total (plane i) (fun a=>if colCost g (R i) a=1 then 1 else 0)
+-- External input TEN, SINGLE and the three short-pivot cases of two/.
+def smallPivots (g:Graph)(R:Axis→Graph):=∀i,sole g R i→∀j,i≠j→
+    ∃f,potential i j (diff (R i) (R j)) f ∧ volume f≤3
+def starTest (g:Graph)(R:Axis→Graph):=∀i,sole g R i→singles g R i<4
+def pairTest (g:Graph)(R:Axis→Graph):=∀i j b,i≠j→i≠b→j≠b→d g R i=10→d g R j=10→
+    (∀a,a≠i→a≠j→a≠b→d g R a=11)→
+    ∀f,potential i j (diff (R i) (R j)) f→volume f≤2→(∀a,a≠b→stable f a)→False
+theorem single (g:Graph)(R:Axis→Graph)(rp:repairs g R)(lo:low g)(small:smallPivots g R)
+    (i:Axis)(s:sole g R i):4≤singles g R i:=by
+  let z:=fun a:Axis=>if colCost g (R i) a=1 then 1 else 0
+  have a(j:Axis)(hj:j∈plane i):2≤colCost g (R i) j+z j:=by
+    have ji:=((memCommon _ _ _).mp hj).1
+    obtain ⟨f,p,t⟩:=small i s j (Ne.symm ji)
+    obtain ⟨k,ki,kj,_⟩:=Sum79.outside4 i j i j
+    have x:=s.1;have y:=s.2 j ji;have u:=s.2 k ki
+    have c:=Nine80.compare g R rp lo _ _ _ (Ne.symm ji) (Ne.symm ki) (Ne.symm kj) f p (by omega)
+    unfold z;split <;>omega
+  have b:=totalLe (plane i) _ _ a
+  rw [const,seven,add] at b
+  change 7*2≤part (plane i) (diff g (R i))+singles g R i at b
+  have c:=parts g (R i) i
+  have eq:distance g (R i)=10:=s.1
+  omega
+theorem bound (g:Graph)(R:Axis→Graph)(rp:repairs g R)(lo:low g)
+    (ext:excluded g R)(scarce:Tied80.scarce g)(obs:noPendant g R)
+    (small:smallPivots g R)(star:starTest g R)(pair:pairTest g R):
+    88≤total axes (d g R) ∧ (Totals79.someTie g R→98≤total axes (d g R)):=by
+  have h:=Tied80.tied g R rp lo ext scarce
+  refine ⟨?_,h⟩
+  by_cases cap:total axes (d g R)≤87
+  · have u:Pattern80.all31 (d g R):=by
+      intro i j k ij ik jk
+      have low:=Sum79.thirty g R rp lo _ _ _ ij ik jk
+      by_cases t:ties g R i j k
+      · have z:=h ⟨i,j,k,ij,ik,jk,t⟩
+        omega
+      unfold ties at t;omega
+    rcases Pattern80.classify (d g R) u cap with ⟨i,b,ib,v,a⟩|⟨i,q⟩|⟨i,j,b,ij,ib,jb,v,w,_,_,a⟩
+    · exact ((Nine80.nine _ _ rp lo obs _ _ ib a) v).elim
+    · have x:=single _ _ rp lo small i q
+      have y:=star i q
+      omega
+    obtain ⟨f,p,x,y,_⟩:=Nine80.few _ _ rp lo obs i j b ij (fun k ki kj kb=>by rw [v,w,a k ki kj kb])
+    exact (pair _ _ _ ij ib jb v w a _ p x y).elim
+  omega
+end Total80
+end
+
+-- phase80/Defect80.lean
+section
+namespace Defect80
+open Core75 Fold75 Shared78 Degree75
+set_option maxRecDepth 4400
+set_option maxHeartbeats 800000
+def defect (g:Graph)(a b:Axis)(x:Nat):=if a=b then 0 else (even (shape (on g) a b x)).toNat
+theorem swap (g:Graph)(a b:Axis)(x:Nat):defect g a b x=defect g b a x:=by
+  have test:∀x y z w:Bool,even (x,y,z,w)=even (z,w,x,y):=by decide +kernel
+  by_cases ab:a=b
+  · simp [ab]
+  unfold defect;rw [if_neg ab,if_neg (Ne.symm ab)]
+  unfold shape;rw [test]
+theorem move (g:Graph)(a b:Axis)(x:Nat):defect g a b (step x b)=defect g a b x:=by
+  have test:∀x y z w:Bool,even (x,y,z,w)=even (y,x,z,w):=by decide +kernel
+  unfold defect shape
+  rw [twice,commute x b a,same g x b,same g (step x a) b,test]
+def term (g H:Graph)(a b:Axis)(x:Nat):=if diff g H x a then defect g a b x else 0
+theorem square (g H:Graph)(ho:allOdd H)(a b:Axis)(x:Nat)(hx:x∈V):
+    defect g a b x≤term g H a b x+term g H a b (step x b)+
+      term g H b a x+term g H b a (step x a):=by
+  unfold term;rw [move,move,swap g b a x]
+  by_cases n:a=b
+  · simp [defect,n]
+  have e:=ho x hx a b n
+  have key:∀u v w z U V W Z:Bool,even (U,V,W,Z)=false →
+     let t:=(even (u,v,w,z)).toNat
+     t≤(if u^^U then t else 0)+(if v^^V then t else 0)+
+       (if w^^W then t else 0)+(if z^^Z then t else 0):=by decide +kernel
+  unfold defect;rw [if_neg n]
+  exact key _ _ _ _ _ _ _ _ e
+def incident (g:Graph)(a:Axis)(x:Nat):=total axes fun b=>defect g a b x
+def scaled (g:Graph):=total axes fun a=>total V (incident g a)
+theorem count (g H:Graph)(ho:allOdd H):
+    scaled g≤4*Charge79.sum (fun a x=>if diff g H x a then incident g a x else 0):=by
+  let t:=fun a b=>total V (term g H a b)
+  have ab(a b:Axis):total V (defect g a b)≤2*t a b+2*t b a:=by
+    have q:=totalLe V _ _ (square g H ho a b)
+    rw [add,add,add,repeatSum,repeatSum] at q
+    unfold t;omega
+  let pair:=fun (h:Axis→Axis→Nat)=>total axes fun a=>total axes (h a)
+  have z:pair (fun a b=>total V (defect g a b))≤pair (fun a b=>2*t a b+2*t b a):=
+    totalLe _ _ _ (fun a _=>totalLe _ _ _ (fun b _=>ab a b))
+  have left:pair (fun a b=>total V (defect g a b))=scaled g:=by
+    apply totalCong;intro a _;exact swapTotals _ _ _
+  have flip:pair (fun a b=>t b a)=pair t:=swapTotals _ _ _
+  have right:pair t=Charge79.sum (fun a x=>if diff g H x a then incident g a x else 0):=by
+    unfold pair Charge79.sum t;apply totalCong;intro a _
+    rw [swapTotals];apply totalCong;intro x _
+    unfold term incident;split <;>simp_all only [Bool.false_eq_true,↓reduceIte,const,Nat.mul_zero]
+  rw [left]at z
+  simp only [pair,add,scale]at z
+  change scaled g≤2*pair t+2*pair (fun a b=>t b a)at z
+  rw [flip,right]at z
+  omega
+theorem edge (g H:Graph)(ho:allOdd H)(D:8*53≤scaled g)(T:distance g H≤15):
+    ∃a:Axis,∃x∈V,diff g H x a=true ∧ 4≤incident g a x:=by
+  apply Classical.byContradiction;intro no
+  have t(a:Axis)(x:Nat)(hx:x∈V):
+      (if diff g H x a then incident g a x else 0)≤3*Charge79.D g H a x:=by
+    cases e:diff g H x a
+    · simp
+    have z:¬4≤incident g a x:=fun zz=>no ⟨a,x,hx,e,zz⟩
+    simp [Charge79.D,e];omega
+  have z:=Charge79.le _ _ t
+  rw [Charge79.times,Charge79.totalD]at z
+  have w:=count g H ho;omega
+end Defect80
+end
+
+-- phase80/Ledger80.lean
+section
+
+namespace Ledger80
+open Core75 Fold75 Shared78
+set_option maxHeartbeats 900000
+set_option maxRecDepth 4800
+
+/-- The odd squares of the edit word are exactly the even squares of g. -/
+def represents (g W : Graph) :=
+  ∀ x ∈ V, ∀ a b : Axis, a ≠ b →
+    even (shape (on g) a b x) = !(even (shape (on W) a b x))
+
+def xorWord (g W : Graph) : Graph := fun e => g e ^^ W e
+
+theorem edits (g W : Graph) : diff g (xorWord g W) = on W := by
+  funext x a
+  have k : ∀ u v : Bool, (u ^^ (u ^^ v)) = v := by decide +kernel
+  exact k _ _
+
+theorem parity (g W : Graph) : allOdd (xorWord g W) ↔ represents g W := by
+  have k : ∀ u v w z U V W Z : Bool,
+      even (u^^U,v^^V,w^^W,z^^Z)=false ↔
+        even (u,v,w,z) = !(even (U,V,W,Z)) := by decide +kernel
+  constructor
+  · intro p x hx a b ne
+    exact (k _ _ _ _ _ _ _ _).mp (p x hx a b ne)
+  · intro p x hx a b ne
+    exact (k _ _ _ _ _ _ _ _).mpr (p x hx a b ne)
+
+theorem cost (g W : Graph) : distance g (xorWord g W) = edgeCount W := by
+  rw [← distEq, edits]
+  rfl
+
+theorem repair (g W : Graph) (p : represents g W) (sz : edgeCount W = 15) :
+    allOdd (xorWord g W) ∧ distance g (xorWord g W) = 15 ∧
+      diff g (xorWord g W) = on W :=
+  ⟨(parity g W).mpr p, (cost g W).trans sz, edits g W⟩
+
+def nearest (g H : Graph) :=
+  allOdd H ∧ ∀ J, allOdd J → distance g H ≤ distance g J
+
+theorem closest (g W : Graph) (p : represents g W) (sz : edgeCount W = 15)
+    (lo : Empty79.low g) : nearest g (xorWord g W) := by
+  obtain ⟨o,d,_⟩ := repair g W p sz
+  exact ⟨o,fun J oddJ => by rw [d]; exact lo J oddJ⟩
+
+/-- External rejection of a physical edit word, with no profile restriction. -/
+def rejected (W : Graph) := ∀ g H : Graph, free g → edgeCount g = 683 →
+    Defect80.scaled g = 8*53 → nearest g H → distance g H = 15 → diff g H = on W → False
+
+theorem exclusion (g W : Graph) (hg : free g) (size : edgeCount g = 683)
+    (D : Defect80.scaled g = 8*53) (lo : Empty79.low g) (sz : edgeCount W = 15)
+    (nativeReject : rejected W) : ¬ represents g W := by
+  intro p
+  obtain ⟨_,d,e⟩ := repair g W p sz
+  exact nativeReject g (xorWord g W) hg size D (closest g W p sz lo) d e
+
+/-- At an edited edge an even word square has two or four edits.
+    Each transverse direction accounts for one such square at most. -/
+def loss (W : Graph) (a : Axis) (x : Nat) := Defect80.incident W a x
+
+theorem complementary (g W : Graph) (p : represents g W) (a : Axis)
+    (x : Nat) (hx : x ∈ V) : Defect80.incident g a x + loss W a x = 7 := by
+  have card : ∀ i : Axis, total axes (fun b => if i=b then 0 else 1) = 7 := by
+    decide +kernel
+  unfold loss Defect80.incident
+  rw [← add, ← card a]
+  apply totalCong
+  intro b _
+  unfold Defect80.defect
+  by_cases ne : a=b
+  · simp [ne]
+  rw [if_neg ne, if_neg ne, if_neg ne, p x hx a b ne]
+  cases even (shape (on W) a b x) <;> rfl
+
+def occurs (W : Graph) (k : Nat) :=
+  ∃a : Axis, ∃x ∈ V, on W x a = true ∧ loss W a x = k
+
+def minimum (W : Graph) (k : Nat) :=
+  occurs W k ∧ ∀ t, occurs W t → k ≤ t
+
+theorem minimumLoss (g W : Graph) (p : represents g W)
+    (sz : edgeCount W = 15) (D : 8*53 ≤ Defect80.scaled g)
+    (noZero : ¬ occurs W 0) : minimum W 1 ∨ minimum W 2 ∨ minimum W 3 := by
+  obtain ⟨o,d,e⟩ := repair g W p sz
+  obtain ⟨a,x,hx,sel,m⟩ := Defect80.edge g _ o D (by omega)
+  rw [e] at sel
+  have q := complementary g W p a x hx
+  have L : occurs W (loss W a x) := ⟨a,x,hx,sel,rfl⟩
+  have lift (k : Nat) (nk : ¬ occurs W k) (t : Nat) (h : occurs W t) : t ≠ k :=
+    fun eq => nk (eq ▸ h)
+  by_cases h1 : occurs W 1
+  · exact .inl ⟨h1,fun t h => by have := lift 0 noZero t h; omega⟩
+  by_cases h2 : occurs W 2
+  · exact .inr (.inl ⟨h2,fun t h => by
+      have := lift 0 noZero t h
+      have := lift 1 h1 t h
+      omega⟩)
+  have lower (t : Nat) (h : occurs W t) : 3 ≤ t := by
+    have := lift 0 noZero t h
+    have := lift 1 h1 t h
+    have := lift 2 h2 t h
+    omega
+  have t := lower _ L
+  have eq : loss W a x = 3 := by omega
+  exact .inr (.inr ⟨eq ▸ L, lower⟩)
+
+end Ledger80
+end
+
+-- phase81/Projected81.lean
+section
+
+namespace Projected81
+open Core75 Fold75 Degree75 Shared78 Project80 Columns79 Orbit78 Boundary78
+set_option maxHeartbeats 900000
+set_option maxRecDepth 4900
+
+def mark (g H:Graph)(i:Axis):=fun x=>diff g H x i
+theorem equalBit (g H:Graph)(i:Axis)(x:Nat):mark g H i (step x i)=mark g H i x:=by
+  simp [mark,diff,same]
+theorem nd (i:Axis):(i::plane i).Nodup:=by
+  apply List.nodup_cons.mpr
+  exact ⟨by simp [plane],Sites75.nodup.filter _⟩
+
+theorem side (f:Nat→Bool)(i:Axis)(tie:∀x,f (step x i)=f x)(x:Nat)(hx:x∈V):
+    2*ct (plane i) f x=volume f:=by
+  let l:=i::plane i
+  have a:=limited l (nd i) x hx (fun y=>(f y).toNat)
+  have b:=limited l (nd i) x hx (fun y=>(!f y).toNat)
+  have pair(t:Bool):t.toNat+(!t).toNat=1:=by cases t <;>rfl
+  have n:l.length=8:=by simp [l,seven]
+  have c:ct l f x+ct l (fun y=> !f y) x=256:=by
+    unfold ct;rw [←mix];simp only [pair,Orbit78.uniform,n]
+  have d:volume f+volume (fun y=> !f y)=256:=by
+    unfold volume;rw [←add];simp only [pair,const];rfl
+  change ct l f x≤volume f at a
+  change ct l (fun y=> !f y) x≤volume (fun y=> !f y) at b
+  have t:ct (plane i) f (step x i)=ct (plane i) f x:=by
+    unfold ct;rw [←shift];simp only [tie]
+  have u:ct l f x=ct (plane i) f x+ct (plane i) f (step x i):=rfl
+  omega
+
+theorem boundary (g H:Graph)(i:Axis):
+    2*Boundary80.p (colCost g H i)≤part (plane i) (slope (mark g H i)):=by
+  let f:=mark g H i
+  have size:volume f=2*colCost g H i:=Columns79.price g H i
+  have a(x:Nat)(hx:x∈V):2*Boundary80.p (colCost g H i)≤bd (plane i) f x:=by
+    have h:=side f i (equalBit g H i) x hx
+    have e:ct (plane i) f x=colCost g H i:=by omega
+    rw [←e];exact Boundary80.lower7 _ _ (seven i) _
+  have w:=totalLe V _ _ a
+  simp only [const,bd,times,seven,Boundary78.double] at w
+  change 256*(2*Boundary80.p (colCost g H i))≤128*(2*part (plane i) (slope (mark g H i))) at w
+  omega
+
+end Projected81
+end
+
+-- phase81/Budget81.lean
+section
+
+namespace Budget81
+open Core75 Fold75 Degree75 Shared78 Project80 Columns79 Projected81 Defect80
+set_option maxHeartbeats 1400000
+set_option maxRecDepth 4900
+
+-- Count a projected edge once per corner. The cut is measured on both copies.
+def slots (i:Axis)(q:Axis→Nat→Nat):=total (plane i) fun a=>total V (q a)
+def crossing (g:Graph)(i:Axis):=slots i (defect g i)
+def overlap (c a b:Bool):=if c then (a && b) else (a || b)
+def waste (g H:Graph)(i:Axis)(a:Axis)(x:Nat):=
+    (overlap (slope (mark g H i) x a) (diff g H x a) (diff g H (step x i) a)).toNat
+
+theorem localEq (g H:Graph)(i a:Axis)(p:a∈plane i)(x:Nat)(hx:x∈V)(ho:allOdd H):
+    defect g i a x + Charge79.D g H a x + Charge79.D g H a (step x i) =
+    (slope (mark g H i) x a).toNat + 2*waste g H i a x:=by
+  have ne:=Ne.symm ((memCommon i i a).mp p).1
+  have test:∀u v w z U V W Z:Bool,even (U,V,W,Z)=false →
+      let c:=(u^^U)^^(v^^V)
+      let a:=w^^W
+      let b:=z^^Z
+      (even (u,v,w,z)).toNat+a.toNat+b.toNat=c.toNat+2*(overlap c a b).toNat:=by decide +kernel
+  unfold defect;rw [if_neg ne]
+  exact test _ _ _ _ _ _ _ _ (ho _ hx i a ne)
+
+theorem balance (g H:Graph)(i:Axis)(ho:allOdd H):
+    crossing g i + 4*part (plane i) (diff g H) =
+    2*part (plane i) (slope (mark g H i))+2*slots i (waste g H i):=by
+  let f:=mark g H i
+  have h(a:Axis)(ha:a∈plane i):
+      total V (defect g i a)+4*colCost g H a=
+      total V (fun x=>(slope f x a).toNat)+2*total V (waste g H i a):=by
+    have z:=totalCong V _ _ (fun x hx=>localEq g H i a ha x hx ho)
+    rw [add,add,add,scale,repeatSum]at z
+    have v:=Columns79.price g H a
+    change total V (Charge79.D g H a)=_ at v
+    rw [v]at z
+    unfold f;omega
+  have w:=totalCong (plane i) _ _ h
+  rw [add,add,scale,scale,swapTotals (plane i) V (fun a x=>(slope f x a).toNat)]at w
+  change crossing g i+4*part (plane i) (diff g H)=total V (Boundary78.rate (plane i) f)+_ at w
+  rw [Boundary78.double]at w
+  exact w
+
+theorem price (g H:Graph)(i:Axis)(ho:allOdd H):
+    4*(Boundary80.p (colCost g H i)+colCost g H i)+2*slots i (waste g H i) ≤
+      crossing g i+4*distance g H:=by
+  have a:=balance g H i ho
+  have b:=parts g H i
+  have c:=boundary g H i
+  omega
+
+theorem short (g H:Graph)(i:Axis)(ho:allOdd H)(T:distance g H≤15)(small:crossing g i≤4*13):
+    colCost g H i≤4:=by
+  have a:=parts g H i
+  have b:=price g H i ho
+  have test:∀k:Fin 16,Boundary80.p k.val+k.val≤28→k.val≤4:=by decide +kernel
+  have q:Boundary80.p (colCost g H i)+colCost g H i≤28:=by omega
+  exact test ⟨colCost g H i,by omega⟩ q
+
+theorem nine (g H:Graph)(i:Axis)(ho:allOdd H)(T:distance g H=15)(v:crossing g i=36):
+    let z:=colCost g H i
+    let u:=slots i (waste g H i)
+    z≤4 ∧ (z=4→u=0) ∧ (z=3→u≤8) ∧ (z=2→u≤20) :=by
+  have a:=short g H i ho (by omega) (by omega)
+  have b:=price g H i ho
+  have t:Boundary80.p 2=12 ∧ Boundary80.p 3=17 ∧ Boundary80.p 4=20:=by decide +kernel
+  refine ⟨a,?_,?_,?_⟩ <;> intro h <;> rw [h] at b <;> omega
+
+end Budget81
+end
+
+-- phase81/Star81.lean
+section
+namespace Star81
+open Core75 Fold75 Degree75 Shared78 Project80 Columns79 Projected81
+open Pivot79 (switch oddSwitch onSwitch)
+open Charge79 (D)
+set_option maxHeartbeats 700000
+set_option maxRecDepth 5000
+def dot (x:Nat):=fun y:Nat=>decide (y=x)
+def star (H:Graph)(x:Nat):=switch H (dot x)
+def cost (g H:Graph)(x:Nat):=total axes fun i=>D g H i x
+
+theorem col (g H:Graph)(i:Axis)(x:Nat)(hx:x∈V):
+    colCost g (star H x) i+2*D g H i x=colCost g H i+1:=by
+  let F:=fun k y:Nat=>(if y=x then k else 0)+(if y=step x i then k else 0)
+  have c(k:Nat):total V (F k)=2*k:=by
+    unfold F;rw [add,pick V List.nodup_range x (fun _=>k),pick V List.nodup_range (step x i) (fun _=>k),if_pos hx,if_pos (small x i hx)];omega
+  have ne:=Sites75.stepNe x i
+  have b(y:Nat):D g (star H x) i y+F (2*D g H i x) y = D g H i y+F 1 y:=by
+    unfold star D diff
+    rw [onSwitch]
+    by_cases p:y=x
+    · subst y
+      simp [F,slope,dot,ne,Ne.symm ne]
+      cases on g x i <;>cases on H x i <;>decide
+    by_cases q:y=step x i
+    · subst y
+      simp [F,slope,dot,twice,same,ne,Ne.symm ne]
+      cases on g x i <;>cases on H x i <;>decide
+    have h:step y i≠x:=by intro e; apply q; rw [←e,twice]
+    simp [F,slope,dot,p,q,h]
+  have h:=totalCong V _ _ (fun y _=>b y)
+  rw [add,c,add,c] at h
+  change Slot79.edits g (star H x) i+_=Slot79.edits g H i+_ at h
+  rw [Columns79.price,Columns79.price] at h
+  omega
+
+theorem price (g H:Graph)(x:Nat)(hx:x∈V):
+    distance g (star H x)+2*cost g H x=distance g H+8:=by
+  have s:=totalCong axes _ _ (fun i _=>col g H i x hx)
+  rw [add,add,scale,const]at s
+  change part axes (diff g (star H x))+2*cost g H x=part axes (diff g H)+8 at s
+  rw [distEq,distEq]at s
+  exact s
+
+def nearest (g H:Graph):=allOdd H ∧ ∀ h, allOdd h→distance g H≤distance g h
+def preferred (g H:Graph)(i:Axis):=nearest g H ∧
+  ∀h,allOdd h→distance g h=distance g H→colCost g H i≤colCost g h i
+
+theorem choose (g H:Graph)(i:Axis)(near:nearest g H):
+    ∃K,preferred g K i ∧ distance g K=distance g H:=by
+  let P:=fun h=>allOdd h ∧ distance g h=distance g H
+  have main(n:Nat)(h:∃K,P K ∧ colCost g K i≤n):∃ K,P K ∧ ∀q,P q→colCost g K i≤colCost g q i:=by
+    induction n with
+    | zero=>
+      obtain ⟨j,u,v⟩:=h
+      exact ⟨j,u,by intro q _; omega⟩
+    | succ n ih=>
+      by_cases z:∃K,P K ∧ colCost g K i≤n
+      · exact ih z
+      obtain ⟨j,u,v⟩:=h
+      refine ⟨j,u,fun q p=>?_⟩
+      have a:¬colCost g q i≤n:=fun w=>z ⟨q,p,w⟩
+      omega
+  obtain ⟨K,⟨o,s⟩,m⟩:=main (colCost g H i) ⟨H,⟨near.1,rfl⟩,Nat.le_refl _⟩
+  exact ⟨K,⟨⟨o,by rw [s];exact near.2⟩,fun q a b=>m q ⟨a,b.trans s⟩⟩,s⟩
+
+theorem endpoint (g H:Graph)(i:Axis)(h:preferred g H i)(x:Nat)(hx:x∈V):
+    cost g H x≤4 ∧ (diff g H x i=true→total (plane i) (fun a=>D g H a x)≤2):=by
+  have odd:allOdd (star H x):=oddSwitch H (dot x) h.1.1
+  have c:=price g H x hx
+  have l:=h.1.2 _ odd
+  refine ⟨by omega,fun eq=>?_⟩
+  have d:=col g H i x hx
+  have e:D g H i x=1:=by simp [D,eq]
+  have p:=separate (fun a=>D g H a x) i
+  change _+_=cost g H x at p
+  by_cases b:distance g (star H x)=distance g H
+  · have q:=h.2 _ odd b
+    omega
+  omega
+end Star81
+end
+
+-- phase81/Parity81.lean
+section
+namespace Parity81
+open Core75 Fold75 Degree75 Shared78 Project80 PairBase78 Budget81 Defect80
+set_option maxHeartbeats 1200000
+set_option maxRecDepth 5000
+
+def value (g:Graph)(i:Axis):=crossing g i/4
+def cost (g:Graph)(i j:Axis):=if i=j then 0 else total V (fun x=>m g i j x/2)/4
+
+theorem exchange (g:Graph)(i j:Axis):m g i j=m g j i:=by
+  funext x;unfold m;omega
+theorem turn (g:Graph)(i j:Axis)(x:Nat):m g i j (step x i)=m g i j x:=by
+  unfold m;rw [twice,commute x i j,same,same];omega
+
+theorem pair (g:Graph)(i j:Axis)(h:i≠j):
+    total V (defect g i j)+4*(col g i+col g j)=256+8*cost g i j:=by
+  have e(x:Nat):defect g i j x+m g i j x=1+2*(m g i j x/2):=by
+    unfold defect;rw [if_neg h]
+    have a:∀u v w z:Bool,
+       let k:=u.toNat+v.toNat+w.toNat+z.toNat
+       (even (u,v,w,z)).toNat+k=1+2*(k/2):=by decide +kernel
+    exact a _ _ _ _
+  have q:=totalCong V _ _ (fun x _=>e x)
+  rw [add,add,const,scale]at q
+  let k:=fun x=>m g i j x/2
+  obtain ⟨s,t⟩:=PairBase78.four k i j h (by intro x;simp [k,turn])
+     (by intro x;unfold k;rw [exchange g i j,turn])
+  have r:total V (m g i j)=4*(col g i+col g j):=by
+    have a:=dc g i
+    have b:=dc g j
+    unfold m;rw [add,add,add,repeatSum (fun y=>(on g y i).toNat),repeatSum (fun y=>(on g y j).toNat)]
+    unfold dir at a b;omega
+  change total V (defect g i j)+total V (m g i j)=256+2*total V k at q
+  unfold cost;rw [if_neg h];change _=256+8*(total V k/4)
+  omega
+
+theorem column (g:Graph)(i:Axis):crossing g i=4*value g i ∧
+    value g i+6*col g i+edgeCount g=448+2*total axes (cost g i):=by
+  have q:=totalCong (plane i) _ _ (fun j hj=>pair g i j (Ne.symm ((memCommon i i j).mp hj).1))
+  simp only [add,scale,const,seven]at q
+  change crossing g i + 4*(7*col g i+total (plane i) (col g))=_ at q
+  have x:=separate (col g) i
+  change _+_=edgeCount g at x
+  have y:=separate (cost g i) i
+  have d:cost g i i=0:=by simp [cost]
+  unfold value
+  omega
+
+theorem mass (g:Graph):4*total axes (value g)=scaled g:=by
+  have y(i:Axis):4*value g i=total V (incident g i):=by
+    rw [←(column g i).1];unfold crossing slots
+    have h:=separate (fun a=>total V (defect g i a)) i
+    have eq:total V (defect g i i)=0:=by
+      have z:∀x,defect g i i x=0:=by intro x;simp [defect]
+      change total V (fun x=>defect g i i x)=0
+      simp only [z,const,Nat.mul_zero]
+    rw [eq,Nat.add_zero]at h
+    rw [h,swapTotals];rfl
+  rw [←scale]
+  exact totalCong axes _ _ (fun i _=>y i)
+
+theorem evenTotal (f:Axis→Axis→Nat)(d:∀i,f i i=0)(s:∀i j,f i j=f j i)
+    (l:List Axis):∃u,total l (fun i=>total l (f i))=2*u:=by
+  induction l with
+  | nil=>exact ⟨0,rfl⟩
+  | cons i l ih=>
+    obtain ⟨u,t⟩:=ih
+    refine ⟨u+total l (f i),?_⟩
+    have a:total l (fun j=>f j i)=total l (f i):=totalCong _ _ _ (fun j _=>s j i)
+    simp only [total,List.map_cons,List.sum_cons]
+    change f i i+total l (f i)+total l (fun j=>f j i+total l (f j))=2*(u+total l (f i))
+    rw [d,add,t,a];omega
+
+theorem physical (g:Graph):
+    ∃N,scaled g=8*N ∧ N%2=edgeCount g%2 ∧
+    total axes (value g)=2*N ∧ (∀i,value g i%2=edgeCount g%2):=by
+  have a:=mass g
+  have q:=totalCong axes _ _ (fun i _=>(column g i).2)
+  simp only [add,scale,const]at q
+  change total axes (value g)+6*edgeCount g+8*edgeCount g=8*448+2*_ at q
+  have d(i:Axis):cost g i i=0:=by simp [cost]
+  have s(i j:Axis):cost g i j=cost g j i:=by
+    unfold cost;rw [exchange g i j];by_cases t:i=j <;> simp [t,eq_comm]
+  obtain ⟨u,p⟩:=evenTotal (cost g) d s axes
+  rw [p] at q
+  have odd: (total axes (value g)/2)%2=edgeCount g%2:=by omega
+  refine ⟨total axes (value g)/2,by omega,odd,by omega,fun i=>?_⟩
+  have x:=(column g i).2
+  omega
+end Parity81
+end
+
+-- phase81/Anchor81.lean
+section
+namespace Anchor81
+open Core75 Fold75 Degree75 Shared78 Project80 Columns79 Projected81 Budget81
+open Charge79 (D)
+set_option maxHeartbeats 1500000
+set_option maxRecDepth 5200
+def touches (g H:Graph)(i a:Axis)(x:Nat):=
+  if mark g H i x then D g H a x else 0
+def commonSlot (g H:Graph)(i a:Axis)(x:Nat):=
+  (diff g H x a && diff g H (step x i) a).toNat
+
+theorem incidence (g H:Graph)(i:Axis)(p:Star81.preferred g H i):
+    slots i (touches g H i)≤4*colCost g H i:=by
+  have h(x:Nat)(hx:x∈V):total (plane i) (fun a=>touches g H i a x)≤2*D g H i x:=by
+    unfold touches mark
+    cases e:diff g H x i
+    · simp [const]
+    simpa only [D,e,↓reduceIte,Bool.toNat_true,Nat.mul_one]
+      using (Star81.endpoint g H i p x hx).2 e
+  have b:=totalLe V _ _ h
+  rw [swapTotals,scale]at b
+  change slots i (touches g H i)≤2*Slot79.edits g H i at b
+  rw [Columns79.price]at b
+  omega
+
+theorem account (g H:Graph)(i a:Axis)(x:Nat):
+    D g H a x+D g H a (step x i)≤commonSlot g H i a x+waste g H i a x+
+    touches g H i a x+touches g H i a (step x a)+
+    touches g H i a (step x i)+touches g H i a (step (step x i) a):=by
+  have key:∀u v w z:Bool,
+      w.toNat+z.toNat≤(w && z).toNat+(overlap (u^^v) w z).toNat+
+        (if u then w.toNat else 0)+(if v then w.toNat else 0)+
+        (if u then z.toNat else 0)+(if v then z.toNat else 0):=by decide +kernel
+  have e:mark g H i (step (step x i) a)=mark g H i (step x a):=by rw [commute,equalBit]
+  unfold touches waste commonSlot
+  rw [e,equalBit]
+  simp only [D,diff,same]
+  exact key _ _ _ _
+
+theorem shared (g H:Graph)(i:Axis)(p:Star81.preferred g H i):
+    4*part (plane i) (diff g H)≤slots i (commonSlot g H i)+slots i (waste g H i)+16*colCost g H i:=by
+  have a(j:Axis):4*colCost g H j≤total V (commonSlot g H i j)+total V (waste g H i j)+
+      4*total V (touches g H i j):=by
+    have x:=totalLe V _ _ (fun y _=>account g H i j y)
+    simp only [add]at x
+    rw [repeatSum (fun z=>touches g H i j (step z j)) i] at x
+    simp only [repeatSum]at x
+    have b:=Columns79.price g H j
+    change total V (D g H j)=_ at b
+    omega
+  have u:=totalLe (plane i) _ _ (fun j _=>a j)
+  rw [scale,add,add,scale]at u
+  change 4*part (plane i) (diff g H)≤slots i (commonSlot g H i)+slots i (waste g H i)+
+    4*slots i (touches g H i) at u
+  have v:=incidence g H i p
+  omega
+
+theorem anchors (g H:Graph)(i:Axis)(p:Star81.preferred g H i)
+    (small:colCost g H i≤1):
+    2*distance g H≤slots i (commonSlot g H i)+2*Parity81.value g i+4*colCost g H i:=by
+  have u:=shared g H i p
+  have b:=Budget81.price g H i p.1.1
+  have c:=parts g H i
+  have a:Boundary80.p 0=0 ∧ Boundary80.p 1=7:=by decide +kernel
+  have k:colCost g H i=0 ∨ colCost g H i=1:=by omega
+  have d:=(Parity81.column g i).1
+  rcases k with k|k <;>rw [k] at b <;>omega
+end Anchor81
+end
+
+-- phase81/Copy81.lean
+section
+namespace Copy81
+open Core75 Fold75 Degree75 Shared78 Project80 Columns79 Projected81 Budget81
+open Charge79 (D)
+set_option maxHeartbeats 1400000
+set_option maxRecDepth 5000
+
+def pack (E:Lab):Graph:=fun n=>E (n/8) ⟨n%8,by omega⟩
+theorem unpack (E:Lab)(s:steady E):on (pack E)=E:=by
+  funext x a
+  have m:=a.isLt
+  have t:addr x a/8=min x (step x a):=by unfold addr;omega
+  have u:(⟨addr x a %8,by omega⟩:Axis)=a:=by apply Fin.ext;unfold addr;dsimp;omega
+  change E (addr x a/8) ⟨addr x a%8,_⟩=_
+  rw [t,u]
+  by_cases p:x≤step x a
+  · rw [Nat.min_eq_left p]
+  rw [Nat.min_eq_right (by omega),s]
+
+def layer (g H:Graph)(i:Axis):Lab:=fun x a=>if a=i then on g x a else on H x a
+def lift (g H:Graph)(i:Axis)(s:Bool):Lab:=fun x a=>
+  if x.testBit i.val=s then layer g H i x a else fold (layer g H i) i (step x i) a
+def fixed (H:Graph)(i:Axis)(s:Bool):=∀x∈V,x.testBit i.val=s→∀a b:Axis,
+   a≠b→a≠i→b≠i→even (shape (on H) a b x)=false
+def copy (g H:Graph)(i:Axis)(s:Bool):=pack (lift g H i s)
+
+theorem vertical (g H:Graph)(i:Axis)(s:Bool)(x:Nat):lift g H i s x i=on g x i:=by
+  simp [lift,layer,fold,same]
+theorem steadyLift (g H:Graph)(i:Axis)(s:Bool):steady (lift g H i s):=by
+  have e:steady (layer g H i):=by intro x a;simp [layer,same]
+  have f:=stay _ e i
+  intro x a
+  by_cases h:a=i
+  · subst a;rw [vertical,vertical,same]
+  unfold lift
+  rw [Edge76.stay x a i h,commute x a i,e,f]
+
+theorem horizontal (g H:Graph)(i:Axis)(s:Bool)(ok:fixed H i s)(x:Nat)(hx:x∈V)
+    (a b:Axis)(ne:a≠b)(ai:a≠i)(bi:b≠i):
+    even (shape (lift g H i s) a b x)=false:=by
+  have r(t:Nat):shape (layer g H i) a b t=shape (on H) a b t:=by simp [shape,layer,ai,bi]
+  by_cases side:x.testBit i.val=s
+  · have h:shape (lift g H i s) a b x=shape (layer g H i) a b x:=by
+      simp only [shape,lift,Edge76.stay x a i ai,Edge76.stay x b i bi,if_pos side]
+    rw [h,r];exact ok x hx side a b ne ai bi
+  have h:shape (lift g H i s) a b x=shape (fold (layer g H i) i) a b (step x i):=by
+    simp only [shape,lift,Edge76.stay x a i ai,Edge76.stay x b i bi,if_neg side,commute x a i,commute x b i]
+  rw [h,Bound75.parity _ _ _ _ ai bi,r]
+  apply ok _ (Core75.small _ _ hx) _ a b ne ai bi
+  rw [Edge76.bit]
+  cases t:x.testBit i.val <;> cases s <;>simp_all
+
+theorem across (g H:Graph)(i a:Axis)(s:Bool)(x:Nat)(ai:a≠i):
+    even (shape (lift g H i s) i a x)=false:=by
+  unfold shape;rw [vertical,vertical]
+  have t:∀u v w:Bool,even (u,v,w,if u=v then !w else w)=false ∧
+     even (u,v,(if u=v then !w else w),w)=false:=by decide +kernel
+  have r:∀b c:Bool, (!b)=c ↔ b≠c:=by decide +kernel
+  simp only [lift,Edge76.bit,r,twice,fold,layer,if_neg ai,↓reduceIte,same,commute x i a]
+  by_cases side:x.testBit i.val=s
+  · simp only [if_pos side,if_neg (show ¬x.testBit i.val≠s from fun f=>f side)]
+    exact (t _ _ _).1
+  simp only [if_neg side,if_pos side]
+  exact (t _ _ _).2
+
+theorem odd (g H:Graph)(i:Axis)(s:Bool)(ok:fixed H i s):allOdd (copy g H i s):=by
+  intro x hx a b ne
+  unfold copy;rw [unpack _ (steadyLift _ _ _ _)]
+  by_cases h:a=i
+  · subst a;exact across _ _ _ _ _ _ (Ne.symm ne)
+  by_cases k:b=i
+  · subst b
+    have v:∀u v w z:Bool,even (u,v,w,z)=even (w,z,u,v):=by decide +kernel
+    unfold shape;rw [v]; exact across g H i a s x h
+  exact horizontal _ _ _ _ ok _ hx _ _ ne h k
+end Copy81
+end
+
+-- phase81/Shore81.lean
+section
+
+namespace Shore81
+open Core75 Fold75 Shared78 Degree75 Project80 Columns79 Budget81 Defect80 Copy81
+open Charge79 (D)
+set_option maxHeartbeats 1200000
+set_option maxRecDepth 4800
+def arc (g H:Graph)(i:Axis)(s:Bool)(a:Axis)(x:Nat):=
+  if x.testBit i.val=s then D g H a x else 0
+def edits (g H:Graph)(i:Axis)(s:Bool):=slots i (arc g H i s)/2
+
+theorem halves (g H:Graph)(i:Axis)(s:Bool):slots i (arc g H i s)=2*edits g H i s:=by
+  have q(a:Axis)(ha:a∈plane i):total V (arc g H i s a)=2*total V (PairBase78.half (arc g H i s a) a):=by
+    apply PairBase78.double
+    intro x
+    simp only [arc,D,diff,same,Edge76.stay x a i ((memCommon i i a).mp ha).1]
+  have e:=totalCong (plane i) _ _ q
+  rw [scale]at e
+  change slots i (arc g H i s)=2*_ at e
+  unfold edits;omega
+
+theorem freeColumn (g H:Graph)(i:Axis)(s:Bool):colCost g (copy g H i s) i=0:=by
+  let r:=copy g H i s
+  have eq:on r=lift g H i s:=unpack _ (steadyLift _ _ _ _)
+  change colCost g r i=0
+  have v:=Columns79.price g r i
+  unfold Slot79.edits D diff at v
+  simp only [eq,vertical,Bool.xor_self,Bool.toNat_false,const,Nat.mul_zero]at v
+  omega
+
+theorem cost (g H:Graph)(i:Axis)(s:Bool):
+    distance g (copy g H i s)≤2*edits g H i s+Parity81.value g i:=by
+  let r:=copy g H i s
+  have eq:on r=lift g H i s:=unpack _ (steadyLift _ _ _ _)
+  have keep:colCost g r i=0:=freeColumn g H i s
+  have b(a:Axis)(ha:a∈plane i):4*colCost g r a≤
+      4*total V (arc g H i s a)+total V (defect g i a):=by
+    have ai:=((memCommon i i a).mp ha).1
+    have t(x:Nat):D g r a x+D g r a (step x i)≤2*(arc g H i s a x+arc g H i s a (step x i))+defect g i a x:=by
+      have test:∀u v w z k:Bool,
+        (w^^k).toNat+(z^^(if u=v then !k else k)).toNat≤2*(w^^k).toNat+(even (u,v,w,z)).toNat ∧
+        (w^^(if u=v then !k else k)).toNat+(z^^k).toNat≤2*(z^^k).toNat+(even (u,v,w,z)).toNat:=by decide +kernel
+      have flip:∀u v:Bool, (!u)=v ↔ u≠v:=by decide +kernel
+      simp only [arc,D,diff,eq,lift,layer,fold,Edge76.bit,flip,twice,commute x i a,same,
+        defect,if_neg ai,if_neg (Ne.symm ai),↓reduceIte]
+      by_cases h:x.testBit i.val=s
+      · simp only [if_pos h,if_neg (show ¬x.testBit i.val≠s from fun w=>w h),Nat.add_zero]
+        exact (test _ _ _ _ _).1
+      simp only [if_neg h,if_pos h,Nat.zero_add]
+      exact (test _ _ _ _ _).2
+    have x:=totalLe V _ _ (fun y _=>t y)
+    simp only [add,scale,repeatSum]at x
+    have h:=Columns79.price g r a
+    change total V (D g r a)=_ at h
+    omega
+  have t:=totalLe (plane i) _ _ b
+  rw [scale,add,scale]at t
+  change 4*part (plane i) (diff g r)≤4*slots i (arc g H i s)+crossing g i at t
+  have a:=halves g H i s
+  have d:=(Parity81.column g i).1
+  have w:=parts g r i
+  change distance g r≤_
+  omega
+
+theorem floor (g R H:Graph)(i:Axis)(s:Bool)(h:Star81.nearest g H)(a:fixed R i s):
+    distance g H≤2*edits g R i s+Parity81.value g i:=
+  Nat.le_trans (h.2 _ (odd g R i s a)) (cost g R i s)
+theorem strict (g R H:Graph)(i:Axis)(s:Bool)(h:Star81.preferred g H i)
+    (nonzero:0<colCost g H i)(a:fixed R i s):
+    distance g H<2*edits g R i s+Parity81.value g i:=by
+  have u:=odd g R i s a
+  have v:=h.1.2 _ u
+  have t:=cost g R i s
+  by_cases e:distance g (copy g R i s)=distance g H
+  · have z:=h.2 _ u e
+    rw [freeColumn]at z
+    omega
+  omega
+
+theorem split (g H:Graph)(i:Axis):
+    edits g H i false+edits g H i true+colCost g H i=distance g H:=by
+  have k(a:Axis):total V (arc g H i false a)+total V (arc g H i true a)=2*colCost g H a:=by
+    rw [←Columns79.price,←add]
+    apply totalCong
+    intro x _
+    unfold arc;cases x.testBit i.val <;>simp
+  have q:=totalCong (plane i) _ _ (fun a _=>k a)
+  rw [add,scale]at q
+  change slots i (arc g H i false)+slots i (arc g H i true)=2*part (plane i) (diff g H)at q
+  rw [halves,halves]at q
+  have a:=parts g H i
+  omega
+
+theorem limit (g H:Graph)(i:Axis)(h:Star81.preferred g H i)(z:0<colCost g H i):
+    colCost g H i+1≤Parity81.value g i ∧
+    (distance g H%2=Parity81.value g i%2→colCost g H i+2≤Parity81.value g i):=by
+  have f(s:Bool):fixed H i s:=fun x hx _ a b ne _ _=>h.1.1 x hx a b ne
+  have a:=strict g H H i true h z (f true)
+  have b:=strict g H H i false h z (f false)
+  have t:=split g H i
+  omega
+end Shore81
+end
+
+-- phase81/Column81.lean
+section
+namespace Column81
+open Core75 Fold75 Shared78 Project80 Columns79 Budget81 Defect80 Parity81
+set_option maxHeartbeats 1000000
+set_option maxRecDepth 5000
+
+theorem zero (H:Graph)(o:allOdd H)(i:Axis):crossing H i=0:=by
+  have h(a:Axis)(p:a∈plane i):total V (defect H i a)=0:=by
+    have ne:=Ne.symm ((memCommon i i a).mp p).1
+    have z(x:Nat)(hx:x∈V):defect H i a x=0:=by simp [defect,ne,o x hx i a ne]
+    rw [totalCong V _ _ z,const,Nat.mul_zero]
+  unfold crossing slots
+  rw [totalCong _ _ _ h,const,Nat.mul_zero]
+
+theorem sameParity (g H:Graph)(ho:allOdd H)(i:Axis):
+    distance g H%2=value g i%2:=by
+  have k(l:List Axis):(total l (colCost g H)+total l (PairBase78.col g))%2=
+      total l (PairBase78.col H)%2:=by
+    induction l with
+    | nil=>rfl
+    | cons a l ih=>
+      have t:=Columns79.parity g H a
+      change (colCost g H a+total l (colCost g H)+(PairBase78.col g a+total l (PairBase78.col g)))%2=
+        (PairBase78.col H a+total l (PairBase78.col H))%2
+      omega
+  have y:=k axes
+  change (part axes (diff g H)+edgeCount g)%2=edgeCount H%2 at y
+  rw [distEq]at y
+  have x:=column g i
+  have z:=column H i
+  have n:=zero H ho i
+  omega
+
+theorem bound (g H:Graph)(i:Axis)(p:Star81.preferred g H i):
+    colCost g H i≤value g i-2:=by
+  by_cases h:colCost g H i=0
+  · omega
+  have z:=(Shore81.limit g H i p (by omega)).2 (sameParity g H p.1.1 i)
+  omega
+
+theorem optimal (g H:Graph)(i:Axis)(near:Star81.nearest g H):
+    ∃K,Star81.nearest g K ∧ distance g K=distance g H ∧
+        colCost g K i≤value g i-2 ∧
+        (∀x∈V,diff g K x i=true→Star81.cost g K x≤3):=by
+  obtain ⟨K,p,d⟩:=Star81.choose _ _ i near
+  refine ⟨K,p.1,d,bound g K i p,?_⟩
+  intro x hx e
+  have z:=(Star81.endpoint _ _ _ p x hx).2 e
+  have w:=separate (fun a=>Charge79.D g K a x) i
+  change _+_=Star81.cost g K x at w
+  have v:Charge79.D g K i x=1:=by simp [Charge79.D,e]
+  omega
+end Column81
+end
+
+-- phase81/Threshold81.lean
+section
+namespace Threshold81
+open Core75 Degree75 Fold75 Shared78 Project80 Columns79 Budget81 Defect80 Parity81
+set_option maxHeartbeats 1300000
+set_option maxRecDepth 4900
+def least (g:Graph)(i:Axis):=∀j:Axis,value g i≤value g j
+
+theorem argmin (g:Graph):∃i,least g i:=by
+  have f(n:Nat)(x:∃i,value g i≤n):∃i,least g i:=by
+    induction n with
+    | zero=>obtain ⟨i,h⟩:=x;exact ⟨i,fun _=>by omega⟩
+    | succ m ih=>
+      by_cases a:∃i,value g i≤m
+      · exact ih a
+      obtain ⟨i,h⟩:=x
+      refine ⟨i,fun j=>?_⟩
+      have e:¬value g j≤m:=fun k=>a ⟨j,k⟩
+      omega
+  exact f (value g 0) ⟨0,Nat.le_refl _⟩
+
+theorem list (g:Graph)(he:edgeCount g=683)(df:scaled g=8*53)(i:Axis)(h:least g i):
+    let v:=value g i
+    v=1 ∨ v=3 ∨ v=5 ∨ v=7 ∨ v=9 ∨ v=11 ∨ v=13:=by
+  obtain ⟨n,a,_,c,b⟩:=physical g
+  have t:=totalLe axes _ _ (fun j _=>h j)
+  rw [const]at t
+  change 8*value g i≤total axes (value g)at t
+  have w:=b i
+  omega
+
+structure Board (g H:Graph)(i:Axis)(v z:Nat):Prop where
+  leastCount: least g i
+  count: value g i=v
+  best: Star81.preferred g H i
+  exactCost: distance g H=15
+  vertical: colCost g H i=z
+  bounded: z≤4 ∧ z≤v-2
+  shore: ∀s R, Copy81.fixed R i s→15≤2*Shore81.edits g R i s+v
+  gap: ∀s R, 0<z→Copy81.fixed R i s→15<2*Shore81.edits g R i s+v
+  point: ∀x∈V, Star81.cost g H x≤4 ∧
+    (diff g H x i=true→total (plane i) (fun a=>Charge79.D g H a x)≤2)
+  budget: 4*(Boundary80.p z+z)+2*slots i (waste g H i)≤4*v+60
+  overlap: z≤1→30≤slots i (Anchor81.commonSlot g H i)+2*v+4*z
+
+theorem reduce (g:Graph)(i:Axis)(h:least g i)(v:value g i≤13)
+    (u:∃H,Star81.nearest g H ∧ distance g H=15):
+    ∃ H z, Board g H i (value g i) z:=by
+  obtain ⟨R,o,q⟩:=u
+  obtain ⟨H,p,hc⟩:=Star81.choose g R i o
+  have e:distance g H=15:=hc.trans q
+  have x:crossing g i=4*value g i:=(column g i).1
+  have s:=short g H i p.1.1 (by omega) (by omega)
+  refine ⟨H,colCost g H i,h,rfl,p,e,rfl,⟨s,Column81.bound g H i p⟩,?_,?_,Star81.endpoint g H i p,?_,?_⟩
+  · intro b J f;simpa only [e] using Shore81.floor _ _ _ i b p.1 f
+  · intro b J z f;simpa only [e] using Shore81.strict _ _ _ i b p z f
+  · have t:=Budget81.price g H i p.1.1;omega
+  intro z
+  have t:=Anchor81.anchors g H i p z
+  omega
+
+-- Input rows are in physical coordinates, including inverse isometric images.
+def covers (g:Graph)(v:Nat)(family:Graph→Prop):=
+  ∀ i H z,Board g H i v z→∃ W,family W ∧ edgeCount W=15 ∧ Ledger80.represents g W
+
+theorem close (g:Graph)(ok:free g)(he:edgeCount g=683)(df:scaled g=8*53)
+    (near:∃H,Star81.nearest g H ∧ distance g H=15)
+    (v:Nat)(small:v≤13)(family:Graph→Prop)
+    (geometry:covers g v family)(eliminate:∀W,family W→Ledger80.rejected W)
+    (i:Axis)(mn:least g i):value g i≠v:=by
+  intro val
+  obtain ⟨H,z,b⟩:=reduce _ _ mn (by omega) near
+  have lo:Empty79.low g:=by rw [Empty79.low,←b.exactCost];exact b.best.1.2
+  rw [val]at b
+  obtain ⟨W,p,n,s⟩:=geometry _ _ _ b
+  exact Ledger80.exclusion g W ok he df lo n (eliminate W p) s
+
+def historical (g:Graph):=∀i,least g i→value g i≠1 ∧ value g i≠3 ∧ value g i≠11 ∧ value g i≠13
+def checked (g:Graph)(v:Nat):=∃family,covers g v family ∧ ∀W,family W→Ledger80.rejected W
+
+theorem fiftyFive (g:Graph)(ok:free g)(he:edgeCount g=683)
+    (floor:8*53≤scaled g)
+    (radius:scaled g=8*53→∃H,Star81.nearest g H ∧ distance g H=15)
+    (old:scaled g=8*53→historical g)
+    (five:scaled g=8*53→checked g 5)(seven:scaled g=8*53→checked g 7)
+    (nine:scaled g=8*53→checked g 9) : 8*55≤scaled g:=by
+  obtain ⟨n,t,b,_,_⟩:=physical g
+  by_cases df:scaled g=8*53
+  · obtain ⟨i,m⟩:=argmin g
+    have l:=list _ he df _ m
+    have a:=old df i m
+    have r(v:Nat)(s:v≤13)(u:checked g v):value g i≠v:=by
+      obtain ⟨f,c,j⟩:=u
+      exact close g ok he df (radius df) v s f c j i m
+    have e:=r 5 (by decide) (five df)
+    have k:=r 7 (by decide) (seven df)
+    have y:=r 9 (by decide) (nine df)
+    omega
+  omega
+
+end Threshold81
+end
+
+-- phase82/Panel82.lean
+section
+namespace Panel82
+open Core75 Fold75 Degree75 Shared78 Project80 Columns79 Projected81
+open Pivot79 (switch onSwitch oddSwitch)
+open Charge79 (D)
+set_option maxHeartbeats 1000000
+set_option maxRecDepth 5200
+
+def side (i:Axis)(s:Bool)(u:Nat→Bool):=fun x=>u x && (x.testBit i.val==s)
+def flip (H:Graph)(i:Axis)(s:Bool)(u:Nat→Bool):= switch H (side i s u)
+def admitted (g H:Graph)(i:Axis)(u:Nat→Bool):=
+   (∀x∈V,u (step x i)=u x) ∧ (∀x∈V,u x=true→diff g H x i=true)
+
+theorem vertical (g H:Graph)(i:Axis)(s:Bool)(u:Nat→Bool)(p:admitted g H i u):
+    2*colCost g (flip H i s u) i+volume u=2*colCost g H i:=by
+  have b(x:Nat)(v:x∈V):D g (flip H i s u) i x+(u x).toNat=D g H i x:=by
+    have t:=p.2 x v
+    have key:∀g h u t s:Bool,(u=true→(g^^h)=true) →
+        (g^^(h^^((u && (t==s))^^(u && ((!t)==s))))).toNat+u.toNat=(g^^h).toNat:=by decide +kernel
+    simp only [D,diff,flip,onSwitch,slope,side,Edge76.bit,p.1 x v]
+    exact key _ _ _ _ _ t
+  have z:=totalCong V _ _ b
+  rw [add]at z
+  change Slot79.edits g (flip H i s u) i +volume u=Slot79.edits g H i at z
+  rw [Columns79.price,Columns79.price]at z
+  exact z
+
+theorem pay (g H:Graph)(i:Axis)(s:Bool)(u:Nat→Bool)(p:admitted g H i u)
+    (h:Star81.preferred g H i)(live:0<volume u):
+    2*part (plane i) (diff g H)+volume u+4 ≤ 2*part (plane i) (diff g (flip H i s u)):=by
+  let K:=flip H i s u
+  have v:2*colCost g K i+volume u=2*colCost g H i:=vertical _ _ _ _ _ p
+  have o:allOdd K:=oddSwitch H _ h.1.1
+  have f:=h.1.2 K o
+  have a:=parts g H i
+  have b:=parts g K i
+  have c:=Column81.sameParity g H h.1.1 i
+  have d:=Column81.sameParity g K o i
+  change _≤2*part (plane i) (diff g K)
+  by_cases tie:distance g K=distance g H
+  · have cap:=h.2 K o tie
+    omega
+  omega
+
+theorem move (g H:Graph)(i a:Axis)(s:Bool)(u:Nat→Bool)(x:Nat)(ne:a≠i):
+    diff g (flip H i s u) x a =
+      (diff g H x a ^^ (slope u x a && (x.testBit i.val==s))):=by
+  simp only [diff,flip,onSwitch,slope,side,Edge76.stay x a i ne]
+  have key:∀p q r s t:Bool,
+      (p^^(q^^((r&&t)^^(s&&t))))=((p^^q)^^((r^^s)&&t)):=by decide +kernel
+  exact key _ _ _ _ _
+end Panel82
+end
+
+-- phase82/Load82.lean
+section
+namespace Load82
+open Core75 Fold75 Degree75 Shared78 Project80 Columns79 Projected81 Budget81 Panel82
+open Charge79 (D)
+set_option maxHeartbeats 1200000
+set_option maxRecDepth 5000
+
+def paySlot (g H:Graph)(i:Axis)(u:Nat→Bool)(b:Bool)(a:Axis)(x:Nat):=
+  (slope u x a && (diff g H x a==b) && (diff g H (step x i) a==b)).toNat
+def load (g H:Graph)(i:Axis)(u:Nat→Bool)(b:Bool):=slots i (paySlot g H i u b)
+
+theorem lane (g H:Graph)(i a:Axis)(ne:a≠i)(u:Nat→Bool)(p:admitted g H i u)
+    (x:Nat)(v:x∈V):
+    let K:=fun b=>flip H i b u
+    D g (K true) a x+D g (K false) a x+
+      D g (K true) a (step x i)+D g (K false) a (step x i)+2*paySlot g H i u true a x =
+      2*(D g H a x+D g H a (step x i)+paySlot g H i u false a x):=by
+  have test:∀p q s t:Bool,
+      (p^^(s&&(t==true))).toNat+(p^^(s&&(t==false))).toNat+
+      (q^^(s&&((!t)==true))).toNat+(q^^(s&&((!t)==false))).toNat+
+      2*(s && (p==true) && (q==true)).toNat=
+      2*(p.toNat+q.toNat+(s && (p==false) && (q==false)).toNat):=by decide +kernel
+  have sw:slope u (step x i) a=slope u x a:=by
+    unfold slope;rw [commute x i a,p.1 _ v,p.1 _ (small x a v)]
+  simp only [D,Panel82.move _ _ _ _ _ _ _ ne,sw,Edge76.bit,paySlot]
+  exact test _ _ _ _
+
+theorem delta (g H:Graph)(i:Axis)(u:Nat→Bool)(p:admitted g H i u):
+    2*part (plane i) (diff g (flip H i true u))+
+    2*part (plane i) (diff g (flip H i false u))+load g H i u true=
+    4*part (plane i) (diff g H)+load g H i u false:=by
+  have m(a:Axis)(ha:a∈plane i):
+      2*colCost g (flip H i true u) a+2*colCost g (flip H i false u) a+
+        total V (paySlot g H i u true a)=4*colCost g H a+total V (paySlot g H i u false a):=by
+    have r:=totalCong V _ _ (lane g H i a ((memCommon i i a).mp ha).1 u p)
+    simp only [add,scale,repeatSum] at r
+    have h(L:Graph):total V (D g L a)=2*colCost g L a:=Columns79.price _ _ _
+    simp only [h]at r
+    omega
+  have t:=totalCong (plane i) _ _ m
+  simp only [add,scale]at t
+  exact t
+
+theorem subset (g H:Graph)(i:Axis)(u:Nat→Bool)(p:admitted g H i u)
+    (min:Star81.preferred g H i)(live:0<volume u):
+    2*volume u+8+load g H i u true≤load g H i u false:=by
+  have a:=pay g H i true _ p min live
+  have b:=pay g H i false _ p min live
+  have c:=delta g H i _ p
+  omega
+end Load82
+end
+
+-- phase82/Group82.lean
+section
+namespace Group82
+open Core75 Fold75 Degree75 Shared78 Project80 Columns79 Projected81 Budget81 Panel82 Load82
+set_option maxHeartbeats 1000000
+set_option maxRecDepth 5200
+
+abbrev Sites:=Nat→Bool
+def separated (i:Axis)(u v:Sites):=
+   ∀x∈V,u x=true → v x=false ∧ ∀a:Axis,a≠i→v (step x a)=false
+def join (u v:Sites):Sites:=fun x=>u x || v x
+-- Each part on the two shores represents the same nonempty set of sites.
+inductive Parts (g H:Graph)(i:Axis):Sites→Nat→Prop
+  | one (u:Sites) : admitted g H i u→0<volume u→Parts g H i u 1
+  | more {u v:Sites}{k l:Nat} : Parts g H i u k→Parts g H i v l→
+       separated i u v→Parts g H i (join u v) (k+l)
+
+theorem volumes (i:Axis)(u v:Sites)(h:separated i u v):
+    volume (join u v)=volume u+volume v:=by
+  unfold volume;rw [←add];apply totalCong
+  intro x hx
+  cases q:u x
+  · simp [join,q]
+  simp [join,q,(h x hx q).1]
+
+theorem charges (g H:Graph)(i:Axis)(u v:Sites)(h:separated i u v)(b:Bool):
+    load g H i (join u v) b=load g H i u b+load g H i v b:=by
+  unfold load slots
+  rw [←add];apply totalCong;intro a ha
+  rw [←add];apply totalCong;intro x hx
+  have ne:=((memCommon i i a).mp ha).1
+  have q:u x=true→v x=false ∧ v (step x a)=false:=by
+    intro p;obtain ⟨y,z⟩:=h _ hx p;exact ⟨y,z _ ne⟩
+  have r:u (step x a)=true→v x=false ∧ v (step x a)=false:=by
+    intro p;obtain ⟨y,z⟩:=h _ (small x a hx) p
+    have z:=z _ ne;rw [twice]at z;exact ⟨z,y⟩
+  have test:∀p q r s a b:Bool,(p=true→r=false ∧ s=false)→(q=true→r=false ∧ s=false)→
+     (((p||r)^^(q||s))&&a&&b).toNat=((p^^q)&&a&&b).toNat+((r^^s)&&a&&b).toNat:=by decide +kernel
+  exact test _ _ _ _ _ _ q r
+
+theorem many (g H:Graph)(i:Axis)(u:Sites)(k:Nat)(min:Star81.preferred g H i)
+    (p:Parts g H i u k):
+    2*volume u+8*k+load g H i u true≤load g H i u false:=by
+  induction p with
+  | one u a b=>exact subset g H i u a min b
+  | more a b e h j=>rw [volumes _ _ _ e,charges _ _ _ _ _ e,charges _ _ _ _ _ e];omega
+end Group82
+end
+
+-- phase82/Component82.lean
+section
+namespace Component82
+open Core75 Fold75 Degree75 Shared78 Project80 Columns79 Projected81 Budget81 Panel82 Load82 Group82
+set_option maxHeartbeats 1200000
+set_option maxRecDepth 5700
+
+def exterior (g H:Graph)(i a:Axis)(x:Nat):=
+  ((!slope (mark g H i) x a) && (diff g H x a ^^ diff g H (step x i) a)).toNat
+
+theorem whereDefects (g H:Graph)(i:Axis)(ho:allOdd H):
+    load g H i (mark g H i) false+load g H i (mark g H i) true+slots i (exterior g H i)=
+    4*Parity81.value g i:=by
+  rw [←(Parity81.column g i).1]
+  unfold load crossing slots
+  rw [←add,←add]
+  apply totalCong;intro a ha
+  rw [←add,←add]
+  apply totalCong;intro x hx
+  have t:=Budget81.localEq g H i a ha x hx ho
+  have k:∀p q b:Bool,
+      (b && (p==false) && (q==false)).toNat + (b && (p==true) && (q==true)).toNat+
+        ((!b)&&(p^^q)).toNat+p.toNat+q.toNat=b.toNat+2*(overlap b p q).toNat:=by decide +kernel
+  have w:=k (diff g H x a) (diff g H (step x i) a) (slope (mark g H i) x a)
+  unfold exterior paySlot Charge79.D waste at *
+  omega
+
+theorem components (g H:Graph)(i:Axis)(p:Star81.preferred g H i)(k:Nat)
+    (partition:Parts g H i (mark g H i) k):
+    4*(colCost g H i+2*k)+2*load g H i (mark g H i) true+slots i (exterior g H i)
+       ≤4*Parity81.value g i:=by
+  have h:=many g H i _ k p partition
+  have d:=whereDefects g H i p.1.1
+  have t:volume (mark g H i)=2*colCost g H i:=price g H i
+  omega
+
+theorem nonempty (g H:Graph)(i:Axis)(h:0<colCost g H i):Parts g H i (mark g H i) 1:=by
+  have t:volume (mark g H i)=2*colCost g H i:=Columns79.price g H i
+  exact Parts.one _ ⟨fun x _=>equalBit _ _ _ x,fun _ _ e=>e⟩ (by omega)
+
+theorem lower {α:Type}(l:List α)(f:α→Nat)(x:α)(h:x∈l):f x≤total l f:=by
+  induction l with
+  | nil=>simp at h
+  | cons a l ih=>
+    change f x≤f a+total l f
+    rcases List.mem_cons.mp h with r|r
+    · subst x;omega
+    have z:=ih r;omega
+theorem slot (i a:Axis)(x:Nat)(h:a≠i)(v:x∈V)(f:Axis→Nat→Nat):f a x≤slots i f:=
+  Nat.le_trans (lower V (f a) x v) (lower (plane i) (fun b=>total V (f b)) a ((memCommon i i a).mpr ⟨h,h⟩))
+
+def clean (g H:Graph)(i:Axis):=
+  ∀a:Axis,a≠i→∀x∈V,
+   if slope (mark g H i) x a then diff g H x a=false ∨ diff g H (step x i) a=false
+   else diff g H x a=diff g H (step x i) a
+
+theorem equality (g H:Graph)(i:Axis)(p:Star81.preferred g H i)
+    (e:Parity81.value g i=colCost g H i+2)(pos:0<colCost g H i):
+    clean g H i ∧ (∀k,Parts g H i (mark g H i) k→k≤1) ∧
+    (∀s:Bool,2*Shore81.edits g H i s+colCost g H i=distance g H ∧
+       ∀R,Copy81.fixed R i s→Shore81.edits g H i s≤Shore81.edits g R i s):=by
+  have w:=components g H i p 1 (nonempty _ _ _ pos)
+  refine ⟨?_,fun k v=>by have t:=components _ _ _ p k v;omega,?_⟩
+  · intro a h x v
+    have u:=slot i a x h v (exterior g H i)
+    have t:=slot i a x h v (paySlot g H i (mark g H i) true)
+    change _≤load g H i (mark g H i) true at t
+    have a1:paySlot g H i (mark g H i) true a x=0:=by omega
+    have a2:exterior g H i a x=0:=by omega
+    have tab:∀s p q:Bool,(s && (p==true) && (q==true)).toNat=0→
+        ((!s) && (p^^q)).toNat=0→(if s then p=false ∨ q=false else p=q):=by decide +kernel
+    exact tab _ _ _ a1 a2
+  have a(s:Bool):Copy81.fixed H i s:=fun x v _ b c ne _ _=>p.1.1 x v b c ne
+  have m:=Shore81.strict g H H i true p pos (a true)
+  have n:=Shore81.strict g H H i false p pos (a false)
+  have d:=Column81.sameParity g H p.1.1 i
+  have j:=Shore81.split g H i
+  intro s
+  have t:2*Shore81.edits g H i s+colCost g H i=distance g H:=by cases s <;>omega
+  exact ⟨t,fun R z=>by have c:=Shore81.strict g R H i s p pos z;omega⟩
+end Component82
+end
+
+-- phase85/Exchange85.lean
+section
+namespace Exchange85
+open Core75 Fold75 Degree75 Shared78 Ledger80
+set_option maxHeartbeats 850000
+set_option maxRecDepth 4800
+
+def eqPattern (P Q:Graph):=∀x∈V,∀a b:Axis,a≠b→
+    even (shape (on P) a b x)=even (shape (on Q) a b x)
+def apart (P R:Graph):=∀x∈V,∀a:Axis,on P x a=true→on R x a=false
+def joint (P R:Graph)(n:Nat):=P n && R n
+def marked (P:Graph)(a:Axis)(x:Nat):=(on P x a).toNat
+
+theorem weight (P:Graph):Charge79.sum (marked P)=2*edgeCount P:=by
+  have t:=Charge79.totalD P (xorWord P P)
+  rw [Ledger80.cost]at t
+  have s:Charge79.D P (xorWord P P)=marked P:=by funext a x;unfold Charge79.D;rw [Ledger80.edits];rfl
+  rw [s]at t;exact t
+
+theorem counts (P R:Graph):
+    edgeCount (xorWord P R)+2*edgeCount (joint P R)=edgeCount P+edgeCount R:=by
+  have test:∀u v:Bool,(u^^v).toNat+2*(u&&v).toNat=u.toNat+v.toNat:=by decide +kernel
+  have q:Charge79.sum (fun a x=>marked (xorWord P R) a x+2*marked (joint P R) a x)=
+         Charge79.sum (fun a x=>marked P a x+marked R a x):=by
+    apply totalCong;intro a _;apply totalCong;intro x _
+    exact test _ _
+  simp only [Charge79.plus,Charge79.times,weight]at q
+  omega
+
+theorem noJoint (P R:Graph):edgeCount (joint P R)=0 ↔ apart P R:=by
+  have h:=weight (joint P R)
+  constructor
+  · intro s x u a yes
+    have q:=Component82.lower V (marked (joint P R) a) x u
+    have w:=Component82.lower axes (fun j=>total V (marked (joint P R) j)) a (Sites75.member a)
+    change total V (marked (joint P R) a)≤Charge79.sum (marked (joint P R)) at w
+    have y:marked (joint P R) a x=0:=by omega
+    change (on P x a && on R x a).toNat=0 at y
+    cases p:on R x a <;>simp_all
+  intro e
+  have z:Charge79.sum (marked (joint P R))=0:=by
+    have q(a:Axis)(_ : a∈axes):total V (marked (joint P R) a)=0:=by
+      have w(x:Nat)(u:x∈V):marked (joint P R) a x=0:=by
+        change (on P x a && on R x a).toNat=0
+        cases p:on P x a
+        · rfl
+        simp [e _ u a p]
+      rw [totalCong _ _ _ w,const,Nat.mul_zero]
+    unfold Charge79.sum;rw [totalCong _ _ _ q,const,Nat.mul_zero]
+  omega
+
+theorem combine (P R:Graph)(x:Nat)(a b:Axis):
+    even (shape (on (xorWord P R)) a b x)=
+        !(even (shape (on P) a b x) ^^ even (shape (on R) a b x)):=by
+  have h:∀p q r s t u v w:Bool,
+    even (p^^t,q^^u,r^^v,s^^w)= !(even (p,q,r,s) ^^ even (t,u,v,w)):=by decide +kernel
+  exact h _ _ _ _ _ _ _ _
+
+theorem replace (g P Q R:Graph)(ho:nearest g (xorWord g (xorWord P R)))
+    (sep:apart P R)(same:eqPattern P Q)(cheap:edgeCount Q≤edgeCount P):
+    edgeCount Q=edgeCount P ∧ apart Q R ∧ nearest g (xorWord g (xorWord Q R)):=by
+  have odd:allOdd (xorWord g (xorWord Q R)):=by
+    apply (Ledger80.parity g _).mpr
+    have t:represents g (xorWord P R):=(Ledger80.parity g _).mp ho.1
+    intro x u a b ne
+    rw [t _ u _ _ ne,combine,combine,same _ u _ _ ne]
+  have q:=ho.2 _ odd
+  have c:=counts Q R
+  have d:=counts P R
+  have j:edgeCount (joint P R)=0:=(noJoint _ _).mpr sep
+  rw [Ledger80.cost,Ledger80.cost]at q
+  refine ⟨by omega,(noJoint _ _).mp (by omega),odd,?_⟩
+  intro J e
+  have t:=ho.2 J e
+  rw [Ledger80.cost] at t ⊢
+  omega
+def neighbor (W:Graph)(x:Nat)(a:Axis):=∃b:Axis,a≠b ∧
+   (on W x b=true ∨ on W (step x a) b=true ∨ on W (step x b) a=true)
+def notAlone (g:Graph):=∀W,nearest g (xorWord g W)→
+   ∀x∈V,∀a:Axis,on W x a=true→Defect80.incident g a x=7→neighbor W x a
+
+theorem intersection (g P R:Graph)(ho:nearest g (xorWord g (xorWord P R)))
+    (sep:apart P R)(na:notAlone g)(x:Nat)(hx:x∈V)(a:Axis)
+    (onR:on R x a=true)(zero:Defect80.incident g a x=7)(iso:¬neighbor R x a):
+    ∀Q,eqPattern P Q→edgeCount Q≤edgeCount P→on Q x a=false ∧ neighbor Q x a:=by
+  intro Q same size
+  obtain ⟨_,d,h⟩:=replace _ _ _ _ ho sep same size
+  have no:on Q x a=false:=by
+    have t:=d _ hx a
+    cases e:on Q x a <;>simp_all
+  refine ⟨no,?_⟩
+  have r:on (xorWord Q R) x a=true:=by change (on Q x a ^^ on R x a)=true;simp [no,onR]
+  obtain ⟨b,w,j⟩:=na _ h x hx a r zero
+  have lift(y:Nat)(i:Axis)(hy:on (xorWord Q R) y i=true)
+      (m:on R y i=true→neighbor R x a):on Q y i=true:=by
+    have p:on R y i=false:=by cases t:on R y i <;>simp_all
+    change (on Q y i ^^ on R y i)=true at hy
+    simpa [p] using hy
+  refine ⟨b,w,?_⟩
+  rcases j with t|t|t
+  · exact Or.inl (lift _ _ t (fun u=>⟨b,w,Or.inl u⟩))
+  · exact Or.inr (Or.inl (lift _ _ t (fun u=>⟨b,w,Or.inr (Or.inl u)⟩)))
+  exact Or.inr (Or.inr (lift _ _ t (fun u=>⟨b,w,Or.inr (Or.inr u)⟩)))
+end Exchange85
+end
+
+-- phase85/Subset85.lean
+section
+namespace Subset85
+open Core75 Fold75 Shared78 Degree75 Defect80 Exchange85
+set_option maxHeartbeats 1800000
+set_option maxRecDepth 4500
+abbrev Price:=Axis→Axis→Nat→Nat
+def totalP (f:Price):=total axes fun a=>total axes fun b=>total V (f a b)
+def four (f:Price)(a b:Axis)(x:Nat):=
+  f a b x+f a b (step x b)+f b a x+f b a (step x a)
+theorem times (f:Price):totalP (four f)=4*totalP f:=by
+  let z:=fun a b=>total V (f a b)
+  have q(a b:Axis):total V (four f a b)=2*z a b+2*z b a:=by
+    unfold four
+    rw [add,add,add,repeatSum,repeatSum];unfold z;omega
+  have e:=swapTotals axes axes z
+  unfold totalP
+  simp only [q,add,scale]
+  rw [← e];change 2*totalP f+2*totalP f=4*totalP f;omega
+theorem bridge (f:Price):totalP f=Charge79.sum (fun a x=>total axes fun b=>f a b x):=by
+  apply totalCong;intro a _;exact swapTotals _ _ _
+def one (P:Graph)(a b:Axis)(x:Nat):=if a=b then 0 else marked P a x
+def odd (P:Graph)(a b:Axis)(x:Nat):=if a=b then 0 else 1-defect P a b x
+def bill (U W:Graph)(a b:Axis)(x:Nat):=
+  if on U x a then max (defect U a b x) (defect W a b x) else 0
+def contained (U W:Graph):=∀x∈V,∀a:Axis,on U x a=true→on W x a=true
+theorem face (U W:Graph)(h:contained U W)(a b:Axis)(x:Nat)(hx:x∈V):
+    2*four (bill U W) a b x+odd U a b x+odd W a b x≤
+    four (one U) a b x+four (one W) a b x:=by
+  have t:∀u v w z i j k l:Bool,(u=true→i=true)→(v=true→j=true)→
+      (w=true→k=true)→(z=true→l=true)→
+      let q:=(even (u,v,w,z)).toNat
+      let r:=(even (i,j,k,l)).toNat
+      let m:=max q r
+      2*((if u then m else 0)+(if v then m else 0)+(if w then m else 0)+(if z then m else 0))+
+        (1-q)+(1-r)≤u.toNat+v.toNat+w.toNat+z.toNat+(i.toNat+j.toNat+k.toNat+l.toNat):=by decide +kernel
+  unfold four bill odd one
+  simp only [Defect80.move, Defect80.swap U b a x, Defect80.swap W b a x]
+  by_cases n:a=b
+  · simp [defect,n]
+  simp only [defect,if_neg n,if_neg (Ne.symm n)]
+  exact t _ _ _ _ _ _ _ _ (h _ hx _) (h _ (small x b hx) _) (h _ hx _) (h _ (small x a hx) _)
+theorem mass (P:Graph):totalP (one P)=14*edgeCount P:=by
+  have c:∀a:Axis,total axes (fun b=>if a=b then 0 else 1)=7:=by decide +kernel
+  have e(a:Axis)(x:Nat):total axes (fun b=>one P a b x)=7*marked P a x:=by
+    unfold one marked;cases on P x a <;>simp [const,c]
+  rw [bridge]
+  simp only [Charge79.sum,e,scale]
+  have t:=weight P;unfold Charge79.sum at t;omega
+def burden (U W:Graph)(a:Axis)(x:Nat):=
+  if on U x a then max (incident U a x) (incident W a x) else 0
+theorem bills (U W:Graph):Charge79.sum (burden U W)≤totalP (bill U W):=by
+  rw [bridge]
+  apply Charge79.le
+  intro a x _
+  unfold burden bill
+  cases e:on U x a
+  · simp [e]
+  simp only [e,↓reduceIte]
+  apply Nat.max_le.mpr
+  constructor
+  · exact totalLe _ _ _ (fun b _=>Nat.le_max_left _ _)
+  · exact totalLe _ _ _ (fun b _=>Nat.le_max_right _ _)
+theorem unionBound (U W:Graph)(h:contained U W):
+    8*Charge79.sum (burden U W)+totalP (odd U)+totalP (odd W)
+      ≤56*(edgeCount U+edgeCount W):=by
+  have z:=totalLe axes _ _ (fun a _=>totalLe axes _ _ (fun b _=>totalLe V _ _ (face U W h a b)))
+  simp only [add,scale]at z
+  change 2*totalP (four (bill U W))+totalP (odd U)+totalP (odd W)≤
+      totalP (four (one U))+totalP (four (one W))at z
+  rw [times,times,times,mass,mass] at z
+  have := bills U W
+  omega
+theorem parity (g W:Graph)(p:Ledger80.represents g W):totalP (odd W)=scaled g:=by
+  rw [bridge];apply totalCong;intro a _;apply totalCong;intro x hx
+  apply totalCong;intro b _
+  unfold odd defect
+  by_cases n:a=b
+  · simp [n]
+  simp only [if_neg n,p x hx a b n]
+  cases even (shape (on W) a b x) <;> rfl
+def high (U W:Graph):=∀x∈V,∀a:Axis,on U x a=true→4≤incident W a x
+theorem core (g U W:Graph)(p:Ledger80.represents g W)(du:edgeCount U=11)(dw:edgeCount W=15)
+   (h:contained U W)(t:high U W)(d:8*57≤scaled g):
+   totalP (odd U)≤8*37 :=by
+  have z:=unionBound _ _ h
+  rw [parity _ _ p,du,dw] at z
+  have m(a:Axis)(x:Nat)(hx:x∈V):4*marked U a x≤burden U W a x:=by
+    unfold marked burden
+    cases e:on U x a
+    · simp
+    have:=t _ hx _ e
+    simp;omega
+  have q:=Charge79.le _ _ m
+  simp only [Charge79.sum,scale]at q
+  change 4*Charge79.sum (marked U)≤Charge79.sum (burden U W)at q
+  rw [weight,du]at q
+  omega
+theorem noEleven (g W:Graph)(p:Ledger80.represents g W)(dw:edgeCount W=15)
+   (d:8*57≤scaled g)
+   (census:∀U,contained U W→edgeCount U=11→totalP (odd U)≤8*37→
+       8*Charge79.sum (burden U W)+totalP (odd U)+scaled g≤56*26→¬high U W):
+   ∀U,contained U W→edgeCount U=11→
+      ∃a:Axis,∃x∈V,on U x a=true ∧ 4≤incident g a x :=by
+  intro U h du
+  apply Classical.byContradiction;intro no
+  have t:high U W:=by
+    intro x hx a hy
+    have k:=Ledger80.complementary g W p a x hx
+    have l:¬4≤incident g a x:=fun e=>no ⟨a,x,hx,hy,e⟩
+    unfold Ledger80.loss at k
+    omega
+  have b:=unionBound U W h
+  rw [parity _ _ p,du,dw]at b
+  exact census U h du (core g U W p du dw h t d) b t
+end Subset85
+end
+
+-- phase86/Slack86.lean
+section
+namespace Slack86
+open Core75 Fold75 Degree75 Shared78 Defect80 Exchange85 Subset85
+set_option maxHeartbeats 1500000
+set_option maxRecDepth 5600
+
+def union (g W:Graph)(x:Nat):=g x || W x
+def A:=joint
+def M (g W:Graph)(x:Nat):=(!g x) && W x
+def price (J:Graph)(f:Shape→Nat)(a b:Axis)(x:Nat):=
+  if a=b then 0 else f (shape (on J) a b x)
+def canc (W:Graph)(a b:Axis)(x:Nat):=(four (one W) a b x)/2
+
+theorem portions (g W:Graph):edgeCount (union g W)=edgeCount g+edgeCount (M g W) ∧
+    edgeCount (A g W)+edgeCount (M g W)=edgeCount W:=by
+  have q:marked (union g W)=(fun a x=>marked g a x+marked (M g W) a x):=by
+    funext a x;unfold marked on union M
+    cases g (addr x a)<;>cases W (addr x a)<;>rfl
+  have t:marked W=(fun a x=>marked (A g W) a x+marked (M g W) a x):=by
+    funext a x;unfold marked on A joint M
+    cases g (addr x a)<;>cases W (addr x a)<;>rfl
+  have r:=congrArg Charge79.sum q
+  have s:=congrArg Charge79.sum t
+  rw [Charge79.plus,weight,weight,weight]at r s
+  omega
+
+theorem censusJ (J:Graph):
+    24*edgeCount J+8*Q (on J)+totalP (price J dn)=16384+totalP (price J up):=by
+  let base:=fun(a b:Axis)=>if a=b then 512 else 256
+  have h(a b:Axis):2*eqs (on J) a b+total V (price J dn a b)=
+       base a b+total V (price J up a b):=by
+    by_cases n:a=b
+    · subst b
+      have p:∀u:Bool,equal u u=1:=by decide +kernel
+      unfold price; simp [eqs,base,p,const,vLen]
+    unfold base price;rw [if_neg n];simp only [if_neg n]
+    exact score _ (same J) a b
+  have b:box base=18432:=by decide +kernel
+  have e:=totalCong axes _ _ (fun a _=>totalCong axes _ _ (fun b _=>h a b))
+  simp only [add,scale] at e
+  change 2*gross (on J)+totalP (price J dn)=box base+totalP (price J up)at e
+  rw [b,measured,countG]at e
+  omega
+theorem site (g W:Graph)(o:free g)(h:Ledger80.represents g W)
+    (a b:Axis)(x:Nat)(hx:x∈V):
+    2*(price (union g W) up a b x+canc (A g W) a b x)+odd W a b x≤four (one W) a b x:=by
+  have t:∀u v w z i j k l:Bool,¬(u=true ∧ w=true ∧ z=true ∧ v=true)→
+      even (u,v,w,z)=!(even (i,j,k,l))→
+      2*(up (u||i,v||j,w||k,z||l) +
+       ((u&&i).toNat+(v&&j).toNat+(w&&k).toNat+(z&&l).toNat)/2)+
+      (1-(even (i,j,k,l)).toNat)≤i.toNat+j.toNat+k.toNat+l.toNat:=by decide +kernel
+  unfold price canc odd four one defect
+  by_cases n:a=b
+  · simp [n]
+  simp only [if_neg n,if_neg (Ne.symm n)]
+  exact t _ _ _ _ _ _ _ _ (o x (List.mem_range.mp hx) a b n) (h x hx a b n)
+
+theorem budget (g W:Graph)(o:free g)(h:Ledger80.represents g W)(e:edgeCount g=683):
+    scaled g+16*(1+3*edgeCount (M g W)+Q (on (union g W)))+
+       2*(totalP (price (union g W) dn)+totalP (canc (A g W)))≤56*edgeCount W:=by
+  have k:=totalLe axes _ _ (fun a _=>totalLe axes _ _ (fun b _=>totalLe V _ _ (site _ _ o h a b)))
+  simp only [add,scale] at k
+  change 2*(totalP (price (union g W) up)+totalP (canc (A g W)))+
+    totalP (odd W)≤totalP (four (one W))at k
+  rw [Subset85.parity _ _ h,times,mass]at k
+  have y:=censusJ (union g W)
+  rw [(portions g W).1,e]at y
+  omega
+
+theorem tiers (g W:Graph)(o:free g)(h:Ledger80.represents g W)
+    (e:edgeCount g=683)(t:edgeCount W=15)(r:5≤edgeCount (M g W)):
+    scaled g≤8*73 ∧ (6≤edgeCount (M g W)→scaled g≤8*67) ∧
+     (7≤edgeCount (M g W)→scaled g≤8*61):=by
+  have q:=budget g W o h e
+  omega
+theorem additions (g W:Graph)(o:free g)(h:Ledger80.represents g W)
+    (e:edgeCount g=683)(t:edgeCount W=15)(p:456≤scaled g):
+    24*edgeCount (M g W)+8*Q (on (union g W))+totalP (price (union g W) dn)+
+      totalP (canc (A g W))≤8*23 :=by
+  have q:=budget g W o h e
+  omega
+theorem deletions (g W:Graph)(o:free g)(h:Ledger80.represents g W)
+    (e:edgeCount g=683)(t:edgeCount W=15)(p:456≤scaled g)(r:5≤edgeCount (M g W)):
+    ∃k:Nat,(k=5 ∨ k=6 ∨ k=7) ∧ edgeCount (M g W)=k ∧
+      totalP (canc (A g W))≤8*(23-3*k) :=by
+  have q:=additions g W o h e t p
+  exact ⟨edgeCount (M g W),by omega,rfl,by omega⟩
+theorem ledger (g W:Graph)(h:Ledger80.represents g W):
+    2*totalP (canc W)+scaled g=56*edgeCount W:=by
+  have t:∀u v w z:Bool,let x:=u.toNat+v.toNat+w.toNat+z.toNat
+     2*(x/2)+(1-(even (u,v,w,z)).toNat)=x:=by decide +kernel
+  have l(a b:Axis)(x:Nat):2*canc W a b x+odd W a b x=four (one W) a b x:=by
+    unfold canc odd four one defect
+    by_cases n:a=b
+    · simp [n]
+    simp only [if_neg n,if_neg (Ne.symm n)];exact t _ _ _ _
+  have k:=totalCong axes _ _ (fun a _=>totalCong axes _ _ (fun b _=>totalCong V _ _ (fun x _=>l a b x)))
+  simp only [add,scale]at k
+  change 2*totalP (canc W)+totalP (odd W)=totalP (four (one W))at k
+  rw [Subset85.parity _ _ h,times,mass]at k
+  omega
+theorem exact (g W:Graph)(h:Ledger80.represents g W)(d:scaled g=456)(t:edgeCount W=15):
+    totalP (canc W)=8*24:=by
+  have q:=ledger _ _ h
+  omega
+end Slack86
+end
+
+-- phase82/Rows82.lean
+section
+namespace Rows82
+open Core75 Fold75 Degree75 Shared78 Project80 Columns79 Projected81 Budget81 Panel82
+set_option maxHeartbeats 900000
+theorem flat (g H:Graph)(i:Axis)(o:allOdd H)(e:colCost g H i=0):
+    slots i (Anchor81.commonSlot g H i)+2*Parity81.value g i=2*distance g H:=by
+  have off(x:Nat)(hx:x∈V):mark g H i x=false:=by
+    have w:=Component82.lower V (Charge79.D g H i) x hx
+    have u:=Columns79.price g H i
+    change total V (Charge79.D g H i)=_ at u
+    have z:Charge79.D g H i x=0:=by omega
+    change (mark g H i x).toNat=0 at z
+    cases t:mark g H i x <;>simp_all
+  have h(a:Axis)(ha:a∈plane i):
+      total V (Defect80.defect g i a)+2*total V (Anchor81.commonSlot g H i a)=4*colCost g H a:=by
+    have t(x:Nat)(hx:x∈V):
+        Defect80.defect g i a x+2*Anchor81.commonSlot g H i a x=
+        Charge79.D g H a x+Charge79.D g H a (step x i):=by
+      have eq:=localEq g H i a ha x hx o
+      simp only [waste,slope,off x hx,off _ (small x a hx)] at eq
+      unfold Charge79.D Anchor81.commonSlot at *
+      cases b:diff g H x a <;> cases c:diff g H (step x i) a <;>
+        simp [b,c,overlap]at eq ⊢ <;>omega
+    have w:=totalCong V _ _ t
+    rw [add,scale,add,repeatSum]at w
+    have u:=Columns79.price g H a
+    change total V (Charge79.D g H a)=_ at u
+    omega
+  have t:=totalCong (plane i) _ _ h
+  rw [add,scale,scale]at t
+  change crossing g i+2*slots i (Anchor81.commonSlot g H i)=4*part (plane i) (diff g H) at t
+  have w:=parts g H i
+  have x:= (Parity81.column g i).1
+  omega
+end Rows82
+end
+
+-- phase85/Cases85.lean
+section
+namespace Cases85
+open Core75 Degree75 Fold75 Shared78 Project80 Columns79 Budget81 Defect80 Parity81 Threshold81
+set_option maxHeartbeats 950000
+
+structure Case (g H:Graph)(i:Axis)(t v:Nat):Prop where
+  good:free g
+  size:edgeCount g=683
+  defect:scaled g=456
+  leastV:least g i
+  count:value g i=v
+  near:Star81.preferred g H i
+  cost:distance g H=t
+  vertical:colCost g H i≤v-2
+  flat:colCost g H i=0 → slots i (Anchor81.commonSlot g H i)+2*v=2*t
+
+def closed (g:Graph)(t v:Nat):Prop:=∀i H,¬Case g H i t v
+
+theorem reduce (g K:Graph)(i:Axis)(o:free g)(e:edgeCount g=683)(d:scaled g=456)
+     (m:least g i)(n:Star81.nearest g K):
+    ∃H,Case g H i (distance g K) (value g i):=by
+  obtain ⟨H,q,t⟩:=Star81.choose g K i n
+  exact ⟨H,o,e,d,m,rfl,q,t,Column81.bound _ _ _ q,
+    fun u=>by rw [←t];exact Rows82.flat _ _ _ q.1.1 u⟩
+
+structure Inputs (g:Graph):Prop where
+  radius:∃K,Star81.nearest g K ∧ (distance g K=15 ∨ distance g K=17)
+  one:closed g 15 1
+  three:closed g 15 3
+  single:closed g 17 1
+  triple:closed g 17 3
+  upper:closed g 17 11
+  top:closed g 17 13
+
+theorem remaining (g:Graph)(o:free g)(e:edgeCount g=683)(d:scaled g=456)(p:Inputs g):
+    (∀i,5≤value g i) ∧ ∃i H, (Case g H i 15 (value g i) ∧ value g i≤13) ∨
+      (Case g H i 17 (value g i) ∧ (value g i=5 ∨ value g i=7 ∨ value g i=9)):=by
+  obtain ⟨K,k,t⟩:=p.radius
+  obtain ⟨i,m⟩:=argmin g
+  obtain ⟨H,b⟩:=reduce g K i o e d m k
+  obtain ⟨n,a,_,c,j⟩:=physical g
+  have u:=totalLe axes _ _ (fun l _=>m l)
+  rw [const]at u
+  change 8*value g i≤total axes (value g)at u
+  have w:=j i
+  have h:value g i≤13:=by omega
+  have y:value g i%2=1:=by omega
+  have deny (r l:Nat)(eq:distance g K=r)(cl:closed g r l):value g i≠l:=by
+    intro q
+    rw [eq,q] at b
+    exact cl i H b
+  rcases t with t|t
+  · have l:=deny _ _ t p.one
+    have r:=deny _ _ t p.three
+    rw [t]at b
+    exact ⟨fun l=>Nat.le_trans (by omega) (m l),i,H,Or.inl ⟨b,h⟩⟩
+  · have l:=deny _ _ t p.single
+    have r:=deny _ _ t p.triple
+    have g1:=deny _ _ t p.upper
+    have g2:=deny _ _ t p.top
+    rw [t]at b
+    exact ⟨fun l=>Nat.le_trans (by omega) (m l),i,H,Or.inr ⟨b,by omega⟩⟩
+theorem fiveSeven (g:Graph)(o:free g)(e:edgeCount g=683)(d:scaled g=456)
+   (p:Inputs g)(nine:closed g 17 9):
+    (∀i,5≤value g i) ∧ ∃i H, (Case g H i 15 (value g i) ∧ value g i≤13) ∨
+      (Case g H i 17 (value g i) ∧ (value g i=5 ∨ value g i=7)):=by
+  obtain ⟨m,i,H,k⟩:=remaining g o e d p
+  refine ⟨m,i,H,?_⟩
+  rcases k with k|⟨x,y|y|y⟩
+  · exact .inl k
+  · exact .inr ⟨x,.inl y⟩
+  · exact .inr ⟨x,.inr y⟩
+  · rw [y] at x; exact False.elim (nine i H x)
+end Cases85
+end
+
+-- phase86/Depth86.lean
+section
+namespace Depth86
+open Core75 Degree75 Fold75 Shared78 Project80 Columns79 Budget81 Defect80 Parity81 Threshold81
+structure Inputs (g:Graph):Prop extends Cases85.Inputs g where
+  nine:Cases85.closed g 17 9
+  seven:Cases85.closed g 17 7
+  five:Cases85.closed g 17 5
+theorem fifteen (g:Graph)(ok:free g)(e:edgeCount g=683)(d:scaled g=456)(p:Inputs g):
+    (∀a,5≤value g a) ∧ ∃i H,Cases85.Case g H i 15 (value g i) ∧ value g i≤13 ∧
+         colCost g H i≤4:=by
+  obtain ⟨m,i,H,b⟩:=Cases85.fiveSeven g ok e d p.toInputs p.nine
+  refine ⟨m,i,H,?_⟩
+  rcases b with ⟨u,h⟩|⟨u,w|w⟩
+  · have t:=u.cost
+    have x:crossing g i=4*value g i:=(column g i).1
+    exact ⟨u,h,short g H i u.near.1.1 (by omega) (by omega)⟩
+  · rw [w]at u;exact False.elim (p.five i H u)
+  · rw [w]at u;exact False.elim (p.seven i H u)
+theorem allClosest (g H:Graph)(ok:free g)(e:edgeCount g=683)(d:scaled g=456)
+    (p:Inputs g)(h:Star81.nearest g H):distance g H=15:=by
+  obtain ⟨_,i,K,c,_,_⟩:=fifteen g ok e d p
+  have a:=c.near.1.2 H h.1
+  have b:=h.2 K c.near.1.1
+  have t:=c.cost
+  omega
+def scores (g:Graph):=∀(v:Nat),v≤13→v%2=1→∀i H,least g i→value g i=v→
+    Star81.preferred g H i→17≤distance g H→3*edgeCount g≤2048
+theorem ceiling (g K:Graph)(d:scaled g=456)(h:Star81.nearest g K)
+    (f:17≤distance g K)(p:scores g):edgeCount g≤681:=by
+  obtain ⟨i,m⟩:=argmin g
+  obtain ⟨H,o,c⟩:=Star81.choose g K i h
+  obtain ⟨n,a,z,b,j⟩:=physical g
+  have u:=totalLe axes _ _ (fun l _=>m l)
+  rw [const]at u
+  change 8*value g i≤total axes (value g)at u
+  have t:=j i
+  have e:=p (value g i) (by omega) (by omega) i H m rfl o (by omega)
+  omega
+end Depth86
+end
+
+-- phase86/seven/Shuffle86.lean
+section
+
+/- The short-stride index maps of pairs.inc after the byte shuffle and
+   the 0xd8 permutation of the four 64-bit lanes. -/
+namespace Shuffle86
+
+def partner (j d : Nat) : Nat :=
+  if d = 16 then 16 * (1 - j/16) + j%16
+  else (j/16)*16 + (j ^^^ d) % 16
+
+def retain (k d : Nat) : Nat :=
+  if d = 16 then k else
+  let localIndex := k % 8
+  (k/8)*16 + ((localIndex/d)*2*d + localIndex%d) % 16
+
+def insertZero (k d : Nat) : Nat := (k/d)*2*d + k%d
+
+def test (d k : Nat) : Bool :=
+  let a := insertZero k d
+  decide (retain k d = a ∧ a + d < 32 ∧
+    partner a d = a+d ∧ partner (a+d) d = a)
+
+private theorem table :
+    [1,2,4,8,16].all (fun d => (List.range 16).all (test d)) := by decide
+
+theorem indices (d k : Nat) (hd : d ∈ [1,2,4,8,16]) (hk : k < 16) :
+    let a := insertZero k d
+    retain k d = a ∧ a+d < 32 ∧ partner a d = a+d ∧ partner (a+d) d = a := by
+  have h := List.all_eq_true.mp (List.all_eq_true.mp table d hd) k (List.mem_range.mpr hk)
+  exact of_decide_eq_true h
+
+theorem difference (x y : Int) :
+    min 127 (max (-128) (max x y - x)) = min 127 (max x y - x) := by omega
+
+def output (j d : Nat) := (j/(2*d))*d + j%d
+
+private theorem recover :
+    [1,2,4,8,16].all (fun d => (List.range 32).all (fun j =>
+      decide (output j d < 16 ∧
+        (j = retain (output j d) d ∨ j = retain (output j d) d + d)))) := by decide
+
+theorem coverage (d j : Nat) (hd : d ∈ [1,2,4,8,16]) (hj : j < 32) :
+    output j d < 16 ∧ (j = retain (output j d) d ∨ j = retain (output j d) d + d) := by
+  have h := List.all_eq_true.mp (List.all_eq_true.mp recover d hd) j (List.mem_range.mpr hj)
+  exact of_decide_eq_true h
+
+end Shuffle86
+end
+
+-- phase86/Facet86.lean
+section
+namespace Facet86
+open Core75 Masks86 Groups86
+set_option maxRecDepth 12000
+set_option maxHeartbeats 4000000
+
+def size (g:Graph)(d:Fin 7):=total (List.finRange 64)
+    fun y=>(on g (lower d y) (emb d)).toNat
+def joins (g:Graph):=total (List.range 128) fun x=>(on g x (7:Axis)).toNat
+def near (g:Graph):=(List.finRange 7).map (size g)=[38,40,41,41,43,43,51] ∧ joins g=85
+
+theorem keep (G:Graph)(w:Nat)(x:Nat)(p:x<128)(d:Axis):
+    on (withFar G w) x d=on G x d:=by
+  have x0:=Nat.min_le_left x (step x d)
+  have e:addr x d/8<128:=by unfold addr; omega
+  unfold on withFar;dsimp only
+  rw [if_neg (by omega)]
+
+theorem preserve (G:Graph)(w:Nat):near (withFar G w)↔near G:=by
+  have t:∀d:Fin 7,∀y:Fin 64,lower d y<128:=by decide +kernel
+  have a:size (withFar G w)=size G:=by
+    funext d
+    apply totalCong
+    intro x _
+    rw [keep _ _ _ (t _ _) _]
+  have b:joins (withFar G w)=joins G:=by
+    apply totalCong
+    intro x hx
+    rw [keep _ _ _ (List.mem_range.mp hx) _]
+  unfold near;rw [a,b]
+
+def recognized (G:Graph)(g:Group):=∃m∈g.2,codes G m.2
+def direct (g:Group):=∀G,near G→recognized G g→¬free G
+def reduced (g:Group)(quota:Nat→Graph→Prop):=
+  ∀G,near G→(∃m∈g.2,quota m.1 G)→near (withFar G g.1) → ¬free (withFar G g.1)
+theorem coveredGroup (g:Group)(h:g∈groups)(quota:Nat→Graph→Prop)
+    (necessary:∀m∈g.2,∀G,near G→codes G m.2→free G→quota m.1 G)
+    (tested:reduced g quota):direct g:=by
+  intro G n a f
+  obtain ⟨m,hm,k⟩:=a
+  exact tested G n ⟨m,hm,necessary m hm G n k f⟩ ((preserve _ _).mpr n) (actual G g h m hm k f)
+
+theorem residual (G:Graph)(n:near G)(f:free G)(atlas:∃g∈groups,recognized G g)
+    (done:Group→Prop)(h:∀g∈groups,done g→direct g):
+    ∃g∈groups,recognized G g ∧ ¬done g:=by
+  obtain ⟨g,hg,y⟩:=atlas
+  exact ⟨g,hg,y,fun z=>h g hg z G n y f⟩
+theorem excluded (G:Graph)(f:free G)(atlas:near G→∃g∈groups,recognized G g)
+    (tests:∀g∈groups,direct g):¬near G:=by
+  intro n
+  obtain ⟨g,h,y⟩:=atlas n
+  exact tests _ h G n y f
+structure Move (g h:Graph) where
+    point:Nat→Nat
+    dim:Axis→Axis
+    inj:∀a b,dim a=dim b→a=b
+    inside:∀x<256,point x<256
+    commutes:∀x<256,∀i:Axis,point (step x i)=step (point x) (dim i)
+    edges:∀x<256,∀i:Axis,on h x i=on g (point x) (dim i)
+    quotas:near g→near h
+theorem moveFree (G H:Graph)(m:Move G H)(f:free G):free H:=by
+  intro x hx a b n w
+  have k:∀x:Fin 256,∀j:Axis,step x j<256:=by decide +kernel
+  rw [m.edges x hx,m.edges x hx,m.edges _ (k ⟨x,hx⟩ a),m.edges _ (k ⟨x,hx⟩ b),
+      m.commutes x hx,m.commutes x hx]at w
+  exact f _ (m.inside x hx) _ _ (fun y=>n (m.inj a b y)) w
+def reaches (G:Graph)(g:Group):=∃H, Nonempty (Move G H) ∧ recognized H g
+theorem orbit (G:Graph)(n:near G)(f:free G)(atlas:∃g∈groups,reaches G g)
+    (done:Group→Prop)(h:∀g∈groups,done g→direct g):
+    ∃g∈groups,reaches G g ∧ ¬done g:=by
+  obtain ⟨g,hg,t⟩:=atlas
+  refine ⟨g,hg,t,?_⟩
+  intro q
+  obtain ⟨H,⟨m⟩,a⟩:=t
+  exact h g hg q H (m.quotas n) a (moveFree G H m f)
+theorem retry (g:Group)(h:g∈groups)(qo:Nat→Graph→Prop)
+    (need:∀m∈g.2,∀G,near G→codes G m.2→free G→qo m.1 G)
+    (test:∀G,near (withFar G g.1)→free (withFar G g.1)→∀m∈g.2,
+                     qo m.1 G→¬free (withFar G m.2)):direct g:=by
+  intro G n a f
+  obtain ⟨m,hg,k⟩:=a
+  apply test G ((preserve _ _).mpr n) (actual _ _ h _ hg k f) m hg (need m hg G n k f)
+  intro x hx i j e u
+  have t:∀x:Fin 256,∀d:Axis,step x d<256:=by decide +kernel
+  rw [reconstruct _ _ k x hx,reconstruct _ _ k x hx,reconstruct _ _ k _ (t ⟨x,hx⟩ i),
+      reconstruct _ _ k _ (t ⟨x,hx⟩ j)]at u
+  exact f x hx i j e u
+theorem forbidden (G:Graph)(f:free G)(atlas:near G→∃g∈groups,reaches G g)
+    (tests:∀g∈groups,direct g):¬near G:=by
+  intro n
+  obtain ⟨_,_,_,w⟩:=orbit G n f (atlas n) (fun _=>True) (fun g h _=>tests g h)
+  exact w True.intro
+end Facet86
+end
+
+#print axioms Facet86.preserve
+#print axioms Facet86.coveredGroup
+#print axioms Facet86.retry
+#print axioms Facet86.moveFree
+#print axioms Facet86.orbit
+#print axioms Facet86.residual
+#print axioms Facet86.excluded
+#print axioms Facet86.forbidden
+#print axioms Groups86.alignment
+#print axioms Groups86.covered
+#print axioms Groups86.inclusion
+#print axioms Groups86.chamber
+#print axioms Groups86.cheap
+#print axioms Groups86.physicalChamber
+#print axioms Groups86.reconstruct
+#print axioms Groups86.project
+#print axioms Groups86.actual
+#print axioms Groups86.exclusion
+#print axioms Slack86.ledger
+#print axioms Slack86.budget
+#print axioms Slack86.additions
+#print axioms Slack86.deletions
+#print axioms Slack86.tiers
+#print axioms Slack86.exact
+#print axioms Depth86.ceiling
+#print axioms Depth86.fifteen
+#print axioms Depth86.allClosest
+#print axioms Shuffle86.indices
+#print axioms Shuffle86.coverage
+#print axioms Shuffle86.difference

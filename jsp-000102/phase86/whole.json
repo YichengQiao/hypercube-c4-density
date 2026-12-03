@@ -1,0 +1,58 @@
+{
+ "Q3": 172,
+ "runs": [
+  {
+   "model": {
+    "name": "all57",
+    "variables": 34334,
+    "clauses": 220890,
+    "bytes": 6582446,
+    "sha256": "e5fbd5b972e3391ade40adb68414396fef97a3f793b926efa252dd89fcdcc2b8"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 5.0271456720000005,
+   "stats": {
+    "restarts": 10843,
+    "conflicts": 100000,
+    "decisions": 1161053,
+    "propagations": 19726907
+   }
+  },
+  {
+   "model": {
+    "name": "57",
+    "variables": 34334,
+    "clauses": 220897,
+    "bytes": 6582551,
+    "sha256": "8c37823558738b8de90d70ca3ab0a7283747b14e98d9a7bbe5ad4715868af406"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 5.059537262999999,
+   "stats": {
+    "restarts": 10703,
+    "conflicts": 100003,
+    "decisions": 1178108,
+    "propagations": 18739785
+   }
+  },
+  {
+   "model": {
+    "name": "rest",
+    "variables": 34334,
+    "clauses": 220891,
+    "bytes": 6582484,
+    "sha256": "4374b70f3b2674674884f40eec8d29593eef30f813b90774c7c119da4c473e3a"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 5.049668895,
+   "stats": {
+    "restarts": 10843,
+    "conflicts": 100000,
+    "decisions": 1161053,
+    "propagations": 19726907
+   }
+  }
+ ],
+ "cpu_s": 15.899521228,
+ "peak_kib": 164804
+}
