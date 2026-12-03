@@ -1,0 +1,116 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Even squares in Q8 and a local exclusion in profile (88,85,85,85,85,85,85,85)}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{4em}
+\linespread{1.02}
+\title{Repair costs in the eight-cube, the $18+26$\\ restriction and local exclusions for $(88,85^7)$}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study the last edge separating the public bounds 682 and 683 for square-free subgraphs of $Q_8$. For 53 even squares and a minimum of nine crossing defects, only a split of 18 and 26 horizontal defects remains on that minimizing axis, independently of direction counts. In profile $(88,85^7)$ a face with 51 heavy and 246 ordinary edges cannot have two ordinary counts of 38. If 38 and 39 occur together, only $(38,39,41,42,43,43)$ remains. Under explicit finite inputs, Lean proves a lower bound of 88 on the sum of the eight horizontal repair distances, rising to 98 when three distances sum to 30. Lean directly certifies one catalogue exclusion. The bulk exclusions remain external to the kernel. No entire direction profile is decided.
+\end{abstract}
+\section{Physical problem and conventions}
+An edge flips one of eight bits. In a closed walk of length four each bit flips an even number of times. In a simple cycle two consecutive flips cannot use the same bit, even across the closing vertex. Thus two bits alternate, giving exactly a coordinate square. There are $8\cdot128=1024$ edges and $\binom82\cdot64=1792$ squares. Deleting edges preserves the constraint, so it suffices to test size 683. The public interval is due to the construction and upper-bound work cited below.
+
+If each count is at least 85, subtracting 85 leaves a partition of three. Up to permutation the only profiles are $(88,85^7),(87,86,85^6),(86^3,85^5)$. Here an exponent records multiplicity. The Lean statement is \id{Q8Directions.counterexample\_profile}. The 682-edge input and a deliberately corrupted extension are checked by \id{Q8Certificate.atLeast682} and \id{Q8Certificate.plus08\_hasCycle}.
+
+Call a labelling \emph{odd} if each square has one or three selected edges. For a graph $G$ let $D$ count its even squares, $H$ be a nearest odd labelling, $W=G\triangle H$, and $\tau=|W|$. A horizontal repair $R_i$ makes both faces perpendicular to $i$ odd while leaving direction $i$ unchanged. Write $d_i=|G\triangle R_i|$. Minimum choices are allowed independently. The original graph need not be odd.
+
+\paragraph{Whole profile A.} The Boolean model uses one variable per edge, one negative clause per square and eight binary sums. Compare the same 48-edge prefix to its images under 255 translations and 21 swaps of ordinary axes. Each orbit has a largest prefix. The abstract coverage and Boolean comparator are proved in \id{Leader80.cover} and \id{Leader80.comparison}. The physical compiler is tested externally on all ordered three-cube profiles. Both solvers returned UNKNOWN at 140,000 conflicts.
+
+\paragraph{Proof boundary.} Theorems below name Lean declarations. A premise about a finite search remains a premise even when the printed axiom list contains only standard logical axioms. We identify separate native computations explicitly.
+\newpage
+\section{Comparing horizontal and global repairs}
+Write $w_i$ for the number of edges of $W$ along $i$.
+\begin{theorem}[\id{Savings80.price}]
+If $\tau-w_i+d_i\le29$, the horizontal discrepancy between $H$ and $R_i$ is the cut of a set of $t\le6$ vertices. With $e$ horizontal links internal to this set and $a$ horizontal boundary edges in $W$,
+\[
+14t\le3(\tau-w_i+d_i),\qquad
+\tau-w_i-d_i=2a+2e-7t\le t,\qquad
+ a\le\sum_{j\ne i}\min(w_j,t).
+\]
+\end{theorem}
+On either face the discrepancy has even parity on every square. Integrating along coordinate paths gives a vertex potential because consecutive distinct flips commute and repeated flips cancel. Complement each face's potential to use the smaller side. The sum of its two boundary sizes is at most $\tau-w_i+d_i$. Cube edge isoperimetry bounds their total volume by six at this budget. The boundary has $7t-2e$ edges, of which exactly $a$ cancel edits in $W$. Extending the vertex switch to both horizontal and vertical edges costs at most $t$ extra. Nearestness then bounds the saving by $t$. Each coordinate contributes a matching.
+
+\begin{theorem}[\id{Pair80.sums}]
+Suppose three horizontal repairs, on distinct axes $i,j,k$, agree off their respective axes with three vertex switches of a common graph. Let the three disjoint switch sets have union $F$, of size $n$, containing $e$ internal edges, of which $c$ avoid the three axes. Write $L=d_i+d_j+d_k$, and $D_0,D_i,D_j,D_k$ for the distances to the common graph and its three switches. Then
+\[
+D_0+D_i+D_j+D_k+2n\le2L+2c,\qquad D_0+5n\le L+c+e.
+\]
+\end{theorem}
+The proof sums the endpoint-colour tests in \id{Local80.tally}. For the normalized data of \id{Positive79.Data}, if $\tau\ge15$ and $F$ varies on a distinguished bit, \id{Split80.variation} bounds $n$ by five for $L\le32$. At $L\le31$ the split must be $1+4$ and the support has a pendant vertex.
+
+\begin{theorem}[\id{Total80.bound}, conditional]
+Under the stated repair hypotheses and the seven inputs listed below, $\sum d_i\ge88$. If any triple sums to 30, $\sum d_i\ge98$.
+\end{theorem}
+Inputs are \id{low}, \id{excluded}, \id{scarce}, \id{noPendant}, \id{smallPivots}, \id{starTest} and \id{pairTest}. In the tie case the other five costs sum to at least 68 by \id{Tied80.tied}. Otherwise every triple costs at least 31. At total at most 87, \id{Pattern80.classify} leaves one nine, one ten or two tens at the low end. \id{Nine80.nine} removes the first. \id{Total80.single} forces four singleton columns in the second. \id{Nine80.few} reduces the last to a potential of size at most two. The finite tests are documented in \id{roles/}, \id{mixed/} and \id{two/}.
+\newpage
+\section{Fifty-three even squares}
+For an edge set $W$ let $\delta W$ be the squares meeting it in odd cardinality. A word in the catalogue is a physical set of 15 edges, with edge code $8x+i$ for the endpoint $x$ having bit $i$ zero.
+\begin{theorem}[\id{Ledger80.repair}, \id{Ledger80.closest}, \id{Ledger80.exclusion}]
+If $\delta W$ equals the even squares of $G$ and $|W|=15$, then $G\triangle W$ is odd with difference exactly $W$. If $\tau\ge15$ it is nearest. For free graphs of size 683 at $D=53$, rejection of $W$ as a nearest edit set therefore excludes this syndrome.
+\end{theorem}
+This is linearity of parity followed by a distance comparison. It is enough to test one word per syndrome even if there are many nearest odd graphs. Isometries transport the target graph and word together. No direction ordering is necessary.
+
+\paragraph{Native coverage.} Fix a direction attaining minimum defect count nine, with 16 and 28 even squares wholly on the two shores. In the earlier normalized charts, the lower repair uses four edits, the upper nine and the vertical set two. The two positions can be adjacent or distant. The corresponding lists contain 5,439 and 7,022 classes and overlap in 4,300. Their union has 8,161 classes. Our replay checks every word without deduplication and also checks three auxiliary lists. It relies on earlier coverage for the branch assertion.
+\begin{center}
+\begin{tabular}{lr}
+\toprule Distance-two residual list & Count\\\midrule
+Words & 3,521\\
+Candidate partitions into additions and deletions & 751,574\\
+Partitions after the four-edge cover test & 585,915\\
+Local search nodes & 3,149,488\\
+Unresolved partitions & 0\\\bottomrule
+\end{tabular}
+\end{center}
+The five lists give 17,620 tests with multiplicity and zero survivors. Enumerate deletion counts from five to seven using the earlier empty-square cover bound and the strict gain from the odd graph. Propagate odd parity in the source, absence of full squares in the target, and nearestness under vertex switches. Each deletion requires private blockers. Degree identities further constrain the source. An unrefuted search leaf at the depth limit survives. The input and output hashes pin this native replay. The Lean hypothesis \id{Ledger80.rejected} is still external.
+
+\paragraph{Related reductions.} Native tests force the 15 edits of a closest repair at $D=53$ to be connected by co-membership in squares and exclude zero loss. Loss counts incident squares with two or four edits. Under the latter exclusion \id{Ledger80.minimumLoss} puts the minimum in $\{1,2,3\}$. Indeed $53>3\cdot15$ forces some edit to meet at least four even target squares (\id{Defect80.edge}).
+\newpage
+\section{Closing the remaining row for the split}
+\begin{theorem}[\id{Slice80.rows}, \id{Slice80.finish}, conditional]
+Assume the previous normalization for the $16+28$ split at a minimizing count of nine. Its numerical constraints leave ten triples $(k,l,s)$. Given the earlier eight exclusions, the distance floor and the two covering and rejection hypotheses in \id{Slice80.finish}, the split is impossible.
+\end{theorem}
+Here $k,l$ are the two minimum horizontal repair sizes and $s$ the size of the smaller vertical shore. The numerical step uses $3\le k\le4$, $l\le10$, $s\le4$ and odd $k+l+s\ge15$. The geometric basis of these constraints and the four exclusions with $k=3$ come from phases 47 and 51. For $k=4$, phase 53 excludes $(l,s)=(7,4),(9,4),(10,1),(10,3)$. The two remaining cases are $(9,2)$ and $(8,3)$.
+
+\paragraph{Three positions.} Let $A,B$ be the lower and upper edit sets. For $|B|=8$ enumerate all triples of vertical sites $S$ relative to $B$, and put $X=B\triangle\partial S$. The nine crossing defects give $|A\triangle X|=9$. Copying $X$ to the upper face with no vertical edits yields an equivalent word, so $4+|X|\ge15$. Hence $(|X|,|A\cap X|)$ equals $(11,3)$ or $(13,4)$ (\id{Slice80.projected}). Enumerate the common triple and fourth edge. With 16 lower defects the four lower edits have four pair cancellations, so the last edit must meet another on a square. Quotienting $X$ is safe since for fixed $A$ the syndrome depends on $B,S$ only through $X$. Each stored decomposition gives a new length-15 word.
+The native test admits 1,329 upper supports, 6,553 projected classes and 120,903 final words. Of 16,979,293 role masks none survive. The word count need not equal the number of distinct syndromes.
+
+\paragraph{One more split.} With nine crossing defects $P$ and a repair $A$ of size at most three, the opposite repair $A\triangle P$ uses at most twelve edits. The distance floor forces sizes three and twelve and $A\cap P=\varnothing$ (\id{Remaining80.copied}). Native tests reject all 78,466 words in this search, including the entire $12+32$ split. Given earlier bounds and exclusions, \id{Remaining80.split} leaves $18+26$ and $k=4,5,6$ (27 parameter rows).
+
+\begin{theorem}[\id{Physical57.Row491.excludes\_atLeast}]
+No square-free physical graph with at least 683 edges can have even squares exactly $\delta W$ for the set of edge codes
+\[
+W=\{5,13,69,260,262,263,267,271,324,326,334,833,834,839,1283\}.
+\]
+\end{theorem}
+For size 683, \id{Physical57.Row491.canonical\_orbit\_excludes} covers the canonical chart under any physical relabelling. The wedge count requires a positive score. Eliminating Boolean edge variables with checked local tables gives an upper bound of zero. This kernel proof has no odd-repair floor or finite exclusion hypotheses. It does not certify the remaining catalogue rows.
+\newpage
+\section{A local restriction in profile $(88,85^7)$}
+Call the axis with 88 edges heavy. Cut along an ordinary axis, and suppose one face contains 51 heavy and 246 ordinary edges. The opposite face must then contain 37 heavy and 264 ordinary edges. Both of its ordinary six-dimensional sheets attain 132.
+\begin{theorem}[\id{Facet80.unique}, \id{Facet80.gap}, conditional]
+With the finite catalogue and matching inputs of these declarations, at most one ordinary count in the specified face is 38. If both 38 and 39 occur, the four others are at least 41.
+\end{theorem}
+Cut the face again on the two small axes. In each of the four chambers with $u$ missing heavy edges the four remaining directions have capacity at most
+\[
+\min(32+4u,\;40+u-(u\bmod2),\;48).
+\]
+The 13 missing edges must split as $(2,3,4,4)$ or $(3,3,3,4)$ to supply 169 edges. See \id{Facet80.sortedHoles}. Both splits have capacity 170. Enumerate the tight chambers or a single one-edge deficit. For two layers, vertical edges may be placed exactly at an independent set of the intersection of their horizontal graphs. The intersection is bipartite, so the maximum is the number of sites minus the maximum matching size. Even a nonmaximum matching supplies a safe upper bound.
+
+Independent CPU and GPU scans of the far sheets agree on the 2,383,925 physical subsets. They share the geometry generator and exact matching stage. Of the 23 previously open spectra with minimum 38, seven double-38 and three single-38 spectra are excluded. All thirteen remaining spectra returned UNKNOWN at 24,000 conflicts. Reflection in the heavy bit puts at least 123 of the 246 ordinary edges on the chosen sheet. It preserves the other normalizations.
+
+\paragraph{Additional matching tests.} Subsequent CPU sweeps rule out ordinary spectra $(38,39,41,42,42,44)$ and $(38,39,42,42,42,43)$ after 1,249,408 and 2,385,976 exports respectively. Eleven spectra with a 38 remain. With both 38 and 39, the bank requires the fourth smallest count to be at least 42. Under these inputs \id{Remaining80.tail} gives the sole remaining spectrum $(38,39,41,42,43,43)$. Its existence is open.
+
+\section{Reproduction and open scope}
+The archive \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-repair-total-v1/jsp-000102/phase80}{q8-repair-total-v1} supplies Lean 4.19.0 sources, build logs, hashes and native replays. The standalone statements use at most \id{propext}, \id{Classical.choice} and \id{Quot.sound}. The facet implications additionally inherit \id{Lean.ofReduceBool}. Unrestricted A, B, C and the minimum-at-most-84 assertion remain open. We have neither a 683-edge witness nor an unrestricted refutation.
+
+\paragraph{Sources.}
+\href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2} and the
+\href{https://github.com/lisresearchgroup/math-rsi/tree/v6/plugins/hypercube-extremal/archive/q8-683}{Q8 archive, v6} report the upper bound, external to our Lean development.
+The \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{682-edge construction, revision 918025d} is replayed locally. Earlier reductions are in the accompanying repository, phases 56--79.
+\end{document}

@@ -1,0 +1,71 @@
+{
+  "checked": {
+    "adjacent": {
+      "sha256": "849fa818a1eb8a07983f3a6771009fac503cb6ba6b8e52a9960c2c85658d8324",
+      "counts": [
+        5439,
+        1151915,
+        910453,
+        5439,
+        5228731
+      ],
+      "roles": "03aa4aa2b89ceefb440f8eca84c41a16aeb80b8321b35a4166295e0bf2b032da",
+      "field": "0ce527dc5ca8129860570c59d91d68f45db3e8d468148bc4ee04f5fac0a9c52f",
+      "live": []
+    },
+    "distant": {
+      "sha256": "565caecace641dbf4dcf10e8f7d45369147279d9c4931f32b6265140dbd3aaca",
+      "counts": [
+        7022,
+        1444837,
+        1109646,
+        6968,
+        5203228
+      ],
+      "roles": "8f6c4d0bcace19fab0178b0112cd7c52c32981750bf11388922f093ed1f8ceea",
+      "field": "653c5e66c2b8357c2d1cf6abf8523206bc0c9ddce8874d563f52a9a69f568e9a",
+      "live": []
+    },
+    "far": {
+      "sha256": "e2a4a1c7f40931dcd0d0f3b61c884ec007387f16cbee384eed7b33f3b95f8ed6",
+      "counts": [
+        1406,
+        253000,
+        187972,
+        1406,
+        594083
+      ],
+      "roles": "5f8e0b782ab3c299afd2816ea84a5cdf8b2f7383fdafaf7971553672917579e5",
+      "field": "6c5ef52614d9da169e7c42069398030717f0b0ad0a4840b8e59f0217ef9f438e",
+      "live": []
+    },
+    "four": {
+      "sha256": "ade8d1a24b2c0eb7c16968059f8f696a7eae0a76898866b786f8f39fced75abc",
+      "counts": [
+        232,
+        45829,
+        45762,
+        232,
+        153386
+      ],
+      "roles": "59cdbdf6f0fef086e9862c9fdf0f29ed6a69ab9209f2718a7bd2b679047c4341",
+      "field": "56f299774f9615a4c52906f34536a09843f6958d43a62944be9a1601e2cb4841",
+      "live": []
+    },
+    "distance_two_residual": {
+      "sha256": "64245902dd5dba6ec401d49833d9fbfee626b59f5197e1ff3f0369a6105771ea",
+      "counts": [
+        3521,
+        751574,
+        585915,
+        3467,
+        3149488
+      ],
+      "roles": "081ca9f316696f76a6c3809a99a031f509438b8382dae447ee4fe01679a60b70",
+      "field": "6d28fd1fe11988cec71e512c3556026cca07002e3eaa451384accc1995345980",
+      "live": []
+    }
+  },
+  "cpu_s": 36.715493116,
+  "peak_kib": 125504
+}

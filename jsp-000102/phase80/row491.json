@@ -1,0 +1,235 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "targets": [
+    "Chart491"
+  ],
+  "modules": {
+    "Physical": {
+      "wall_s": 32.379,
+      "output": "",
+      "cpu_s": 32.016,
+      "peak_bytes": 2929201152,
+      "sha256": "62fc414fc3d4adc66f0b75a33b35fc4d634482c00bd8db321ff563fa55c37bfd"
+    },
+    "Cut": {
+      "wall_s": 29.007,
+      "output": "'Row353.physicalDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 28.578,
+      "peak_bytes": 2826153984,
+      "sha256": "53ca1af50800113a7242d19692c432302449536739d6644b0a220e28cd5c3186"
+    },
+    "Bridge": {
+      "wall_s": 4.494,
+      "output": "'Row353.source_odd_iff' depends on axioms: [propext]\n'Row353.union_count' depends on axioms: [propext, Quot.sound]\n'Row353.relabel_clean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 4.422,
+      "peak_bytes": 676311040,
+      "sha256": "720fa42481893d0bb062ea3e0190f8a3ef0540084bc33906dcc8403724261d95"
+    },
+    "Wedge": {
+      "wall_s": 76.673,
+      "output": "'Wedge56.bound' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 76.203,
+      "peak_bytes": 2594467840,
+      "sha256": "8b291b0e5624328b0ecccbe3a3e8cc5233745a8303a257064d6a05430c064816"
+    },
+    "TargetWedge": {
+      "wall_s": 5.051,
+      "output": "'Target56.targetIdentity' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 5.0,
+      "peak_bytes": 603377664,
+      "sha256": "8f76b5c629d8bf9f9be30e473dc8ec49cce24ff6cac9675f50c9a75a3c78e6fb"
+    },
+    "Balance": {
+      "wall_s": 4.634,
+      "output": "'Physical57.masterIdentity' depends on axioms: [propext, Quot.sound]\n'Physical57.unionBalance' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 4.5,
+      "peak_bytes": 592367616,
+      "sha256": "c8f5ebf2633c7b50d8355778f916ef9bd5eb28744d50d8f21cec827ca662984d"
+    },
+    "Projection": {
+      "wall_s": 1.09,
+      "output": "'Physical57.project' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 1.094,
+      "peak_bytes": 321671168,
+      "sha256": "c258e8cf14fd582478c008643e240af4fc1dc5ae7ea78c4a4c8f8e9b33782a8f"
+    },
+    "Geometry491": {
+      "wall_s": 20.057,
+      "output": "",
+      "cpu_s": 19.828,
+      "peak_bytes": 2209943552,
+      "sha256": "bdf6d5786eab6f02b7eec90bb3c3bd42bcf8731893ee5fa0cbc5036812ec8d96"
+    },
+    "Filtered491": {
+      "wall_s": 76.257,
+      "output": "",
+      "cpu_s": 75.297,
+      "peak_bytes": 2251104256,
+      "sha256": "6a021f5b1f4a6ba124d0ada49228ddaf6161ef11edb2f7d20a13ffcca5642e74"
+    },
+    "Score491": {
+      "wall_s": 0.895,
+      "output": "'Physical57.Row491.score_positive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 0.875,
+      "peak_bytes": 281993216,
+      "sha256": "f108de552d36e65d783fcda9324f7625ecab399879a891c119844d5cad018eab"
+    },
+    "SpinFactors": {
+      "wall_s": 0.946,
+      "output": "'SpinFactors.localUpper' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 0.953,
+      "peak_bytes": 290295808,
+      "sha256": "76d7ca256c0229a63c9df2390de292a41fec21b2eb713b7937970be66d00d5cb"
+    },
+    "L81SpinInput": {
+      "wall_s": 1.215,
+      "output": "",
+      "cpu_s": 1.125,
+      "peak_bytes": 280010752,
+      "sha256": "8e6330437677782d11ba3ac9ca7f996c311c6c22b4898d77a069311b6b5bcc39"
+    },
+    "Leaves491": {
+      "wall_s": 6.574,
+      "output": "",
+      "cpu_s": 6.891,
+      "peak_bytes": 567250944,
+      "sha256": "3a999a8ba2f1d080e46f7d9cee36eaf21e4949700fbab44c00f40904002f667d"
+    },
+    "Link491": {
+      "wall_s": 5.805,
+      "output": "'Physical57.Row491.physicalScore' depends on axioms: [propext, Quot.sound]",
+      "cpu_s": 5.719,
+      "peak_bytes": 488476672,
+      "sha256": "0de11e690e44d19717fd7b347802b27553be7468553c7fb7b1b0f5f334710fc1"
+    },
+    "SpinCompact": {
+      "wall_s": 0.727,
+      "output": "",
+      "cpu_s": 0.688,
+      "peak_bytes": 273870848,
+      "sha256": "2f0ba6c8fbc9a29e5e1ace9c1de9c2df0c82cb51c7c3598b0f48c167a12570eb"
+    },
+    "SpinRanges": {
+      "wall_s": 0.671,
+      "output": "",
+      "cpu_s": 0.703,
+      "peak_bytes": 268546048,
+      "sha256": "6cd395200c662521444aaaea2e2d49618256d9a30e8ec44c69f0ad92a28e1062"
+    },
+    "L81SpinTables": {
+      "wall_s": 4.227,
+      "output": "",
+      "cpu_s": 7.094,
+      "peak_bytes": 540700672,
+      "sha256": "b02e2463d05e17d588304e10facf8faade5c1911e296a2d406e154f351b77551"
+    },
+    "L81SpinStep00": {
+      "wall_s": 1.217,
+      "output": "",
+      "cpu_s": 1.328,
+      "peak_bytes": 310751232,
+      "sha256": "276d3772d1beb8bfcc5df0fbc62963ec35e616df1071c227fc79c0b70b4620f0"
+    },
+    "L81SpinStep01": {
+      "wall_s": 1.202,
+      "output": "",
+      "cpu_s": 1.219,
+      "peak_bytes": 310751232,
+      "sha256": "9b8d2c30f24f6332b784c11821a4a67293ee74790b5e309a0b638505790d7660"
+    },
+    "L81SpinStep02": {
+      "wall_s": 1.126,
+      "output": "",
+      "cpu_s": 1.156,
+      "peak_bytes": 311312384,
+      "sha256": "a438ae4158eb14e11913190bb296b6b3dcd0491d5306270b0922ed46cf714650"
+    },
+    "L81SpinStep03": {
+      "wall_s": 1.063,
+      "output": "",
+      "cpu_s": 1.016,
+      "peak_bytes": 311615488,
+      "sha256": "09e1abb9320367da08b73c8697fc65e7d81610c3795a1959b65f78010013d266"
+    },
+    "L81SpinStep04": {
+      "wall_s": 1.312,
+      "output": "",
+      "cpu_s": 1.359,
+      "peak_bytes": 336330752,
+      "sha256": "751dc6810046702f726a23784e90ecdf328767bf1260dca74f6517ac453f3c5b"
+    },
+    "L81SpinStep05": {
+      "wall_s": 3.134,
+      "output": "",
+      "cpu_s": 3.125,
+      "peak_bytes": 527110144,
+      "sha256": "716beb0a6d29af88c8549befdd253023a1a10780efc1943bdfb36d7b5e6c163a"
+    },
+    "L81SpinStep06": {
+      "wall_s": 20.975,
+      "output": "",
+      "cpu_s": 20.906,
+      "peak_bytes": 1140125696,
+      "sha256": "16b23896f9cde52635cc40c375f7227d47d3ec78bf8c10bff0f15ee51f8d81ca"
+    },
+    "L81SpinStep07": {
+      "wall_s": 13.351,
+      "output": "",
+      "cpu_s": 13.25,
+      "peak_bytes": 848818176,
+      "sha256": "84f2d5df420fcb017a6107235a67adc4f16c0dedbe301d6f953be12ae3a13838"
+    },
+    "L81SpinStep08": {
+      "wall_s": 0.648,
+      "output": "",
+      "cpu_s": 0.578,
+      "peak_bytes": 265736192,
+      "sha256": "8fbf07187fc5902eda65d7dd59ed543d99324d76ad231dfd716e81f4e0709be1"
+    },
+    "L81SpinStep09": {
+      "wall_s": 0.639,
+      "output": "",
+      "cpu_s": 0.609,
+      "peak_bytes": 265760768,
+      "sha256": "055cd178d7a6f7deddf9ffe65e86872072a0b57906dcdbfe3b85d12e64442941"
+    },
+    "L81SpinStep10": {
+      "wall_s": 0.642,
+      "output": "",
+      "cpu_s": 0.641,
+      "peak_bytes": 254259200,
+      "sha256": "c0969a8dbdcbbb0728b88e90442b4c0b7080a1bcbc1a114ab1660be4d97de0c4"
+    },
+    "L81SpinAssembly": {
+      "wall_s": 1.991,
+      "output": "",
+      "cpu_s": 2.047,
+      "peak_bytes": 385130496,
+      "sha256": "e4492e3902380ae9e3006ab75c073ae18f4417a1a3d5514348c1b66c4d9e5cc7"
+    },
+    "L81SpinCertificate": {
+      "wall_s": 1.697,
+      "output": "'Spin491.score_nonpositive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 1.734,
+      "peak_bytes": 342347776,
+      "sha256": "ea28f8d8969d1f56a53466893dea253bcd41e04387b0841e557d49fce4c7ce54"
+    },
+    "Excludes491": {
+      "wall_s": 0.724,
+      "output": "'Physical57.Row491.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 0.75,
+      "peak_bytes": 276959232,
+      "sha256": "65b3ff7145bc267ea50c31373b7a5e156b7c86262a2a31288584e996c03d5ec1"
+    },
+    "Chart491": {
+      "wall_s": 83.531,
+      "output": "'Physical57.Row491.Atlas.checkedRelabel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Physical57.Row491.Atlas.canonicalPull' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Physical57.Row491.canonical_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Physical57.Row491.canonical_orbit_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "cpu_s": 82.25,
+      "peak_bytes": 4808704000,
+      "sha256": "f7ecd6428a5b279b46aac2f90883b6a1fcd2186085230c2d967b23b831970b8c"
+    }
+  },
+  "wall_s": 404.348,
+  "cpu_s": 402.954,
+  "peak_single_bytes": 4808704000
+}

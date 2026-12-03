@@ -1,0 +1,39 @@
+{
+  "model": {
+    "variables": 15670,
+    "clauses": 55506,
+    "bytes": 1149884,
+    "sha256": "9861172a65d628c669606beb7f47d29e437f2c18b01a47c94d17a17a1cd74b1e",
+    "parent": "ecbeb0211d8b04ef770885dd832bc74c6c45c8b23a975bba771c2c88403ce9f4",
+    "Q3_free_profiles": 91,
+    "control_moves": 7
+  },
+  "runs": [
+    {
+      "solver": "cadical195",
+      "budget": 140000,
+      "answer": "UNKNOWN",
+      "stats": {
+        "restarts": 1186,
+        "conflicts": 140004,
+        "decisions": 418580,
+        "propagations": 11410701
+      },
+      "cpu_s": 2.631147364
+    },
+    {
+      "solver": "g4",
+      "budget": 140000,
+      "answer": "UNKNOWN",
+      "stats": {
+        "restarts": 871,
+        "conflicts": 140012,
+        "decisions": 1568965,
+        "propagations": 14640855
+      },
+      "cpu_s": 2.207544043
+    }
+  ],
+  "cpu_s": 5.143829455,
+  "peak_kib": 65988
+}

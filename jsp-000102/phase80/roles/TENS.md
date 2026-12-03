@@ -1,0 +1,25 @@
+# Two regular costs of ten with five costs of eleven
+
+Assume exactly one column has even cardinality, and two odd columns $6,7$ cost ten. Suppose five of the other six costs are eleven. We exclude this case regardless of the last cost using the confinement in [SUM](SUM.md). The pivot $P_{67}$ varies in at most the remaining bit and has even size, so it is empty or two adjacent sites.
+
+If empty, the proof of SUM still gives $W$ with five edits in each of $6,7$, five singletons and none in the even column. At least four singletons have cost eleven and the same pivot witnesses as before. Their union $B$ is connected with at most five sites and at least four by distinctness. All five singleton edges touch it since each is hit by every witness other than its own. Extending the previous loop to sizes four and five and requiring only four feasible witnesses gives zero solutions.
+
+## The edge pivot
+
+Place $P=\{0,32\}$, so that the five other columns of cost eleven are $0,\ldots,4$. The even column is 4 or 5 by symmetry. Use the full sources extending $R_6,R_7$, differing by the cut of $P$. They are unambiguous across all five triples since each missing column is read off from the other repair and $P$. Write $W,W'$ for their edit sets in that order. Every edge of the cut switches its edit bit between $W,W'$. Elsewhere the edits coincide. Call such edits remote if they do not touch $P$.
+
+The connecting edge in direction 5 cannot be edited. Indeed at either endpoint the two horizontal repairs together have five incidences on the axes 0 through 4 and at most six incidences in total (vertex optimality gives degree at most three in each). Each repair needs at least three edits along its partner. Hence the remaining total across both on axes 0 through 5 is at most 14. Ten are forced on the pivot boundary, so at most two remote edits occur on these axes.
+
+[edge87.py](edge87.py) enumerates a row $(n,a,b)$ for each column, counting remote edits and the edit bits at 0 and 32 in $W$. The latter bits are complemented in $W'$ except in column 5 where both vanish. Column parities for the first six are odd except in the even column. Axis 6 in $W'$ and axis 7 in $W$ have the respective remaining horizontal budgets. Require each full source to have at least five own-column edits and each site to have horizontal edit degree at most three. Sort the ordinary rows among columns 0 through 4 of odd parity. This leaves 36 lists.
+
+## Five further pivots
+
+For each of $k=0,\ldots,4$, let $S=P_{6k}$, $T=P_{7k}=S\triangle P$. By confinement the union $F=S\cup P$ lies in bit levels $6,7,k$ zero. In fact its size is at most five. Otherwise SUM forces $s=6$ and $E_5=E_8=7$. The single-base inequality is then tight, with base distance 15. Nonowner distinguished edges at the sites must be edited: the unedited state gives excess one over the edge price against the base. Owner spokes must be unedited, and no distinguished edges away from the sites may be edited. Consequently switching any color leaves precisely six edits in its own column. For axis 6 the corresponding full distance would be $10+6=16$, impossible since all full odd labellings have even cardinality.
+
+[edgeopts.py](edgeopts.py) takes up to three other sites $V=F-P$ and all assignments of the two pivot sites to $S,T$. It imposes the four-gauge bound from the triangle with the two known full distances and both other distances at least 15. For $S$ let $e$ count its internal links, $x$ the number of $k$-edits of $W$. The $k$-horizontal saving determines the required boundary hits
+$$a=(|W|-x+7|S|-11)/2-e.$$
+Subtract the known hits from the two pivot sites. Remote hits are bounded by summing $\min(n,|V|)$ in each non-$k$ column. The full distance after switching must reach 15 even when estimated by $11+x+|S|$ minus twice the known edited $k$-edges at pivot sites of $S$. Apply the same tests to $T,W'$. Both remote requirements must coincide since the boundaries differ only on edges touching $P$. For the same reason both full distance estimates coincide: the unknown $k$-overlaps are identical.
+
+[joint87.py](joint87.py) joins the five finite lists. The difference of two choices $S_j,S_k$ has at most six vertices by the 22-edge discrepancy bound for $P_{jk}$. Their union is the entire colored set of the triple $6,j,k$. Check all three price inequalities from SUM with 32 in place of 31. Do the same on the $T$ side for the triple $7,j,k$. Finally the sum of required remote hits on both $S$ cuts cannot exceed the total number of remote edits plus the number allowed to hit both. In each eligible column this latter quantity is at most the smaller of its remote count and its number of physical edges missing $P$ and crossing both cuts. These necessary tests have no simultaneous solution.
+
+Run `python3 -B joint87.py` with Python 3.10+ on Linux or WSL. The test includes both the empty and the edge case. The recorded run took 0.599 CPU seconds and 25,872 KiB peak memory. This reasoning and enumeration are outside Lean.

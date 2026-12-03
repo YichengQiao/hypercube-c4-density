@@ -1,0 +1,18 @@
+# Allowing one of the six costs to exceed eleven
+
+In the [mixed result](README.md), we need only five regular directions of cost eleven other than j. Indeed P_hj is confined in each bit except possibly one by these five triples. Its size is odd so it still consists of a single site x. The same proof gives the same edit pattern W, regardless of the price of the sixth repair. Fix the names from that proof. If all three zero axes 0,1,2 have cost eleven the preceding proof applies verbatim. Otherwise rename the exceptional cost axis 2, so 0,1,3,4,5 all cost eleven.
+
+If both zero axes 0,1 produce five-sets, these are identical. Axis 2 may now vary, with site 4 excluded as it is a zero neighbor. Only 63 supports are possible by widening the generator to the four-cube. All are excluded by the same physical test. As before a five-set and a triple on these zero axes cannot coexist.
+
+It remains to assume both zero axes produce triples. There must be an edit in axes 6,7 at a zero neighbor other than x. For each active axis L=3,4,5 the same formula for the projection of W along L saves three, with S=P_jL of odd size at most five by the six-cube price table. Size one cannot save three, since toggling the full cut would improve the global distance. The set lies in the 6,7,L zero levels. A five-set has to hit all fourteen horizontal edits. In particular all five sites supply edits along 7, forcing x in S, all four other sites supply the 6 edits, and the three zero-axis edits cross its boundary. Hence it cannot include any zero neighbor, contradicting the vertical edit there.
+
+For a three-set S, write e for its links and q for the number of the three zero-axis edits crossing its cut. At most two hits come from the non-omitted active axes.
+
+* If x is outside S, the six possible vertical hits give $e+q\ge4$. Three zero neighbors have no links. Thus $e=q=2$, and S consists of two zero neighbors and their binary sum. Both vertical edits are present at each site. Both active singletons other than L hit the boundary.
+* If x is inside S, at most five vertical hits are possible. Thus $e+q\ge5$, so $e=2,q=3$. The other two sites have both vertical edits, and each has at least one active bit set by connectivity and absence of zero neighbors. Both other active singletons hit the boundary.
+
+The two cases cannot coexist since they would need five distinct nonzero sites with both vertical edits. The three sets are distinct. Indeed each hits the two other active singletons, and cannot hit its own. The saving of three on projection equals the maximum possible cost of toggling along L, so none of its three outgoing L edges can be edited in W.
+
+In the first case two distinct triples already use at least five double sites. In the second, the three distinct two-subsets of active sites use at least three double sites, and the edit at a zero neighbor forces them to use at most three. Therefore all three pairs of a single three-site set occur. Each pair with x induces a connected triple, so at least two sites are active unit vectors. The third site is another active unit vector or a neighbor of both first sites, hence uses only active bits. Only two other vertical edits are available. Each zero-axis triple needs at least five vertical edits so cannot have two zero neighbors (those two sites together can supply at most two vertical edits). With just one it needs six and is connected. Its two active double sites have only active bits and cannot adjoin the zero neighbor. This is impossible.
+
+Run `python3 -B wreplay.py` in this directory for the 63 supports, including the previous 27. There are 12,186 filtered role assignments and 25,182 nodes. No lower cutoff on the number of defects is needed in this last test.

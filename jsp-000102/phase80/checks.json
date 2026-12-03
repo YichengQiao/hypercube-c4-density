@@ -1,0 +1,211 @@
+[
+ {
+  "group": "test",
+  "command": [
+   "phase66/native.py"
+  ],
+  "script_sha256": "e3b4f5139a03f66afbe271f3ac569dcc8e8d1cec4dc56aadb858ebc16996217e",
+  "exit_code": 0,
+  "wall_s": 10.392,
+  "cpu_s": 9.338,
+  "cumulative_peak_child_kib": 109120,
+  "stdout": "phase53 ledger 2.506\noriginal 682 0.0301\nnegative controls 0.0905\nA model and all Q3 cases 0.1247\nall character masks and control 0.089\n448 physical prices 5.0113\nindependent 448 including all eight exceptional axes 1.4309",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase75/witness75.py"
+  ],
+  "script_sha256": "047ee36be9086731ffda99680b411f7542253e754b003baa962e6362961178ca",
+  "exit_code": 0,
+  "wall_s": 0.103,
+  "cpu_s": 0.023,
+  "cumulative_peak_child_kib": 109120,
+  "stdout": "682 original edges, gauge word 0xb03b3e56c1a95e45e61a5454abc4c4ad99b6a15ea1c0b69b2be3a9ca4a565eb6",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/roles/ztest.py"
+  ],
+  "script_sha256": "9e4dbc9662e4b5d67fd13ae98305d8b7fe265f7d3aadc484ed87ceac70c598cb",
+  "exit_code": 0,
+  "wall_s": 1.983,
+  "cpu_s": 1.032,
+  "cumulative_peak_child_kib": 130000,
+  "stdout": "{\n  \"source_normalized_sha\": \"c7b50d0668a13ef2356d7b276f0674677a0aad78535f805019f3c0922865ac3b\",\n  \"forms\": [\n    [\n      0,\n      53,\n      35\n    ],\n    [\n      0,\n      55,\n      328\n    ],\n    [\n      1,\n      53,\n      328\n    ],\n    [\n      3,\n      53,\n      329\n    ]\n  ],\n  \"meeting\": {\n    \"1\": 120,\n    \"0\": 900\n  },\n  \"tests\": [\n    [\n      0,\n      0,\n      71736,\n      0,\n      0\n    ],\n    [\n      0,\n      1,\n      0,\n      0,\n      0\n    ],\n    [\n      1,\n      0,\n      174220,\n      628,\n      0\n    ],\n    [\n      1,\n      1,\n      516,\n      0,\n      0\n    ],\n    [\n      3,\n      0,\n      171464,\n      550,\n      0\n    ],\n    [\n      3,\n      1,\n      192,\n      0,\n      0\n    ]\n  ],\n  \"cpu_s\": 0.9991087529999999,\n  \"peak_process_kib\": 130000\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/roles/sum.py"
+  ],
+  "script_sha256": "7fb03c1ca052232ff684ed83b0f3eb469e3015a14e0097fa2256af3ee61f3af3",
+  "exit_code": 0,
+  "wall_s": 8.043,
+  "cpu_s": 6.444,
+  "cumulative_peak_child_kib": 130000,
+  "stdout": "{\n  \"source_normalized_sha\": {\n    \"altmarks\": \"37789bb669a44072a62ab0881ab97e0dd180e07bf606ccb4923bb328a6941d59\",\n    \"local\": \"050c807f4a3243b90538d54571c9a3c08b35a732072cfcba6f53faf6c94b8fa0\"\n  },\n  \"shapes\": 15,\n  \"counts\": [\n    6995,\n    536209,\n    514713,\n    6903,\n    1777444\n  ],\n  \"survivors\": 0,\n  \"cpu_s\": 6.403451199999999,\n  \"peak_process_kib\": 126076\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/roles/sum.py",
+   "--overlap"
+  ],
+  "script_sha256": "7fb03c1ca052232ff684ed83b0f3eb469e3015a14e0097fa2256af3ee61f3af3",
+  "exit_code": 0,
+  "wall_s": 5.404,
+  "cpu_s": 4.433,
+  "cumulative_peak_child_kib": 130000,
+  "stdout": "{\n  \"source_normalized_sha\": {\n    \"altmarks\": \"37789bb669a44072a62ab0881ab97e0dd180e07bf606ccb4923bb328a6941d59\",\n    \"local\": \"050c807f4a3243b90538d54571c9a3c08b35a732072cfcba6f53faf6c94b8fa0\"\n  },\n  \"shapes\": 15,\n  \"counts\": [\n    5904,\n    167664,\n    158008,\n    5368,\n    758708\n  ],\n  \"survivors\": 0,\n  \"cpu_s\": 4.385558071,\n  \"peak_process_kib\": 126072\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/roles/joint87.py"
+  ],
+  "script_sha256": "fdd4e6fb337aad7d1385607114656355453fd82ab1dcb44fec8beef7af399df5",
+  "exit_code": 0,
+  "wall_s": 0.814,
+  "cpu_s": 0.696,
+  "cumulative_peak_child_kib": 130000,
+  "stdout": "{\"empty_shapes\": 22, \"two_anchors\": 36, \"survivors\": 0, \"cpu_s\": 0.649912487, \"peak_process_kib\": 25856}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/two/two.py"
+  ],
+  "script_sha256": "966ef1b61929b09b00ab697493444c9db4ea04231712b08ca901d3a0374426d7",
+  "exit_code": 0,
+  "wall_s": 4.005,
+  "cpu_s": 3.792,
+  "cumulative_peak_child_kib": 130000,
+  "stdout": "{\"empty\": 15, \"one\": [20, [17, 1585, 594, 89, 23, 0]], \"edge\": [168, [64, 1137, 272, 39, 4, 0]], \"survivors\": 0, \"cpu_s\": 3.751071831, \"peak_process_kib\": 33036}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/mixed/replay.py"
+  ],
+  "script_sha256": "9f5b036572a08ffcd55b494e9313714df89d3ed9c404cc6ad68eafe973bcc565",
+  "exit_code": 0,
+  "wall_s": 3.509,
+  "cpu_s": 1.701,
+  "cumulative_peak_child_kib": 130000,
+  "stdout": "{\n  \"source_normalized_sha\": {\n    \"altmarks\": \"37789bb669a44072a62ab0881ab97e0dd180e07bf606ccb4923bb328a6941d59\",\n    \"local\": \"050c807f4a3243b90538d54571c9a3c08b35a732072cfcba6f53faf6c94b8fa0\"\n  },\n  \"counts\": [\n    27,\n    3474,\n    3474,\n    27,\n    4380\n  ],\n  \"survivors\": 0,\n  \"cpu_s\": 1.665216402,\n  \"peak_process_kib\": 125712\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/mixed/wreplay.py"
+  ],
+  "script_sha256": "4e4bc75bb089745254e9a42ad5f34effb3708a36d4e70a6f764a4bc622ca6d47",
+  "exit_code": 0,
+  "wall_s": 3.505,
+  "cpu_s": 1.786,
+  "cumulative_peak_child_kib": 130000,
+  "stdout": "{\n  \"source_normalized_sha\": {\n    \"altmarks\": \"37789bb669a44072a62ab0881ab97e0dd180e07bf606ccb4923bb328a6941d59\",\n    \"local\": \"050c807f4a3243b90538d54571c9a3c08b35a732072cfcba6f53faf6c94b8fa0\"\n  },\n  \"counts\": [\n    63,\n    12204,\n    12186,\n    63,\n    25182\n  ],\n  \"survivors\": 0,\n  \"cpu_s\": 1.745237197,\n  \"peak_process_kib\": 125968\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/mixed/oreplay.py"
+  ],
+  "script_sha256": "bcc527ed5d448795b542dadfdbff95d39ee57fa0c1b827dc3793bb3ff28b86ea",
+  "exit_code": 0,
+  "wall_s": 15.508,
+  "cpu_s": 14.278,
+  "cumulative_peak_child_kib": 130000,
+  "stdout": "{\n  \"source_normalized_sha\": {\n    \"altmarks\": \"37789bb669a44072a62ab0881ab97e0dd180e07bf606ccb4923bb328a6941d59\",\n    \"local\": \"050c807f4a3243b90538d54571c9a3c08b35a732072cfcba6f53faf6c94b8fa0\"\n  },\n  \"counts\": [\n    7037,\n    458194,\n    425705,\n    6842,\n    1290930\n  ],\n  \"survivors\": 0,\n  \"cpu_s\": 14.216631521,\n  \"peak_process_kib\": 125744\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/mixed/dreplay.py"
+  ],
+  "script_sha256": "212cfaa705783e17fe473c04e421366ab2693552cdf66ec7d0faf43408627817",
+  "exit_code": 0,
+  "wall_s": 31.678,
+  "cpu_s": 31.836,
+  "cumulative_peak_child_kib": 396580,
+  "stdout": "cores 797\nextensions 97534\n{\n  \"source_normalized_sha\": {\n    \"altmarks\": \"37789bb669a44072a62ab0881ab97e0dd180e07bf606ccb4923bb328a6941d59\",\n    \"local\": \"050c807f4a3243b90538d54571c9a3c08b35a732072cfcba6f53faf6c94b8fa0\"\n  },\n  \"counts\": [\n    97534,\n    5474557,\n    5075986,\n    92769,\n    11871227\n  ],\n  \"survivors\": 0,\n  \"cpu_s\": 31.75783838,\n  \"peak_process_kib\": 396580\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/broad/verify.py"
+  ],
+  "script_sha256": "1e8af34e77ff74f8792cd54419d643728ff4297ee923a0e536dd8957b12d6b55",
+  "exit_code": 0,
+  "wall_s": 46.709,
+  "cpu_s": 42.682,
+  "cumulative_peak_child_kib": 396580,
+  "stdout": "verified [10588, 778662, 0] {'wall': 46.494809323048685, 'cpu': 42.676667679, 'peak_child_kib': 162016}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/connected/verify.py"
+  ],
+  "script_sha256": "bb962e7ce2bbc76f9431c856ebf7c17de797917ef6521ea53141fae3b41fa782",
+  "exit_code": 0,
+  "wall_s": 51.858,
+  "cpu_s": 48.546,
+  "cumulative_peak_child_kib": 396580,
+  "stdout": "{'verified': True, 'cpu': 48.542410457, 'wall': 51.70460840302985, 'peak_kib': 162064}",
+  "stderr": "2 1 2\n3 2 4\n4 3 53\n5 4 626\n6 6 4248\n7 8 8839\n8 10 23605\n9 12 133209\n10 14 437434\n11 17 99280\n12 20 36109\n13 23 15705\n14 26 6052\n6052 30818 21974\n21974 2908222"
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/facet/replay.py"
+  ],
+  "script_sha256": "a05f6ef7746454f67cb41d1e6f6585d6acf9fc81fccb2aade9eb7dfea7063f60",
+  "exit_code": 0,
+  "wall_s": 1.432,
+  "cpu_s": 1.103,
+  "cumulative_peak_child_kib": 396580,
+  "stdout": "Running ledger.py\n{'rows': [[363165, 1277, 1281, 8384, 256, 12, 0], [150028, 261, 261, 176448, 305, 133, 0], [2331604, 50190, 53298, 8384, 6997, 1755, 0], [1257404, 14465, 17174, 7040, 5273, 1729, 0], [7191919, 143184, 158739, 7040, 23437, 3735, 0], [264736, 273, 273, 269184, 140, 40, 0], [5037684, 139697, 161076, 7040, 14193, 1025, 0]], 'sums': [16596540, 349347, 392102, 483520, 50601, 8429, 0], 'extra': [[11704473, 40249, 42997, 8384, 16996, 2370, 0], [60294442, 313392, 332114, 7040, 783514, 78325, 44], [250651368, 1545757, 1616712, 15424, 339644, 46621, 0]], 'extra_sums': [322650283, 1899398, 1991823, 30848, 1140154, 127316, 44], 'pending': [[38, 39, 41, 42, 42, 44], [38, 39, 41, 42, 43, 43], [38, 39, 42, 42, 42, 43], [38, 40, 40, 40, 44, 44], [38, 40, 40, 41, 43, 44], [38, 40, 40, 42, 42, 44], [38, 40, 40, 42, 43, 43], [38, 40, 41, 41, 42, 44], [38, 40, 41, 41, 43, 43], [38, 40, 41, 42, 42, 43], [38, 40, 42, 42, 42, 42], [38, 41, 41, 41, 42, 43], [38, 41, 41, 42, 42, 42]]}\nRunning tail.py\n223487 64 47 60 False\n223487 64 47 49 False\n223487 64 47 60 False\n223487 64 47 49 False\n225291 64 47 29 False\n225291 64 47 40 False\n225291 64 47 31 False\n225291 64 47 42 False\nCounter({24: 36, -60: 2, -49: 2, -29: 1, -40: 1, -31: 1, -42: 1}) 0.940638988",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/ledger/full.py"
+  ],
+  "script_sha256": "0a6fd5961cef97d4cc36e021b697639a97af3475a24e78a4b579537d39a0ad33",
+  "exit_code": 0,
+  "wall_s": 38.627,
+  "cpu_s": 37.888,
+  "cumulative_peak_child_kib": 396580,
+  "stdout": "adjacent [5439, 1151915, 910453, 5439, 5228731] 0\ndistant [7022, 1444837, 1109646, 6968, 5203228] 0\nfar [1406, 253000, 187972, 1406, 594083] 0\nfour [232, 45829, 45762, 232, 153386] 0\ndistance_two_residual [3521, 751574, 585915, 3467, 3149488] 0",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/branches80.py"
+  ],
+  "script_sha256": "e2f5da56b3433ac07bafabafe9f56f9efe25e63b219e7f0443a0a11cfb2f3436",
+  "exit_code": 0,
+  "wall_s": 2.472,
+  "cpu_s": 1.527,
+  "cumulative_peak_child_kib": 396580,
+  "stdout": "Matched all 13 formula digests db7b22632aab99cfc902bcfcc7b83dce82de7c6628af2c714c251fa103cae31a",
+  "stderr": ""
+ }
+]

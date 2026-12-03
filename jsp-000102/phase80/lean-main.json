@@ -1,0 +1,21 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "c49e739430402188edfbc056523b3280fe3fbdfb0b3b485b6d08bfc860fc03bd",
+  "cpu_s": 147.797,
+  "wall_s": 144.974,
+  "exit_code": 0,
+  "axioms": [
+    "'Savings80.price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Sites80.physical' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Pair80.sums' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Split80.variation' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Nine80.few' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Nine80.nine' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Tied80.tied' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Total80.bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Defect80.edge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Ledger80.exclusion' depends on axioms: [propext, Quot.sound]",
+    "'Ledger80.minimumLoss' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "peak_kib": 2297920
+}

@@ -3,6 +3,8 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
+**A kernel proof for one Q8 parity class and new computational exclusions.** With 53 even squares and a minimum crossing count of nine, only the 18+26 split remains. Of 23 open spectra containing 38 on an A facet with 51 heavy and 246 ordinary edges, eleven remain. If 39 also occurs, only (38,39,41,42,43,43) remains. The large enumerations are external to Lean. The full A model returned UNKNOWN. [Paper](jsp-000102/phase80/paper.pdf) · [Proofs and reproduction](jsp-000102/phase80/)
+
 **Three repair distances in the eight-cube.** A proof in Lean on physical edges gives the lower bound min(2τ, τ+16, 64) for any triple, where τ is the distance to odd parity on every square. Both numerical constants are individually sharp. Separate matching computations in (88,85⁷) exclude any column of 38 in a 298-edge facet with 51 heavy edges. The 683-edge question remains open. [Paper](jsp-000102/phase79/paper.pdf) · [Evidence and reproduction](jsp-000102/phase79/)
 
 **Sharp three-cut bound.** On any eight-cube edge labelling, three cut repair costs sum to at least the smaller of twice the full cost and 33. A 665-edge square-free graph attains 33. Lean checks the example and the arithmetic. The full geometric proof is in the [paper](jsp-000102/phase78/paper.pdf). Five local count tuples in profile (88,85⁷) are excluded computationally. The extremal question remains open. [Scope and replay](jsp-000102/phase78/)

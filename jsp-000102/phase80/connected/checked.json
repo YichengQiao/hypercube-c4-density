@@ -1,0 +1,50 @@
+{
+  "14": {
+    "rows": 6052,
+    "live": 0,
+    "nodes": 0,
+    "sha256": "297132841c12aca6ec91aa3bc1090f4a3f3b4e3e271c565afb5a7b866ddc62b4"
+  },
+  "L0": {
+    "rows": 21974,
+    "live": 0,
+    "nodes": 0,
+    "sha256": "3185489e9f7a170770012a1e624067094b5e0dbab763c877b936ebcbce276315"
+  },
+  "m0": {
+    "rows": 21974,
+    "live": 2908222,
+    "nodes": 0,
+    "sha256": "3f50e7309450627f9cbc8fd9e3f2018b6d55aea7b9a756a2e80882d270fa8287"
+  },
+  "A0": {
+    "rows": 21974,
+    "live": 5145,
+    "nodes": 13921853,
+    "sha256": "4000449b1c713e491ce433b82160badc14352d3e081d60ec195d7d90dd0f61eb"
+  },
+  "t0": {
+    "rows": 2142,
+    "live": 5145,
+    "nodes": 0,
+    "sha256": "f95915b86769ea2c486b6d86934309a06d6737be2dc9e0cb2c06f4f4797f72e9"
+  },
+  "T0": {
+    "rows": 2142,
+    "live": 200,
+    "nodes": 567598,
+    "sha256": "a37afad6a2e2ebd69dcc6d462838e066208a27b4ae8a94a10512a6e780598610"
+  },
+  "f0": {
+    "rows": 128,
+    "live": 200,
+    "nodes": 0,
+    "sha256": "56bacb13be3976b01aff64d576356f73e1d45128077ee08edfe745fd85ce88a1"
+  },
+  "F0": {
+    "rows": 128,
+    "live": 0,
+    "nodes": 45885,
+    "sha256": "02e5bd1c93a4b87d11882e3bae2195e944d14da4d8fe8091b760ee613370e763"
+  }
+}

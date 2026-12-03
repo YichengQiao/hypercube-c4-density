@@ -1,0 +1,37 @@
+{
+  "Physical": {
+    "wall_s": 33.375,
+    "output": "",
+    "cpu_s": 32.875,
+    "peak_bytes": 2929197056,
+    "sha256": "62fc414fc3d4adc66f0b75a33b35fc4d634482c00bd8db321ff563fa55c37bfd"
+  },
+  "Cut": {
+    "wall_s": 27.992,
+    "output": "'Row353.physicalDichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_s": 27.594,
+    "peak_bytes": 2826289152,
+    "sha256": "53ca1af50800113a7242d19692c432302449536739d6644b0a220e28cd5c3186"
+  },
+  "Bridge": {
+    "wall_s": 4.9,
+    "output": "'Row353.source_odd_iff' depends on axioms: [propext]\n'Row353.union_count' depends on axioms: [propext, Quot.sound]\n'Row353.relabel_clean' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_s": 4.812,
+    "peak_bytes": 676470784,
+    "sha256": "720fa42481893d0bb062ea3e0190f8a3ef0540084bc33906dcc8403724261d95"
+  },
+  "Excludes491": {
+    "wall_s": 1.188,
+    "output": "'Physical57.Row491.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_s": 0.719,
+    "peak_bytes": 276934656,
+    "sha256": "65b3ff7145bc267ea50c31373b7a5e156b7c86262a2a31288584e996c03d5ec1"
+  },
+  "Chart491": {
+    "wall_s": 87.756,
+    "output": "'Physical57.Row491.Atlas.checkedRelabel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Physical57.Row491.Atlas.canonicalPull' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Physical57.Row491.canonical_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Physical57.Row491.canonical_orbit_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "cpu_s": 86.531,
+    "peak_bytes": 4807233536,
+    "sha256": "f7ecd6428a5b279b46aac2f90883b6a1fcd2186085230c2d967b23b831970b8c"
+  }
+}
