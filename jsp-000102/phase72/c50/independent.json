@@ -1,0 +1,201 @@
+{
+  "default_checks": {
+    "working_directory": "public-release/jsp-000102/phase72/c50",
+    "python": "3.12.3",
+    "gpp": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "files": {
+      "README.md": "ea70057565df5eba1fe4c52ecbaeed1cfd0010a47e4e65e9563919dd3b8261e0",
+      "Winner72.lean": "6386e4a37b54ffea315d21f5336894030b5bd5cbd7961f8e62796846ff763ceb",
+      "audit.py": "3352a3a2c503f6a0252d4d06223074eb266e25be65df8578271cbd3e3aef9254",
+      "cores.json.gz": "b2f32394a185083d131a889e4b877fc68318b6b245552a2937140cd589ab56f2",
+      "find.py": "077fe5090243e279f139bf02acbf70039d37bc24d020162394db2256cca0c976",
+      "lean.json": "232090a7fb16aafd8244a6bdd10fd78a6210a12a57f8ff98e445009930cf4cb7",
+      "lean.py": "a92cac53ca4ca42381a35f28ce4513dc879a19c3fcdc09f07da866b691351c02",
+      "q7.edges": "127e7c8bc6057e03463018d67617e0cab4de98873053d313e9613bb3f54314b6",
+      "quota-253.json.gz": "045468915a1515f829514e4443d53f2639518813c44054966fc8b043ada9bb07",
+      "quota.cpp": "2176335f364b47004fc534f9d8f93da6a3f7fb791f1ebf10fb35f3271fecdfa4",
+      "quota.py": "d1d9d96b123eb68441483b1d37b7b77217fce73102a39fee543622c3a7397450",
+      "rows-253.json.gz": "0a5ba64363b565728fa34f32d0817d8c4f26fd8c8e59ff9ff109a5ff72686972",
+      "scan.cpp": "436dbf38957c75c40e81d202ed18041485b6d3f733052dcd9629b0b814ef3745",
+      "scan.py": "55401ed845c262920d888a50f1ce1ba0f7ad3cf4ad069f20b7c6e563094c887e",
+      "witness.json": "48dd4139342beaf1aecb617a6ba9f04668e929758ec3bb6d78347c42eda7791f"
+    },
+    "runs": [
+      {
+        "command": "python3 -B find.py",
+        "exit_code": 0,
+        "linux_child_cpu_s": 0.048,
+        "wall_s": 0.127,
+        "stdout": "{'columns': [42, 40, 44, 42, 42, 42, 50], 'edges': 302, 'squares': [0, 102, 0, 570, 0], 'sha256': '127e7c8bc6057e03463018d67617e0cab4de98873053d313e9613bb3f54314b6'}\n",
+        "stderr": ""
+      },
+      {
+        "command": "python3 -B scan.py 253",
+        "exit_code": 0,
+        "linux_child_cpu_s": 2.909,
+        "wall_s": 3.747,
+        "stdout": "253 39 5 [[6, 0, 0, 0, 0], [7, 800, 2, 800, 1600], [0, 70, 1600, 740, 44]] 0 1.638\n253 40 14 [[6, 0, 0, 0, 0], [7, 800, 2, 800, 1600], [0, 420, 1600, 1040, 46]] 0 1.795\n253 41 11 [[6, 7920, 11, 7640, 84040], [7, 214624, 2, 214624, 429248], [0, 305, 513288, 62449, 229]] 25 2.172\n253 42 1 [[6, 71440, 45, 29560, 584920], [7, 805984, 2, 805984, 1611968], [0, 5, 2196888, 4101, 22]] 0 2.853\n",
+        "stderr": ""
+      },
+      {
+        "command": "python3 -B quota.py 253",
+        "exit_code": 0,
+        "linux_child_cpu_s": 1.309,
+        "wall_s": 2.043,
+        "stdout": "253 25 0 1.255\n",
+        "stderr": ""
+      },
+      {
+        "command": "python3 -B audit.py",
+        "exit_code": 0,
+        "linux_child_cpu_s": 0.173,
+        "wall_s": 0.243,
+        "stdout": "8 [[5, False], [1, False], [5, False], [1, False], [3, True], [5, False], [1, False], [5, False], [1, False], [2, True], [4, True], [5, False], [1, False], [1, False], [5, False], [1, False], [1, False], [1, False], [1, False], [1, False], [1, False], [5, False], [5, False], [5, False], [5, False]]\n",
+        "stderr": ""
+      },
+      {
+        "command": "python3 -B lean.py --lean \"$LEAN\"",
+        "exit_code": 0,
+        "linux_child_cpu_s": 0.176,
+        "wall_s": 17.107,
+        "stdout": "Prepared 3 sheets with multiplicities [7, 3, 15] 0.057\n15.029 16.872 681384 'C50.noPhysicalSheet' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound] 'Winner72.winner' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n",
+        "stderr": "",
+        "cpu_with_windows_lean_s": 15.029,
+        "peak_lean_kib": 681384
+      }
+    ],
+    "total_cpu_s": 19.468,
+    "wall_s": 23.267,
+    "peak_linux_child_kib": 200904
+  },
+  "rediscovery": {
+    "working_directory": "public-release/jsp-000102/phase72/c50",
+    "python": "3.12.3",
+    "gpp": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "runs": [
+      {
+        "command": "python3 -B find.py --find",
+        "exit_code": 0,
+        "linux_child_cpu_s": 1.135,
+        "wall_s": 1.764,
+        "stdout": "{'columns': [42, 40, 44, 42, 42, 42, 50], 'edges': 302, 'squares': [0, 102, 0, 570, 0], 'sha256': '127e7c8bc6057e03463018d67617e0cab4de98873053d313e9613bb3f54314b6'}\n",
+        "stderr": ""
+      },
+      {
+        "command": "python3 -B lean.py --find --export \"$TMP/clean\"",
+        "exit_code": 0,
+        "linux_child_cpu_s": 1.196,
+        "wall_s": 2.198,
+        "stdout": "Prepared 3 sheets with multiplicities [7, 3, 15] 1.117\n",
+        "stderr": ""
+      }
+    ],
+    "pysat": "1.9.dev25",
+    "total_cpu_s": 2.331,
+    "wall_s": 3.962,
+    "peak_linux_child_kib": 121556
+  },
+  "independent_checks": {
+    "stdout": {
+      "marked_seed_orbit_column_counts": {
+        "131": [
+          149,
+          291960,
+          20961
+        ],
+        "132": [
+          43,
+          88600,
+          226
+        ]
+      },
+      "split": [
+        192,
+        197,
+        202,
+        206,
+        210,
+        210,
+        212,
+        214
+      ],
+      "isometries": 25,
+      "q7_columns": [
+        42,
+        40,
+        44,
+        42,
+        42,
+        42,
+        50
+      ],
+      "occupancy": {
+        "1": 102,
+        "3": 570
+      },
+      "cpu_s": 1.011
+    },
+    "executable_python_source": [
+      "from pathlib import Path",
+      "from itertools import combinations,combinations_with_replacement",
+      "from collections import Counter",
+      "import gzip,json,time",
+      "D=Path.cwd();start=time.process_time()",
+      "read=lambda p:json.loads(gzip.decompress(p.read_bytes()))",
+      "U=(1<<32)-1",
+      "# expand all marked mask orbits by the five translations and adjacent transpositions",
+      "ops=[]",
+      "for i in range(5):",
+      " ops.append((1<<i,sum(1<<x for x in range(32)if ((x>>i)&1)==0)))",
+      " if i<4:ops.append((1<<i,sum(1<<x for x in range(32)if ((x>>i)&3)==1)))",
+      "marked={}",
+      "for n in (131,132):",
+      " a=read(D.parents[1]/f'phase64/census/atlas{n}.json.gz')",
+      " lst=[w for w,*_ in a['crossing_masks'] if 7<=w.bit_count()<=9]",
+      " queue=list(lst);covered=set(lst)",
+      " for h in queue:",
+      "  for d,s in ops:",
+      "   delta=s&(h^(h>>d));z=h^delta^(delta<<d)",
+      "   if z not in covered:queue.append(z);covered.add(z)",
+      " goals=[U^w for g in a['graphs']for w in g[:6]if 23<=w.bit_count()<=25]",
+      " assert set(goals)<=covered",
+      " marked[n]=[len(lst),len(queue),len(goals)]",
+      "ordinary=[80,85,90,95,100,101,104,107,108,109,110,111,112,112,112]",
+      "split=[ordinary[i]+ordinary[14-i]for i in range(8)]",
+      "assert [i for i,u in enumerate(split) if u>=211]==[6,7]",
+      "groups=read(D/'rows-253.json.gz')['checked']['groups']",
+      "assert {v for v in combinations_with_replacement(range(253-max(split),47),6)if sum(v)==253 and sum(v[2:])<=172}=={tuple(v)for g in groups.values() for v in g['group']}",
+      "raw=[r for g in groups.values()for r in g['rows']]",
+      "ids=[]",
+      "for c in read(D/'cores.json.gz')['charts']:",
+      " for j,p,t in c['maps']:",
+      "  ids.append(j);w,*q=raw[j]",
+      "  assert sorted(p)==list(range(6)) and 0<=t<64",
+      "  assert [q[k]for k in p]==c['goal']",
+      "  for y in range(64):",
+      "   x=sum(1<<p[i]for i in range(6)if (y^t)>>i&1)",
+      "   assert (c['h']>>y&1)==(int(w,16)>>x&1)",
+      "assert sorted(ids)==list(range(25))",
+      "e=set();ax=[0]*7",
+      "for l in (D/'q7.edges').read_text().splitlines():",
+      " x,y=map(int,l.split());assert 0<=x<y<128 and (x^y).bit_count()==1 and (x,y)not in e",
+      " e.add((x,y));ax[(x^y).bit_length()-1]+=1",
+      "occ=Counter()",
+      "for i,j in combinations(range(7),2):",
+      " for x in range(128):",
+      "  u=x|1<<i;v=x|1<<j",
+      "  if x not in (u,v):occ[len(e&{(x,u),(x,v),(u,u|v),(v,u|v)})]+=1",
+      "assert len(e)==302 and ax[6]==50 and sum(occ.values())==672 and not occ[4]",
+      "print(json.dumps(dict(marked_seed_orbit_column_counts=marked,split=split,isometries=len(ids),q7_columns=ax,occupancy=occ,cpu_s=round(time.process_time()-start,3))))"
+    ]
+  },
+  "notes": [
+    "Public-copy default verification and optional rediscovery completed. All 15 checked local input files had the same SHA-256 in the public and research trees. The Lean compilation used a fresh temporary directory.",
+    "CPU total for the default replay uses the Linux child-process CPU for the first four commands and lean.py's combined Windows Lean and Linux timing for the fifth. Peak Linux and Windows resident sizes are reported separately.",
+    "At 253 ordinary edges the minimum of six columns is at most 42. The five other columns require at least 211 edges, forcing 6+8 or 7+7 on that axis only. Each column is at least 39, and each four-column sum is at most 172. In 7+7 one half can be chosen with capacity at least half the demand. The first half's isometry acts on both halves and on quotas. The second half and its compatible quota permutations remain free.",
+    "Independent checks develop the marked 7-to-9-hole masks by signed permutations, verify coverage of every relevant column of the supplied 131 and 132 atlases, all 25 inverse chart maps and all 672 squares of the positive witness. The Python source is runnable with newline-separated entries from the c50 directory.",
+    "The local capacity tables, five- and six-cube bounds and completeness of the 131/132 atlases are inputs. The initial physical scan and its coverage are native calculations. The Lean verification uses Lean.ofReduceBool for three physical sheets and the construction. This replay supplies no full Q8 decision."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "evidence_sha": "b2f32394a185083d131a889e4b877fc68318b6b245552a2937140cd589ab56f2",
+  "usage": {
+    "Check68": {
+      "cpu_s": 1.8281,
+      "wall_s": 1.8802,
+      "peak_KiB": 574160,
+      "output": ""
+    },
+    "LocalCaps63": {
+      "cpu_s": 1.7656,
+      "wall_s": 1.833,
+      "peak_KiB": 295996,
+      "output": ""
+    },
+    "Bridge68": {
+      "cpu_s": 5.0312,
+      "wall_s": 5.0326,
+      "peak_KiB": 679428,
+      "output": "'Holes68.Physical.graphToFormula' depends on axioms: [propext, Quot.sound]"
+    },
+    "ColumnGroup71": {
+      "cpu_s": 4.4062,
+      "wall_s": 4.6414,
+      "peak_KiB": 648680,
+      "output": "'ColumnGroup71.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Winner72": {
+      "cpu_s": 1.7812,
+      "wall_s": 1.8517,
+      "peak_KiB": 582932,
+      "output": "'Winner72.winner' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    },
+    "C50": {
+      "cpu_s": 2.3906,
+      "wall_s": 2.4913,
+      "peak_KiB": 606980,
+      "output": "'C50.noPhysicalSheet' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    }
+  },
+  "including_discovery": true,
+  "cpu_s": 18.624,
+  "wall_s": 21.515,
+  "peak_lean_kib": 679428
+}

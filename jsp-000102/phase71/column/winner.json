@@ -1,0 +1,38 @@
+{
+  "checked": {
+    "Check68.lean": "744db1b1888c7dcadb5b42c6d43f913efa9497f83b93e99451785aa4f86e3eff",
+    "LocalCaps63.lean": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+    "Bridge68.lean": "871cdc16bf9c06d1afd37da8778c49c638e50b9f1587c5950e9338dcfed8972f",
+    "Winner71.lean": "5c8852dcf29562f33253a09ae5f6869dd930439e56d4230524a01e14e5ccfd69",
+    "q7-299.edges": "8a13a265ec0034b81afb8d1ea935f7360a0c2ad4a4f765859e2ac6bf8c24303b"
+  },
+  "usage": {
+    "Check68": {
+      "cpu_s": 1.4531,
+      "wall_s": 1.5153,
+      "peak_KiB": 574196,
+      "output": ""
+    },
+    "LocalCaps63": {
+      "cpu_s": 1.1875,
+      "wall_s": 1.2126,
+      "peak_KiB": 294792,
+      "output": ""
+    },
+    "Bridge68": {
+      "cpu_s": 2.6719,
+      "wall_s": 2.6916,
+      "peak_KiB": 683520,
+      "output": "'Holes68.Physical.graphToFormula' depends on axioms: [propext, Quot.sound]"
+    },
+    "Winner71": {
+      "cpu_s": 1.2969,
+      "wall_s": 1.3536,
+      "peak_KiB": 582940,
+      "output": "'Winner71.winner' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    }
+  },
+  "cpu_s": 6.628,
+  "wall_s": 7.668,
+  "peak_lean_kib": 683520
+}
