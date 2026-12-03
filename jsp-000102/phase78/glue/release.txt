@@ -1,0 +1,13 @@
+Distance78.lean
+glue.json
+Integrate78.lean
+Loss78.lean
+pair.json
+Pair78.lean
+PairBase78.lean
+Parity78.lean
+Profile78.lean
+README.md
+Shared78.lean
+Stitch78.lean
+Uniform78.lean

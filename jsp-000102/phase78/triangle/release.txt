@@ -1,0 +1,10 @@
+phase78/triangle/README.md
+phase78/triangle/Gauge78.lean
+phase78/triangle/lean.json
+phase78/triangle/verify.py
+phase78/triangle/verify.json
+phase78/triangle/witness.json
+phase78/triangle/spin.txt
+phase78/triangle/witness.py
+phase78/triangle/up.cpp
+phase78/triangle/release.txt

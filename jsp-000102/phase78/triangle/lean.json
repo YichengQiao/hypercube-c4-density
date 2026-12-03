@@ -1,0 +1,9 @@
+{
+  "version": "4.19.0",
+  "cpu_seconds": 2.0,
+  "wall_seconds": 1.9791009,
+  "peak_sampled_bytes": 354988032,
+  "source_sha256": "B1274A09CE2D1B1A8306DA5CD957CDB5D164B5542C3C60F4CCBB34867FC06FA2",
+  "exit_code": 0,
+  "log": "'Gauge78.common' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Gauge78.distinguished' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Gauge78.edgeRec' depends on axioms: [propext, Quot.sound]\n'Gauge78.sixCap' depends on axioms: [propext, Quot.sound]\n'Gauge78.residual' depends on axioms: [propext, Quot.sound]\n'Gauge78.equalSix' depends on axioms: [propext, Quot.sound]\n'Gauge78.other' depends on axioms: [propext, Quot.sound]\n"
+}

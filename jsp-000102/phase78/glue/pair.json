@@ -1,0 +1,42 @@
+[
+  {
+    "peak_bytes_sampled": 245944320,
+    "status": 0,
+    "wall_s": 0.7346743,
+    "src_sha256": "0fd1ac8464fede69cfe8e58923c1db4e7e71eb401a612556e1a771efd4439f4d",
+    "path": "PairBase78.lean",
+    "output": "",
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "cpu_s": 0.703125
+  },
+  {
+    "peak_bytes_sampled": 312553472,
+    "status": 0,
+    "wall_s": 1.1825154,
+    "src_sha256": "2bbdf179284e03e5ac08fd30687e04835f1dd49f62d59466db28c5c3d15dd4dc",
+    "path": "Parity78.lean",
+    "output": "'PairBase78.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "cpu_s": 1.40625
+  },
+  {
+    "peak_bytes_sampled": 319283200,
+    "status": 0,
+    "wall_s": 1.4049306,
+    "src_sha256": "9dfeb23b9ba5d57f1f38f55bbfad4b8bfc4d5137a0c699cdb80e726a525de75f",
+    "path": "Pair78.lean",
+    "output": "'PairBase78.paired' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PairBase78.pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PairBase78.equality' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "cpu_s": 1.515625
+  },
+  {
+    "peak_bytes_sampled": 304611328,
+    "status": 0,
+    "wall_s": 1.1267808,
+    "src_sha256": "75bab8eed963def7d9b8b34c09fbc800cc20b9aec4ce8db85c3c687f4a682372",
+    "path": "Profile78.lean",
+    "output": "'PairBase78.light' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "cpu_s": 1.234375
+  }
+]

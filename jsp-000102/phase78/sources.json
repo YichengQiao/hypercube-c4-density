@@ -1,0 +1,26 @@
+{
+ "zhelizhou/hypercube-c4": [
+  "da9b980eab4ab417d31534ca9fc524025435a31a",
+  "2026-12-03T03:39:54Z"
+ ],
+ "authors_head_note": "Link arXiv preprint in README",
+ "lisresearchgroup/math-rsi": [
+  "8db0fda3c6357d7e6d132e1a67956b36a8d7ba2d",
+  "2026-12-01T18:09:46Z"
+ ],
+ "minamominamoto/c4free-hypercube": [
+  "b94577fd5e06e62e1c6895b7e4d2b0abeaea411b",
+  "2026-08-27T06:48:03Z"
+ ],
+ "juw12/open-problems-lab": [
+  "2155b0d648d7f96637f4c973db41c275085d33c9",
+  "2026-11-27T02:11:58Z"
+ ],
+ "mathrsi_v6": "6171bf703c008e99ca4cb6e9f856a44fde6c3214",
+ "reviewed_at_utc": "2026-12-03T16:07:04+00:00",
+ "arxiv": "https://arxiv.org/abs/2611.27284v2",
+ "arxiv_v2_date": "2026-11-29",
+ "arxiv_v2_utc": "2026-11-29T12:49:56Z",
+ "archive": "https://github.com/lisresearchgroup/math-rsi/tree/v6/plugins/hypercube-extremal/archive/q8-683",
+ "witness_commit": "918025df85b509c4311675e0d1ba65f26f23d98d"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "status": 0,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "output": "",
+    "src_sha256": "bb21b63771c67dbfa8d8decb56146ff6a5c4764a37cd1d0c85b63162886b5b3a",
+    "peak_bytes_sampled": 264564736,
+    "path": "Shared78.lean",
+    "wall_s": 0.9343462,
+    "cpu_s": 0.90625
+  },
+  {
+    "status": 0,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "output": "'Shared78.discrepancy' depends on axioms: [propext, Quot.sound]",
+    "src_sha256": "fc67753f2f13d05a309be3e56319db8a14d49e3f8640eb625d2abb7097b04309",
+    "peak_bytes_sampled": 291270656,
+    "path": "Integrate78.lean",
+    "wall_s": 1.1083191,
+    "cpu_s": 1.21875
+  },
+  {
+    "status": 0,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "output": "'Shared78.uniform' depends on axioms: [propext, Quot.sound]",
+    "src_sha256": "f2c07a1158ea739f7ed63edfaa794a0eeb9c0b10c58b6b0d92b64172f13b6d9d",
+    "peak_bytes_sampled": 317292544,
+    "path": "Uniform78.lean",
+    "wall_s": 1.2164637,
+    "cpu_s": 1.28125
+  },
+  {
+    "status": 0,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "output": "'Shared78.shores' depends on axioms: [propext, Quot.sound]",
+    "src_sha256": "d54f521131ce6765ac7e8ef181e24244b34edd5821cabaff307c1b41e6452663",
+    "peak_bytes_sampled": 298250240,
+    "path": "Stitch78.lean",
+    "wall_s": 1.107237,
+    "cpu_s": 1.140625
+  },
+  {
+    "status": 0,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "output": "'Shared78.cost' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shared78.outCost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "src_sha256": "059e3b0f926725f61e39ea8c5379575ef838f82342857fb08c47572b0eaeae75",
+    "peak_bytes_sampled": 283631616,
+    "path": "Loss78.lean",
+    "wall_s": 1.0640441,
+    "cpu_s": 1.25
+  },
+  {
+    "status": 0,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "output": "'Shared78.glued' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Shared78.uniqueAxis' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "src_sha256": "29535322ac3ccab99584c597630b9f9d66eb7aee5de46622b12f32c20d93e7b7",
+    "peak_bytes_sampled": 300990464,
+    "path": "Distance78.lean",
+    "wall_s": 1.3756554,
+    "cpu_s": 1.484375
+  }
+]

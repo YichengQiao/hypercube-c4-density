@@ -1,0 +1,77 @@
+{
+  "graphs": {
+    "empty": {
+      "edges": 0,
+      "Q": 3840,
+      "C": 0,
+      "Z": 1792,
+      "O": 0,
+      "R": 0,
+      "A": 2048,
+      "M": 0,
+      "slack": 675840,
+      "exceptional": 0
+    },
+    "phase74/walk/A682.edges": {
+      "edges": 682,
+      "Q": 2,
+      "C": 12,
+      "Z": 0,
+      "O": 0,
+      "R": 8,
+      "A": 24,
+      "M": 0,
+      "slack": 1040,
+      "exceptional": 0
+    },
+    "phase75/mixed/n5.edges": {
+      "edges": 682,
+      "Q": 2,
+      "C": 0,
+      "Z": 0,
+      "O": 0,
+      "R": 0,
+      "A": 16,
+      "M": 0,
+      "slack": 800,
+      "exceptional": 0
+    },
+    "phase77/extend/paired.edges": {
+      "edges": 678,
+      "Q": 12,
+      "C": 56,
+      "Z": 0,
+      "O": 2,
+      "R": 52,
+      "A": 156,
+      "M": 8,
+      "slack": 6629,
+      "exceptional": 0
+    },
+    "periodic_deletion": {
+      "edges": 593,
+      "Q": 141,
+      "C": 363,
+      "Z": 31,
+      "O": 159,
+      "R": 826,
+      "A": 2094,
+      "M": 636,
+      "slack": 78498,
+      "exceptional": 0
+    },
+    "exceptional_origin": {
+      "edges": 18,
+      "Q": 3680,
+      "C": 8,
+      "Z": 1694,
+      "O": 8,
+      "R": -420,
+      "A": 1948,
+      "M": 24,
+      "slack": 645508,
+      "exceptional": 1
+    }
+  },
+  "cpu_seconds": 0.01186057
+}

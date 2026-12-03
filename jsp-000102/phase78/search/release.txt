@@ -1,0 +1,9 @@
+phase78/search/README.md
+phase78/search/Corner78.lean
+phase78/search/lean.json
+phase78/search/verify.py
+phase78/search/verify.json
+phase78/search/release.txt
+phase77/extend/paired.edges
+phase74/walk/A682.edges
+phase75/mixed/n5.edges

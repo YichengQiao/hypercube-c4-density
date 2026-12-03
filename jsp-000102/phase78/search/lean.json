@@ -1,0 +1,9 @@
+{
+  "version": "4.19.0",
+  "cpu_seconds": 1.796875,
+  "wall_seconds": 1.8342977,
+  "peak_sampled_bytes": 282882048,
+  "source_sha256": "9ECF2CBF0747456A757B6A30A86688AEA8C020FA9BF49D9299726A25B71FD99E",
+  "exit_code": 0,
+  "log": "'Corner78.localSlack' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Corner78.globalSlack' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

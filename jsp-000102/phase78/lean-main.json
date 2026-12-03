@@ -1,0 +1,16 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "2a36ad282dcd5697e0e4ad0a442c484bf661d40e9cdc6a09994e70a01d6e17cc",
+  "cpu_s": 95.516,
+  "wall_s": 91.748,
+  "exit_code": 0,
+  "axioms": [
+    "'Unique78.close' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Unique78.unique' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Twin78.stitch' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Twin78.pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Twin78.light' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Triple78.three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "peak_kib": 1771308
+}
