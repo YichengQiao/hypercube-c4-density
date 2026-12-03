@@ -1,0 +1,28 @@
+{
+  "checked": {
+    "charts": 33552,
+    "masks": 3518,
+    "packets": 3594,
+    "counts": {
+      "full": 2995,
+      "tail": 5,
+      "tri": 512,
+      "tri4": 4,
+      "two": 54,
+      "remain": 19,
+      "hard": 5
+    },
+    "supplied_words": {
+      "full": 0,
+      "tail": 0,
+      "tri": 11085,
+      "tri4": 3918,
+      "two": 8086,
+      "remain": 18450,
+      "hard": 10088
+    },
+    "drat_bytes": 978106262,
+    "manifest_sha256": "e9b5025f8013da1d7513547699f0639b014186acbcf21c959e35f8228445214d"
+  },
+  "cpu_s": 1.058098309
+}

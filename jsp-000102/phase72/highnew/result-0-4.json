@@ -1,0 +1,50 @@
+{
+ "checked": [
+  {
+   "pairs_pair": 16896,
+   "pairs_far": 16896,
+   "open": 0,
+   "id": 0,
+   "single_tests": 183109632,
+   "min_single": 21,
+   "min_pair": 43,
+   "spectra": 328,
+   "pass": 6
+  },
+  {
+   "pairs_pair": 1087115,
+   "pairs_far": 335442,
+   "open": 176040,
+   "id": 1,
+   "single_tests": 183109632,
+   "min_single": 20,
+   "min_pair": 41,
+   "spectra": 328,
+   "pass": 45
+  },
+  {
+   "pairs_pair": 749346,
+   "pairs_far": 284994,
+   "open": 124996,
+   "id": 2,
+   "single_tests": 183109632,
+   "min_single": 20,
+   "min_pair": 40,
+   "spectra": 328,
+   "pass": 44
+  },
+  {
+   "pairs_pair": 17520,
+   "pairs_far": 17520,
+   "open": 0,
+   "id": 3,
+   "single_tests": 183109632,
+   "min_single": 21,
+   "min_pair": 43,
+   "spectra": 328,
+   "pass": 12
+  }
+ ],
+ "cpu_s": 48.649,
+ "peak_kib": 313164
+}

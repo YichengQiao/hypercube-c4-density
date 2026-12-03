@@ -1,0 +1,59 @@
+{
+  "sources": {
+    "phase69/near248/classes.json.gz": "8077eb18f2b9ac41db442670b93135293701aae7d0956184dac4ac0234863853",
+    "phase69/near248/catalogue.json.gz": "fcb0498666c46d27557bcdee3411d9111091fd5c5469b430c0bf20d42f496f2e",
+    "phase64/census/atlas131.json.gz": "257e068f0ad3c4f454a86d9a95d2b65473ece7c37d769e5a784a53ba3ed4d3f3"
+  },
+  "rows": 74,
+  "stats": {
+    "tests": 29862432768,
+    "spectra": 39216,
+    "possible": 3072,
+    "combinations": 788738696,
+    "fit85": 63360046,
+    "fit36": 16240302,
+    "nodes": 16240302,
+    "open": 0
+  },
+  "active": [],
+  "cpu_s": 351.72,
+  "peak_kib": 326236,
+  "ranges": [
+    [
+      0,
+      18
+    ],
+    [
+      18,
+      19
+    ],
+    [
+      19,
+      31
+    ],
+    [
+      31,
+      42
+    ],
+    [
+      42,
+      53
+    ],
+    [
+      53,
+      58
+    ],
+    [
+      58,
+      59
+    ],
+    [
+      59,
+      69
+    ],
+    [
+      69,
+      74
+    ]
+  ]
+}

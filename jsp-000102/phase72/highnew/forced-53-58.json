@@ -1,0 +1,71 @@
+{
+ "checked": [
+  {
+   "id": 53,
+   "tests": 359067648,
+   "min_single": 20,
+   "min_pair": 43,
+   "spectra": 508,
+   "possible": 11,
+   "combinations": 49045,
+   "fit85": 49045,
+   "fit36": 29689,
+   "nodes": 29689,
+   "open": 0
+  },
+  {
+   "id": 54,
+   "tests": 359067648,
+   "min_single": 21,
+   "min_pair": 43,
+   "spectra": 508,
+   "possible": 10,
+   "combinations": 8260,
+   "fit85": 8260,
+   "fit36": 3152,
+   "nodes": 3152,
+   "open": 0
+  },
+  {
+   "id": 55,
+   "tests": 359067648,
+   "min_single": 20,
+   "min_pair": 41,
+   "spectra": 508,
+   "possible": 37,
+   "combinations": 2434318,
+   "fit85": 375282,
+   "fit36": 143832,
+   "nodes": 143832,
+   "open": 0
+  },
+  {
+   "id": 56,
+   "tests": 359067648,
+   "min_single": 20,
+   "min_pair": 42,
+   "spectra": 508,
+   "possible": 22,
+   "combinations": 73810,
+   "fit85": 73810,
+   "fit36": 37540,
+   "nodes": 37540,
+   "open": 0
+  },
+  {
+   "id": 57,
+   "tests": 359067648,
+   "min_single": 20,
+   "min_pair": 43,
+   "spectra": 508,
+   "possible": 8,
+   "combinations": 29046,
+   "fit85": 29046,
+   "fit36": 22658,
+   "nodes": 22658,
+   "open": 0
+  }
+ ],
+ "cpu_s": 17.778,
+ "peak_child_kib": 326188
+}

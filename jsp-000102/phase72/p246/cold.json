@@ -1,0 +1,18 @@
+{
+  "source": "d462fbc0e129e7ba024d5c1e82c41674a75771c092763f7b1fc433e77cf56afe",
+  "quick": false,
+  "stock": false,
+  "proofs": {
+    "full": 2995,
+    "tail": 5,
+    "tri": 512,
+    "tri4": 4,
+    "two": 54,
+    "remain": 19,
+    "hard": 5
+  },
+  "total_bytes": 978106262,
+  "cpu_s": 301.516034554,
+  "wall_s": 305.34115338802803,
+  "peak_kib": 397948
+}

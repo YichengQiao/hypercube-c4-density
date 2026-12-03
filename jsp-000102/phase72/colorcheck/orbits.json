@@ -1,0 +1,24 @@
+{
+  "checked": {
+    "report": "15003 10919\n34250 6441\n941044 185667\n1012465\n",
+    "hashes": {
+      "colorcheck/check.cpp": "7f8f57d2d5311d886a4497d869a5d819a251d0f8f18145742b97eaa1db81ddf8",
+      "colorcheck/check.py": "f43a9e1f9bd502013a3d859cb286dcb148c596d106d24fe1a24afda1dc629da3",
+      "colorcheck/orbits.cpp": "e2e29aea1d8781c013acf902916bbf59def2fc516ed6705d9e5b904b615ecb92",
+      "colorcheck/orbits.py": "f7db682dc62f22db63088821263537d009ed24cfc41811a48c055768a444a199",
+      "colors/small.json.gz": "7a59b1f100ce7c36103eca2b2f69874e8e3e38ae786a5111889d11dcebefea37",
+      "colors/exact.json.gz": "0c44328899cae461b1c99e1c0b52d86d60833fb0aee807342d6e7c04a23806d7",
+      "colors/dom.json.gz": "826e563f5220bb4220ef3cc448ba5f1cd6825396f2b6452fbf3d9c9809ac9ff4",
+      "colors/size.json.gz": "3a980fbb7397baa8ad605a0061921b25a04cdafd7ce14046adeecf1508fade04",
+      "colors/count.py": "585eabb0e8134c5ec646f5a9989a3c1e4b1d12767f8520fe625e15e271aa0e97",
+      "colors/rep.py": "17bd754eec6173b81e73359a8399f673069b59b2cd300e7222cbd10725310464",
+      "colors/survey.py": "c0abbb89ab68135a4f9c247f7d4291009e9a6f3180e16a4df19b22820ea13ea8",
+      "p246/sources.json": "d462fbc0e129e7ba024d5c1e82c41674a75771c092763f7b1fc433e77cf56afe"
+    }
+  },
+  "metrics": {
+    "cpu_s": 4.978398401000001,
+    "wall_s": 5.794537567999214,
+    "peak_kib": 287876
+  }
+}

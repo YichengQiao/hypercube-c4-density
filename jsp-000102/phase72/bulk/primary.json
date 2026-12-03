@@ -1,0 +1,84 @@
+{
+ "checked": {
+  "dom": {
+   "n": 41583,
+   "input_sha": "c67dc14b796b1a86be07dd6be5c2ffe13cfefeb6f18a3d1ccd8083eaf9d92073",
+   "output_sha": "c66b46c67f2a67023a63d51c99eacb22872f6be84a5a504e16507f0e49b02697",
+   "totals": {
+    "test1": 27416906240,
+    "greedy1": 227769,
+    "exact1": 214182,
+    "test2": 2579264064,
+    "greedy2": 985677,
+    "exact2": 649738,
+    "pairs": 20752968,
+    "fit85": 1171899,
+    "fit36": 311446,
+    "unresolved": 0
+   },
+   "exceptions": []
+  },
+  "exact": {
+   "n": 24401,
+   "input_sha": "4d50ce37d25c17c473f60926a9f8cb65f012a489c3bf11538552c0281f5b2ead",
+   "output_sha": "41425865f1cd9fa88970b16970c7db1587bb79003e3e7be27d403d1a6cb2b35e",
+   "totals": {
+    "test1": 11342907648,
+    "greedy1": 87513,
+    "exact1": 81857,
+    "test2": 485119488,
+    "greedy2": 133869,
+    "exact2": 98295,
+    "pairs": 1165767,
+    "fit85": 163436,
+    "fit36": 41836,
+    "unresolved": 0
+   },
+   "exceptions": []
+  },
+  "small": {
+   "n": 728288,
+   "input_sha": "7f7d269b3b5cc31316095a51b7093f38a5f53e4f98b8d4276c2a0733e6d23926",
+   "output_sha": "8013c4ec0f02b64cf3a51767df1beba92213cedf7a06e178701ecaf1b43df888",
+   "totals": {
+    "test1": 2818193955584,
+    "greedy1": 36403552,
+    "exact1": 34571468,
+    "test2": 398288077120,
+    "greedy2": 341779113,
+    "exact2": 131733995,
+    "pairs": 3631307073,
+    "fit85": 246224024,
+    "fit36": 46071876,
+    "unresolved": 3
+   },
+   "exceptions": [
+    [
+     650718,
+     1
+    ],
+    [
+     650719,
+     2
+    ]
+   ]
+  }
+ },
+ "ptx": "c9726d44bd9a631638672534aea78c31ab3045e371d115258b92788893461fed",
+ "engine": "12ad88453ccbee4002ba1ae4fe2ef8914e00fd7a547cad80b5f3b03b445afbd6",
+ "scan_cpu_s": [
+  1.89305,
+  0.43654,
+  453.51
+ ],
+ "scan_wall_s": [
+  1.90687,
+  0.442523,
+  453.351
+ ],
+ "timing_order": [
+  "dom",
+  "exact",
+  "small"
+ ]
+}

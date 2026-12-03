@@ -1,0 +1,24 @@
+{
+  "checked": {
+    "n": 24401,
+    "row_sha256": "4d50ce37d25c17c473f60926a9f8cb65f012a489c3bf11538552c0281f5b2ead",
+    "atlas": "3ec1060687e9bd307aa57e90a2643e0d8273c3da1b1a38e0f83514532d17be2c",
+    "code": {
+      "gpu.hpp": "ef17916c4687818b1ecc86e74f1fa1f23eb4835e0f287c43d0efaafa0a96df3e",
+      "alternative.cpp": "cf2c3b006bdb6f4c2433f072a561207b599abcc52eaed63f6e00a7b0226fab6f",
+      "lower.cu": "97fd28b0cdd560c3cecb878daa6eee0f2033d3c476f4bea06ff52c6fc8c96c32",
+      "sample.py": "01ed0cc4201e57e00e7714f1ba6cd2d8b08d53897b27c50b89ef7fb004b687d5"
+    },
+    "fit85": 163436,
+    "fit36": 41836,
+    "open": 0,
+    "fits_sha256": "be3e08f53a56f642870066544c9b19e443641d64feaf9990cc73d3f973a118c3"
+  },
+  "ptx": "87f3c0e2b9529ca1b0fb06ebb06a1ff5231cd7cd153fa786f24dff0f85dd6d4e",
+  "primary_output_sha": "41425865f1cd9fa88970b16970c7db1587bb79003e3e7be27d403d1a6cb2b35e",
+  "scan_cpu_s": 0.479836,
+  "scan_wall_s": 0.485012,
+  "cpu_s": 3.828,
+  "wall_s": 10.059,
+  "peak_kib": 327068
+}

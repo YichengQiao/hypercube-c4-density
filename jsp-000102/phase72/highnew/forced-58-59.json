@@ -1,0 +1,19 @@
+{
+ "checked": [
+  {
+   "id": 58,
+   "tests": 762734592,
+   "min_single": 20,
+   "min_pair": 41,
+   "spectra": 812,
+   "possible": 9,
+   "combinations": 231600,
+   "fit85": 68484,
+   "fit36": 55917,
+   "nodes": 55917,
+   "open": 0
+  }
+ ],
+ "cpu_s": 8.884,
+ "peak_child_kib": 325996
+}

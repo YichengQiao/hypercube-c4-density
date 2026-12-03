@@ -1,0 +1,21 @@
+{
+  "checked": {
+    "sources": {
+      "exceptions/Exceptional72.lean": "70155038edaa70db497fb3ed4b465e8a3f571bc4aae2b3693b12ba969d4d5872",
+      "exceptions/replay.py": "ecc7da2736011b1b6eb5f4d397c0bd0095a5f40a83a68aaa5c586ba7f653337b",
+      "exceptions/pack.py": "f07367ba62eb32a7135dc0ffe2f6f4230750cafbda7009e25fdd899765800753",
+      "exceptions/extract.py": "981354a757682791f7afaf05e1a1906d8de03956987bee5348612dece0522bcf",
+      "exceptions/pack.json": "efc90f55e14329aa75b369ab8610499881d2986b43a45d03f23e77f3d949bb6b",
+      "exceptions/boards.json": "8a1885f09f33d9d645a8e5515369da48091f8e9319c2ef28d7f5324f9ce5f25e",
+      "Paper72.lean": "3938a091489c0b35271e3720ef119eae71d9a642d77717a3f85d62f19b80cebd"
+    },
+    "output": "'Exceptional72.allPacked' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Exceptional72.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "metrics": {
+    "cpu_s": 7.3125,
+    "wall_s": 7.5375,
+    "peak_KiB": 1198908,
+    "output": "'Exceptional72.allPacked' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Exceptional72.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "platform": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+}

@@ -1,0 +1,30 @@
+{
+  "checked": {
+    "tables": {
+      "small": {
+        "rows": 225,
+        "physical": 28457,
+        "orbits": 14013
+      },
+      "exact": {
+        "rows": 343,
+        "physical": 4020,
+        "orbits": 2004
+      },
+      "dom": {
+        "rows": 681,
+        "physical": 7413,
+        "orbits": 3747
+      }
+    },
+    "hashes": {
+      "colorcheck/explicit.py": "3ff4dd5082b0becbd95c5003a1155e7e06a6cab48297c1d035d66f4a84471519",
+      "colorcheck/burn.json.gz": "277ff18dd23f5322fc5fbf88c43ee731facfd57c5a7db80a21f166add1796cd3",
+      "colors/count.cpp": "9df14ce983eea5513622172e338640bf84892f4059beb818dafe4e0d21d87add",
+      "colors/fill.py": "5738766fec01dbd0c9dcab89804eb8731b83267ad54306120286215893480037",
+      "colors/fill.hpp": "f654d894f36a9c2b8f280aa565ff12a9cc989fdc10d617b51bab7314f9e72212",
+      "colors/rep.cpp": "3ff94831493073ee9474936960bd3dca1230743446a2d06862e95b5e35617b1b"
+    }
+  },
+  "cpu_s": 2.843140135
+}

@@ -1,0 +1,92 @@
+{
+  "checked": {
+    "ids": [
+      2973,
+      2998,
+      3277,
+      3513,
+      3516,
+      3574,
+      3589
+    ],
+    "sources": {
+      "Check68": "744db1b1888c7dcadb5b42c6d43f913efa9497f83b93e99451785aa4f86e3eff",
+      "LocalCaps63": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+      "Bridge68": "871cdc16bf9c06d1afd37da8778c49c638e50b9f1587c5950e9338dcfed8972f",
+      "ColumnGroup71": "04b27fb3d94c65cc7d17d81dab11f49a07efca0488c812c2309d3d88ef08150f",
+      "Trit72": "2ea41a1e036fee4d502e10eb8cd3d94fa5fae86c7d327ea7fa0205077d8a1a8c",
+      "P246PilotBatch0": "62b4a961ddeaa7e20b5a2170193b1e36423822e45c9bc9329db59881c058bcf0",
+      "P246PilotBatch1": "79a217e8eb8b76df82daca86077f336d30215232800c745414680b67e1eeb933",
+      "P246PilotBatch2": "c7be0f03befb2192062a6ba4180bbf6a3a3d370eec01b9c5453796884f59d285",
+      "P246PilotBatch3": "c505512c3570273edd309075bae67907a671f143887e720e3396806860b42cc5",
+      "P246Pilot": "2d8d70a11bc9f538b432f649ab3fc3f0f5ee616e573269e006252c89dd53bb05"
+    },
+    "inputs_sha": "733f4aa63fe141a3af192f62640d093aa3e1b1ad5971ec04971ede80a3efcf6c"
+  },
+  "usage": {
+    "Check68": {
+      "cpu_s": 1.3281,
+      "wall_s": 1.3637,
+      "peak_KiB": 574448,
+      "output": ""
+    },
+    "LocalCaps63": {
+      "cpu_s": 1.1875,
+      "wall_s": 1.2233,
+      "peak_KiB": 296628,
+      "output": ""
+    },
+    "Bridge68": {
+      "cpu_s": 2.9688,
+      "wall_s": 2.9278,
+      "peak_KiB": 682504,
+      "output": "'Holes68.Physical.graphToFormula' depends on axioms: [propext, Quot.sound]"
+    },
+    "ColumnGroup71": {
+      "cpu_s": 2.8281,
+      "wall_s": 2.8767,
+      "peak_KiB": 648700,
+      "output": "'ColumnGroup71.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Trit72": {
+      "cpu_s": 1.9844,
+      "wall_s": 1.9872,
+      "peak_KiB": 628408,
+      "output": "'Trit72.covers' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    },
+    "P246PilotBatch0": {
+      "cpu_s": 1.625,
+      "wall_s": 1.687,
+      "peak_KiB": 620284,
+      "output": ""
+    },
+    "P246PilotBatch1": {
+      "cpu_s": 2.25,
+      "wall_s": 2.3124,
+      "peak_KiB": 674612,
+      "output": ""
+    },
+    "P246PilotBatch2": {
+      "cpu_s": 1.8125,
+      "wall_s": 1.8181,
+      "peak_KiB": 599672,
+      "output": ""
+    },
+    "P246PilotBatch3": {
+      "cpu_s": 4.2031,
+      "wall_s": 4.3171,
+      "peak_KiB": 838044,
+      "output": ""
+    },
+    "P246Pilot": {
+      "cpu_s": 1.3281,
+      "wall_s": 1.3825,
+      "peak_KiB": 602200,
+      "output": "'P246Pilot.covered' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    }
+  },
+  "traces": 55657200,
+  "cpu_s": 34.295,
+  "wall_s": 41.183,
+  "peak_lean_kib": 838044
+}

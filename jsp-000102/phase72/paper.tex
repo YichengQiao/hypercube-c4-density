@@ -1,0 +1,155 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Excluding twelve-hole sides in eight-cube profile (88,85,85,85,85,85,85,85)}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newtheorem{theorem}{Theorem}
+\setlength{\emergencystretch}{5em}
+\title{Excluding twelve-hole sides\\ in eight-cube profile $(88,85^7)$}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In a square-free eight-cube with direction counts $(88,85^7)$, either side of any cut perpendicular to an 85-edge direction contains between 37 and 51 edges of the 88-edge direction. We exclude a side with 52 such edges. With 51, no additional edge in that direction can be added locally. The proof uses a joint bound from three disjoint matchings. A census of slot counts followed by independent color enumerations resolves the largest case. Lean checks local refutations, the general matching argument and the deduction for actual cube graphs under explicit coverage hypotheses. The labelled placement scans remain external to Lean. The existence of a 683-edge graph remains open.
+\end{abstract}
+
+\section{The side bound}
+An edge of $Q_n$ flips a bit. Around a four-cycle each bit flips an even number of times. Consecutive equal flips would retrace an edge, so two bits alternate. Thus in $Q_8$ it suffices to forbid all four edges of any of the $\binom82 2^6=1,792$ coordinate squares. Deleting edges preserves this property, so the threshold question reduces to exactly 683 edges.
+
+Call the direction of size 88 \emph{heavy}, and the seven directions of size 85 \emph{ordinary}. Fixing an ordinary bit gives a seven-dimensional \emph{side}. Its heavy direction has 64 possible edges. A missing one is a \emph{hole}.
+\begin{theorem}[Computer-assisted, \id{NoTwelve72.limits}]
+In a square-free graph of profile $(88,85^7)$, every side of every ordinary cut has 13 to 27 holes, or equivalently 37 to 51 selected heavy edges.
+\end{theorem}
+
+The previous lower limit was 12 holes \cite{sections}. We prove the exclusion of 12 (\id{NoTwelve72.noTwelve}). Opposite counts sum to 40. This proves both limits. It does not exclude any entire direction profile.
+
+\begin{theorem}[Local maximality, \id{Promote72.maximal51}]
+If a side has 51 heavy edges, adding any missing heavy edge there completes a square inside that side.
+\end{theorem}
+
+Indeed, an admissible new heavy edge could close at most one square across the cut. Delete its opposite heavy edge if present, otherwise any far heavy edge. This preserves every direction count and would leave 52 heavy edges on the near side.
+
+To prove the exclusion, suppose there are 52 heavy edges on one side. Its ordinary count is at most 248 \cite{sections}. The opposite side has two ordinary six-cubes of at most 132 edges each \cite{census}. The six ordinary totals sum to 510, leaving 246, 247 or 248 near edges. We first exclude counts above 246 and all 246-edge sides admitting another ordinary edge (\id{Paper72.rigid}). We then treat the remaining maximal sides.
+\newpage
+\section{A joint bound for three sets of edges}
+
+Write $V=\{0,1\}^6$ for the common addresses of the remaining ordinary coordinates. Splitting each side along the heavy axis gives near layers $N_0,N_1$ and far layers $F_0,F_1$, all graphs on $V$. Let $H,Y\subset V$ be the near and far heavy sites, of sizes 52 and 36. Let $X_i$ be the sites joining $N_i$ to $F_i$. We need $|X_0|+|X_1|\ge d$, initially with $d=85$.
+
+Both endpoints of an edge of $N_i\cap F_i$ cannot belong to $X_i$, since the two joins would complete a square. Likewise $Y$ is independent in $F_0\cap F_1$. The squares spanning the heavy and joining axes give
+\[
+H\cap X_0\cap X_1\cap Y=\varnothing.
+\]
+These three independence conditions and the last constraint are obtained from the labelled eight-cube in \id{Frame72.actual}.
+
+\subsection*{Charging unmatched sites}
+Fix matchings of sizes $m_i$ in $N_i\cap F_i$, and let $U_i$ be their unmatched vertices. Define
+\[
+s=128-d-m_0-m_1,\qquad W=H\cap U_0\cap U_1.
+\]
+The sets $X_0,X_1$ must already omit at least $m_0+m_1$ matched endpoints. Thus $s<0$ is impossible. Among unmatched endpoints the two sets together can omit at most $s$. Every site of $Y\cap W$ forces at least one such omission. If $r$ is the size of any matching in $(F_0\cap F_1)[V\setminus W]$, then
+\begin{equation}
+ |Y|\le s+64-|W|-r. \label{ineq}
+\end{equation}
+Equivalently, the sites in $W$ charge one omission each across the three sets. All these charges are disjoint from the three matchings. This is an instance of \id{Charge72.joint} and \id{Paper72.pack}. The separate test using a matching on all of $F_0\cap F_1$ can also rule out $|Y|=36$.
+
+\subsection*{Restoring ordinary edges}
+Suppose a square-free near side can gain an ordinary edge. In the entire eight-cube, the added edge can create at most one additional square using the joining axis. Dropping one join at an endpoint prevents that square. Repeating this operation $k$ times gives a necessary test at $d=85-k$, with the same far layers and heavy sites. If $v_j$ is the restored near count and $k_j$ the number added on axis $j$, the far count is $85-v_j+k_j$.
+
+The corresponding Lean steps are \id{Joint72.parentLeft}, \id{Joint72.parentRight} and \id{Paper72.noExpansion}. A near side of size 247 is either maximal or reaches 248 in one step. An extendible side of size 246 reaches a maximal 247 in one step or 248 in two. Trying the six axes or the 21 unordered pairs of axes with repetition covers the corrections to all six quotas.
+
+\newpage
+\section{Finite coverage and independent checks}
+At 248 ordinary edges we use the 74 representatives in the earlier catalogue \cite{sections}. At 247 the computational classification in \id{p247/} gives
+\[
+15,249 = 345\ \text{maximal classes} + 14,904\ \text{extendible classes}.
+\]
+Each of 20 charts fixes the holes and six quotas. A Boolean formula uses the quotas as lower bounds. After recording each maximal edge set, a clause requires at least one edge outside it. A checked refutation after the final clause proves that the list covers all feasible graphs by inclusion. Imposing exact quotas gives the maximal 247 graphs and the allowed single deletions from 248. Every 248 graph has odd square occupancies. A single deletion marks the six squares through that edge, which identify it uniquely since distinct edges share at most one square. Taking deletion orbits under each parent's stabilizer therefore gives the class count above.
+
+For a far total of 262 the layers have sizes $131+131$ or $132+130$. The latter smaller layer has minimum column at least $130-2\cdot56=18$ and at most $\lfloor130/6\rfloor=21$. Cutting on a minimum column enumerates pairs of five-cubes and independent sets of joining sites. At minimum 21 both $53+56$ and $54+55$ are required. The far total 263 forces $132+131$, and 264 forces $132+132$.
+
+\begin{center}
+\begin{tabular}{@{}lcrrr@{}}
+\toprule
+Trial family & Far layers & $d$ & Trials & Pairs reaching \eqref{ineq}\\
+\midrule
+248, equal sizes & $131+131$ & 85 & 74 & 16,240,302\\
+248, minimum 18 & $132+130$ & 85 & 148 & 625,570\\
+248, minimum 19 & $132+130$ & 85 & 148 & 4,605,998\\
+248, minimum 20 & $132+130$ & 85 & 148 & 13,496,042\\
+248, minimum 21 & $132+130$ & 85 & 148 & 8,551,830\\
+247, maximal & $132+131$ & 85 & 690 & 378,801\\
+247 restored to 248 & $132+131$ & 84 & 888 & 1,665,223\\
+246 restored to 247 & $132+132$ & 84 & 2,070 & 31,740\\
+246 restored to 248 & $132+132$ & 83 & 1,554 & 254,120\\
+\midrule
+Total &&& 5,868 & 45,849,626\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For unequal sizes try both sheet orders. Enumerate all $64\cdot6!$ placements of each layer. Within complementary spectra use the smallest matching size on one sheet to bound the budget on the other, then reverse the test. Identify identical physical words. Of 15,888,937,007 pairs retained separately, 166,415,719 pass the joint join budget. After the full far matching test, every pair in the table gives at most 35 in \eqref{ineq}. Counts can include repetitions across trials.
+
+\newpage
+\section{A sharp parity bound}
+\begin{theorem}[Computer-assisted, \id{Odd72.exact244}]
+In a square-free seven-cube with at least 52 edges in a designated direction, if the other six counts are odd, their sum is at most 244. Equality occurs with 52 designated edges.
+\end{theorem}
+Delete excess designated edges to leave 52. Each ordinary column has at most 44 edges since a slot occupied on both layers must touch one of the twelve holes. By the inherited prism bounds, any five columns sum to at most 208, and any four to at most 168 \cite{sections}. If the odd total exceeds 244 it is at least 246, so every count is at least 39. Reduce counts by twos to obtain total 246 with entries in $\{39,41,43\}$. Cuts along a minimum column, integral quota splits and simultaneous isometries of the hole word and quotas reduce this case to 546 physical boards. Two encodings refute all 546. An attaining seven-cube is checked by \id{Odd72.sharp}.
+
+The same bounds imply $\min v_i\le40$ and $\sum v_i\le244+E$, where $E$ counts even columns. Indeed, if all counts are at least 41, retain 41 in each. If the sum bound fails, the five-column bound makes every count positive, so subtract one from each even count. Both reductions contradict the all-odd bound. See \id{Odd72.minAtMost40}, \id{Odd72.excessNeedsEven} and \id{Odd72.opposite}. At near total 246 the complementary far counts include at least two odd entries and one entry of size at least 45.
+
+\section{Covering the remaining 246-edge sides}
+Both far sheets must have 132 edges. Subtract their counts direction by direction from 85. The single-column and four-column bounds above and the five-column limit of 208 leave 34 sorted near spectra. Removing the four all-odd spectra leaves 30. A minimum column has size 38, 39 or 40. Cutting along it leaves at least 206 ordinary edges in the remaining five columns. The capacity table \cite{sections} requires at least four holes on each side of this cut. Normalize the smaller half by an isometry and try all relative placements of the other half. Ties for the minimum can be resolved by choosing the most uneven hole split. Whole-isometry normalization of masks carries their counts along with them.
+
+The geometry, local prices and integral quota tests give 33,552 mask and quota combinations in 3,518 groups of masks. At least one quota is physically feasible in 518 groups. There are 1,828 feasible combinations across 26 sorted spectra. A \emph{slot} is one six-cube edge and its copies on the two near layers. Its occupancy can be zero, one or two. We block every vector of occupancies bounded coordinatewise by a recorded word. An unsatisfiable final formula proves that every feasible occupancy is dominated by a listed word. Decreasing occupancies to reach the exact quotas gives 990,297 vectors, counted in the inherited chart frames.
+
+The 3,594 chart-wise certificates cover these reductions, including the infeasible groups. They are listed on page~\pageref{trust}. Domination only identifies upper bounds on numbers of occupied copies. In particular, every choice of layers for the single slots must still be considered.
+
+\newpage
+\section{Assigning the layers and checking the joins}
+Fix a vector of slot occupancies. A square containing an empty slot causes no obstruction. On any other square, the single slots must use both layers. These constraints suffice horizontally. The occupancy test also requires every double slot to touch a hole, which ensures that the vertical squares are unfilled. We merge forced relative assignments across squares and branch on the remaining variables. Each missing ordinary edge must be blocked by an incident square containing the other three edges. A second program counts the same assignments directly from signed clauses, without using the reference coloring.
+
+The first 516 hole groups have 15,003 vectors. In the remaining two groups 34,250 vectors admit no larger occupancy and 941,044 are dominated by larger vectors. We checked all three sets. The last set includes many assignments that cannot be extended while retaining their colors.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Family & Vector representatives & Colored trials & Pairs reaching \eqref{ineq}\\
+\midrule
+516 groups & 10,919 & 728,288 & 46,071,876\\
+Two groups, undominated & 6,441 & 24,401 & 41,836\\
+Two groups, dominated & 185,667 & 41,583 & 311,446\\
+\midrule
+Total & 203,027 & 794,272 & 46,425,158\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The trials identify global sheet exchange. The stabilizers of individual vectors can still identify some colored trials. Counting their orbits gives 774,146 classes. We retain the larger list for the join test.
+
+Expand the 122 far representatives to 3,375,360 distinct labelled 132-edge graphs. Retain complementary spectra. Since $m_0+m_1\le43$, at least one matching number is at most 21. Find these small cases on both sheets, then collect the missing partners with budget $43-m_i$. The alternative scan uses 20 on one sheet and 22 on the other. If both tests fail the sum is at least 44. Greedy matchings only discard placements exceeding a budget. Surviving costs are recomputed on the host.
+
+Two scans agree row by row on the 247,559,359 pairs passing the join budget and the 46,425,158 also passing the far test. The first choice of matchings left three pairs on two rows. Other matchings exclude all three. Their explicit packs, verified directly on cube edges in \id{Exceptional72.allPacked} and \id{Exceptional72.excludes}, charge 74, 75 and 73 omissions where only 71 are allowed. The independent scan initially left 225 pairs on 136 different rows. Translations of all four sheets and the heavy sites yield excluding matchings in each row. No trial is left unresolved.
+
+\newpage
+\section{Trust and reproduction}\label{trust}
+The deduction in \id{NoTwelve72.limits} takes \id{Quarter69.UpperInputs}, \id{Light71.WideUpper}, \id{NoTwelve72.Narrow}, \id{Paper72.Coverage} and \id{NoTwelve72.Residual}. The first three encode earlier section bounds. The last two require the matching obstructions for the horizontal data before choosing the joins, allowing up to two strengthening steps in the first nine families. Their justification relies on the native geometry, physical embedding, enumeration and matching searches. These universal inputs have no end-to-end Lean proof.
+
+\begin{itemize}
+\item \id{P247.covered} checks physical inclusion in the twenty lists of maximal graphs. \id{P247.split} checks the layer sizes 123 and 124. The original chart reduction and the isometry counts are external.
+\item \id{Trit72.covers} gives physical semantics for the 246-edge blocking clauses. The concrete list bounds are \id{P246\_0\_1497.covered}, \id{P246\_1497\_2995.covered}, \id{P246\_2995\_3290.covered}, \id{P246\_3290\_3570.covered} and \id{P246\_3570\_3594.covered}.
+\item \id{Odd72.exact244} uses capacity and chart coverage hypotheses. The main and finite chart deductions use \id{Lean.ofReduceBool} as well as standard logic. The general packing argument and the three explicit graph exclusions are kernel proofs without this native-evaluation axiom.
+\end{itemize}
+
+The reproducibility guide is in \id{jsp-000102/phase72}. Clean compilation of the 123 main modules took 543.227 CPU seconds. The 3,594 regenerated chart checks took 1,284.009 CPU seconds. The alternative nine-family scan used 628.428 CPU seconds. The two final placement scans used about 456 and 532 host CPU seconds on a local machine with GPU acceleration. These measurements exclude other checks and preliminary searches.
+
+The remaining profile-A formula has 63,438 variables and 357,542 clauses. It includes every coordinate square and requires maximality on 51-edge sides. Two solvers each requested 80,000 conflicts and both returned unknown. The other profiles and the full threshold remain open. The upper bound of 683 \cite{zhou} remains external to Lean.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{zhou} Z. Zhou et al., \emph{The extremal number $\mathrm{ex}(Q_7,C_4)$ and further bounds for $C_4$-free hypercube subgraphs}, \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}.
+\bibitem{census} yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-twelve-facet-catalogue-v1/jsp-000102/phase64/censuscheck}{Six-cube census audit}, phase 64, 2026.
+\bibitem{sections} yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-unique-twelve-v1/jsp-000102}{Coordinate sections, prism bounds and near-side catalogues}, phases 68--70, 2026.
+\end{thebibliography}
+\end{document}

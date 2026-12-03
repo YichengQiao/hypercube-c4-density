@@ -1,0 +1,14 @@
+{
+  "checked": {
+    "only53": 9755,
+    "only54": 124838,
+    "both": 94299,
+    "frequencies": [
+      499576,
+      2437553
+    ],
+    "mass_sha": "abc4e98e3064d427eaf206e91af7ed6c6ea8878af33d98f050a8530c4b981229"
+  },
+  "cpu_s": 6.804,
+  "peak_kib": 272896
+}

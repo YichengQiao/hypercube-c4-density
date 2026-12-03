@@ -3,7 +3,7 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
-**New finite eight-cube result.** In profile (88,85⁷), if one light axis splits the 40 missing heavy edges 12+28, every other light axis has 14–26 on each side. The sharp seven-cube totals with 50 or 51 prescribed edges in one direction are 302 and 299. Lean checks the terminal certificates. The graph theorems have explicit geometric coverage assumptions. The eight-cube maximum remains 682 or 683. [New paper (PDF)](jsp-000102/phase71/paper.pdf) · [Lean and replay instructions](jsp-000102/phase71/README.md) · [Previous uniqueness theorem](jsp-000102/phase70/README.md)
+**Finite eight-cube result.** In profile (88,85⁷), every side of every ordinary cut contains 37–51 edges of the 88-edge direction. At 51, adding any missing edge of that direction completes a square locally. The previous twelve-hole branch is excluded. Two independent scans support the explicit enumeration inputs of the Lean theorem. The eight-cube maximum remains 682 or 683. [New paper (PDF)](jsp-000102/phase72/paper.pdf) · [Proofs and replay instructions](jsp-000102/phase72/README.md) · [Sharp seven-cube results](jsp-000102/phase71/README.md)
 
 How much of a hypercube can survive after deleting enough edges to break every four-cycle? For the maximum number of surviving edges in dimension $n$, write $e_n=\operatorname{ex}(Q_n,C_4)$. The results here give
 

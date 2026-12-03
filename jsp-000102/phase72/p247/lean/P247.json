@@ -1,0 +1,140 @@
+{
+  "checked": {
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      25,
+      28
+    ],
+    "sources": {
+      "Check68": "744db1b1888c7dcadb5b42c6d43f913efa9497f83b93e99451785aa4f86e3eff",
+      "LocalCaps63": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+      "Bridge68": "871cdc16bf9c06d1afd37da8778c49c638e50b9f1587c5950e9338dcfed8972f",
+      "ColumnGroup71": "04b27fb3d94c65cc7d17d81dab11f49a07efca0488c812c2309d3d88ef08150f",
+      "Down72": "ee2644009a7c930a2704a91c983b61645b31fc1048c92c90c3580f4a6bf24200",
+      "P247Batch0": "29e610a24f3c368ff20083b693d0a71c33ed4c37174e91a2c7e6b4df8e7c2d2a",
+      "P247Batch1": "bcc277247fcfb186c848a2ab925958cb8ce09f379ed64f43c107d96f7add0d5f",
+      "P247Batch2": "31910472aee89190c94bea4fa8e1d2d941c491d3739d876dfde84e0e2be5cf04",
+      "P247Batch3": "aa7a780d8a67f0147efec4217f96f9beee866160f51827c38697636e98870bb2",
+      "P247Batch4": "b359c22d3074b3429951dcb653bb956274b00f628e3539fb375c0541c7f1d0ab",
+      "P247Batch5": "814e930deb5baf6f58eac31106739635a486e5432f1fcf09b1b586f6d4552e94",
+      "P247Batch6": "5a9c329bb31a65f23114e0bd82aae7d824e550c7f7f1ca3f76f7e666a2d0acd1",
+      "P247Batch7": "ac86130c4ad7ba42cf699b5185d6cdd25b5c771c3d283658f9a73b73f6aa7a07",
+      "P247Batch8": "31a7eb0d1ad3e472f89ee76fb7424866d9661a20576f0ad6a3ccbbd8b081753e",
+      "P247": "b0c2441e53ddefccd8c2dbbee998a0648de32890b2598f8e750beb05b749fdaf"
+    },
+    "inputs_sha": "2fc651b773c49e3ac2dd4580d9a97cb53e43a79bfbfd7b72c148ebfd3e560907"
+  },
+  "usage": {
+    "Check68": {
+      "cpu_s": 1.25,
+      "wall_s": 1.2769,
+      "peak_KiB": 573952,
+      "output": ""
+    },
+    "LocalCaps63": {
+      "cpu_s": 1.2656,
+      "wall_s": 1.306,
+      "peak_KiB": 296484,
+      "output": ""
+    },
+    "Bridge68": {
+      "cpu_s": 2.9375,
+      "wall_s": 2.9787,
+      "peak_KiB": 681832,
+      "output": "'Holes68.Physical.graphToFormula' depends on axioms: [propext, Quot.sound]"
+    },
+    "ColumnGroup71": {
+      "cpu_s": 2.8281,
+      "wall_s": 2.889,
+      "peak_KiB": 647424,
+      "output": "'ColumnGroup71.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    "Down72": {
+      "cpu_s": 2.25,
+      "wall_s": 2.2946,
+      "peak_KiB": 622652,
+      "output": "'Down72.covers' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Down72.split' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    },
+    "P247Batch0": {
+      "cpu_s": 3.0,
+      "wall_s": 3.0168,
+      "peak_KiB": 671840,
+      "output": ""
+    },
+    "P247Batch1": {
+      "cpu_s": 2.7344,
+      "wall_s": 2.7934,
+      "peak_KiB": 677412,
+      "output": ""
+    },
+    "P247Batch2": {
+      "cpu_s": 2.8438,
+      "wall_s": 2.9025,
+      "peak_KiB": 685992,
+      "output": ""
+    },
+    "P247Batch3": {
+      "cpu_s": 2.9688,
+      "wall_s": 3.0594,
+      "peak_KiB": 690460,
+      "output": ""
+    },
+    "P247Batch4": {
+      "cpu_s": 2.3125,
+      "wall_s": 2.3565,
+      "peak_KiB": 648884,
+      "output": ""
+    },
+    "P247Batch5": {
+      "cpu_s": 2.6875,
+      "wall_s": 2.7694,
+      "peak_KiB": 680064,
+      "output": ""
+    },
+    "P247Batch6": {
+      "cpu_s": 3.3594,
+      "wall_s": 3.5138,
+      "peak_KiB": 679764,
+      "output": ""
+    },
+    "P247Batch7": {
+      "cpu_s": 2.7656,
+      "wall_s": 2.8599,
+      "peak_KiB": 719416,
+      "output": ""
+    },
+    "P247Batch8": {
+      "cpu_s": 2.0,
+      "wall_s": 2.113,
+      "peak_KiB": 638612,
+      "output": ""
+    },
+    "P247": {
+      "cpu_s": 1.7031,
+      "wall_s": 1.7476,
+      "peak_KiB": 605184,
+      "output": "'P247.covered' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'P247.split' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    }
+  },
+  "traces": 81268764,
+  "cpu_s": 48.434,
+  "wall_s": 57.602,
+  "peak_lean_kib": 719416
+}
