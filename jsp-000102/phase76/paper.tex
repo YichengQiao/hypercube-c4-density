@@ -1,0 +1,123 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Two deletions in the eight-cube and restrictions on profile (88,85,85,85,85,85,85,85)}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{4em}
+\linespread{1.05}
+\title{A sharp two-deletion bound in the eight-cube\\
+and partial exclusions for profile $(88,85^7)$}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In any square-free 683-edge subgraph of $Q_8$, making the two sides of any coordinate cut odd on every internal square requires at least three deletions, even with unlimited additions. The maximum under a two-deletion allowance is 682. Lean verifies the sharp bound from physical edge variables. A second proof uses a congruence for the two bipartition classes on each side. In profile $(88,85^7)$ we exclude unit shifts changing fewer than 12 heavy-column positions by counting, and two facet splits $4+9$ and $5+8$ at counts $(51,247,38)$ by external enumeration. The profile as a whole and the unrestricted 683-edge question remain open.
+\end{abstract}
+\section{The sharp bound}
+Identify the vertices with eight-bit strings. Each simple four-cycle changes each bit an even number of times. Consecutive equal changes would revisit a vertex, so two different bits alternate. Thus the $\binom82 2^6=1792$ coordinate squares are exactly the four-cycles. The eight directions supply $8\cdot128=1024$ edges. Deleting edges preserves square-freeness.
+
+Fix a coordinate $k$. Call its edges crossings and its two seven-dimensional faces shores. A horizontal square lies in one shore. A repair of $G$ keeps all crossing decisions fixed and changes horizontal edges to make every horizontal square odd, with one or three selected edges. A repaired graph can have full squares involving $k$.
+
+\begin{theorem}[\id{Sharp76.threeDeletions}, \id{Sharp76.sharp}]
+For each cut the maximum among square-free graphs admitting a repair by deleting at most two original edges and adding arbitrarily many is 682.
+\end{theorem}
+
+The number of deletions is shared by the two shores. Equivalently, starting with two arbitrary odd shores one may retain arbitrary subsets of their edges, insert up to two missing horizontal edges and choose crossings freely subject to square-freeness. Minamoto's graph [1] attains the bound on every cut. The theorem applies to all direction vectors and improves the one-deletion Lean theorem in [3]. The latter release already sketched the two-deletion argument.
+
+\paragraph{Relation to direction counts.}
+If all eight counts in a 683-edge graph exceed 84, subtract 85 from each. The nonnegative remainders sum to three, with partitions $3$, $2+1$ or $1+1+1$. Hence the sorted profiles are $(88,85^7)$, $(87,86,85^6)$ or $(86^3,85^5)$ (\id{Q8Directions.counterexample\_profile}). Our cut theorem applies to each profile and also to graphs with a smaller column. To settle the unrestricted maximum by this method would require further control over graphs outside the repair class.
+
+\newpage
+\section{Two counts on the repaired graph}
+Let $K$ be a repair by $a$ additions and $r$ deletions. Mark a vertex $T$ if its crossing is present and $U$ otherwise. Invert each horizontal edge of $K$ with equal endpoint marks to obtain $K'$. Horizontal squares stay odd since the number of changes of mark around a square is even. Define
+\[
+ q(d)=(d-5)(d-6)/2,\qquad Q=\sum_v q(d_K(v)),\qquad Q'=\sum_v q(d_{K'}(v)).
+\]
+Count in $W$ the additions other than $TT$ and the $TT$ deletions.
+
+\begin{theorem}[\id{Budget76.cost}]
+For every square-free $G$ and every repair,
+\[
+ 24|E(G)|+12a+7Q+Q'+12W\le16384+24r.
+\]
+\end{theorem}
+\begin{proof}
+Write $f$ for full vertical squares in $K$ and $o$ for those containing just their two crossings. The identity \id{Balance75.identity} in [3] gives
+$24|E(K)|+7Q+Q'+12o=16384+12f$. On a vertical square with both crossings present, the contribution to $f-o$ equals the number of selected horizontal edges minus one. In $G$ this is nonpositive. Each horizontal edge has a unique vertical square. Hence $f-o\le a-W$. Substitute $|E(K)|=|E(G)|+a-r$.
+\end{proof}
+
+\begin{theorem}[\id{Sectors76.identity}, \id{Sectors76.bounds}]
+On shore $s$ let $m_s,m'_s$ count horizontal edges and $h$ count crossings. Let $w$ sum the charges in $K$ on one vertex parity and in $K'$ on the opposite parity, both inside $s$. Then
+\[
+ 2w+3(m_s+m'_s+h)=2048 .
+\]
+In particular the total charge $Q_s+Q'_s$ on each shore is at least two and congruent to two modulo six.
+\end{theorem}
+\begin{proof}
+At a vertex of horizontal degree $u$, put $B=u^2+(7-u)^2$. Let $C$ count horizontal edges whose status agrees with the crossing status there. Direct expansion gives $4q(d)+6d+3=B+2C$. On either parity the sum of $B$ is $64\cdot28$. Indeed $B$ counts two-step horizontal paths through their middle vertex with equal edge statuses. From each start in the opposite parity all seven returns and exactly one of the two paths in each pair of distinct directions qualify, by oddness. The corresponding $C$ counts before and after inversion on opposite parities sum to $448$, one agreement per horizontal edge position. The summed degrees are $m_s+m'_s+h$. Substitution proves the identity. Both choices of parity give the same $w\equiv1\bmod3$.
+\end{proof}
+
+\newpage
+\section{Why two deletions fail}
+Assume $|E(G)|\ge683$. The one-deletion bound [3] leaves $r=2$. By Theorem 2,
+\[
+ 12a+7Q+Q'+12W\le40 .
+\]
+Consider a deleted edge $xy$. In each of its six horizontal squares inspect the two transverse edges at $x,y$ in $K$. Let $b$ count directions with both present and $n$ those with neither. For each of the $b$ directions the parallel edge must be present as well. These three edges form a path from $x$ to $y$. Each path contains an addition since $G$ is square-free. Their edge sets are disjoint for a fixed deletion. Hence $b\le a$ and
+\[
+ d(x)+d(y)+n=6+b+\#\{T\text{ endpoints}\}.
+\]
+
+For disjoint deletions, the sum of the two left sides plus $Q$ is at least 20 since $d+q(d)\ge5$. For incident deletions the central vertex satisfies $2d+q(d)\ge9$ and oddness of the shared square gives $n_1+n_2\ge1$. This again gives 20. The two right sides sum to at most $14+2a+W$. Thus $Q\ge6-2a-W$. Combining bounds yields $2+5W\le2a$ and $a\le3$. Consequently $W=0$, $a\ge1$, $Q=6-2a$ and $Q'\le2a-2$. All endpoint bounds are tight. Each deletion is $TU$, each has $a$ paths, and every addition serves one path of each deletion. Also $f=a$, $o=0$ since one unit of slack costs 12. Every addition therefore makes its vertical square full.
+
+\paragraph{Incident deletions.}
+All additions then touch the common endpoint. Indeed any common path edge away from that endpoint would have to come from the square spanned by the deletions, where a path is missing one of its arms. The common endpoint is marked $T$ and has degree at most four. Its crossing partner has degree at most six since all charge lies at deletion endpoints. Inversion lowers their degree sum by $2a$ from the full vertical squares, with no offset since $o=0$. This forces $Q'\ge2a$, a contradiction (\id{Incident76.impossible}).
+
+\paragraph{Disjoint deletions.}
+They share an addition, so lie on one shore. All of $Q$ lies there. If $a=1$, then $Q'=0$, contradicting Theorem 3 on the other shore. For $a\ge2$, the local cube geometry forces exactly two additions. On the common shore $Q=2$ and there is at least one unit of folded charge there too. The opposite shore requires two more, contradicting $Q'\le2$. We detail the local step next. The proof using the shore congruence is \id{Shortcut76.disjointImpossible}. The single-file proof instead uses \id{Terminal176.impossible} and \id{Terminal276.impossible}.
+
+\newpage
+\section{The local step and a constraint on two columns}
+Orient both deletions from $T$ to $U$, in directions $i,j$ with roots $x,z$. A $TT$ addition on a path must be the arm at its root or the parallel translate. Two shared additions in different paths force $i\ne j$. Indeed, in the parallel case two shared translates force a full transverse square, while a shared arm connects the roots and precludes a shared translate. For nonparallel deletions a shared edge either connects the roots or is an arm for one deletion and a translate for the other. A root connector and a shared translate would reuse a path. Thus the two additions are the $j$ arm at $x$ and the $i$ arm at $z$. The roots differ along a third direction $m$ and a third addition is impossible (\id{Actual76.form}).
+
+Each deleted pair has degree sum nine. The two full squares cost two degrees each at the crossing pairs above $x,z$ under inversion. Their partners have degree at most six. Since $Q'\le2$, both roots must have degree five and both partners degree six. At either crossing pair the folded degrees are four and five (\id{Degree276.measured}). To locate the four, set $y=x^i$, $X=x^k$, $Y=y^k$, where a superscript flips a coordinate. Let $u_v,u'_v$ count incidence in the four directions outside $\{k,i,j,m\}$. With $\beta$ the bit for $XY$,
+\[
+ u_Y+u'_y+u'_Y+\beta(u_X+u'_x)
+ \le(1-\beta)u_y+\beta u'_X+8+4\beta .
+\]
+Lean sums a Boolean inequality for each of the four directions (\id{Terminal276.weigh}). Substituting degrees and the statuses in directions $k,i,j,m$ forces $\beta=1$ and folded degree four at $x$ (\id{Terminal276.info}). The hypotheses of this check come from the two actual deleted edges via \id{Large76.physical}.
+
+\paragraph{A separate restriction for profile $(88,85^7)$.}
+Collapse the 64 squares in axes $h,j$ to sites of $Q_6$. Let $I$ comprise sites missing at least one $h$ edge, $S=|I|$, $\delta=64+S-e_j$ and $L$ the count in all other directions. The counting argument in \id{lp/README.md} gives
+\[
+ 2L\le832+8S+9\delta .
+\]
+Its key step pairs opposite corners of a six-cube square whose two other corners lie in $I$. Across all four edges every one of the four possible $(h,j)$ labels must be missing somewhere. This bounds overlaps of missing labels. Lean checks the local prices and the summation arithmetic in \id{Translate76.bound} and \id{Translate76.gap}. The geometric counting is on paper. Taking $e_h=88,e_j=85$ gives $L=510$, $S=21+\delta$, hence $\delta\ge2$. At least $2S-40\ge6$ pairs are mixed. A unit shift along $j$ changes at least 12 entries.
+
+\newpage
+\section{Computational results and their limits}
+\begin{theorem}[\id{Outside76.exactMax}]
+Fix at least two direction columns of the 679-edge graph in [3], including their absent edges. The maximum over square-free graphs agreeing there is at most 682. It equals 682 precisely when the frozen set is $\{3,7\}$, indexing from bit zero.
+\end{theorem}
+All 247 frozen sets have matching primal witnesses and integer upper certificates. Weight squares that use no frozen missing edge. If their total weight is $s$ and mutable edge $e$ has incident weight $l_e$, at least
+$\lceil(s-\sum_e(l_e-B)_+)/B\rceil$ mutable edges are absent for $B=100000$. Indeed each weighted square needs a missing mutable edge, and subtracting the excess caps every edge contribution by $B$. Lean replays the certificate with compiled evaluation. The 679-edge seed is outside the class of Theorem 1 on every cut [3].
+
+\begin{theorem}[\id{Facet76.three}, conditional]
+Assume the finite inputs of \id{Facet76.three}. In profile $(88,85^7)$ cut on an ordinary axis. Suppose one shore has 51 heavy edges, 247 other internal edges and 38 in a specified ordinary direction. Splitting along that direction, the 13 heavy holes split $6+7$. The five remaining directions total $102+107$, $103+106$ or $104+105$, in order of increasing hole count.
+\end{theorem}
+The new computation rules out $4+9$ and $5+8$. At either split the five-direction counts saturate both prism capacities. The far shore has transverse sheets of sizes 131 and 132. Matching lower bounds on their intersections with the near sheets rule out the 85 required joins. The atlas completeness, prism capacities and CPU/GPU enumeration remain external inputs. The CPU cross-check covers three groups. The full-profile SAT pilot returned UNKNOWN with two solvers. Neither the minimum-direction conjecture nor the general upper bound 682 follows.
+
+\paragraph{Verification.}
+Theorems 1--3 use only \id{propext}, \id{Classical.choice} and \id{Quot.sound}. Theorem 4 also uses \id{Lean.ofReduceBool}. Theorem 5 uses compiled evaluation and retains finite premises. The public upper bound 683 [2] is external. The author used AI assistance for programming, research and exposition.
+
+\small
+[1] M. Minamoto, \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{682-edge construction}, revision 918025d.
+
+[2] Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li, \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}.
+
+[3] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-two-shores-v1/jsp-000102/phase75}{previous sharp bound and repair analysis}, revision 22e3d0a.
+
+[4] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-three-deletions-v1/jsp-000102/phase76}{Lean sources, integer certificates and build records for this paper}.
+\end{document}

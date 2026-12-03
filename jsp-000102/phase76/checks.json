@@ -1,0 +1,93 @@
+[
+ {
+  "group": "test",
+  "command": [
+   "phase66/native.py"
+  ],
+  "script_sha256": "e3b4f5139a03f66afbe271f3ac569dcc8e8d1cec4dc56aadb858ebc16996217e",
+  "exit_code": 0,
+  "wall_s": 9.693,
+  "cpu_s": 8.642,
+  "cumulative_peak_child_kib": 109136,
+  "stdout": "phase53 ledger 2.2867\noriginal 682 0.0283\nnegative controls 0.0811\nA model and all Q3 cases 0.1129\nall character masks and control 0.0861\n448 physical prices 4.5575\nindependent 448 including all eight exceptional axes 1.4353",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase75/witness75.py"
+  ],
+  "script_sha256": "047ee36be9086731ffda99680b411f7542253e754b003baa962e6362961178ca",
+  "exit_code": 0,
+  "wall_s": 0.097,
+  "cpu_s": 0.024,
+  "cumulative_peak_child_kib": 109136,
+  "stdout": "682 original edges, gauge word 0xb03b3e56c1a95e45e61a5454abc4c4ad99b6a15ea1c0b69b2be3a9ca4a565eb6",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase75/plus/audit/positive.py"
+  ],
+  "script_sha256": "fb3fceb1a322ebef1ec11a6b927d2d1af8b286e541a8e554daf6390ebea72579",
+  "exit_code": 0,
+  "wall_s": 0.242,
+  "cpu_s": 0.05,
+  "cumulative_peak_child_kib": 109136,
+  "stdout": "679 45 [3, 3, 3, 3, 3, 3, 4, 4] 9f6e2af0f0f668a2ffa8cf8a8fa427c065e6561db8eb9d5919b98ede8553247a 0.011865969000000004",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase76/outside/check.py"
+  ],
+  "script_sha256": "1e747810627f72fc42f3068015d781381ab03e307a716daa614fbc19d07763f8",
+  "exit_code": 0,
+  "wall_s": 0.274,
+  "cpu_s": 0.165,
+  "cumulative_peak_child_kib": 109136,
+  "stdout": "{'checked': {'rows': [[0, 679, 1], [1, 679, 8], [2, 679, 28], [3, 679, 54], [3, 680, 2], [4, 679, 61], [4, 680, 8], [4, 681, 1], [5, 679, 37], [5, 680, 15], [5, 681, 4], [6, 679, 9], [6, 680, 12], [6, 681, 6], [6, 682, 1]], 'prices': '5a452a9f3a36c3a3c925041afa9ad2e6a9e62519e057098d21b06220e634f3fa', 'columns': [85, 88, 85, 85, 85, 85, 85, 84], 'edits': [32, 45, 292, 297, 300, 302, 384, 385, 386], 'squares': [0, 295, 12, 1485, 0], 'negative': [0, 5]}, 'cpu_s': 0.137878653}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase76/lp/check.py"
+  ],
+  "script_sha256": "754b0fea9d802d1dfa2d37b1c52d2bed78973deb20a501d8f8dc259a35d4f935",
+  "exit_code": 0,
+  "wall_s": 0.339,
+  "cpu_s": 0.243,
+  "cumulative_peak_child_kib": 109136,
+  "stdout": "{\n  \"checked\": {\n    \"phase75/plus/audit/outside.edges\": {\n      \"sha256\": \"240507a4e25b48139d18e43aac1d74ea22390622d891c0b92902c98d01fe8799\",\n      \"edges\": 679,\n      \"squares\": 1792,\n      \"ordered_pairs\": 56,\n      \"min_gap\": 196\n    },\n    \"phase74/walk/A682.edges\": {\n      \"sha256\": \"8f676b86d8272c1481d3ddd795900bb3fb9adc7e998223ec8899752b94937c20\",\n      \"edges\": 682,\n      \"squares\": 1792,\n      \"ordered_pairs\": 56,\n      \"min_gap\": 204\n    },\n    \"phase75/mixed/n5.edges\": {\n      \"sha256\": \"e7b23dd727e13b330c8259573ee75949be430c1b4e5d3e0b6c9337454722056c\",\n      \"edges\": 682,\n      \"squares\": 1792,\n      \"ordered_pairs\": 56,\n      \"min_gap\": 179\n    },\n    \"empty\": {\n      \"edges\": 0,\n      \"squares\": 1792,\n      \"ordered_pairs\": 56,\n      \"min_gap\": 2496\n    },\n    \"even_lower_weight\": {\n      \"edges\": 512,\n      \"squares\": 1792,\n      \"ordered_pairs\": 56,\n      \"min_gap\": 1152\n    }\n  },\n  \"rejected_square\": true,\n  \"cpu_seconds\": 0.218512795\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase76/facet/ledger.py"
+  ],
+  "script_sha256": "e55ed94407499cad2c599d400c4a167a32c78642d8028970ca9b477a0fed91f8",
+  "exit_code": 0,
+  "wall_s": 0.418,
+  "cpu_s": 0.048,
+  "cumulative_peak_child_kib": 109136,
+  "stdout": "4 8787 [241981326720, 5438133, 5288642, 21365599232, 4339439, 2537674, 50572998, 7043827, 144104, 0]\n5 138366 [2849418023040, 55207239, 53763093, 208439069952, 73192261, 43298743, 978695880, 122357956, 2156885, 0]\nCPU, elapsed (s), peak child RSS (KiB) 268.097239523 272.63570478989277 898636",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase76/decision76.py"
+  ],
+  "script_sha256": "ef6b74a9cc08b7b73fa6c8dc2262907acd84f30184192a423f720c279b3eadb1",
+  "exit_code": 0,
+  "wall_s": 0.722,
+  "cpu_s": 0.248,
+  "cumulative_peak_child_kib": 109136,
+  "stdout": "{'twelve_axes': 0, 'variables': 22820, 'clauses': 156219, 'bytes': 3005980, 'sha256': '8c9ce12094a3ffd805808d8dc3ba1e9eb201b7ae15b9077b85db9f1849410a93', 'parent_sha256': '7891b2bb27651162c3f0bda1510b785cb7e22455278dcd48e1106fdbafabff57', 'gate_tests': 1024, 'mixed_pair_floor': 6}",
+  "stderr": ""
+ }
+]

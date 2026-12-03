@@ -1,0 +1,9 @@
+{
+  "cpu_s": 3.859375,
+  "src_sha256": "b8f1cb349a13e6bd2fefea8248ba7f31d4963fc0ec4fd0a907dc58cd74ada613",
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "wall_s": 2.1720479,
+  "output": "'Zero76.noPure' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "peak_bytes_sampled": 359264256,
+  "status": 0
+}

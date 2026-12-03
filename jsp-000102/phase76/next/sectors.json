@@ -1,0 +1,22 @@
+[
+  {
+    "cpu_s": 2.484375,
+    "peak_bytes_sampled": 349921280,
+    "path": "Sectors76.lean",
+    "src_sha256": "55bf69669915a5b39398801fd99ce48a48f5335c9ec4b94d0668b6750b0cc73f",
+    "wall_s": 1.6042738,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "output": "'Sectors76.identity' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sectors76.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Sectors76.entire' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "status": 0
+  },
+  {
+    "cpu_s": 1.171875,
+    "peak_bytes_sampled": 283336704,
+    "path": "Shortcut76.lean",
+    "src_sha256": "6428a37cc442983c799e47a36a9955863597c90f31d4849e961b02553141a8a5",
+    "wall_s": 1.1261865,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "output": "'Shortcut76.disjointImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "status": 0
+  }
+]

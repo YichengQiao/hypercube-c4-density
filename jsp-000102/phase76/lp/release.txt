@@ -1,0 +1,9 @@
+phase76/lp/README.md
+phase76/lp/Translate76.lean
+phase76/lp/check.py
+phase76/lp/check.json
+phase76/lp/lean.json
+phase76/lp/release.txt
+phase74/walk/A682.edges
+phase75/mixed/n5.edges
+phase75/plus/audit/outside.edges

@@ -1,0 +1,9 @@
+{
+  "version": "4.19.0",
+  "cpu_seconds": 2.171875,
+  "wall_seconds": 2.2184144,
+  "peak_sampled_bytes": 287502336,
+  "source_sha256": "9436C2944395C01792FFC061D810DB42C0A255557CB4CDEA0CAE332AACAB2817",
+  "exit_code": 0,
+  "log": "'Translate76.ordinary' depends on axioms: [propext, Quot.sound]\n'Translate76.hole' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Translate76.bound' depends on axioms: [propext, Quot.sound]\n'Translate76.gap' depends on axioms: [propext, Quot.sound]\n"
+}

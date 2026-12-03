@@ -1,0 +1,32 @@
+[
+  {
+    "status": 0,
+    "src_sha256": "86bcc3cf9cf326d1a993f4b818d092795dbc290473500d1e60341a77eb465faf",
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "cpu_s": 1.265625,
+    "path": "Field76.lean",
+    "peak_bytes_sampled": 283918336,
+    "wall_s": 1.1930242,
+    "output": ""
+  },
+  {
+    "status": 0,
+    "src_sha256": "103e643246522d45c925c750e32b2c3e27fbdfcde7bc7fabdfa73c6b44efcc20",
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "cpu_s": 2.203125,
+    "path": "Site76.lean",
+    "peak_bytes_sampled": 326148096,
+    "wall_s": 1.8146749,
+    "output": ""
+  },
+  {
+    "status": 0,
+    "src_sha256": "50e669da02513862cff20aae5f619acc1d02ae15d5fa8db2b80dc4f9de302bc2",
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "cpu_s": 1.375,
+    "path": "Terminal276.lean",
+    "peak_bytes_sampled": 306900992,
+    "wall_s": 1.0514788,
+    "output": "'Terminal276.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  }
+]

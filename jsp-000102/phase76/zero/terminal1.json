@@ -1,0 +1,9 @@
+{
+  "src_sha256": "715393b3b45467f44f97c12897f8fb75ea4429109db8a23baf41a9fcf89cdd5d",
+  "peak_bytes_sampled": 328581120,
+  "output": "'Terminal176.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "status": 0,
+  "wall_s": 5.4011515,
+  "cpu_s": 5.828125
+}

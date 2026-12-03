@@ -1,0 +1,12 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "6682330f7f9064fe26f080b338caf77994258879970dc7b94cbf586adfcf9699",
+  "cpu_s": 44.875,
+  "wall_s": 43.686,
+  "exit_code": 0,
+  "axioms": [
+    "'Sharp76.threeDeletions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Sharp76.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "peak_kib": 1087700
+}

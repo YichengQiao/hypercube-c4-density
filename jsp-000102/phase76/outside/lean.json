@@ -1,0 +1,9 @@
+{
+  "cpu_s": 11.265625,
+  "prices": "5A452A9F3A36C3A3C925041AFA9AD2E6A9E62519E057098D21B06220E634F3FA",
+  "sampled_peak_bytes": 301543424,
+  "exit": 0,
+  "wall_s": 11.3087036,
+  "stdout": "'Outside76.upper' depends on axioms: [propext, Quot.sound]\n'Outside76.exactMax' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n",
+  "src": "2DCF5B76839273D76B48C4DB6414F339BBD4475CC59B28DDCB505BA8E30ABB4E"
+}

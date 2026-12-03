@@ -1,0 +1,17 @@
+phase76/outside/best.edges
+phase76/outside/check.json
+phase76/outside/check.py
+phase76/outside/lean.json
+phase76/outside/make.py
+phase76/outside/Outside76.lean
+phase76/outside/prices.txt
+phase76/outside/probe.py
+phase76/outside/proof.json.gz
+phase76/outside/README.md
+phase76/outside/screen.json
+phase76/outside/screen.py
+phase76/outside/single.json
+phase76/outside/single.py
+phase76/outside/release.txt
+phase75/plus/audit/outside.edges
+phase63/transfer/caps.txt

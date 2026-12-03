@@ -1,0 +1,39 @@
+{
+  "checked": {
+    "phase75/plus/audit/outside.edges": {
+      "sha256": "240507a4e25b48139d18e43aac1d74ea22390622d891c0b92902c98d01fe8799",
+      "edges": 679,
+      "squares": 1792,
+      "ordered_pairs": 56,
+      "min_gap": 196
+    },
+    "phase74/walk/A682.edges": {
+      "sha256": "8f676b86d8272c1481d3ddd795900bb3fb9adc7e998223ec8899752b94937c20",
+      "edges": 682,
+      "squares": 1792,
+      "ordered_pairs": 56,
+      "min_gap": 204
+    },
+    "phase75/mixed/n5.edges": {
+      "sha256": "e7b23dd727e13b330c8259573ee75949be430c1b4e5d3e0b6c9337454722056c",
+      "edges": 682,
+      "squares": 1792,
+      "ordered_pairs": 56,
+      "min_gap": 179
+    },
+    "empty": {
+      "edges": 0,
+      "squares": 1792,
+      "ordered_pairs": 56,
+      "min_gap": 2496
+    },
+    "even_lower_weight": {
+      "edges": 512,
+      "squares": 1792,
+      "ordered_pairs": 56,
+      "min_gap": 1152
+    }
+  },
+  "rejected_square": true,
+  "cpu_seconds": 0.234375
+}

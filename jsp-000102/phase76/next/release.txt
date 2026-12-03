@@ -1,0 +1,4 @@
+README.md
+sectors.json
+Sectors76.lean
+Shortcut76.lean
