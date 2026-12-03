@@ -1,0 +1,56 @@
+{
+  "checked": {
+    "totals": [
+      {
+        "split": 4,
+        "charts": 7545216,
+        "rows_to_field": 1564351,
+        "roles_to_field": 10401159,
+        "first_nodes": 26388566,
+        "retry_rows": 75,
+        "retry_roles": 103,
+        "degree_four": 7409191
+      },
+      {
+        "split": 5,
+        "charts": 7999480,
+        "rows_to_field": 2075260,
+        "roles_to_field": 13282813,
+        "first_nodes": 28541812,
+        "retry_rows": 91,
+        "retry_roles": 102,
+        "degree_four": 7853922
+      },
+      {
+        "split": 6,
+        "charts": 9199210,
+        "rows_to_field": 2294867,
+        "roles_to_field": 14634259,
+        "first_nodes": 25516132,
+        "retry_rows": 22,
+        "retry_roles": 26,
+        "degree_four": 9043209
+      },
+      {
+        "split": 7,
+        "charts": 8686557,
+        "rows_to_field": 2285142,
+        "roles_to_field": 12463805,
+        "first_nodes": 21384801,
+        "retry_rows": 4,
+        "retry_roles": 7,
+        "degree_four": 8585357
+      }
+    ],
+    "recheck": {
+      "control_charts": 33780,
+      "control_words": "be66b6ac84508f88d6023afe078fc9bb96549b01701e7c6187ac47f1120b4e8f",
+      "control_roles": "efc8c0390a7cb7401b28cb59a02fb90c11cf82caf5d875437e624ce606ad243b",
+      "retry_charts": 192,
+      "retry_roles": "8a20b4d446ee6243592678696d5201e1671c5110e3b5507d1ca96e99657ec777",
+      "final_input": "43cb463e067ffae7e9e420f20633f53bddc7ba383cd7f97cfd75a5351f31badd",
+      "final_output": "254ef4a0ce15796a7427384e2f39fbbdfe3d1990a2c74ccebb1365e9d5be2ba1"
+    }
+  },
+  "cpu_s": 29.53599805
+}

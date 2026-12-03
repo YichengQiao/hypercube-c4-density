@@ -1,0 +1,15 @@
+{
+ "checked": {
+  "quota_count": 230,
+  "normalizations": 736,
+  "classes": 302,
+  "gaps": [
+   155,
+   8594,
+   337256
+  ],
+  "source": "69ed412931d630d1e6339f6185de51c682abeadab3a637c003fa46795028d71e",
+  "direct": "d05400a9973d040336dec319915ec1dad5ebf52c18c8f9e60376f2fd2e453aa8"
+ },
+ "cpu": 10.506949492
+}

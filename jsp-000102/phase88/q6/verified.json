@@ -1,0 +1,2032 @@
+{
+ "summary": {
+  "peak_kib": 1919056,
+  "shards": 153,
+  "cpu_ms": 2586884,
+  "steps": 49662431773,
+  "leaves": 97134041,
+  "coherent": 0,
+  "capped": 335,
+  "potential": 0,
+  "arrays": 994923,
+  "labels": 281,
+  "open": 0,
+  "closed_labels": 281
+ },
+ "workers": {
+  "pay": 25,
+  "bands": 90,
+  "turbo": 38
+ },
+ "groups": [
+  {
+   "group": 0,
+   "members": [
+    0,
+    4
+   ],
+   "shards": 1,
+   "cpu_ms": 24618,
+   "steps": 307161788,
+   "leaves": 1012719,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 9303,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 1,
+   "members": [
+    1,
+    5
+   ],
+   "shards": 2,
+   "cpu_ms": 42088,
+   "steps": 1570671262,
+   "leaves": 1552991,
+   "coherent": 0,
+   "capped": 2,
+   "potential": 0,
+   "arrays": 12973,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 2,
+   "members": [
+    2,
+    6
+   ],
+   "shards": 1,
+   "cpu_ms": 3921,
+   "steps": 14075855,
+   "leaves": 1686,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 2204,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 3,
+   "members": [
+    3,
+    7
+   ],
+   "shards": 1,
+   "cpu_ms": 4284,
+   "steps": 26040501,
+   "leaves": 16062,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 4600,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 4,
+   "members": [
+    8,
+    10
+   ],
+   "shards": 1,
+   "cpu_ms": 35416,
+   "steps": 953988775,
+   "leaves": 1814239,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 14750,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 5,
+   "members": [
+    9,
+    11
+   ],
+   "shards": 1,
+   "cpu_ms": 28989,
+   "steps": 633086150,
+   "leaves": 904326,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 14900,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 6,
+   "members": [
+    12,
+    13,
+    14,
+    15,
+    20,
+    21
+   ],
+   "shards": 1,
+   "cpu_ms": 26590,
+   "steps": 671495562,
+   "leaves": 551053,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 15275,
+   "labels": 6,
+   "open": 0,
+   "closed_labels": 6
+  },
+  {
+   "group": 7,
+   "members": [
+    16,
+    17,
+    18,
+    19,
+    22,
+    23
+   ],
+   "shards": 1,
+   "cpu_ms": 64188,
+   "steps": 1296176988,
+   "leaves": 2414973,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 16302,
+   "labels": 6,
+   "open": 0,
+   "closed_labels": 6
+  },
+  {
+   "group": 8,
+   "members": [
+    24,
+    25,
+    36
+   ],
+   "shards": 1,
+   "cpu_ms": 11804,
+   "steps": 88926621,
+   "leaves": 180602,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 6569,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 9,
+   "members": [
+    26,
+    27,
+    37
+   ],
+   "shards": 1,
+   "cpu_ms": 15625,
+   "steps": 181580720,
+   "leaves": 207439,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 7847,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 10,
+   "members": [
+    28,
+    29,
+    38
+   ],
+   "shards": 2,
+   "cpu_ms": 104872,
+   "steps": 1754644135,
+   "leaves": 10199133,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 12473,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 11,
+   "members": [
+    30,
+    31,
+    39
+   ],
+   "shards": 6,
+   "cpu_ms": 106816,
+   "steps": 2368530697,
+   "leaves": 16886138,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 14453,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 12,
+   "members": [
+    32,
+    40
+   ],
+   "shards": 1,
+   "cpu_ms": 9684,
+   "steps": 94119142,
+   "leaves": 5523,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 7252,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 13,
+   "members": [
+    33,
+    41
+   ],
+   "shards": 1,
+   "cpu_ms": 18102,
+   "steps": 331193347,
+   "leaves": 39553,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 9705,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 14,
+   "members": [
+    34,
+    42
+   ],
+   "shards": 1,
+   "cpu_ms": 29864,
+   "steps": 1050849989,
+   "leaves": 379477,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 11219,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 15,
+   "members": [
+    35,
+    43
+   ],
+   "shards": 1,
+   "cpu_ms": 10883,
+   "steps": 142874392,
+   "leaves": 39497,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 7420,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 16,
+   "members": [
+    44,
+    45,
+    46,
+    47,
+    52,
+    53
+   ],
+   "shards": 1,
+   "cpu_ms": 37693,
+   "steps": 854992198,
+   "leaves": 2113981,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 13840,
+   "labels": 6,
+   "open": 0,
+   "closed_labels": 6
+  },
+  {
+   "group": 17,
+   "members": [
+    48,
+    49,
+    50,
+    51,
+    54,
+    55
+   ],
+   "shards": 1,
+   "cpu_ms": 39871,
+   "steps": 510948351,
+   "leaves": 422093,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 13579,
+   "labels": 6,
+   "open": 0,
+   "closed_labels": 6
+  },
+  {
+   "group": 18,
+   "members": [
+    56,
+    57,
+    68
+   ],
+   "shards": 2,
+   "cpu_ms": 72921,
+   "steps": 1382640977,
+   "leaves": 9151171,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 13510,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 19,
+   "members": [
+    58,
+    59,
+    69
+   ],
+   "shards": 5,
+   "cpu_ms": 130624,
+   "steps": 3677238775,
+   "leaves": 16291533,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 16411,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 20,
+   "members": [
+    60,
+    61,
+    70
+   ],
+   "shards": 1,
+   "cpu_ms": 7898,
+   "steps": 57530665,
+   "leaves": 160950,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5065,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 21,
+   "members": [
+    62,
+    63,
+    71
+   ],
+   "shards": 1,
+   "cpu_ms": 17018,
+   "steps": 217095223,
+   "leaves": 398038,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 9319,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 22,
+   "members": [
+    64,
+    72
+   ],
+   "shards": 1,
+   "cpu_ms": 27448,
+   "steps": 576880965,
+   "leaves": 125029,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 10691,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 23,
+   "members": [
+    65,
+    73
+   ],
+   "shards": 1,
+   "cpu_ms": 12865,
+   "steps": 181969786,
+   "leaves": 432086,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 10269,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 24,
+   "members": [
+    66,
+    74
+   ],
+   "shards": 1,
+   "cpu_ms": 15996,
+   "steps": 51329058,
+   "leaves": 3767,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 7037,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 25,
+   "members": [
+    67,
+    75
+   ],
+   "shards": 1,
+   "cpu_ms": 11230,
+   "steps": 118277734,
+   "leaves": 33887,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 9039,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 26,
+   "members": [
+    76,
+    79
+   ],
+   "shards": 1,
+   "cpu_ms": 36188,
+   "steps": 991468011,
+   "leaves": 2619684,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 12360,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 27,
+   "members": [
+    77,
+    80
+   ],
+   "shards": 1,
+   "cpu_ms": 43081,
+   "steps": 967909286,
+   "leaves": 5646265,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 11864,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 28,
+   "members": [
+    78,
+    81
+   ],
+   "shards": 1,
+   "cpu_ms": 20748,
+   "steps": 95519426,
+   "leaves": 3746,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5435,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 29,
+   "members": [
+    82,
+    87
+   ],
+   "shards": 1,
+   "cpu_ms": 12641,
+   "steps": 140186764,
+   "leaves": 334211,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 9957,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 30,
+   "members": [
+    83,
+    84,
+    88
+   ],
+   "shards": 1,
+   "cpu_ms": 15177,
+   "steps": 106019666,
+   "leaves": 29947,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 4794,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 31,
+   "members": [
+    85,
+    89
+   ],
+   "shards": 1,
+   "cpu_ms": 13317,
+   "steps": 123583568,
+   "leaves": 95545,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 8377,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 32,
+   "members": [
+    86,
+    90
+   ],
+   "shards": 1,
+   "cpu_ms": 21775,
+   "steps": 153232005,
+   "leaves": 707288,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 8285,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 33,
+   "members": [
+    91,
+    92,
+    100,
+    101
+   ],
+   "shards": 1,
+   "cpu_ms": 10036,
+   "steps": 62245727,
+   "leaves": 7873,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 8817,
+   "labels": 4,
+   "open": 0,
+   "closed_labels": 4
+  },
+  {
+   "group": 34,
+   "members": [
+    93,
+    102
+   ],
+   "shards": 5,
+   "cpu_ms": 57253,
+   "steps": 1525613678,
+   "leaves": 4999407,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 15047,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 35,
+   "members": [
+    94,
+    103
+   ],
+   "shards": 1,
+   "cpu_ms": 13565,
+   "steps": 182837870,
+   "leaves": 76143,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 9104,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 36,
+   "members": [
+    95,
+    104
+   ],
+   "shards": 1,
+   "cpu_ms": 15250,
+   "steps": 232812592,
+   "leaves": 266791,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 11816,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 37,
+   "members": [
+    96,
+    105
+   ],
+   "shards": 1,
+   "cpu_ms": 8170,
+   "steps": 37735037,
+   "leaves": 2014,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 6780,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 38,
+   "members": [
+    97,
+    106
+   ],
+   "shards": 1,
+   "cpu_ms": 4712,
+   "steps": 25172359,
+   "leaves": 10321,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 6259,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 39,
+   "members": [
+    98,
+    99,
+    107
+   ],
+   "shards": 1,
+   "cpu_ms": 6844,
+   "steps": 15681792,
+   "leaves": 735,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 4238,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 40,
+   "members": [
+    108,
+    112
+   ],
+   "shards": 5,
+   "cpu_ms": 28756,
+   "steps": 866091438,
+   "leaves": 85232,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 15734,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 41,
+   "members": [
+    109,
+    113
+   ],
+   "shards": 1,
+   "cpu_ms": 5341,
+   "steps": 11093322,
+   "leaves": 900,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 4933,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 42,
+   "members": [
+    110,
+    114
+   ],
+   "shards": 1,
+   "cpu_ms": 12756,
+   "steps": 27534994,
+   "leaves": 547,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5472,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 43,
+   "members": [
+    111,
+    115
+   ],
+   "shards": 1,
+   "cpu_ms": 14373,
+   "steps": 13532499,
+   "leaves": 39,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5743,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 44,
+   "members": [
+    116,
+    123
+   ],
+   "shards": 1,
+   "cpu_ms": 20238,
+   "steps": 338313184,
+   "leaves": 32397,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 11343,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 45,
+   "members": [
+    117,
+    124
+   ],
+   "shards": 1,
+   "cpu_ms": 15236,
+   "steps": 83398053,
+   "leaves": 23309,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 6954,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 46,
+   "members": [
+    118,
+    125
+   ],
+   "shards": 1,
+   "cpu_ms": 13486,
+   "steps": 95333281,
+   "leaves": 3482,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 6462,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 47,
+   "members": [
+    119,
+    120,
+    126
+   ],
+   "shards": 1,
+   "cpu_ms": 16991,
+   "steps": 297138479,
+   "leaves": 34318,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 10281,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 48,
+   "members": [
+    121,
+    122,
+    127,
+    128
+   ],
+   "shards": 1,
+   "cpu_ms": 7460,
+   "steps": 34033697,
+   "leaves": 4344,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 7686,
+   "labels": 4,
+   "open": 0,
+   "closed_labels": 4
+  },
+  {
+   "group": 49,
+   "members": [
+    129,
+    133
+   ],
+   "shards": 1,
+   "cpu_ms": 4296,
+   "steps": 9749392,
+   "leaves": 504,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 2224,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 50,
+   "members": [
+    130,
+    134
+   ],
+   "shards": 1,
+   "cpu_ms": 5235,
+   "steps": 48641027,
+   "leaves": 1146,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 2884,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 51,
+   "members": [
+    131,
+    135
+   ],
+   "shards": 5,
+   "cpu_ms": 25197,
+   "steps": 783273005,
+   "leaves": 131803,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 14222,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 52,
+   "members": [
+    132,
+    136
+   ],
+   "shards": 1,
+   "cpu_ms": 24205,
+   "steps": 839817437,
+   "leaves": 450465,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 14890,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 53,
+   "members": [
+    137,
+    144
+   ],
+   "shards": 1,
+   "cpu_ms": 13892,
+   "steps": 192174972,
+   "leaves": 22498,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5929,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 54,
+   "members": [
+    138,
+    145
+   ],
+   "shards": 1,
+   "cpu_ms": 12884,
+   "steps": 163497241,
+   "leaves": 52737,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 9821,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 55,
+   "members": [
+    139,
+    146
+   ],
+   "shards": 1,
+   "cpu_ms": 18650,
+   "steps": 222478006,
+   "leaves": 29410,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 10120,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 56,
+   "members": [
+    140,
+    147
+   ],
+   "shards": 1,
+   "cpu_ms": 28707,
+   "steps": 331379803,
+   "leaves": 67394,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 11913,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 57,
+   "members": [
+    141,
+    148
+   ],
+   "shards": 1,
+   "cpu_ms": 27873,
+   "steps": 852330284,
+   "leaves": 191942,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 12798,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 58,
+   "members": [
+    142,
+    149
+   ],
+   "shards": 5,
+   "cpu_ms": 91567,
+   "steps": 2496776677,
+   "leaves": 335169,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 17062,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 59,
+   "members": [
+    143,
+    150
+   ],
+   "shards": 5,
+   "cpu_ms": 31599,
+   "steps": 976146089,
+   "leaves": 72247,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 15997,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 60,
+   "members": [
+    151,
+    152,
+    153,
+    154
+   ],
+   "shards": 1,
+   "cpu_ms": 21031,
+   "steps": 338184678,
+   "leaves": 714861,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 11315,
+   "labels": 4,
+   "open": 0,
+   "closed_labels": 4
+  },
+  {
+   "group": 61,
+   "members": [
+    155,
+    161
+   ],
+   "shards": 1,
+   "cpu_ms": 13779,
+   "steps": 44138948,
+   "leaves": 3813,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 6130,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 62,
+   "members": [
+    156,
+    162
+   ],
+   "shards": 1,
+   "cpu_ms": 3800,
+   "steps": 7843405,
+   "leaves": 356,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 2004,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 63,
+   "members": [
+    157,
+    158,
+    163
+   ],
+   "shards": 1,
+   "cpu_ms": 4434,
+   "steps": 18979009,
+   "leaves": 1156,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 2652,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 64,
+   "members": [
+    159,
+    164
+   ],
+   "shards": 5,
+   "cpu_ms": 33563,
+   "steps": 1063648410,
+   "leaves": 136097,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 15654,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 65,
+   "members": [
+    160,
+    165
+   ],
+   "shards": 1,
+   "cpu_ms": 41096,
+   "steps": 1002492946,
+   "leaves": 460975,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 15260,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 66,
+   "members": [
+    166,
+    167,
+    168,
+    169,
+    175,
+    176
+   ],
+   "shards": 1,
+   "cpu_ms": 16840,
+   "steps": 274374440,
+   "leaves": 33939,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 10333,
+   "labels": 6,
+   "open": 0,
+   "closed_labels": 6
+  },
+  {
+   "group": 67,
+   "members": [
+    170,
+    177
+   ],
+   "shards": 6,
+   "cpu_ms": 83016,
+   "steps": 2296034384,
+   "leaves": 447204,
+   "coherent": 0,
+   "capped": 332,
+   "potential": 0,
+   "arrays": 18363,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 68,
+   "members": [
+    171,
+    172,
+    173,
+    174,
+    178,
+    179
+   ],
+   "shards": 1,
+   "cpu_ms": 14495,
+   "steps": 217665827,
+   "leaves": 35316,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 10018,
+   "labels": 6,
+   "open": 0,
+   "closed_labels": 6
+  },
+  {
+   "group": 69,
+   "members": [
+    180,
+    182
+   ],
+   "shards": 1,
+   "cpu_ms": 19291,
+   "steps": 333315705,
+   "leaves": 272438,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 9465,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 70,
+   "members": [
+    181,
+    183
+   ],
+   "shards": 1,
+   "cpu_ms": 13800,
+   "steps": 141172741,
+   "leaves": 7275,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 8898,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 71,
+   "members": [
+    184,
+    185,
+    186,
+    187,
+    193,
+    194
+   ],
+   "shards": 1,
+   "cpu_ms": 18194,
+   "steps": 64427996,
+   "leaves": 94491,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 6400,
+   "labels": 6,
+   "open": 0,
+   "closed_labels": 6
+  },
+  {
+   "group": 72,
+   "members": [
+    188,
+    189,
+    190,
+    191,
+    195,
+    196
+   ],
+   "shards": 1,
+   "cpu_ms": 13853,
+   "steps": 128036710,
+   "leaves": 549800,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 9102,
+   "labels": 6,
+   "open": 0,
+   "closed_labels": 6
+  },
+  {
+   "group": 73,
+   "members": [
+    192,
+    197
+   ],
+   "shards": 1,
+   "cpu_ms": 16962,
+   "steps": 253379796,
+   "leaves": 66825,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 8341,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 74,
+   "members": [
+    198,
+    208
+   ],
+   "shards": 1,
+   "cpu_ms": 13282,
+   "steps": 118428671,
+   "leaves": 253113,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5132,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 75,
+   "members": [
+    199,
+    209
+   ],
+   "shards": 1,
+   "cpu_ms": 26589,
+   "steps": 502237883,
+   "leaves": 333984,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 11857,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 76,
+   "members": [
+    200,
+    201,
+    202,
+    203,
+    210,
+    211
+   ],
+   "shards": 1,
+   "cpu_ms": 10110,
+   "steps": 35956566,
+   "leaves": 82977,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5419,
+   "labels": 6,
+   "open": 0,
+   "closed_labels": 6
+  },
+  {
+   "group": 77,
+   "members": [
+    204,
+    205,
+    206,
+    207,
+    212,
+    213
+   ],
+   "shards": 1,
+   "cpu_ms": 12547,
+   "steps": 104821871,
+   "leaves": 408821,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 7164,
+   "labels": 6,
+   "open": 0,
+   "closed_labels": 6
+  },
+  {
+   "group": 78,
+   "members": [
+    214,
+    215,
+    216,
+    224
+   ],
+   "shards": 1,
+   "cpu_ms": 12579,
+   "steps": 102953040,
+   "leaves": 410886,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 6995,
+   "labels": 4,
+   "open": 0,
+   "closed_labels": 4
+  },
+  {
+   "group": 79,
+   "members": [
+    217,
+    218,
+    219,
+    225
+   ],
+   "shards": 1,
+   "cpu_ms": 9679,
+   "steps": 38008043,
+   "leaves": 82564,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5917,
+   "labels": 4,
+   "open": 0,
+   "closed_labels": 4
+  },
+  {
+   "group": 80,
+   "members": [
+    220,
+    226
+   ],
+   "shards": 1,
+   "cpu_ms": 38117,
+   "steps": 770349148,
+   "leaves": 194158,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 9646,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 81,
+   "members": [
+    221,
+    227
+   ],
+   "shards": 5,
+   "cpu_ms": 69203,
+   "steps": 2566901542,
+   "leaves": 2359268,
+   "coherent": 0,
+   "capped": 1,
+   "potential": 0,
+   "arrays": 12836,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 82,
+   "members": [
+    222,
+    228
+   ],
+   "shards": 1,
+   "cpu_ms": 14643,
+   "steps": 127052986,
+   "leaves": 218638,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 8056,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 83,
+   "members": [
+    223,
+    229
+   ],
+   "shards": 1,
+   "cpu_ms": 21795,
+   "steps": 487989382,
+   "leaves": 319526,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 11514,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 84,
+   "members": [
+    230,
+    231,
+    238
+   ],
+   "shards": 1,
+   "cpu_ms": 13148,
+   "steps": 42918745,
+   "leaves": 4593,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5637,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 85,
+   "members": [
+    232,
+    233,
+    239
+   ],
+   "shards": 1,
+   "cpu_ms": 16420,
+   "steps": 218311034,
+   "leaves": 109002,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 12175,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 86,
+   "members": [
+    234,
+    240
+   ],
+   "shards": 1,
+   "cpu_ms": 17001,
+   "steps": 141167210,
+   "leaves": 52916,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 4803,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 87,
+   "members": [
+    235,
+    241
+   ],
+   "shards": 1,
+   "cpu_ms": 18882,
+   "steps": 413951644,
+   "leaves": 227437,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 8931,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 88,
+   "members": [
+    236,
+    242
+   ],
+   "shards": 1,
+   "cpu_ms": 10114,
+   "steps": 112685800,
+   "leaves": 9443,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 6700,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 89,
+   "members": [
+    237,
+    243
+   ],
+   "shards": 1,
+   "cpu_ms": 9536,
+   "steps": 88176247,
+   "leaves": 26268,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 6812,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 90,
+   "members": [
+    244,
+    253
+   ],
+   "shards": 1,
+   "cpu_ms": 13681,
+   "steps": 91987677,
+   "leaves": 65962,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5378,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 91,
+   "members": [
+    245,
+    254
+   ],
+   "shards": 1,
+   "cpu_ms": 13592,
+   "steps": 125446911,
+   "leaves": 32446,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 2418,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 92,
+   "members": [
+    246,
+    255
+   ],
+   "shards": 1,
+   "cpu_ms": 30906,
+   "steps": 571985868,
+   "leaves": 208141,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 14179,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 93,
+   "members": [
+    247,
+    256
+   ],
+   "shards": 1,
+   "cpu_ms": 11722,
+   "steps": 132710145,
+   "leaves": 31537,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 8545,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 94,
+   "members": [
+    248,
+    257
+   ],
+   "shards": 1,
+   "cpu_ms": 19660,
+   "steps": 242231241,
+   "leaves": 835312,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5700,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 95,
+   "members": [
+    249,
+    258
+   ],
+   "shards": 1,
+   "cpu_ms": 15666,
+   "steps": 248663692,
+   "leaves": 589643,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 7694,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 96,
+   "members": [
+    250,
+    259
+   ],
+   "shards": 1,
+   "cpu_ms": 7609,
+   "steps": 94335600,
+   "leaves": 31391,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 7545,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 97,
+   "members": [
+    251,
+    260
+   ],
+   "shards": 1,
+   "cpu_ms": 28013,
+   "steps": 627272551,
+   "leaves": 522470,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 7676,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 98,
+   "members": [
+    252,
+    261
+   ],
+   "shards": 1,
+   "cpu_ms": 12253,
+   "steps": 166535679,
+   "leaves": 119355,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 4146,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 99,
+   "members": [
+    262,
+    272
+   ],
+   "shards": 1,
+   "cpu_ms": 20475,
+   "steps": 230090048,
+   "leaves": 98408,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 8538,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 100,
+   "members": [
+    263,
+    273
+   ],
+   "shards": 1,
+   "cpu_ms": 32085,
+   "steps": 552782230,
+   "leaves": 1449131,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 12164,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 101,
+   "members": [
+    264,
+    265,
+    274
+   ],
+   "shards": 1,
+   "cpu_ms": 33889,
+   "steps": 940355516,
+   "leaves": 1771617,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 11154,
+   "labels": 3,
+   "open": 0,
+   "closed_labels": 3
+  },
+  {
+   "group": 102,
+   "members": [
+    266,
+    275
+   ],
+   "shards": 1,
+   "cpu_ms": 15176,
+   "steps": 194570864,
+   "leaves": 111796,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 10204,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 103,
+   "members": [
+    267,
+    276
+   ],
+   "shards": 1,
+   "cpu_ms": 17892,
+   "steps": 184928255,
+   "leaves": 143181,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 5249,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 104,
+   "members": [
+    268,
+    277
+   ],
+   "shards": 1,
+   "cpu_ms": 24943,
+   "steps": 330600470,
+   "leaves": 272736,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 10804,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 105,
+   "members": [
+    269,
+    278
+   ],
+   "shards": 1,
+   "cpu_ms": 25144,
+   "steps": 193770347,
+   "leaves": 999855,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 6903,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 106,
+   "members": [
+    270,
+    279
+   ],
+   "shards": 1,
+   "cpu_ms": 15455,
+   "steps": 131465835,
+   "leaves": 70318,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 7360,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  },
+  {
+   "group": 107,
+   "members": [
+    271,
+    280
+   ],
+   "shards": 1,
+   "cpu_ms": 12117,
+   "steps": 90023720,
+   "leaves": 184803,
+   "coherent": 0,
+   "capped": 0,
+   "potential": 0,
+   "arrays": 4131,
+   "labels": 2,
+   "open": 0,
+   "closed_labels": 2
+  }
+ ]
+}

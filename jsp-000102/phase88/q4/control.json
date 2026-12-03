@@ -1,0 +1,25 @@
+{
+ "checked": {
+  "sheets": 158,
+  "facets": 184,
+  "components": 79,
+  "squares": 672,
+  "scalar": "cd75e1413f747ecd037ef15035e0957b6e9fb8a7fa7fba3b5eda2c288669ba4f",
+  "component": 73,
+  "arrays": 2083,
+  "output": "d2f15a3a19b9e52e583c210a2e7e898c6a7e7e97bcf1b297cf60223987500524",
+  "without_tightening": {
+   "component": 5,
+   "arrays": 281,
+   "bank": [
+    "0 59669",
+    "1 0",
+    "path 176 171 8 4666386",
+    "2 3330896"
+   ],
+   "output": "35ac527dd48cef293f538e9df0343cfdbf2a47868f02ed0b8a604225bcf4a366"
+  }
+ },
+ "cpu": 37.16859091999999,
+ "peak_kib": 362984
+}

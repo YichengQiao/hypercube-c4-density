@@ -1,0 +1,126 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=26mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Two facet exclusions in the eight-cube and a sharp bound for parallel edge additions}}
+\newtheorem{thm}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{3em}
+\linespread{1.10}
+\title{Excluding the $(38,40,41,41,42,44,51)$ and\\
+ $(38,40,41,42,42,43,51)$ facets of $(88,85^7)$\\
+ and bounding parallel additions in the eight-cube}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In profile $(88,85^7)$ of a four-cycle-free eight-cube graph, we exclude the facet distributions $(38,40,41,41,42,44,51)$ and $(38,40,41,42,42,43,51)$ perpendicular to an ordinary axis. Independently of profile, at 683 edges and 57 squares of even occupancy, every direction must participate in at least nine such squares. These results use finite computations. We also give a mathematical proof of a sharp bound of 680 edges for a configuration of four parallel additions to an all-odd 682-edge graph with at most seven deletions. This bound and two independently checked refutations exclude 61 even squares for any 683-edge target obtained from such a source by seven deletions and eight additions.
+\end{abstract}
+\section{Direction counts}
+Each of the 1,024 edges of $Q_8$ changes one bit. A four-cycle flips each bit an even number of times, and consecutive flips must differ. Its flips therefore alternate between two bits, giving a coordinate square. There are $\binom82 2^6=1,792$ such squares. Call a subgraph \emph{free} if it contains no full square. Deletion preserves freedom, so the threshold of 683 may be tested at equality. The published bounds are 682 and 683 [1].
+
+If a free 683-edge graph has at least 85 edges in every direction, the three edges beyond $8\cdot85$ give the sorted profiles $(88,85^7)$, $(87,86,85^6)$ and $(86^3,85^5)$ by \id{Q8Directions.\allowbreak counterexample\_profile}. The first profile is A. Call the seven axes of size 85 ordinary.
+
+\begin{thm}[Computer-assisted, \id{Atlas88.forbidden}, \id{Split88.two}]
+In profile A neither facet of an ordinary cut can have either distribution in the title, with 51 on the distinguished axis. If a 297-edge facet has 51 distinguished edges and ordinary counts including 38 and 40, its remaining counts must be $(40,42,42,44)$ or $(42,42,42,42)$ up to permutation.
+\end{thm}
+\newpage
+\section{Facet enumeration}
+For a fixed pair of opposite free facets, the possible join sites form an independent set in the intersection of their two edge sets. Since this intersection is bipartite, at least 85 joins are possible exactly when its matching number is at most 43. We prove a lower bound of 44 on that number. Examples with 76 joins exist for both pairs of distributions. They need not attain the best possible count.
+
+Each fixed 297-edge distribution determines the aligned 301-edge distribution on the other side. Its 37 distinguished edges connect two free six-cubes of total size 264. Both attain 132 by the earlier six-dimensional bound. Use the phase-84 census of those pairs and all sets of 37 joins [2]. Apply a common isometry to both facets and all sites, fixing a representative only on the 301-edge side. We retain every relative placement on the 297-edge side.
+
+Partition the 301-edge labels into components by linking masks differing on at most two edge slots for the first distribution and four for the second. The intersection of a group is a subgraph of each member. The other facet and the joins are unchanged when projecting to this subgraph. \id{Atlas88.transfer} verifies this statement on physical edges. A matching on the smaller intersection still gives a valid lower bound on the number of omissions among the joins.
+
+Cut the 297-edge side along the axes with counts 38 and 40. By the earlier chamber bounds each of the four resulting five-cubes has $2$ to $4$ missing distinguished edges and at most $36+2h$ ordinary edges if $h$ are missing. The 13 holes give capacity 170. The ordinary count needed is 168. The four chamber deficits therefore sum to two.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Other ordinary counts & Opposite labels & Groups & Group--quota tests\\
+\midrule
+$41,41,42,44$ & 184 & 79 & 375,257\\
+$41,42,42,43$ & 281 & 108 & 994,923\\
+\bottomrule
+\end{tabular}
+\end{center}
+Enumerate placements of the chamber graphs by deficit. Use the sum of their matching bounds and the matching constraints on adjacent chambers to discard impossible placements. Where a scalar lower bound from member labels exceeds a common matching size we do not infer compulsory sites from that matching. In the second distribution the common prices are recomputed directly. A truncated bound can only keep extra candidates. For each surviving placement branch over all ways to omit an edge in a forbidden rectangle. No combination survives, including the 335 initially capped decisions rechecked separately. The earlier bounds and exclusions [2] now leave just the two indicated quadruples summing to 168.
+\newpage
+\section{Seven even squares through a direction}
+Write $D$ for the number of squares with even occupancy, $v_i$ for the number using direction $i$ and $T$ for the minimum number of toggles that make every square odd.
+\begin{thm}[Computer-assisted, \id{Seven88.nine}]
+For a free graph of size 683 with $D=57$, we have $T=15$ and $\min_i v_i\in\{9,11,13\}$.
+\end{thm}
+The earlier bound [2] also allowed seven. Suppose $v_i=7$ is minimal. Choose a closest repair minimizing the number $z$ of edits in direction $i$. A shore repair of size $s$ gives a whole repair of size at most $2s+7$ by copying [2]. If $z>0$ this bound is strict as a bound on the optimum, since equality gives a closest repair with $z=0$. The two shores need at least four edits each, or at least five when $z>0$.
+
+If $z=0$, the two lists share four slots, since their symmetric difference has size seven. The four possibilities for the smaller list are $4,5,6,7$ by \id{Seven88.cover}. In the nested case we choose four slots from eleven. The other cases have one, two or three additional slots on the smaller side. We enumerate their locations or align the two lists using two shared edges. The motion chosen for the streamed list is applied simultaneously to the other one. Transfers to smaller splits are made only under the hypotheses of the corresponding earlier test.
+
+For $z>0$, if $Z$ is the set of vertical sites, the crossing defects are the symmetric difference of the horizontal lists and $\partial Z$. Thus $7z-2|E(Z)|\le22-z$. As $z\le5$, the bipartite bound $|E(Z)|\le\lfloor z^2/4\rfloor$ excludes $z\ge4$. A vertex star switch bounds the horizontal edit degree at a site of $Z$ by two. Use the placement procedure of phase 84 with the new horizontal total of 50 defects.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule
+Case & Retained charts & Roles sent to final test\\
+\midrule
+Four flat splits & 33,430,463 & 50,782,036\\
+One vertical edit & 6,239,093 & 22,301,894\\
+Two or three vertical edits & 195,310 & 3,577,654\\
+\bottomrule
+\end{tabular}
+\end{center}
+Only complete transformed square lists are identified. Chart counts can include repetitions. All cases must obey the joint source and union degree budgets of [2]. Splitting the deletion mask into two parts bounds the possible full squares by a sum of two parity counts and a fixed term, by \id{Parity88.admissible}. Propagation rejects the surviving roles, including all 245 that needed a deeper test.
+\newpage
+\section{A sharp local obstruction}
+For a vertex $x$ write $x+j$ for flipping coordinate $j$. The \emph{spokes} of an edge $xy$ in direction $j$ join $x,y$ to $x+j,y+j$ respectively.
+\begin{thm}[Mathematical proof, \id{Upper88.sharp}, \id{Witness88.attained}]
+Let $H$ have 682 edges and odd occupancy on every square. Let $G$ be free, $M=H\setminus G$, $A=G\setminus H$ and $|M|\le7$. Suppose some $e=xy\in M$ has four parallel translates $a_j=(x+j,y+j)\in A$ for $j$ in a set $J$ of four directions, with both $j$-spokes of $e$ in $H$. Then $|M|=7$, $|A|\le5$, and $|G|\le680$. Equality is attained.
+\end{thm}
+\noindent\textit{Proof.}
+Let $S$ be the signed adjacency matrix of the cube, with $+1$ on $H$ and $-1$ elsewhere on cube edges. Each square has sign product $-1$, so the two walks between vertices at distance two cancel. Thus $S^2=8I$. Put $d=d_H$ and $w=d-5$. Since $S\mathbf1=2\mathbf1+2w$,
+\[
+ (S+2I)w=2\mathbf1.
+\]
+On either bipartition shore $P$, $\sum_P(2d-8)^2=8\cdot128$ by applying $S$ to the indicator of the other shore. Also $\sum_P d=682$. Hence $\sum_P(d-5)(d-6)/2=1$. There is one exception of degree 4 or 7 per shore. All other degrees are 5 or 6.
+
+A missing edge $uv$ of $H$ has $d(u)+d(v)-7+n$ squares with the other three edges present, where $n$ counts transverse directions with both spokes absent. Indeed both spokes being present forces the opposite edge by oddness. Call such triples blockers. For an addition, each blocker must contain a deletion. Distinct blockers of one addition are edge-disjoint.
+
+Let $i$ be the axis of $e$, and $K$ the other three axes outside $J\cup\{i\}$. The sum of degrees at the eight endpoints of the $a_j$ is at least 38. Eight incidences point back to $x,y$. For each pair in $J$ at each of $x,y$ the two selected spokes imply exactly one of the other two edges, contributing 12 incidences in total. The twelve cells $(j,t)\in J\times K$ therefore contain at least 18 selected spokes of $a_j$. At least six cells have both spokes. Each then gives a blocker of $a_j$, and the triples are disjoint. Different rows lie in disjoint slabs indexed by the $J$-bits, and different columns in a row give disjoint triples.
+
+Exactly six cells are double, every cell is nonempty and each double receives one deletion. Together with $e$ these exhaust $M$. Both shore exceptions are of degree four among the eight endpoints, and the other six endpoints have degree five. Write $\epsilon_j$ for the number of exceptions in row $j$.
+\newpage
+No pair of spokes of $a_j$ in another direction of $J$ can both be selected. Its blocker would contain none of the seven deletions. Since 12 incidences are contributed internally, each such pair contains exactly one. Row $j$ has precisely $2-\epsilon_j$ double cells. At either center vertex, say $x$, the degree must be six. If it were five, the $K$-spokes would all be absent. The four $J$-neighbours contribute $-1$ to $(Sw)_x$, the partner $y$ at most one and the other neighbours nonpositive terms. This contradicts $(Sw)_x=2$.
+
+Consider any additional edge $f\in A\setminus\{a_j\}$. Project vertices to their four $J$-bits, taking the centers at zero. The six peripheral deletions are in the four slabs of projection weight one. No deletion is in a direction of $J$.
+
+\begin{itemize}
+\item If $f$ changes a $J$-bit, a deletion on a square through it must touch an endpoint. It cannot be $e$ since the center spokes in $J$ belong to $H$. At most one endpoint is in row $j$, giving at most $2-\epsilon_j$ deletions against at least $3-\epsilon_j$ needed. With neither endpoint in such a row no blocker can be paid.
+\item Otherwise $f$ lies in a single slab. At weight one the same bound applies, as the only edge there on a square with $e$ is the prescribed $a_j$. At weight two or more there are at most two parallel translates one step away in weight-one slabs, with at least three deletions required.
+\end{itemize}
+Hence $f$ is central. The only way a peripheral deletion can block it is as its parallel translate. Each such deletion pays at most one central edge. Since at least three blockers are required, $f$ must be one of the other three edges on the center square in some $t\in K$.
+
+In fact both center $t$-spokes must be absent from $H$. For a parallel $f$, oddness says the two spokes agree. If both are present, every double cell in column $t$ forces both $j$-spokes of $f$ absent by oddness. No peripheral deletion can then pay a blocker. For a lateral $f=(y,y+t)$ suppose instead $(x,x+t)$ is present. Vertex $x+t$ has degree at least five, so has some selected $j$-spoke. Oddness forces the $t$-spoke at $x+j$ absent. The cell is nonempty, so the $t$-spoke at $y+j$ is present. Oddness at $y$ forces the $j$-spoke at $y+t$ present. This gives a blocker of $f$ in a cell with no deletion.
+
+Thus $e$ pays no blocker of $f$. A parallel $f$ has $n\ge1$, and a lateral $f$ has a degree-six center endpoint. Either needs at least four peripheral deletions, so at most one extra edge is possible. In the explicit witness [3] all changes are parallel to axis zero. The added edges have lower endpoints $2,4,8,16,32$ and the deleted ones $0,34,36,40,48,72,144$. A direct Lean scan verifies equality. \hfill$\square$
+\newpage
+\section{Seven deletions and eight additions}
+\begin{thm}[Computer-assisted, \id{Tiers88.optimal}]
+If a free graph with 683 edges is obtained from an all-odd 682-edge graph by seven deletions and eight additions, it has 57 or 59 even squares.
+\end{thm}
+The earlier bounds give odd $D\ge57$ and, with $U=H\cup G$,
+\[
+ D+2\big(22+Q(U)+O(U)+C(A)\big)\le105.
+\]
+Here $Q$ is the total degree charge used above, $O$ counts opposite pairs alone on a square, and $C$ sums half the number of additions per square rounded down. Thus $D\le61$. At equality these three charges vanish. The union has 22 full squares by wedge counting. Each meets a deletion, so some deletion meets at least four. Each of those squares has exactly one addition. At most one addition touches either endpoint of the deletion.
+
+There are three arrangements up to simultaneous relabelling, with two, three or four parallel additions. Theorem 3 excludes four. For two and three, [3] gives the normalized spin and edge clauses, the justification of the additional restrictions and two DRAT certificates. The latter case uses the former. An independent C checker verifies the refutations. No other count of deletions is covered by this argument.
+
+\section{Evidence and limits}
+The cited Lean names for Theorems 1, 2 and 4 take explicit external test inputs. They neither certify the completeness of the inherited atlases nor perform the large native searches. For Theorem 3, \id{Signed88.field} and \id{Signed88.both} give the signed degree argument. \id{Four88.radial}, \id{Budget88.reach} and \id{NoSpoke88.physical} give the counting and local geometry. The paper supplies the reduction from arbitrary graphs to the normalized inputs of \id{Upper88.sharp}. The witness \id{Witness88.attained} has no computational premise.
+
+The two facet sweeps took about 1,657 and 2,587 CPU seconds. The repair tests and their specified geometry checks took about 4,473 seconds. The archive records further costs separately. All nine bounded tests of profile A or slices thereof returned UNKNOWN. Neither type of facet need occur, and no global upper bound of 682 follows. The public bound of 683 is external to our Lean code.
+
+\small
+\noindent [1] \href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2}, \href{https://github.com/lisresearchgroup/math-rsi/tree/v6/plugins/hypercube-extremal/archive/q8-683}{author archive}, \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{prior 682-edge witness}.\\{}
+[2] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-two-facets-v1/jsp-000102}{computational bounds and atlases through phase 87}.\\{}
+[3] \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-parallel-bound-v1/jsp-000102/phase88}{This paper's code, graphs, certificates and Lean 4.19.0 build logs}.
+\end{document}

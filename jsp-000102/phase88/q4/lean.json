@@ -1,0 +1,16 @@
+{
+  "checked": {
+    "sha256": {
+      "Rect85.lean": "0df2f393d3858aa43ad695fd87c0d3f8c88af7811c136e5f14fed2cf640d5c84",
+      "Price87.lean": "1374c07f3861466e222e7016c335e1aec5a3da50e2ba639d686da5453571a5aa",
+      "Path88.lean": "169fc378c7604f5c223c0e4089282d31ad0f53477ed01fcc87c0fcb55c5c90a3"
+    },
+    "axioms": [
+      "'Path88.obstruction' depends on axioms: [propext, Quot.sound]",
+      "'Path88.strict' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Path88.suffix' depends on axioms: [propext, Quot.sound]"
+    ]
+  },
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "wall": 5.289699500019196
+}

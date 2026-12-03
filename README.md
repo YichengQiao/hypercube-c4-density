@@ -3,6 +3,8 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
+**A sharp bound for four parallel additions and two exclusions in profile A.** A mathematical argument bounds a specified exchange from an all-odd 682-edge graph by 680 edges. Lean verifies the equality witness. Two further facet distributions are excluded. At 57 even squares the least directional incidence is now at least nine. The eight-cube decision remains open. [Paper](jsp-000102/phase88/paper.pdf) · [Proofs and replay](jsp-000102/phase88/)
+
 **Two further facet distributions excluded in profile A.** Neither (38,40,40,41,43,44,51) nor (38,40,40,42,43,43,51) occurs on an ordinary cut, with 51 on the distinguished axis. In any 683-edge graph with 57 even squares, each axis participates in at least seven. These results use native computations and conditional Lean reductions. The full profile and the extremal value remain open. [Paper](jsp-000102/phase87/paper.pdf) · [Source and replay](jsp-000102/phase87/)
 
 **An entire facet distribution excluded in profile A.** The 77 opposite classes for near counts (38,40,41,41,43,43,51) are exhausted. For any free pair with these complementary quotas at most 84 sites can be joined. Independently, a C₄-free graph with exactly 57 even squares and distance at least 17 from all-odd labellings has at most 681 edges. Both exclusions use native computations outside the Lean kernel. Profile A and the exact maximum remain open. [Paper](jsp-000102/phase86/paper.pdf) · [Reproduction and audit](jsp-000102/phase86/)

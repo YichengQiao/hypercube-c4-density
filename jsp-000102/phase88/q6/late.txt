@@ -1,0 +1,4 @@
+chambers 230 prior Counter({1: 24564, 2: 7824}) eligible Counter({1: 19236, 2: 6296})
+control [3.04847, 2.10796] status Counter({0: 2}) 2 of 2 nodes 176541568 cpu 5.174092978 rss 360200
+control [3.5773, 1.04387] status Counter({0: 1}) 1 of 1 nodes 85526189 cpu 4.64571595 rss 360200
+CPU 15.186784319

@@ -1,0 +1,758 @@
+[
+ {
+  "group": 0,
+  "maxslack": 5,
+  "n": 9303,
+  "weight": 202203,
+  "gap2": 1550
+ },
+ {
+  "group": 1,
+  "maxslack": 6,
+  "n": 12973,
+  "weight": 824925,
+  "gap2": 2269
+ },
+ {
+  "group": 2,
+  "maxslack": 3,
+  "n": 2204,
+  "weight": 11120,
+  "gap2": 336
+ },
+ {
+  "group": 3,
+  "maxslack": 4,
+  "n": 4600,
+  "weight": 30168,
+  "gap2": 625
+ },
+ {
+  "group": 4,
+  "maxslack": 5,
+  "n": 14750,
+  "weight": 637602,
+  "gap2": 2564
+ },
+ {
+  "group": 5,
+  "maxslack": 5,
+  "n": 14900,
+  "weight": 511912,
+  "gap2": 2686
+ },
+ {
+  "group": 6,
+  "maxslack": 5,
+  "n": 15275,
+  "weight": 578915,
+  "gap2": 2713
+ },
+ {
+  "group": 7,
+  "maxslack": 5,
+  "n": 16302,
+  "weight": 920166,
+  "gap2": 3027
+ },
+ {
+  "group": 8,
+  "maxslack": 5,
+  "n": 6569,
+  "weight": 98661,
+  "gap2": 1071
+ },
+ {
+  "group": 9,
+  "maxslack": 4,
+  "n": 7847,
+  "weight": 105287,
+  "gap2": 1205
+ },
+ {
+  "group": 10,
+  "maxslack": 6,
+  "n": 12473,
+  "weight": 953269,
+  "gap2": 2207
+ },
+ {
+  "group": 11,
+  "maxslack": 6,
+  "n": 14453,
+  "weight": 1304697,
+  "gap2": 2684
+ },
+ {
+  "group": 12,
+  "maxslack": 4,
+  "n": 7252,
+  "weight": 115772,
+  "gap2": 1078
+ },
+ {
+  "group": 13,
+  "maxslack": 5,
+  "n": 9705,
+  "weight": 227005,
+  "gap2": 1587
+ },
+ {
+  "group": 14,
+  "maxslack": 6,
+  "n": 11219,
+  "weight": 722451,
+  "gap2": 1861
+ },
+ {
+  "group": 15,
+  "maxslack": 5,
+  "n": 7420,
+  "weight": 182232,
+  "gap2": 1074
+ },
+ {
+  "group": 16,
+  "maxslack": 5,
+  "n": 13840,
+  "weight": 538268,
+  "gap2": 2530
+ },
+ {
+  "group": 17,
+  "maxslack": 6,
+  "n": 13579,
+  "weight": 431743,
+  "gap2": 2349
+ },
+ {
+  "group": 18,
+  "maxslack": 6,
+  "n": 13510,
+  "weight": 1059246,
+  "gap2": 2361
+ },
+ {
+  "group": 19,
+  "maxslack": 7,
+  "n": 16411,
+  "weight": 4538075,
+  "gap2": 3126
+ },
+ {
+  "group": 20,
+  "maxslack": 4,
+  "n": 5065,
+  "weight": 38945,
+  "gap2": 852
+ },
+ {
+  "group": 21,
+  "maxslack": 4,
+  "n": 9319,
+  "weight": 136391,
+  "gap2": 1451
+ },
+ {
+  "group": 22,
+  "maxslack": 6,
+  "n": 10691,
+  "weight": 442659,
+  "gap2": 1713
+ },
+ {
+  "group": 23,
+  "maxslack": 5,
+  "n": 10269,
+  "weight": 229913,
+  "gap2": 1739
+ },
+ {
+  "group": 24,
+  "maxslack": 4,
+  "n": 7037,
+  "weight": 71469,
+  "gap2": 1165
+ },
+ {
+  "group": 25,
+  "maxslack": 4,
+  "n": 9039,
+  "weight": 173079,
+  "gap2": 1480
+ },
+ {
+  "group": 26,
+  "maxslack": 6,
+  "n": 12360,
+  "weight": 645276,
+  "gap2": 2128
+ },
+ {
+  "group": 27,
+  "maxslack": 6,
+  "n": 11864,
+  "weight": 807936,
+  "gap2": 2108
+ },
+ {
+  "group": 28,
+  "maxslack": 5,
+  "n": 5435,
+  "weight": 71991,
+  "gap2": 855
+ },
+ {
+  "group": 29,
+  "maxslack": 5,
+  "n": 9957,
+  "weight": 251485,
+  "gap2": 1612
+ },
+ {
+  "group": 30,
+  "maxslack": 5,
+  "n": 4794,
+  "weight": 70826,
+  "gap2": 834
+ },
+ {
+  "group": 31,
+  "maxslack": 4,
+  "n": 8377,
+  "weight": 96605,
+  "gap2": 1406
+ },
+ {
+  "group": 32,
+  "maxslack": 4,
+  "n": 8285,
+  "weight": 146697,
+  "gap2": 1461
+ },
+ {
+  "group": 33,
+  "maxslack": 4,
+  "n": 8817,
+  "weight": 74893,
+  "gap2": 1441
+ },
+ {
+  "group": 34,
+  "maxslack": 6,
+  "n": 15047,
+  "weight": 1346971,
+  "gap2": 2774
+ },
+ {
+  "group": 35,
+  "maxslack": 4,
+  "n": 9104,
+  "weight": 172716,
+  "gap2": 1539
+ },
+ {
+  "group": 36,
+  "maxslack": 5,
+  "n": 11816,
+  "weight": 324272,
+  "gap2": 1960
+ },
+ {
+  "group": 37,
+  "maxslack": 3,
+  "n": 6780,
+  "weight": 48044,
+  "gap2": 1098
+ },
+ {
+  "group": 38,
+  "maxslack": 4,
+  "n": 6259,
+  "weight": 39999,
+  "gap2": 994
+ },
+ {
+  "group": 39,
+  "maxslack": 4,
+  "n": 4238,
+  "weight": 31318,
+  "gap2": 586
+ },
+ {
+  "group": 40,
+  "maxslack": 6,
+  "n": 15734,
+  "weight": 1428298,
+  "gap2": 2752
+ },
+ {
+  "group": 41,
+  "maxslack": 4,
+  "n": 4933,
+  "weight": 33121,
+  "gap2": 728
+ },
+ {
+  "group": 42,
+  "maxslack": 5,
+  "n": 5472,
+  "weight": 57580,
+  "gap2": 743
+ },
+ {
+  "group": 43,
+  "maxslack": 4,
+  "n": 5743,
+  "weight": 61335,
+  "gap2": 789
+ },
+ {
+  "group": 44,
+  "maxslack": 6,
+  "n": 11343,
+  "weight": 543071,
+  "gap2": 1981
+ },
+ {
+  "group": 45,
+  "maxslack": 4,
+  "n": 6954,
+  "weight": 93102,
+  "gap2": 1100
+ },
+ {
+  "group": 46,
+  "maxslack": 4,
+  "n": 6462,
+  "weight": 98246,
+  "gap2": 1020
+ },
+ {
+  "group": 47,
+  "maxslack": 6,
+  "n": 10281,
+  "weight": 542933,
+  "gap2": 1755
+ },
+ {
+  "group": 48,
+  "maxslack": 4,
+  "n": 7686,
+  "weight": 67562,
+  "gap2": 1142
+ },
+ {
+  "group": 49,
+  "maxslack": 3,
+  "n": 2224,
+  "weight": 9328,
+  "gap2": 330
+ },
+ {
+  "group": 50,
+  "maxslack": 4,
+  "n": 2884,
+  "weight": 21572,
+  "gap2": 502
+ },
+ {
+  "group": 51,
+  "maxslack": 6,
+  "n": 14222,
+  "weight": 1330350,
+  "gap2": 2453
+ },
+ {
+  "group": 52,
+  "maxslack": 5,
+  "n": 14890,
+  "weight": 741450,
+  "gap2": 2678
+ },
+ {
+  "group": 53,
+  "maxslack": 5,
+  "n": 5929,
+  "weight": 135153,
+  "gap2": 902
+ },
+ {
+  "group": 54,
+  "maxslack": 5,
+  "n": 9821,
+  "weight": 165425,
+  "gap2": 1460
+ },
+ {
+  "group": 55,
+  "maxslack": 5,
+  "n": 10120,
+  "weight": 295552,
+  "gap2": 1677
+ },
+ {
+  "group": 56,
+  "maxslack": 6,
+  "n": 11913,
+  "weight": 854473,
+  "gap2": 2022
+ },
+ {
+  "group": 57,
+  "maxslack": 6,
+  "n": 12798,
+  "weight": 663066,
+  "gap2": 2337
+ },
+ {
+  "group": 58,
+  "maxslack": 7,
+  "n": 17062,
+  "weight": 4617930,
+  "gap2": 3267
+ },
+ {
+  "group": 59,
+  "maxslack": 6,
+  "n": 15997,
+  "weight": 1600557,
+  "gap2": 2958
+ },
+ {
+  "group": 60,
+  "maxslack": 4,
+  "n": 11315,
+  "weight": 250767,
+  "gap2": 2069
+ },
+ {
+  "group": 61,
+  "maxslack": 4,
+  "n": 6130,
+  "weight": 58758,
+  "gap2": 1026
+ },
+ {
+  "group": 62,
+  "maxslack": 3,
+  "n": 2004,
+  "weight": 8412,
+  "gap2": 282
+ },
+ {
+  "group": 63,
+  "maxslack": 4,
+  "n": 2652,
+  "weight": 17884,
+  "gap2": 430
+ },
+ {
+  "group": 64,
+  "maxslack": 7,
+  "n": 15654,
+  "weight": 2671614,
+  "gap2": 2731
+ },
+ {
+  "group": 65,
+  "maxslack": 5,
+  "n": 15260,
+  "weight": 842452,
+  "gap2": 2833
+ },
+ {
+  "group": 66,
+  "maxslack": 5,
+  "n": 10333,
+  "weight": 233941,
+  "gap2": 1792
+ },
+ {
+  "group": 67,
+  "maxslack": 7,
+  "n": 18363,
+  "weight": 4891683,
+  "gap2": 3546
+ },
+ {
+  "group": 68,
+  "maxslack": 6,
+  "n": 10018,
+  "weight": 717510,
+  "gap2": 1723
+ },
+ {
+  "group": 69,
+  "maxslack": 5,
+  "n": 9465,
+  "weight": 188625,
+  "gap2": 1662
+ },
+ {
+  "group": 70,
+  "maxslack": 4,
+  "n": 8898,
+  "weight": 99426,
+  "gap2": 1479
+ },
+ {
+  "group": 71,
+  "maxslack": 4,
+  "n": 6400,
+  "weight": 74020,
+  "gap2": 983
+ },
+ {
+  "group": 72,
+  "maxslack": 4,
+  "n": 9102,
+  "weight": 165582,
+  "gap2": 1443
+ },
+ {
+  "group": 73,
+  "maxslack": 5,
+  "n": 8341,
+  "weight": 133909,
+  "gap2": 1521
+ },
+ {
+  "group": 74,
+  "maxslack": 4,
+  "n": 5132,
+  "weight": 42664,
+  "gap2": 882
+ },
+ {
+  "group": 75,
+  "maxslack": 5,
+  "n": 11857,
+  "weight": 330617,
+  "gap2": 2122
+ },
+ {
+  "group": 76,
+  "maxslack": 4,
+  "n": 5419,
+  "weight": 43291,
+  "gap2": 814
+ },
+ {
+  "group": 77,
+  "maxslack": 4,
+  "n": 7164,
+  "weight": 130240,
+  "gap2": 1108
+ },
+ {
+  "group": 78,
+  "maxslack": 4,
+  "n": 6995,
+  "weight": 103667,
+  "gap2": 1120
+ },
+ {
+  "group": 79,
+  "maxslack": 4,
+  "n": 5917,
+  "weight": 42865,
+  "gap2": 898
+ },
+ {
+  "group": 80,
+  "maxslack": 5,
+  "n": 9646,
+  "weight": 291110,
+  "gap2": 1795
+ },
+ {
+  "group": 81,
+  "maxslack": 6,
+  "n": 12836,
+  "weight": 1262344,
+  "gap2": 2476
+ },
+ {
+  "group": 82,
+  "maxslack": 5,
+  "n": 8056,
+  "weight": 305116,
+  "gap2": 1206
+ },
+ {
+  "group": 83,
+  "maxslack": 5,
+  "n": 11514,
+  "weight": 319982,
+  "gap2": 2113
+ },
+ {
+  "group": 84,
+  "maxslack": 4,
+  "n": 5637,
+  "weight": 43905,
+  "gap2": 771
+ },
+ {
+  "group": 85,
+  "maxslack": 5,
+  "n": 12175,
+  "weight": 238999,
+  "gap2": 2024
+ },
+ {
+  "group": 86,
+  "maxslack": 4,
+  "n": 4803,
+  "weight": 47343,
+  "gap2": 802
+ },
+ {
+  "group": 87,
+  "maxslack": 5,
+  "n": 8931,
+  "weight": 152019,
+  "gap2": 1442
+ },
+ {
+  "group": 88,
+  "maxslack": 5,
+  "n": 6700,
+  "weight": 105008,
+  "gap2": 1147
+ },
+ {
+  "group": 89,
+  "maxslack": 5,
+  "n": 6812,
+  "weight": 114628,
+  "gap2": 1213
+ },
+ {
+  "group": 90,
+  "maxslack": 4,
+  "n": 5378,
+  "weight": 75694,
+  "gap2": 920
+ },
+ {
+  "group": 91,
+  "maxslack": 4,
+  "n": 2418,
+  "weight": 25010,
+  "gap2": 460
+ },
+ {
+  "group": 92,
+  "maxslack": 6,
+  "n": 14179,
+  "weight": 963115,
+  "gap2": 2527
+ },
+ {
+  "group": 93,
+  "maxslack": 5,
+  "n": 8545,
+  "weight": 135013,
+  "gap2": 1435
+ },
+ {
+  "group": 94,
+  "maxslack": 6,
+  "n": 5700,
+  "weight": 211228,
+  "gap2": 965
+ },
+ {
+  "group": 95,
+  "maxslack": 5,
+  "n": 7694,
+  "weight": 184922,
+  "gap2": 1269
+ },
+ {
+  "group": 96,
+  "maxslack": 3,
+  "n": 7545,
+  "weight": 54573,
+  "gap2": 1404
+ },
+ {
+  "group": 97,
+  "maxslack": 5,
+  "n": 7676,
+  "weight": 302012,
+  "gap2": 1382
+ },
+ {
+  "group": 98,
+  "maxslack": 5,
+  "n": 4146,
+  "weight": 36610,
+  "gap2": 796
+ },
+ {
+  "group": 99,
+  "maxslack": 5,
+  "n": 8538,
+  "weight": 208238,
+  "gap2": 1323
+ },
+ {
+  "group": 100,
+  "maxslack": 6,
+  "n": 12164,
+  "weight": 537000,
+  "gap2": 2092
+ },
+ {
+  "group": 101,
+  "maxslack": 6,
+  "n": 11154,
+  "weight": 662406,
+  "gap2": 2003
+ },
+ {
+  "group": 102,
+  "maxslack": 5,
+  "n": 10204,
+  "weight": 156148,
+  "gap2": 2037
+ },
+ {
+  "group": 103,
+  "maxslack": 4,
+  "n": 5249,
+  "weight": 80141,
+  "gap2": 902
+ },
+ {
+  "group": 104,
+  "maxslack": 6,
+  "n": 10804,
+  "weight": 393468,
+  "gap2": 1802
+ },
+ {
+  "group": 105,
+  "maxslack": 5,
+  "n": 6903,
+  "weight": 85635,
+  "gap2": 1195
+ },
+ {
+  "group": 106,
+  "maxslack": 5,
+  "n": 7360,
+  "weight": 97156,
+  "gap2": 1387
+ },
+ {
+  "group": 107,
+  "maxslack": 4,
+  "n": 4131,
+  "weight": 33167,
+  "gap2": 752
+ }
+]
