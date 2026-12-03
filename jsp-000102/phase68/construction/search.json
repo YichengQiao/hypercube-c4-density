@@ -1,0 +1,280 @@
+{
+ "checked": {
+  "input_sha256": "3ec1060687e9bd307aa57e90a2643e0d8273c3da1b1a38e0f83514532d17be2c",
+  "table_sha256": "ee0bee1e06a87ab56d5b48d52e833ec66ce7125e9dec6046ff25134ae252d0d7",
+  "generator": [
+   "11 max 52 satisfying restarts 0 stored 0 hist 50:119 52:281",
+   "12 max 56 satisfying restarts 294 stored 301 hist 52:106 54:287 56:7",
+   "28 max 72 satisfying restarts 400 stored 853 hist 66:30 68:282 70:87 72:1",
+   "29 max 72 satisfying restarts 400 stored 878 hist 66:26 68:260 70:111 72:3"
+  ],
+  "candidates": [
+   [
+    54,
+    294
+   ],
+   [
+    56,
+    7
+   ]
+  ],
+  "geometry": "placements 5621760 single-chamber calls 70445056 active states 14",
+  "cases": [
+   {
+    "id": 0,
+    "source": [
+     12,
+     54,
+     657736688638099984,
+     657595948733563408,
+     13653070103419290493,
+     18014402805499008
+    ],
+    "trim": 0,
+    "raw_min": 41,
+    "lower_matching": 41,
+    "stratum_pairs": 32,
+    "actual_far_tested": 15,
+    "far_with_36": 1,
+    "best_matching": 59
+   },
+   {
+    "id": 1,
+    "source": [
+     12,
+     54,
+     5188186550743154688,
+     5188151203145515008,
+     18221159232766420751,
+     4503600164243984
+    ],
+    "trim": 0,
+    "raw_min": 43,
+    "lower_matching": 43,
+    "stratum_pairs": 32,
+    "actual_far_tested": 15,
+    "far_with_36": 2,
+    "best_matching": 61
+   },
+   {
+    "id": 2,
+    "source": [
+     12,
+     54,
+     8088746440111195664,
+     2323857407739954192,
+     2661702568362847475,
+     578713789103341568
+    ],
+    "trim": 0,
+    "raw_min": 43,
+    "lower_matching": 43,
+    "stratum_pairs": 52,
+    "actual_far_tested": 15,
+    "far_with_36": 5,
+    "best_matching": 60
+   },
+   {
+    "id": 3,
+    "source": [
+     12,
+     54,
+     871088699507280,
+     562950490292752,
+     17006157498461651893,
+     13835058192754671624
+    ],
+    "trim": 0,
+    "raw_min": 43,
+    "lower_matching": 43,
+    "stratum_pairs": 52,
+    "actual_far_tested": 15,
+    "far_with_36": 4,
+    "best_matching": 61
+   },
+   {
+    "id": 4,
+    "source": [
+     12,
+     54,
+     4765443928042506880,
+     4756436728519067776,
+     15259272359995157711,
+     37580996624
+    ],
+    "trim": 0,
+    "raw_min": 43,
+    "lower_matching": 43,
+    "stratum_pairs": 70,
+    "actual_far_tested": 15,
+    "far_with_36": 4,
+    "best_matching": 61
+   },
+   {
+    "id": 5,
+    "source": [
+     12,
+     54,
+     9304456638574896129,
+     9009415458391041,
+     2481487508128239515,
+     36033745098244224
+    ],
+    "trim": 0,
+    "raw_min": 41,
+    "lower_matching": 41,
+    "stratum_pairs": 70,
+    "actual_far_tested": 15,
+    "far_with_36": 8,
+    "best_matching": 61
+   },
+   {
+    "id": 6,
+    "source": [
+     12,
+     54,
+     9235758344881316865,
+     9226750836355375105,
+     14595483610496069687,
+     567348029292672
+    ],
+    "trim": 0,
+    "raw_min": 41,
+    "lower_matching": 41,
+    "stratum_pairs": 24,
+    "actual_far_tested": 15,
+    "far_with_36": 3,
+    "best_matching": 58
+   },
+   {
+    "id": 7,
+    "source": [
+     12,
+     56,
+     9233506545076020225,
+     9224497936803562496,
+     15674677356698308352,
+     2256197879070720
+    ],
+    "trim": 2,
+    "raw_min": 43,
+    "lower_matching": 41,
+    "stratum_pairs": 638,
+    "actual_far_tested": 15,
+    "far_with_36": 4,
+    "best_matching": 61
+   },
+   {
+    "id": 8,
+    "source": [
+     12,
+     54,
+     2342166544270787586,
+     36319068290056194,
+     279214434986545239,
+     14411518811880558656
+    ],
+    "trim": 0,
+    "raw_min": 43,
+    "lower_matching": 43,
+    "stratum_pairs": 24,
+    "actual_far_tested": 15,
+    "far_with_36": 3,
+    "best_matching": 61
+   },
+   {
+    "id": 9,
+    "source": [
+     12,
+     56,
+     9228163778859237768,
+     9227877835505402248,
+     14589641941950103517,
+     4611686018427388928
+    ],
+    "trim": 2,
+    "raw_min": 43,
+    "lower_matching": 41,
+    "stratum_pairs": 390,
+    "actual_far_tested": 15,
+    "far_with_36": 9,
+    "best_matching": 61
+   },
+   {
+    "id": 10,
+    "source": [
+     12,
+     56,
+     2451155084957190402,
+     2306969527600285952,
+     8660146087809515369,
+     137438953473
+    ],
+    "trim": 2,
+    "raw_min": 39,
+    "lower_matching": 37,
+    "stratum_pairs": 390,
+    "actual_far_tested": 15,
+    "far_with_36": 14,
+    "best_matching": 59
+   },
+   {
+    "id": 11,
+    "source": [
+     12,
+     56,
+     4611969315179085825,
+     4611968043327684609,
+     15660987070196557591,
+     70368744243200
+    ],
+    "trim": 2,
+    "raw_min": 41,
+    "lower_matching": 39,
+    "stratum_pairs": 254,
+    "actual_far_tested": 15,
+    "far_with_36": 11,
+    "best_matching": 60
+   },
+   {
+    "id": 12,
+    "source": [
+     12,
+     56,
+     151081702409666820,
+     144255925567389952,
+     15493102060223455074,
+     34359738369
+    ],
+    "trim": 2,
+    "raw_min": 37,
+    "lower_matching": 35,
+    "stratum_pairs": 254,
+    "actual_far_tested": 15,
+    "far_with_36": 15,
+    "best_matching": 58
+   },
+   {
+    "id": 13,
+    "source": [
+     12,
+     54,
+     4613977679868497928,
+     4611725880052416520,
+     15020399739475199709,
+     364809196362926080
+    ],
+    "trim": 0,
+    "raw_min": 43,
+    "lower_matching": 43,
+    "stratum_pairs": 18,
+    "actual_far_tested": 15,
+    "far_with_36": 1,
+    "best_matching": 63
+   }
+  ]
+ },
+ "cpu_seconds": 3.384,
+ "wall_seconds": 5.377,
+ "peak_individual_kib": 144932
+}

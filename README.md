@@ -3,7 +3,7 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
-**Finite eight-cube result.** In direction profile (88,85,85,85,85,85,85,85), each side of every 85-edge coordinate contains 11 to 29 of the 40 missing edges of the 88-edge direction. At eleven, the opposite horizontal six-cubes contain 131+132 or 132+132 edges. The public bounds on the unrestricted maximum remain 682 and 683. [Paper, physical Lean theorem and certificates](jsp-000102/phase67/README.md) · [Earlier affine-span and 4,4,8 results](jsp-000102/phase66/README.md)
+**Finite eight-cube result.** Prescribing a direction of size 53 or 52 in a square-free seven-cube gives sharp total edge counts of 297 or 300, respectively. For the eight-cube profile (88,85,85,85,85,85,85,85), each side of every 85-edge coordinate contains 12 to 28 missing edges in the 88-edge direction. The global bounds remain 682 and 683. [Paper, endpoint witnesses, Lean theorems and certificates](jsp-000102/phase68/README.md) · [Previous eleven-hole bound](jsp-000102/phase67/README.md)
 
 How much of a hypercube can survive after deleting enough edges to break every four-cycle? For the maximum number of surviving edges in dimension $n$, write $e_n=\operatorname{ex}(Q_n,C_4)$. The results here give
 

@@ -1,0 +1,63 @@
+{
+ "checked": {
+  "rows": [
+   {
+    "H": "0x6188021184003",
+    "columns": [
+     41,
+     41,
+     41,
+     42,
+     42,
+     42
+    ],
+    "rows": 12,
+    "variables": 1085,
+    "clauses": 2359,
+    "formula_sha": "cb986146836174ddc1ef7d3df7912a39e6201024b13d29703f98e084f98d6abb",
+    "proof_sha": "36dc47b9acab7b7ebad81e2d214e68711812239e5c83002b683d22e64a043a1b",
+    "verified": true
+   },
+   {
+    "H": "0x6188081106009",
+    "columns": [
+     41,
+     41,
+     41,
+     42,
+     42,
+     42
+    ],
+    "rows": 14,
+    "variables": 1125,
+    "clauses": 2436,
+    "formula_sha": "022721031fdac765f3277dd7a18a4bb54b1bc19cf754422b795c1446354d3855",
+    "proof_sha": "b4035e982603f457543da62c7a901bc3c35af3fd92434b1f6dfa319dd5fbdbe5",
+    "verified": true
+   },
+   {
+    "H": "0x108086086101009",
+    "columns": [
+     41,
+     41,
+     41,
+     42,
+     42,
+     42
+    ],
+    "rows": 12,
+    "variables": 1125,
+    "clauses": 2436,
+    "formula_sha": "45556e009d312e30b054de2b81f0bc710f3a6eace796493cf9bcce9e6206edcd",
+    "proof_sha": "884dc3fda842b81b0fdfb999346f464a456072f201d52ee1e68aabce0a0f47d6",
+    "verified": true
+   }
+  ],
+  "source_sha": "b563745f79444dcc0610766d7ae53cdf2d68a03ea9d7d5b33d52ad4eb00cd1a8"
+ },
+ "usage": {
+  "cpu_seconds": 0.7309,
+  "wall_seconds": 1.6501,
+  "peak_kib": 64256
+ }
+}

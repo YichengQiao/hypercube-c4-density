@@ -1,0 +1,40 @@
+{
+ "checked": {
+  "tables": [
+   {
+    "dense.lrat": "a2c87caf1c9a927e91802684a2c8bf9a5a0c944411de9544b89793ac4a822487",
+    "core.ids": "a2da010f903401354aac3ee24f53b35fee9eebd60db73271bbac9416d45d9c75",
+    "core.txt": "cfb248ebc506f22bd6750397b0bf4c0deb6df2123eaac9ba8730377d3deb8fbe",
+    "full.txt": "9e986252896f6d636012bcb34fa5b90a5f4ab21b3567c67bcbaad3797754a5da",
+    "vars.txt": "c0c5ef382a3122d09b0ca5f14c88fdd430e8287d80ecb2acca7fc714d64769f5",
+    "rules.txt": "47df4f897d9abcf4497c1d4d167fc962635b16bb84fb352323f0671d0be5447c"
+   },
+   {
+    "dense.lrat": "1aa0d19e6b22ecae6b3bfcbbeea4ea02a33686278ed502158599a50b754670c1",
+    "core.ids": "8461e286658b41cfaf1c3fe53551c7b2d73a6202018021b3b6ffc820f7270535",
+    "core.txt": "07c9786105f3938a05507f643c67ffb8b0793f7066dc1f620de3d881559d7a28",
+    "full.txt": "e4873a27e598742139329ec759b9f6c7a65fbe6cbd49e0a4c2a7d0e5a35a5228",
+    "vars.txt": "4adcf43d4cc05bd3228e94f3bbccd1da8029c4a4bbd9d43911448f5c05c678cd",
+    "rules.txt": "0d24daf375aa7bfd29d2429d1a88d930acfe3aee4693e8c1a23d24b49dc06be5"
+   },
+   {
+    "dense.lrat": "b1593c748ad9187e467562fc79d1e860d40a139e856167352aa42e911fb048ab",
+    "core.ids": "9ce92c0a8b98afa5853500190c7189c19b01cd2e096538ca8eff71775d1c729d",
+    "core.txt": "d1ea7cd2207957b6ef2efc6cb64a30a39eb74c9fa69265654506321c532b14e7",
+    "full.txt": "aae570d80f250092e97def39d4c076807e5a4ce656bdf2aaa897e580413f0e25",
+    "vars.txt": "a56b12fb118bf8583cbf6b66f9a81efae9d87ed1856eb8e6d46fd031025082b6",
+    "rules.txt": "419bc96b4f5553b86fd06bdfcf9d815ded8de2d5a8fe997cc1966d3c4e7b4398"
+   }
+  ],
+  "modules": {
+   "Check68": "744db1b1888c7dcadb5b42c6d43f913efa9497f83b93e99451785aa4f86e3eff",
+   "LocalCaps63": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+   "Bridge68": "871cdc16bf9c06d1afd37da8778c49c638e50b9f1587c5950e9338dcfed8972f",
+   "Rows249": "1327dd9b6308c83b02e73c4c6c8777063cc4f0039eaf342e2c1e42eafbb2d4d4"
+  },
+  "axioms": "'Holes68.H249.noPhysicalBoard' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+ },
+ "cpu_s": 7.562,
+ "wall_s": 10.122246244049165,
+ "peak_kib": 683404
+}

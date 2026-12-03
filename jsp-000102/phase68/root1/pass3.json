@@ -1,0 +1,1 @@
+{"checked":{"count":5,"depth":28,"tolerance":12,"nodes_limit":120000,"mixed":3,"closed":[64258,69087,78089,104669,367966],"closed_labels":10,"open":[],"level_calls":66472,"level_contradictions":9178,"cell_types":15,"visited":57813,"max_visited":13920},"cost":{"cpu_s":3.1924,"peak_KiB":296920}}

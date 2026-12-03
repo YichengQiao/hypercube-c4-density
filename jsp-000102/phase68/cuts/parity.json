@@ -1,0 +1,266 @@
+{
+ "checked": [
+  {
+   "mask": "0x88111",
+   "status": true,
+   "variables": 574,
+   "clauses": 1516,
+   "cnf_sha256": "619c2adf6aadc151672c54196eb9b024db6847c34f48fa02a0525063ce84be58",
+   "prior_counts": [
+    21,
+    21,
+    19,
+    19,
+    21
+   ],
+   "words": [
+    "0x4e958d96ee6afeefc75b",
+    "0xb16a7ef9b9d5f51fb8b7"
+   ],
+   "counts": [
+    21,
+    21,
+    19,
+    19,
+    21
+   ],
+   "square_histogram": [
+    0,
+    40,
+    0,
+    200,
+    0
+   ]
+  },
+  {
+   "mask": "0x188101",
+   "status": true,
+   "variables": 674,
+   "clauses": 1713,
+   "cnf_sha256": "61a8cef9e385dfbafa7c9a34af2be2c821a87ee2f0e79b0e8205682d5ad2c905",
+   "prior_counts": [
+    21,
+    21,
+    19,
+    19,
+    21
+   ],
+   "words": [
+    "0xd7acfd9daecef4a8b46f",
+    "0x28537ef6f971ff57cb97"
+   ],
+   "counts": [
+    21,
+    21,
+    21,
+    19,
+    19
+   ],
+   "square_histogram": [
+    0,
+    30,
+    20,
+    190,
+    0
+   ]
+  },
+  {
+   "mask": "0x18a001",
+   "status": true,
+   "variables": 674,
+   "clauses": 1713,
+   "cnf_sha256": "8854aa3c41a753fcea23458da075819cf7203a048ed7f7c07b0154330f68e246",
+   "prior_counts": [
+    21,
+    19,
+    19,
+    21,
+    21
+   ],
+   "words": [
+    "0x4c977ebef74f6d3bc79b",
+    "0xb368fdd1b9f296ecb87f"
+   ],
+   "counts": [
+    21,
+    19,
+    19,
+    21,
+    21
+   ],
+   "square_histogram": [
+    0,
+    22,
+    36,
+    182,
+    0
+   ]
+  },
+  {
+   "mask": "0x82441",
+   "status": true,
+   "variables": 774,
+   "clauses": 1910,
+   "cnf_sha256": "d7fde47280c49ed6219dd9ca9818e314329b96e5175c4b9eb2e9226a57eb918c",
+   "prior_counts": [
+    21,
+    21,
+    19,
+    19,
+    21
+   ],
+   "words": [
+    "0x8c16eed5bdbfe3f6b4bb",
+    "0x73e91dba5b7a3fabc75b"
+   ],
+   "counts": [
+    21,
+    21,
+    19,
+    19,
+    21
+   ],
+   "square_histogram": [
+    0,
+    36,
+    8,
+    196,
+    0
+   ]
+  },
+  {
+   "mask": "0x1188001",
+   "status": true,
+   "variables": 774,
+   "clauses": 1910,
+   "cnf_sha256": "539526ddbaaa201e14fd8b569e383d1ba5142ed5e0ceb19560c59e0b6d74964b",
+   "prior_counts": [
+    21,
+    21,
+    19,
+    19,
+    21
+   ],
+   "words": [
+    "0x727e3cfeedf296ecbc6f",
+    "0x8df1ff95ba4ded1bc38f"
+   ],
+   "counts": [
+    21,
+    21,
+    21,
+    19,
+    19
+   ],
+   "square_histogram": [
+    0,
+    33,
+    14,
+    193,
+    0
+   ]
+  },
+  {
+   "mask": "0x182401",
+   "status": true,
+   "variables": 774,
+   "clauses": 1910,
+   "cnf_sha256": "110ea29baf4bbdf04eefd4a847c2c2a65b76090101d6c3dbc3f3d2ea022f1dd3",
+   "prior_counts": [
+    21,
+    19,
+    19,
+    21,
+    21
+   ],
+   "words": [
+    "0x7228fdd55b7e9c6edc7b",
+    "0x8dd77ebabdbb63b9ab9d"
+   ],
+   "counts": [
+    21,
+    19,
+    19,
+    21,
+    21
+   ],
+   "square_histogram": [
+    0,
+    26,
+    28,
+    186,
+    0
+   ]
+  },
+  {
+   "mask": "0x186001",
+   "status": true,
+   "variables": 774,
+   "clauses": 1910,
+   "cnf_sha256": "faeca3166cd6d9aed1117fe23fbbc8c0010e78fc7492b4391d9a62e01935dfa5",
+   "prior_counts": [
+    19,
+    21,
+    19,
+    21,
+    21
+   ],
+   "words": [
+    "0xb6aa7cbedbde4b738b9f",
+    "0x4955ffd55f33b5a4f47f"
+   ],
+   "counts": [
+    19,
+    21,
+    21,
+    21,
+    19
+   ],
+   "square_histogram": [
+    0,
+    40,
+    0,
+    200,
+    0
+   ]
+  }
+ ],
+ "discovery": [
+  [
+   "0x88111",
+   true,
+   16
+  ],
+  [
+   "0x188101",
+   true,
+   54
+  ],
+  [
+   "0x18a001",
+   true,
+   21
+  ],
+  [
+   "0x82441",
+   true,
+   54
+  ],
+  [
+   "0x1188001",
+   true,
+   133
+  ],
+  [
+   "0x182401",
+   true,
+   185
+  ],
+  [
+   "0x186001",
+   true,
+   32
+  ]
+ ],
+ "cpu_s": 0.5419
+}

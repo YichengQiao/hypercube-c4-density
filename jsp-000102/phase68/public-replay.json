@@ -1,0 +1,138 @@
+{
+ "cpu_s": 82.084,
+ "steps": [
+  {
+   "task": "controls",
+   "cpu_s": 8.4966,
+   "wall_s": 9.8072,
+   "peak_child_kib": 109420,
+   "output": "phase53 ledger 2.2302\noriginal 682 0.0299\nnegative controls 0.0812\nA model and all Q3 cases 0.127\nall character masks and control 0.0882\n448 physical prices 4.5327\nindependent 448 including all eight exceptional axes 1.3453"
+  },
+  {
+   "task": "small catalogue columns",
+   "cpu_s": 0.1218,
+   "wall_s": 0.3564,
+   "peak_child_kib": 109420,
+   "output": "[('56', 11, [8, 10, 12]), ('131', 12114, [19, 20, 21, 22, 23, 24, 25]), ('132', 122, [20, 21, 22, 23, 24, 25])] 0.091"
+  },
+  {
+   "task": "53-coordinate constructions",
+   "cpu_s": 0.0383,
+   "wall_s": 0.239,
+   "peak_child_kib": 109420,
+   "output": "{'edges': 297, 'directions': [39, 41, 39, 43, 41, 41, 53], 'square_histogram': [0, 117, 0, 555, 0]} 047528c198e9e237bd995e563fcd339571870828a9286513acf5236c0a3f1808"
+  },
+  {
+   "task": "245 enumeration",
+   "cpu_s": 1.0281,
+   "wall_s": 2.2915,
+   "peak_child_kib": 218768,
+   "output": "71 3182 13 [([38, 41, 41, 41, 41, 43], 16), ([38, 41, 41, 41, 42, 42], 32), ([39, 40, 40, 40, 43, 43], 6), ([39, 40, 40, 41, 42, 43], 146), ([39, 40, 40, 42, 42, 42], 58), ([39, 40, 41, 41, 41, 43], 140), ([39, 40, 41, 41, 42, 42], 386), ([39, 41, 41, 41, 41, 42], 38), ([40, 40, 40, 40, 42, 43], 94), ([40, 40, 40, 41, 41, 43], 706), ([40, 40, 40, 41, 42, 42], 429), ([40, 40, 41, 41, 41, 42], 1056), ([40, 41, 41, 41, 41, 41], 75)] 2.107"
+  },
+  {
+   "task": "labelled half-pairs",
+   "cpu_s": 7.2493,
+   "wall_s": 7.708,
+   "peak_child_kib": 218768,
+   "output": "1166380800 104352 3182 7.216"
+  },
+  {
+   "task": "marked isometries",
+   "cpu_s": 0.4304,
+   "wall_s": 0.5866,
+   "peak_child_kib": 218768,
+   "output": "355 211776 3182 0.395"
+  },
+  {
+   "task": "355 physical proofs",
+   "cpu_s": 14.5486,
+   "wall_s": 24.5066,
+   "peak_child_kib": 218768,
+   "output": "{'verified': 355, 'min_vars': 840, 'max_vars': 1040, 'min_clauses': 1891, 'max_clauses': 2276, 'proof_bytes': 307768, 'proofs_sha256': '02d89cc198c30d70d0230375835dda26d6b3be27c65021159a303c78cb69ae7b'} CPU 14.497"
+  },
+  {
+   "task": "five-hole price",
+   "cpu_s": 1.0039,
+   "wall_s": 2.4961,
+   "peak_child_kib": 218768,
+   "output": "[120, 7680] 4 [[41, 41, 41, 41, 41, 44], [41, 41, 41, 41, 42, 43], [41, 41, 41, 42, 42, 42]] 0.964"
+  },
+  {
+   "task": "52-coordinate construction",
+   "cpu_s": 0.027,
+   "wall_s": 0.1498,
+   "peak_child_kib": 218768,
+   "output": "{'count': 300, 'directions': [40, 42, 42, 40, 42, 42, 52], 'squares': [0, 108, 0, 564, 0], 'sha256': 'fa6b638b0941c8f36eabcef14311592b80e5d1c46059c9147fb8a7691dc80e4e'}"
+  },
+  {
+   "task": "249 enumeration",
+   "cpu_s": 0.9615,
+   "wall_s": 2.0099,
+   "peak_child_kib": 218800,
+   "output": "[[4, 120, 1, 29380, 29380], [5, 7680, 7, 800, 5600], [6, 7920, 11, 7920, 87120]] 38 ['208 41 122100 0 0', '208 41 122100 0 0', '208 41 122100 11 9368630888823792705'] {'cpu_seconds': 0.926, 'wall_seconds': 1.777, 'peak_kib': 218800}"
+  },
+  {
+   "task": "independent 249 enumeration",
+   "cpu_s": 0.8819,
+   "wall_s": 2.174,
+   "peak_child_kib": 218800,
+   "output": "{'halves': [[4, 120, 1, 29380], [5, 7680, 7, 800], [6, 7920, 11, 7920]], 'rows_sha256': '02e0b47d3bf9fcd61f3ec9f1903aea8f835f2b8104e57d6a1b4ce922e1f08840', 'rows': 38} {'cpu_seconds': 0.848, 'wall_seconds': 1.929, 'peak_kib': 216212}"
+  },
+  {
+   "task": "three physical proofs",
+   "cpu_s": 0.7454,
+   "wall_s": 2.1715,
+   "peak_child_kib": 218800,
+   "output": "3 classes, multiplicities [12, 14, 12] {'cpu_seconds': 0.6938, 'wall_seconds': 1.8118, 'peak_kib': 64188}"
+  },
+  {
+   "task": "38 alternate physical proofs",
+   "cpu_s": 2.0339,
+   "wall_s": 3.0401,
+   "peak_child_kib": 218800,
+   "output": "independent physical CNF proofs verified: 38 compressed bytes 69278 {'cpu_seconds': 1.995, 'wall_seconds': 2.862, 'peak_kib': 64252}"
+  },
+  {
+   "task": "all 246 quotas",
+   "cpu_s": 0.9907,
+   "wall_s": 2.1553,
+   "peak_child_kib": 218804,
+   "output": "58 83 7 [([39, 41, 41, 41, 41, 43], 16), ([40, 40, 40, 40, 43, 43], 4), ([40, 40, 40, 41, 42, 43], 12), ([40, 40, 41, 41, 41, 43], 2), ([40, 40, 41, 41, 42, 42], 12), ([40, 41, 41, 41, 41, 42], 2), ([41, 41, 41, 41, 41, 41], 35)] 2.032"
+  },
+  {
+   "task": "246 unquotiented checks",
+   "cpu_s": 3.0284,
+   "wall_s": 3.7827,
+   "peak_child_kib": 218804,
+   "output": "9 323009280 17184 83 2.991"
+  },
+  {
+   "task": "balanced boards",
+   "cpu_s": 0.0534,
+   "wall_s": 0.155,
+   "peak_child_kib": 218804,
+   "output": "[('0x1821004200168100', 22)]"
+  },
+  {
+   "task": "signed cuts against periods",
+   "cpu_s": 0.1422,
+   "wall_s": 0.2931,
+   "peak_child_kib": 218804,
+   "output": "margin/orbits/labelled [[12, 1478, 223681920], [16, 1542, 221231360], [20, 14, 1532160]] removed 0"
+  },
+  {
+   "task": "291 rooted placements",
+   "cpu_s": 22.2657,
+   "wall_s": 34.927,
+   "peak_child_kib": 298628,
+   "output": "independent physical level comparison 196 48756 1626527 {'cpu_s': 3.0952, 'peak_KiB': 298628}\npass1 tested 291 closed 167 labels 332 nodes 127734 {'cpu_s': 4.9129, 'peak_KiB': 297492}\npass2 tested 124 closed 119 labels 236 nodes 369787 {'cpu_s': 8.414, 'peak_KiB': 297592}\npass3 tested 5 closed 5 labels 10 nodes 57813 {'cpu_s': 3.2645, 'peak_KiB': 296500}\nC-verified independent SAT boards 3 of 3 {'cpu_s': 1.8885, 'peak_KiB': 139332}\n{'initial_orbits': 1865, 'initial_labels': 3708, 'closed_orbits': 291, 'closed_labels': 578, 'remaining_orbits': 1574, 'remaining_labels': 3130, 'by_slack': [[2, 1348, 2686], [3, 209, 413], [4, 17, 31]], 'raw_sha256': '858cce6626aed75ff8ca873829058c7d3ac87e90d2571f57c08d1ba58c9807fd'}\ncomplete replay wall seconds 34.821"
+  },
+  {
+   "task": "restricted matching",
+   "cpu_s": 18.0373,
+   "wall_s": 24.494,
+   "peak_child_kib": 298628,
+   "output": "{'edges': 297, 'directions': [39, 41, 39, 43, 41, 41, 53], 'square_histogram': [0, 117, 0, 555, 0]} 047528c198e9e237bd995e563fcd339571870828a9286513acf5236c0a3f1808\nQ8 clean {'count': 671, 'direction': [85, 85, 85, 85, 85, 85, 88, 73], 'squares': [1, 324, 28, 1439, 0]} Q8 profile A {'count': 683, 'direction': [85, 85, 85, 85, 85, 85, 88, 85], 'squares': [1, 285, 50, 1428, 28]}\nplacements 5621760 single-chamber calls 70445056 active states 14 cases [(0, 0, 41, 59), (1, 0, 43, 61), (2, 0, 43, 60), (3, 0, 43, 61), (4, 0, 43, 61), (5, 0, 41, 61), (6, 0, 41, 58), (7, 2, 41, 61), (8, 0, 43, 61), (9, 2, 41, 61), (10, 2, 37, 59), (11, 2, 39, 60), (12, 2, 35, 58), (13, 0, 43, 63)] best (6, 58) CPU 3.397\n['B 0 2388 ALL 822 94 5 27 5', 'B 1 71 ALL 71 28 0 27 0', 'B 2 12 ALL 12 2 0 27 0', 'B 3 11 ALL 11 5 0 27 0', 'B 4 2 ALL 2 1 0 27 0', 'B 5 7959 ALL 1083 179 7 27 7', 'B 6 1862 ALL 547 95 10 27 10', 'B 8 68 ALL 68 19 0 27 0', 'B 13 60 ALL 60 5 0 27 0'] 22 full-search nodes 1642 {'cpu_seconds': 1.3615, 'wall_seconds': 2.378}\n{'H': 284011366715392, 'active': [12, 21, 23, 26, 27, 31, 33, 34, 35, 38, 41, 48], 'phase_maxima': [(42, 48), (44, 256), (46, 560), (48, 640), (50, 400), (52, 128), (54, 16)], 'stabilizer': 2, 'actual': 512, 'classes': 128, 'orbits': [(4, 128)]} placements 5621760 single-chamber calls 346423296 active states 128 capped [] residual 1201 nodes 119404 {'cpu_seconds': 12.394, 'wall_seconds': 14.218}\n{'configurations': 1201, 'nodes': 108509, 'far_cross_sets': 139797, 'capped': 0, 'best_matching': 55, 'exact_minimum': 55} CPU 0.604"
+  }
+ ]
+}

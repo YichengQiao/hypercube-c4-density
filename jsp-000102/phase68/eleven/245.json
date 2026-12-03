@@ -1,0 +1,5689 @@
+{
+ "checked": {
+  "orbits": 355,
+  "records": 3182,
+  "rows": [
+   {
+    "holes": "0x12248081041021",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 38,
+    "result": false,
+    "conflicts": 89,
+    "cnf": "3d4d30647d26e6b67e716311da50dbcf33f5d37af35f7ccf0d3af76262888ade",
+    "proof": "0.gz"
+   },
+   {
+    "holes": "0x12248081040221",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 38,
+    "result": false,
+    "conflicts": 75,
+    "cnf": "d64c804bb88030efbdf1e860f676c51fc9c58d7674498abc1bbbe69d506a571a",
+    "proof": "1.gz"
+   },
+   {
+    "holes": "0x102084040942005",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 42,
+    "result": false,
+    "conflicts": 24,
+    "cnf": "0752d328a45b9749588551780f41af935222fbf821110600359c9a040146748d",
+    "proof": "2.gz"
+   },
+   {
+    "holes": "0x3148029400201",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 44,
+    "result": false,
+    "conflicts": 78,
+    "cnf": "2d9e2c3ff11f98c4fe90d18c92eb15176d9ab6253a0b13694b68026a266b59b5",
+    "proof": "3.gz"
+   },
+   {
+    "holes": "0x1862028421008",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 40,
+    "result": false,
+    "conflicts": 116,
+    "cnf": "6f02d205348dc50981f4628e52f3ac0ce2fa1e6d7a6a9a969b3c5d1778ee9060",
+    "proof": "4.gz"
+   },
+   {
+    "holes": "0x1824818820420",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 40,
+    "result": false,
+    "conflicts": 107,
+    "cnf": "aac0ad055d49b181149a278a7492d683a12503ef3226f09a427c3f8cf55714af",
+    "proof": "5.gz"
+   },
+   {
+    "holes": "0x6148049102004",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 32,
+    "result": false,
+    "conflicts": 28,
+    "cnf": "280e4c88acbd3d232373f0cfd2be11f7ff227b6cfba389ac28656b8dea350160",
+    "proof": "6.gz"
+   },
+   {
+    "holes": "0x6291012804002",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 40,
+    "result": false,
+    "conflicts": 73,
+    "cnf": "059f20c8ffec97e4945590ff9d357f3549aec612c6ca1d297923892e705610b6",
+    "proof": "7.gz"
+   },
+   {
+    "holes": "0x6214818800401",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 40,
+    "result": false,
+    "conflicts": 61,
+    "cnf": "01c084829b4b8d413e24712ce73a6401541f993cadecb8cd3dd083f34d48aa49",
+    "proof": "8.gz"
+   },
+   {
+    "holes": "0x6219018204002",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 36,
+    "result": false,
+    "conflicts": 123,
+    "cnf": "f08f01f5edc98116d9b8012e73ab5335ccc6142cf6b726e13f9b3c190ddf7dec",
+    "proof": "9.gz"
+   },
+   {
+    "holes": "0x6218018214002",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 32,
+    "result": false,
+    "conflicts": 111,
+    "cnf": "01db93521596ec4f5e41e3d60b23d297de72706234b9bc712650c425bddfc86b",
+    "proof": "10.gz"
+   },
+   {
+    "holes": "0x6218018304002",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 34,
+    "result": false,
+    "conflicts": 49,
+    "cnf": "2c207c4ed20bee30c5d1d663ea1f84fba1733610c2b4d31b2db9d2979badb5b2",
+    "proof": "11.gz"
+   },
+   {
+    "holes": "0x16240181000058",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 36,
+    "result": false,
+    "conflicts": 179,
+    "cnf": "5b1f0a0641c77d7b5174108aafc27fff8416ee0b7ef4284830163910d83a1764",
+    "proof": "12.gz"
+   },
+   {
+    "holes": "0x6218042210810",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 36,
+    "result": false,
+    "conflicts": 108,
+    "cnf": "33eb59690a6e76f75b2def90527fb1e671929ded9fde4f3d4a9945f918f29b75",
+    "proof": "13.gz"
+   },
+   {
+    "holes": "0x12294024801001",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 32,
+    "result": false,
+    "conflicts": 81,
+    "cnf": "814293784e66ab7e01349a9925a427e995affc2664ee3fa817bea09a479b95e9",
+    "proof": "14.gz"
+   },
+   {
+    "holes": "0x12148090044201",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 36,
+    "result": false,
+    "conflicts": 95,
+    "cnf": "1f0558744cab1097a98be927b2997d626c083beb279589701b0458f6e4446eda",
+    "proof": "15.gz"
+   },
+   {
+    "holes": "0x102184080140221",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 40,
+    "result": false,
+    "conflicts": 99,
+    "cnf": "23690bd09792b3014c9e29f85684c562a61c74cfa9a367b564b1dad283e86ccf",
+    "proof": "16.gz"
+   },
+   {
+    "holes": "0x102086080141201",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 40,
+    "result": false,
+    "conflicts": 124,
+    "cnf": "82a1518f09598129a8e11679c95eae45548b5034d7f0adff1b9fc2c99eaf0ee2",
+    "proof": "17.gz"
+   },
+   {
+    "holes": "0x6182081100241",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 40,
+    "result": false,
+    "conflicts": 65,
+    "cnf": "46af68e362866d2e8f0b0b439b356d5cbd1ce8ad0ef43ba45e92342205115923",
+    "proof": "18.gz"
+   },
+   {
+    "holes": "0x61280a8100402",
+    "degrees": [
+     38,
+     41,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 16,
+    "result": false,
+    "conflicts": 63,
+    "cnf": "0359e72bc106e7f88343a849b36bc718780c7ed49a9caf4bbec18d947ea1bbec",
+    "proof": "19.gz"
+   },
+   {
+    "holes": "0x61280a8100402",
+    "degrees": [
+     38,
+     41,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 32,
+    "result": false,
+    "conflicts": 36,
+    "cnf": "234cb087fb4bb58fd611f7f587ce15789a37fc3243ea2f128e10e36ad509c1f5",
+    "proof": "20.gz"
+   },
+   {
+    "holes": "0x61280a8100402",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 32,
+    "result": false,
+    "conflicts": 63,
+    "cnf": "15a203a0483fbbc65aea7fe9d71e472beffe7e56460ce9eabe301c51ab2fd758",
+    "proof": "21.gz"
+   },
+   {
+    "holes": "0x12240889800042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 32,
+    "result": false,
+    "conflicts": 31,
+    "cnf": "353b769a3d3ad2a683c03fba157f53836782467373371f00ff4b4f88fd1d3a1d",
+    "proof": "22.gz"
+   },
+   {
+    "holes": "0x61280a8100402",
+    "degrees": [
+     39,
+     41,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 16,
+    "result": false,
+    "conflicts": 48,
+    "cnf": "bfb7eeb43b311c842787e91e5068c6c081ab57dfaef0c41995cd4e57ba19a8c3",
+    "proof": "23.gz"
+   },
+   {
+    "holes": "0x14068084021041",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 32,
+    "result": false,
+    "conflicts": 29,
+    "cnf": "3b5f37afcb1333f7749fba7e678f13127b99028fd9e241b3d4f064bf019deeb0",
+    "proof": "24.gz"
+   },
+   {
+    "holes": "0x1284042280182",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 20,
+    "result": false,
+    "conflicts": 118,
+    "cnf": "bd5f28c866acf7c733b7465ffbf7cdf0599d092079d8c799cc664a1f4cb842af",
+    "proof": "25.gz"
+   },
+   {
+    "holes": "0x1284042288102",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 20,
+    "result": false,
+    "conflicts": 137,
+    "cnf": "ebcf7b4fd2d46c67645c2c209cf4cd2ea53e07e72ca13b7799db823719824525",
+    "proof": "26.gz"
+   },
+   {
+    "holes": "0x61480c1100204",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 32,
+    "result": false,
+    "conflicts": 28,
+    "cnf": "ba8d068ae6bc502d9d9d36a577383f8f66f19319d64d6aa46145ad2d8cd08dc4",
+    "proof": "27.gz"
+   },
+   {
+    "holes": "0x61280a1100402",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 36,
+    "result": false,
+    "conflicts": 77,
+    "cnf": "a3eafa53a1b5fda352939c840e3f5ad3d091fed44ec6b5cfa932d8628bce1171",
+    "proof": "28.gz"
+   },
+   {
+    "holes": "0x12244181040018",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 36,
+    "result": false,
+    "conflicts": 111,
+    "cnf": "5687900fb3fa57b1d36d7393dcd9e8c5233d8a77f2498b039fa6923b47b02255",
+    "proof": "29.gz"
+   },
+   {
+    "holes": "0x112800424811002",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 36,
+    "result": false,
+    "conflicts": 75,
+    "cnf": "a1166537d9276ca90c846124f19645bdee709ad991b384d95e942fb0e3d785ca",
+    "proof": "30.gz"
+   },
+   {
+    "holes": "0x61841c1000024",
+    "degrees": [
+     39,
+     40,
+     40,
+     42,
+     42,
+     42
+    ],
+    "mul": 32,
+    "result": false,
+    "conflicts": 96,
+    "cnf": "f3bbe0c287a21d3fe560697614402da2cd0c9b9661159694209003aa813c39ee",
+    "proof": "31.gz"
+   },
+   {
+    "holes": "0x180621a1000042",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 38,
+    "result": false,
+    "conflicts": 115,
+    "cnf": "d5e5b6e0a13fee5bd3cb17654ce57dc34e3d4b5d00363169a42e5ec34a8a51dd",
+    "proof": "32.gz"
+   },
+   {
+    "holes": "0x62441c1000018",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 38,
+    "result": false,
+    "conflicts": 165,
+    "cnf": "006b6d36b8067793e63ad4ee2a5b8708d375e403f15976066a5c9297288617e7",
+    "proof": "33.gz"
+   },
+   {
+    "holes": "0x128c042280102",
+    "degrees": [
+     40,
+     40,
+     40,
+     40,
+     42,
+     43
+    ],
+    "mul": 20,
+    "result": false,
+    "conflicts": 55,
+    "cnf": "d367f45daabf29b036894ffbe86bca8fde35f3433df472aa244d8959659db84c",
+    "proof": "34.gz"
+   },
+   {
+    "holes": "0x14428081021401",
+    "degrees": [
+     39,
+     40,
+     40,
+     42,
+     42,
+     42
+    ],
+    "mul": 16,
+    "result": false,
+    "conflicts": 56,
+    "cnf": "92393631f94eab5af492c0167b9a9b1c692917b4e34552b2ad281f104a6aa761",
+    "proof": "35.gz"
+   },
+   {
+    "holes": "0x6188081100601",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 20,
+    "result": false,
+    "conflicts": 50,
+    "cnf": "26583a9901e3610ad645ed369d7e240d7b77442281d50dba7910fbfa8ce5ee69",
+    "proof": "36.gz"
+   },
+   {
+    "holes": "0x6188081100601",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 20,
+    "result": false,
+    "conflicts": 128,
+    "cnf": "bfef887e1d86b9ddd77059f3b6ead4fe332660ca0bb862b886825071f34fd8cb",
+    "proof": "37.gz"
+   },
+   {
+    "holes": "0x18068081061001",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 20,
+    "result": false,
+    "conflicts": 48,
+    "cnf": "457fa550e665dc301b0f2bd1f91b316fffd2fc6e0504ee917b14ae76ea581ecd",
+    "proof": "38.gz"
+   },
+   {
+    "holes": "0x12184181044020",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 36,
+    "result": false,
+    "conflicts": 116,
+    "cnf": "ae3675c5ab8bef6e1824dd4e0c93125f471aae817550d71d03e61a250a2bfd39",
+    "proof": "39.gz"
+   },
+   {
+    "holes": "0x12248081041220",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 36,
+    "result": false,
+    "conflicts": 81,
+    "cnf": "7baff29311f18dd0b924b68c964e27febe00868288e7a7fbbbc14eaa7808f845",
+    "proof": "40.gz"
+   },
+   {
+    "holes": "0x18240181000056",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 16,
+    "result": false,
+    "conflicts": 74,
+    "cnf": "4c35cab7618bdebfd119e45e369e576ea25787a7d546c23351dc0a0de40b42ef",
+    "proof": "41.gz"
+   },
+   {
+    "holes": "0x16184181000024",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 16,
+    "result": false,
+    "conflicts": 339,
+    "cnf": "d612981add0dc49209c8519487584dba00ec181dba45f00944fbdb297856a317",
+    "proof": "42.gz"
+   },
+   {
+    "holes": "0x182400420002a3",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 16,
+    "result": false,
+    "conflicts": 76,
+    "cnf": "02f767748580cbc14b554ce1b659fe9ecd04901fc90f83e107dad04be7d5bcb4",
+    "proof": "43.gz"
+   },
+   {
+    "holes": "0x181620a1000042",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 20,
+    "result": false,
+    "conflicts": 136,
+    "cnf": "b9d008c08e71103295f7929362693d3acdee9f41f4ceed9b31aec5f07b6a61d3",
+    "proof": "44.gz"
+   },
+   {
+    "holes": "0x161820a1000042",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 40,
+    "result": false,
+    "conflicts": 72,
+    "cnf": "8dd0a8f575410e6e3e55947a3bc08e5ebe7c8322c21027ba5e1550707f2f0740",
+    "proof": "45.gz"
+   },
+   {
+    "holes": "0x12644081040018",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 36,
+    "result": false,
+    "conflicts": 38,
+    "cnf": "7be0055bb1c947e10fa74436e7a3880bdacfabb432838570ebde394ba53186aa",
+    "proof": "46.gz"
+   },
+   {
+    "holes": "0x16180181000068",
+    "degrees": [
+     40,
+     40,
+     40,
+     40,
+     42,
+     43
+    ],
+    "mul": 22,
+    "result": false,
+    "conflicts": 87,
+    "cnf": "0516b8bc9e34ba15b9a02cd888671f34d91a3bb0e0653479fa03b1893dfbb0f3",
+    "proof": "47.gz"
+   },
+   {
+    "holes": "0x106204180100608",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 40,
+    "result": false,
+    "conflicts": 195,
+    "cnf": "9b598e24b682c25fab3d4a60795d733c95482a77a5af2f4a1f73bea1efdc626b",
+    "proof": "48.gz"
+   },
+   {
+    "holes": "0x102148180140240",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 20,
+    "result": false,
+    "conflicts": 66,
+    "cnf": "83ff6855c33071b38b50d8afdfa7d4cddfc26967d2d48c68cb40bc2627cd2f50",
+    "proof": "49.gz"
+   },
+   {
+    "holes": "0x16688081000108",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 5,
+    "result": false,
+    "conflicts": 9,
+    "cnf": "95a1f321bbf5c9e03de2deb866a113d96ecf7a41bb9abd59d6ec1ead4b11f2ff",
+    "proof": "50.gz"
+   },
+   {
+    "holes": "0x1180886100061",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 5,
+    "result": false,
+    "conflicts": 87,
+    "cnf": "b0a9933cefd8b5dabbdda1ea58ee6a37900fe8f51762d9c5c184a25e1f7e9cd8",
+    "proof": "51.gz"
+   },
+   {
+    "holes": "0x16088081000168",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 5,
+    "result": false,
+    "conflicts": 9,
+    "cnf": "9b5915321bafde12f07d5347c252b56a8f4223591c96d034144d7f8662f0b619",
+    "proof": "52.gz"
+   },
+   {
+    "holes": "0x12248081040029",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 10,
+    "result": false,
+    "conflicts": 84,
+    "cnf": "9e7d755249a9df41ffcd302defb4f6879019fbbe6ed270ff618dd6fb8d583161",
+    "proof": "53.gz"
+   },
+   {
+    "holes": "0x12248081040061",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 10,
+    "result": false,
+    "conflicts": 82,
+    "cnf": "710d9ec4c7aa20b848e3e371b4941ac5f4bb8c79800732811cd4d72592e77bd1",
+    "proof": "54.gz"
+   },
+   {
+    "holes": "0x112200424804801",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 10,
+    "result": false,
+    "conflicts": 76,
+    "cnf": "0deb04f3a8beca636968be5158fa5fac3d6b622d3535221c73d181dbb13b4743",
+    "proof": "55.gz"
+   },
+   {
+    "holes": "0x12248081040821",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 10,
+    "result": false,
+    "conflicts": 109,
+    "cnf": "51ee7c705a58f2f741ef37c8f0156270a0cb63b9e171239752a73935c3cb858d",
+    "proof": "56.gz"
+   },
+   {
+    "holes": "0x12248081044021",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 10,
+    "result": false,
+    "conflicts": 60,
+    "cnf": "cac744e7ee8a90a135c0e77469e7920ec96d0762eeb4fa508edc00f2969abb59",
+    "proof": "57.gz"
+   },
+   {
+    "holes": "0x18240182041028",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 10,
+    "result": false,
+    "conflicts": 49,
+    "cnf": "525a175b4d09d17a8dad8dcf69ee6f93ae8a7256cb792e63fe70b3e0c0f817a0",
+    "proof": "58.gz"
+   },
+   {
+    "holes": "0x118200140021884",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 5,
+    "result": false,
+    "conflicts": 60,
+    "cnf": "1909afdadf7404e9f9ad9ac81ba7bb341a668e7cddc805ad0c27d4c789619400",
+    "proof": "59.gz"
+   },
+   {
+    "holes": "0x6188081102009",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 3,
+    "result": false,
+    "conflicts": 86,
+    "cnf": "d62f31f2aad65eaf8fbd935d18a47ffdd79c5f730d714e45acb1406149606c90",
+    "proof": "60.gz"
+   },
+   {
+    "holes": "0x102409408402801",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 106,
+    "cnf": "baa424785053a013316152d946a3a7c48e641bbb0d834cb500ea6e0492314a71",
+    "proof": "61.gz"
+   },
+   {
+    "holes": "0x102084040942801",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 22,
+    "cnf": "94f23d41d4940e275f817ca5006260c425bef50fe26a8689caa89d2c8dae233c",
+    "proof": "62.gz"
+   },
+   {
+    "holes": "0x108108620600801",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 98,
+    "cnf": "40627c3f1bebb77993e41c0004ef46e4f12b172b5e1caa219a2397df1ad72ced",
+    "proof": "63.gz"
+   },
+   {
+    "holes": "0x18180626000081",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 5,
+    "result": false,
+    "conflicts": 94,
+    "cnf": "e8d108c9ebe48831e568dca12d8836ae45ad36ed22678ff9cbe6499c4329ef1e",
+    "proof": "64.gz"
+   },
+   {
+    "holes": "0x12240049042081",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 23,
+    "cnf": "0388336df14c0c99b231076d309624a577d639515cdd765b2b30553b55fdf707",
+    "proof": "65.gz"
+   },
+   {
+    "holes": "0x12490424002081",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 74,
+    "cnf": "2cd6469bb183b00b57549d5fb33359b5b02266c1039918fcd587ffabd2254971",
+    "proof": "66.gz"
+   },
+   {
+    "holes": "0x6180069100081",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 7,
+    "result": false,
+    "conflicts": 109,
+    "cnf": "fa199141321d95c9c9f804f01b5be69a6f1248df0973ad6ef1df0f33b0e007a5",
+    "proof": "67.gz"
+   },
+   {
+    "holes": "0x6108181000868",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 7,
+    "result": false,
+    "conflicts": 86,
+    "cnf": "d6c947bdac4cdcb5c00e710fe9e2fcbe9a496532341708fd4bbb5dd938f054e0",
+    "proof": "68.gz"
+   },
+   {
+    "holes": "0x1188060180086",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 7,
+    "result": false,
+    "conflicts": 52,
+    "cnf": "56aa1ed3a27490e70a53ab76890302a688a017285bc107f41a1f8e5b82164141",
+    "proof": "69.gz"
+   },
+   {
+    "holes": "0x6180061180081",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 7,
+    "result": false,
+    "conflicts": 136,
+    "cnf": "583a01bb01ca3e3313ac689e28a1642021d7e9e18b46e0748b830969a50d66bf",
+    "proof": "70.gz"
+   },
+   {
+    "holes": "0x6180061180081",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 7,
+    "result": false,
+    "conflicts": 90,
+    "cnf": "5220a9ee7064316688766e90c8b6631d1e68ed64154164349b639188fb20ece8",
+    "proof": "71.gz"
+   },
+   {
+    "holes": "0x6180081180061",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 7,
+    "result": false,
+    "conflicts": 199,
+    "cnf": "8472685eca2583eb1506546e68e009f7a4a3b966d73c7faca5a77f05b5684b77",
+    "proof": "72.gz"
+   },
+   {
+    "holes": "0x12240049240081",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 10,
+    "result": false,
+    "conflicts": 140,
+    "cnf": "1992ebfe07acaa95532111047434a9eb0789c676de4521ccacd6b08b18c9db32",
+    "proof": "73.gz"
+   },
+   {
+    "holes": "0x1860818800160",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 7,
+    "result": false,
+    "conflicts": 109,
+    "cnf": "9cde622d5881152f9d24c7f560dafed3ee58d34f1dd65b7b8b1471c10a026b10",
+    "proof": "74.gz"
+   },
+   {
+    "holes": "0x1810816800061",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 7,
+    "result": false,
+    "conflicts": 32,
+    "cnf": "6aa1161824bd0cb7fdd31122f6cb785d94b0a6588ce9dc93747956f0add59d2b",
+    "proof": "75.gz"
+   },
+   {
+    "holes": "0x102288080144201",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 7,
+    "result": false,
+    "conflicts": 162,
+    "cnf": "82c2c3b2619cc42a7055f9991d2a8753863efea62f5c20aac158c642aa69e52d",
+    "proof": "76.gz"
+   },
+   {
+    "holes": "0x6388081104001",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 14,
+    "result": false,
+    "conflicts": 56,
+    "cnf": "1d0867d6cc7b331f33b82953d544afe23efa75f3aa386ad73f74d614ccce823f",
+    "proof": "77.gz"
+   },
+   {
+    "holes": "0x1888060080116",
+    "degrees": [
+     40,
+     40,
+     40,
+     40,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 106,
+    "cnf": "a0b45c6c71286d7a880b41d8b1fa6c6b035bbed0062d24c668a4d7345444dc36",
+    "proof": "78.gz"
+   },
+   {
+    "holes": "0x106200808b04001",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 66,
+    "cnf": "ed90f5811fb2fe0d8ac153dfd9d16fbb34ecda886ff493f7722df63aa8520727",
+    "proof": "79.gz"
+   },
+   {
+    "holes": "0x6181061080082",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 131,
+    "cnf": "71e05741cac03fc561985ad01ee16f7e82c225bbc83d484fe09f58e382e343bf",
+    "proof": "80.gz"
+   },
+   {
+    "holes": "0x16288081000148",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 9,
+    "cnf": "2213af69d4699a1aff7f931485248ba4144772b16d99bde4b241517f611f2a51",
+    "proof": "81.gz"
+   },
+   {
+    "holes": "0x1284042800194",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 5,
+    "result": false,
+    "conflicts": 35,
+    "cnf": "77cb47479bfe403944145da7c4026d4cb8739720f9b455383d09edf9d583b84c",
+    "proof": "82.gz"
+   },
+   {
+    "holes": "0x6108081100868",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 5,
+    "result": false,
+    "conflicts": 125,
+    "cnf": "0809042bc3ac76d8fb481272edd2f81861891e28efe98778b07da7119121646e",
+    "proof": "83.gz"
+   },
+   {
+    "holes": "0x1188060080186",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 5,
+    "result": false,
+    "conflicts": 59,
+    "cnf": "5eb1cc42ea75001bc4a42418395bcb940aad4013237393c204eac35a8ecf737e",
+    "proof": "84.gz"
+   },
+   {
+    "holes": "0x1248048200914",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 100,
+    "cnf": "074a3e2bcf6aa596f2ebf259ca6f083ed89503b8c58f6dd95a0a4dc98da17ebf",
+    "proof": "85.gz"
+   },
+   {
+    "holes": "0x6108081106808",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 5,
+    "result": false,
+    "conflicts": 102,
+    "cnf": "38d6bfdbfa7f70b1e57e560b2f861868b06ce901080745a7d60802dd92df4a75",
+    "proof": "86.gz"
+   },
+   {
+    "holes": "0x18018660010880",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 5,
+    "result": false,
+    "conflicts": 58,
+    "cnf": "be35fa9c6566ce3ae5ebf5c4ab6b289f8844e3981c1dd2cd2b9f30401604b272",
+    "proof": "87.gz"
+   },
+   {
+    "holes": "0x1122460488001",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 82,
+    "cnf": "657821c75a2a577021d37f950d2e12889951be367d894dd358ca5bd530e22b70",
+    "proof": "88.gz"
+   },
+   {
+    "holes": "0x1069010688001",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 64,
+    "cnf": "54b02b2248efe9e756a8a29a071c45dc76c233ae18eeebb75c227efd976cbed2",
+    "proof": "89.gz"
+   },
+   {
+    "holes": "0x1108660080910",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 55,
+    "cnf": "407a02c80456705f3529e133e4d395cfbf8cf07e9a66d910b8d12793d4c4314d",
+    "proof": "90.gz"
+   },
+   {
+    "holes": "0x1482006489004",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 64,
+    "cnf": "6bc81266cbb9846167b54a752fec4fe0fe5a62d43ad7a530e8a9e3afafcc2796",
+    "proof": "91.gz"
+   },
+   {
+    "holes": "0x1126060088410",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 74,
+    "cnf": "55101db48294615f6e8cbe0f4751b3234251b72f17ac4040b5ee228d84d8289e",
+    "proof": "92.gz"
+   },
+   {
+    "holes": "0x1046852808001",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 26,
+    "cnf": "8ee41cb2b6e858a76ef7ad86bd90e32fd55ba6691a83d2a47cb36c93cbc62146",
+    "proof": "93.gz"
+   },
+   {
+    "holes": "0x1106846808001",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 40,
+    "cnf": "e5ecb1fb1c6b0f39a24032a4f3fbf9f65a9db4a52b6d70e98568905f92b92241",
+    "proof": "94.gz"
+   },
+   {
+    "holes": "0x1126064088001",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 30,
+    "cnf": "d5df807ed622bea951c93bf6924fe52bd057de93185cb02416aed7dc66777e26",
+    "proof": "95.gz"
+   },
+   {
+    "holes": "0x1126064088001",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 34,
+    "cnf": "06c04ea170f78bc1a81fd6131860adf0d9a72e7df8736446736068235f641b8e",
+    "proof": "96.gz"
+   },
+   {
+    "holes": "0x116c040288001",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 28,
+    "cnf": "d322c9e98b637600a951aa143141d5c6d9019db8d8ed936e0a4b63940bd26029",
+    "proof": "97.gz"
+   },
+   {
+    "holes": "0x1402894020340",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 50,
+    "cnf": "1f9dfd2089b795b4d3d3a54c3bc4b621c0a8c37e4d4e9dcebf0caa2586277378",
+    "proof": "98.gz"
+   },
+   {
+    "holes": "0x116a020488001",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 49,
+    "cnf": "82bf9ef2dac9cd79fe5b524b8c7ad423e2b8ed2f405bd2c4361c7125bc5c8920",
+    "proof": "99.gz"
+   },
+   {
+    "holes": "0x1148248202104",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 65,
+    "cnf": "b4b4d6709524d599bf42bf1fc6daa36b51bb82d21834bf171b251bb06461a575",
+    "proof": "100.gz"
+   },
+   {
+    "holes": "0x1148260080910",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 92,
+    "cnf": "69fca22bf55364f9c7b1b967e00f2851a053e7950c6d953e245ebcbd9d3aee3c",
+    "proof": "101.gz"
+   },
+   {
+    "holes": "0x14068109022040",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 73,
+    "cnf": "0def8411d59704c9a284c8912d740e0befe76c79f4715633d014d2535d502926",
+    "proof": "102.gz"
+   },
+   {
+    "holes": "0x1821818600420",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 61,
+    "cnf": "b882cdf91ee423ca56f3de0b4c64e25a05b244df92e11feff6117883928b6d19",
+    "proof": "103.gz"
+   },
+   {
+    "holes": "0x1861018600108",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 10,
+    "result": false,
+    "conflicts": 53,
+    "cnf": "11745e79e1455e0170a060032df698f77a18d128a070c1b6c71ddab73e37dd86",
+    "proof": "104.gz"
+   },
+   {
+    "holes": "0x1814816800060",
+    "degrees": [
+     39,
+     41,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 27,
+    "cnf": "2cc0a3bf7afed56f54bb876d580538058659ffa9986126a6b98c60214e6e80ab",
+    "proof": "105.gz"
+   },
+   {
+    "holes": "0x1168081600009",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 30,
+    "cnf": "78144cf91c79460ff2bdc3b4989e1e3cde063e642ce4892dc5079e51240ec00d",
+    "proof": "106.gz"
+   },
+   {
+    "holes": "0x16088081006009",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 52,
+    "cnf": "1f5f72eea21c2f163f31251276b7bfd4acad30f18e756a7b03d67a163606cfdb",
+    "proof": "107.gz"
+   },
+   {
+    "holes": "0x1600992400420",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 13,
+    "cnf": "7f56005390fdc0bdd168a0478afc9ac9a28c03fc57e1a3b9d99e41622a816654",
+    "proof": "108.gz"
+   },
+   {
+    "holes": "0x1204816a00801",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 65,
+    "cnf": "37b564559da1d67c159de4241591be06baec3c2ccca0e43d8e34c5ed5946a9ca",
+    "proof": "109.gz"
+   },
+   {
+    "holes": "0x1482094480204",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 67,
+    "cnf": "06645c1517e126714961b1bcb569499ddf7591ac47ad786da6fa14f38d394496",
+    "proof": "110.gz"
+   },
+   {
+    "holes": "0x1600894600210",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 151,
+    "cnf": "4c4c315cfcee7aff082e04656b3de589f678ffa73944a5be52db724b01a8fa0b",
+    "proof": "111.gz"
+   },
+   {
+    "holes": "0x1811816800060",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 108,
+    "cnf": "4f5bbb910b5a75db4528643fbca0ef9e1cc1fff58e09a02adc3c19baf5ab60f3",
+    "proof": "112.gz"
+   },
+   {
+    "holes": "0x6188041182001",
+    "degrees": [
+     39,
+     40,
+     40,
+     40,
+     43,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 22,
+    "cnf": "d77b1f43103d8b3ba5b222bf286abc3d84cca45506b01f07587edde39752b83a",
+    "proof": "113.gz"
+   },
+   {
+    "holes": "0x6188041182001",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 44,
+    "cnf": "11112e58d71b2c80795cfa7a96318b2ef388b0844004baa215871bf72daf05e4",
+    "proof": "114.gz"
+   },
+   {
+    "holes": "0x18412024820804",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 86,
+    "cnf": "14dbd8f95e762814bc20152184ea7a093a893763533c1dfcf0cc6a59c758ff40",
+    "proof": "115.gz"
+   },
+   {
+    "holes": "0x18244182041020",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 72,
+    "cnf": "f5ebb35610c266f35085b4a4fcc05963e53c7807a86ad9c743400a17df117d0d",
+    "proof": "116.gz"
+   },
+   {
+    "holes": "0x14428081022801",
+    "degrees": [
+     39,
+     40,
+     40,
+     42,
+     42,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 36,
+    "cnf": "d868bc732c24caaf168fdaac080c4a532094d387f76a57abf7e15a1295eaa6fa",
+    "proof": "117.gz"
+   },
+   {
+    "holes": "0x12248041240801",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 55,
+    "cnf": "39fdf42a0902fd057e84af1ddc537bc6ca87270cf6456008b281223d97e62af3",
+    "proof": "118.gz"
+   },
+   {
+    "holes": "0x6211818804001",
+    "degrees": [
+     40,
+     40,
+     40,
+     40,
+     42,
+     43
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 91,
+    "cnf": "8522879ea7fc9122487b7bdcae616f0c93b0496d507d92fa69dc63b4891a6aa8",
+    "proof": "119.gz"
+   },
+   {
+    "holes": "0x6188081106001",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 64,
+    "cnf": "c7687b40f2b17fb00ed15eb4bcc7d77be067910dd74c4ee8adf52fd6c4336f51",
+    "proof": "120.gz"
+   },
+   {
+    "holes": "0x6188021184001",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 87,
+    "cnf": "9e05102516d7ba8bad58e4832124cc3b2a88bcce8353825ea62a611a2923dbfc",
+    "proof": "121.gz"
+   },
+   {
+    "holes": "0x18068021401801",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 119,
+    "cnf": "fe0c66cdc9bb4609e442416549c81ca15c2b37093b8bd2efff426e1b141f63c7",
+    "proof": "122.gz"
+   },
+   {
+    "holes": "0x18068081601001",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 59,
+    "cnf": "fbd23ecc79add797047e6da493d13f7100a88c982320ffd0b2610821b195a637",
+    "proof": "123.gz"
+   },
+   {
+    "holes": "0x6188081106001",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 46,
+    "cnf": "edf2457e93dab78b968f92166031c71f55fbbbeebf6d432ca7c93c4b408b4ead",
+    "proof": "124.gz"
+   },
+   {
+    "holes": "0x6188021184001",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 125,
+    "cnf": "00c3c888487252eda0681fc8e054dea3864e0b92cf6e7b9fdce4731824936a49",
+    "proof": "125.gz"
+   },
+   {
+    "holes": "0x12248081044801",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 71,
+    "cnf": "937da7d58729f6428f73995b4eea399d28ff67c19ed55969e136d4f66a361c86",
+    "proof": "126.gz"
+   },
+   {
+    "holes": "0x12248041240810",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 66,
+    "cnf": "f0201809a4f43ce3044842b5af4c3f4ef60faca827293f4c785d27a131535365",
+    "proof": "127.gz"
+   },
+   {
+    "holes": "0x12248041240801",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 66,
+    "cnf": "d2b390c025b6c3c5a5cb73b491ef042c0d43101f2804b437390ce7682ed54ae1",
+    "proof": "128.gz"
+   },
+   {
+    "holes": "0x12248081044820",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 53,
+    "cnf": "fa836a567f9f2e00d2e9e34480d10c9da38034fc4e8877769d632205392fd33a",
+    "proof": "129.gz"
+   },
+   {
+    "holes": "0x6188041182001",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 109,
+    "cnf": "301fd17fa137514a0a31c3e58b4fec5862980900fa879c792d3d73d6dd2545b4",
+    "proof": "130.gz"
+   },
+   {
+    "holes": "0x14094242802001",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 41,
+    "cnf": "7e771b4e2b6d900683ed63f522e61c5b20a5a0b24cfe590c898a406e84eaeed1",
+    "proof": "131.gz"
+   },
+   {
+    "holes": "0x18068081601001",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 30,
+    "cnf": "47505d24752f4d56afa15f8578e494fde5ff90c083cc76b91ed65d37e75acfb2",
+    "proof": "132.gz"
+   },
+   {
+    "holes": "0x6188081106001",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 24,
+    "cnf": "f3aa2cf8478a513c40c4699294a508c5704ed440b902e43d9d1986474a71c606",
+    "proof": "133.gz"
+   },
+   {
+    "holes": "0x6188041182004",
+    "degrees": [
+     39,
+     40,
+     40,
+     42,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 46,
+    "cnf": "8a4fbbad22b4020b5703892b1f05c9d927ac8114a8e68a2d95871bb58807b15d",
+    "proof": "134.gz"
+   },
+   {
+    "holes": "0x6288181104002",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 113,
+    "cnf": "702843f81abe1746daa3339f8e8d4d84fdb66901af6e43ae90a77b5a77a3ccfb",
+    "proof": "135.gz"
+   },
+   {
+    "holes": "0x6188081106001",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 42,
+    "cnf": "f3ad59dd51f89390850f41b5765a78040415f596f53ceedbff53cc69ed9d8fe7",
+    "proof": "136.gz"
+   },
+   {
+    "holes": "0x12248081044801",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 32,
+    "cnf": "76c63ffd6e0b8c4fe9523553c5540c8cb514c4b1057a1b8de93bb9c7f9e003e7",
+    "proof": "137.gz"
+   },
+   {
+    "holes": "0x6188041182004",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 73,
+    "cnf": "dc6f28223626f669c7dfafdbc84c04988a5f6d0f629d6aea667e7c9788ce657a",
+    "proof": "138.gz"
+   },
+   {
+    "holes": "0x14214242800801",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 53,
+    "cnf": "3c0f7bc663c266788b3c91adf914da9fe3197baafc151f102a058240c29a0a2b",
+    "proof": "139.gz"
+   },
+   {
+    "holes": "0x12248041240810",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 40,
+    "cnf": "335cb2c47d2c6414723e12420fe634b14741bf1c70204b44cf4a4498c77b522c",
+    "proof": "140.gz"
+   },
+   {
+    "holes": "0x12248081044801",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 35,
+    "cnf": "1cdc023a298a2dd6adba4086706cea6d0e792ee27e50901e9f79e5ded00cb254",
+    "proof": "141.gz"
+   },
+   {
+    "holes": "0x6188081106001",
+    "degrees": [
+     39,
+     41,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 48,
+    "cnf": "d5b7175d8a8149e5236f652e93a006309d36ea8bdd57642459ce55fd2f39876e",
+    "proof": "142.gz"
+   },
+   {
+    "holes": "0x102029428404001",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 3,
+    "result": false,
+    "conflicts": 72,
+    "cnf": "43cbae740050ca46765b5bd08b64e221027cbe2bf244e9fd12f4ad243990f3f7",
+    "proof": "143.gz"
+   },
+   {
+    "holes": "0x6211818804002",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 122,
+    "cnf": "a3ef91df1b906f6493d6c0a5cfaad449cc99aa8b10c6e3f13ae24b20fba5a549",
+    "proof": "144.gz"
+   },
+   {
+    "holes": "0x6188021184002",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 125,
+    "cnf": "20e64540f064ab8f50757907bc5dc1a8d286adebb112b952e4272cb5b9721ed4",
+    "proof": "145.gz"
+   },
+   {
+    "holes": "0x6188081106001",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 62,
+    "cnf": "6f23949fb98ceab2d2c38bc908af1f324603427968caa6aa3b028e3265bb9f40",
+    "proof": "146.gz"
+   },
+   {
+    "holes": "0x6188041182004",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 109,
+    "cnf": "749842611146d95855b1be0cbe665e5772c735e6d4296a49ae95aa972070de9d",
+    "proof": "147.gz"
+   },
+   {
+    "holes": "0x1244842289000",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 95,
+    "cnf": "c0f7d128964131baef795d068579515923146d3b24dbb95d4ce06f05cf90412e",
+    "proof": "148.gz"
+   },
+   {
+    "holes": "0x6248049200012",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 29,
+    "cnf": "5dc1ad37a2fd2bcd7fa3d2a2053cd57c0518ef12e26642a5211e212938bf7441",
+    "proof": "149.gz"
+   },
+   {
+    "holes": "0x16488081002009",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 47,
+    "cnf": "97dc970e7683dff54fa74f7314fe72f3b018c6496ffcf44bc0f13fc0c41941d8",
+    "proof": "150.gz"
+   },
+   {
+    "holes": "0x12290424804001",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 106,
+    "cnf": "5e1d79807bee3ae0aa3802467e3d1b5c1ee39740f7f329816af0d8393a5bfb57",
+    "proof": "151.gz"
+   },
+   {
+    "holes": "0x12240981044020",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 148,
+    "cnf": "24c889c4be2d0beb8440cd3b98bdf44804ee19a2b15b7e3b817c25ec4022aad1",
+    "proof": "152.gz"
+   },
+   {
+    "holes": "0x12248090044801",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 77,
+    "cnf": "7c99c9349fe80994a6d0f7ce575be175b50322ed90758320fc0fb9b1961aa352",
+    "proof": "153.gz"
+   },
+   {
+    "holes": "0x6128181400420",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 113,
+    "cnf": "452a30f7ac28c02b5fee1257085c8879d450a18c1382dea99d06195121ddc2e7",
+    "proof": "154.gz"
+   },
+   {
+    "holes": "0x12290414804002",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 79,
+    "cnf": "ab1ab2940eabdf1562fdb54660d42a210bb7fc97e8ee66c5b44af9fb8be5c214",
+    "proof": "155.gz"
+   },
+   {
+    "holes": "0x12298090044002",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 115,
+    "cnf": "5bc929c32de8e6300451dfe5ec24228aebf03560833e5edca13412df12a10683",
+    "proof": "156.gz"
+   },
+   {
+    "holes": "0x16384042000081",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 183,
+    "cnf": "b96fa3d076304c44dce36b3dc46c7137819fe041113d944916e309c28a6e209f",
+    "proof": "157.gz"
+   },
+   {
+    "holes": "0x18240043000886",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 65,
+    "cnf": "1e9f6cd52065c461a50297005bc3e94dabc1018ac9c91762b087ae3fab770ba1",
+    "proof": "158.gz"
+   },
+   {
+    "holes": "0x182400490400c2",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 74,
+    "cnf": "ec7ef08ee59d92dacf58be1eb644d4232bca4e0db30e4b0d30c2d4e989ac83fd",
+    "proof": "159.gz"
+   },
+   {
+    "holes": "0x1624018100004a",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 102,
+    "cnf": "97db25c6be0f81c6021395ce073e15f2fb8324833714a9bbf5d3511943559af5",
+    "proof": "160.gz"
+   },
+   {
+    "holes": "0x14290242800081",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 9,
+    "cnf": "348662b63b6ea6d511a4c56d1f6ba023e8034e6757aa9eb49f12dba5bba742c9",
+    "proof": "161.gz"
+   },
+   {
+    "holes": "0x102409428400801",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 18,
+    "result": false,
+    "conflicts": 81,
+    "cnf": "74e2c848546e52c4b1254d4c456727655c30d53f34a66fca9804c85f1c0f6be2",
+    "proof": "162.gz"
+   },
+   {
+    "holes": "0x102284040940801",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 18,
+    "result": false,
+    "conflicts": 24,
+    "cnf": "c6e0824e8f1b0436762f513194b8a4c207a7a4bad769e14d55ce7b0644b9842a",
+    "proof": "163.gz"
+   },
+   {
+    "holes": "0x108108660200801",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 18,
+    "result": false,
+    "conflicts": 80,
+    "cnf": "f287a9384966ea17ed7caaabd39fb8d6e1cf44004ac37548709065b8682d5a34",
+    "proof": "164.gz"
+   },
+   {
+    "holes": "0x18180662000081",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 74,
+    "cnf": "9cbba3455631976ba9f7b50922c8023a242e02592415f4578aec5d5cfc813e84",
+    "proof": "165.gz"
+   },
+   {
+    "holes": "0x12248049040081",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 24,
+    "cnf": "3f145662c9bffb9c263c91f34661d7f788cb8a271d6d1b577d5bdc1213ed8e3d",
+    "proof": "166.gz"
+   },
+   {
+    "holes": "0x12490424800081",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 76,
+    "cnf": "a8f80455ff97d105515c4c45672b0869b8be56bd7b9b8ed42784d17e0f1152f6",
+    "proof": "167.gz"
+   },
+   {
+    "holes": "0x18412024000886",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 66,
+    "cnf": "79c716df0aa93b4f6b480c2250319a9cf4f63355e7e42b22bf267ea637cb0d57",
+    "proof": "168.gz"
+   },
+   {
+    "holes": "0x18240041200886",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 61,
+    "cnf": "bfbeb27db22103327276be31133c2992ec48bb4e5b2082277ea27aa2c1a3e4fd",
+    "proof": "169.gz"
+   },
+   {
+    "holes": "0x14428081020029",
+    "degrees": [
+     39,
+     40,
+     40,
+     42,
+     42,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 46,
+    "cnf": "c2844687eb4f0e4a6af3c93cf60a3c2716491ac1e4fa1743a6bf1e4b95a11eb8",
+    "proof": "170.gz"
+   },
+   {
+    "holes": "0x18240041200886",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 111,
+    "cnf": "06b5f9209557d09eb74d7cadb3c2d5a422614e7bcadd9c656f69e66cc826c91f",
+    "proof": "171.gz"
+   },
+   {
+    "holes": "0x6188081100061",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 59,
+    "cnf": "c79388468f1eab29d602070c300b0bef3fe9d8702b5fbabf622fb7640828f9c6",
+    "proof": "172.gz"
+   },
+   {
+    "holes": "0x18068081001061",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 69,
+    "cnf": "7706cd8120d435ea4421759bd5ba6cd3a3dc839fafa51e04e63e1cc9fa83f53d",
+    "proof": "173.gz"
+   },
+   {
+    "holes": "0x6188081100061",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 132,
+    "cnf": "ffc42058723ec1827a5bfdbea0347e30b71ec2f6a05e6175c5ab99907138e7e3",
+    "proof": "174.gz"
+   },
+   {
+    "holes": "0x12248081040049",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 107,
+    "cnf": "9e1b473ac6c4eb6edf0a48cf91d4092389bee2414e2bf366e561e3a5bd1d5b31",
+    "proof": "175.gz"
+   },
+   {
+    "holes": "0x12248081040068",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 81,
+    "cnf": "35e2613a0bea6098730228c96d66c9b602cac7c0df970242e63f86eb825502b5",
+    "proof": "176.gz"
+   },
+   {
+    "holes": "0x140062180061008",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 37,
+    "cnf": "ffeaf472acdffa045465e7208e403a3c49cb1d7f2ee294d68bad8526f2d3ae78",
+    "proof": "177.gz"
+   },
+   {
+    "holes": "0x106402180100608",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 30,
+    "cnf": "b965bec8324ebee66e1c7d87d2df86a4cd4b628a8792028e6da75dd5aabfb275",
+    "proof": "178.gz"
+   },
+   {
+    "holes": "0x112800468801002",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 134,
+    "cnf": "8cf832ad7492659384f9a96ce8e4434779911ece81f83a131c68424466cdb359",
+    "proof": "179.gz"
+   },
+   {
+    "holes": "0x112400980041220",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 40,
+    "cnf": "2545654331dcecdf626b3d8cced133ded700bd1aec1980f7c66055b216104dde",
+    "proof": "180.gz"
+   },
+   {
+    "holes": "0x16420181000068",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 33,
+    "cnf": "2c9ce299522601b76c518a189fd02aacf65aeb36c0f32d047bce52ca642f5c1f",
+    "proof": "181.gz"
+   },
+   {
+    "holes": "0x140062180061008",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 74,
+    "cnf": "a215de119deb3bb8325ab4b306e966c49afaa9514666a0c17e0bcc15d884bfcd",
+    "proof": "182.gz"
+   },
+   {
+    "holes": "0x16688081000042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 37,
+    "cnf": "4b43d313b028a338ad3562081d81953775a91fe597ee9cfc40ae73918a1d3165",
+    "proof": "183.gz"
+   },
+   {
+    "holes": "0x16420181000068",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 54,
+    "cnf": "506066ffc889125e9db927aaf7d4d6d0e6088a0af6f817189cfee65181b1dc73",
+    "proof": "184.gz"
+   },
+   {
+    "holes": "0x16420181000068",
+    "degrees": [
+     39,
+     41,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 75,
+    "cnf": "733f30b63805fe947875cc082c22361fe2fa09d1d0c274f615c66a1fe677ce2b",
+    "proof": "185.gz"
+   },
+   {
+    "holes": "0x16180181000068",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 61,
+    "cnf": "39cea060b9859738ac22c9edf0384b646cb17b83b1c7497f0f0c2d69656a1b06",
+    "proof": "186.gz"
+   },
+   {
+    "holes": "0x16688081000018",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 52,
+    "cnf": "dbdb971a4144c6db9d7c0d9203b146551fc6b5c86d4f3a38ba1c002f1070b34f",
+    "proof": "187.gz"
+   },
+   {
+    "holes": "0x16180181000068",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 95,
+    "cnf": "bb4aec0fb04e7193d9bb7d857d6de6735f903cb6e7175a6172bb319528434eea",
+    "proof": "188.gz"
+   },
+   {
+    "holes": "0x16680181000018",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 134,
+    "cnf": "682dd1b1c76fc76c97ae8a19040b87d8c1bfecbedf8d7610f6fc26f7ffb76ef2",
+    "proof": "189.gz"
+   },
+   {
+    "holes": "0x16240181000068",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 184,
+    "cnf": "e6b9228da4b476b3a20d57ad9a8f977be77c22c21642d806c5527034f960db15",
+    "proof": "190.gz"
+   },
+   {
+    "holes": "0x108026080121401",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 30,
+    "cnf": "64e71221ab9c068a58a1d4f855de1ba525dc52bd75f5eee9ed9bee900eed82ce",
+    "proof": "191.gz"
+   },
+   {
+    "holes": "0x18062081021041",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 38,
+    "cnf": "c61e83e0ee8834ec55965564c2d18d621c31bf87e99e672224a6780c4adeab86",
+    "proof": "192.gz"
+   },
+   {
+    "holes": "0x6708081100801",
+    "degrees": [
+     40,
+     40,
+     40,
+     40,
+     42,
+     43
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 104,
+    "cnf": "33e4a3a0c3bbfa8c534cb57b9d958d494d87a44859d0900973b863ff6a3a9ed1",
+    "proof": "193.gz"
+   },
+   {
+    "holes": "0x6780081100081",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 3,
+    "result": false,
+    "conflicts": 109,
+    "cnf": "1040eb723a8f7a961c2284e2ddb3a2909224b36a3ea53f9eef1a5540749f2686",
+    "proof": "194.gz"
+   },
+   {
+    "holes": "0x6708081100801",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 101,
+    "cnf": "9ca01199adcd2ebb3ded1aac7ddb7e5da6b264edc91289e3b0a32f1b5d055b21",
+    "proof": "195.gz"
+   },
+   {
+    "holes": "0x16288081004009",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 41,
+    "cnf": "59c855e8897dc9937789f394a7443f0469dd52b2be508f80d361c46adeecb638",
+    "proof": "196.gz"
+   },
+   {
+    "holes": "0x3482024900104",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 28,
+    "cnf": "1e8ea8ed2474a7f38a0a9f36a519d68fcc8a8d1339282625f9c4fc14da6b1da9",
+    "proof": "197.gz"
+   },
+   {
+    "holes": "0x6308081104801",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 47,
+    "cnf": "60aaf1c146845efc0592c2ee4f6b7cbd0e9c3a12e2748d86284b6ec08dd28d12",
+    "proof": "198.gz"
+   },
+   {
+    "holes": "0x3428029400014",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 23,
+    "cnf": "13c01b2d235e5f1e648cb3676f6760b99aa79e563a864c49212114736b79939c",
+    "proof": "199.gz"
+   },
+   {
+    "holes": "0x3600818840110",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 100,
+    "cnf": "2c59bd9974912982e164f8b4fcb35f4e861f07ce3984bbdaf8e7364aa08cecc5",
+    "proof": "200.gz"
+   },
+   {
+    "holes": "0x122c0081044081",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 44,
+    "cnf": "a65a57ca5bdaacc6b128af8673361ae619b8f5b41d99306e15ca57e077972f5d",
+    "proof": "201.gz"
+   },
+   {
+    "holes": "0x3428029400014",
+    "degrees": [
+     39,
+     41,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 50,
+    "cnf": "bee7dc4b29005e3f524b21fee4d705d74a4e37dc3584036864f516fffcd14c79",
+    "proof": "202.gz"
+   },
+   {
+    "holes": "0x3428029400014",
+    "degrees": [
+     40,
+     40,
+     40,
+     40,
+     42,
+     43
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 37,
+    "cnf": "2271447368d83cbe6d0546b299e11f2190310e78a70bfa0b53499d75339b5b29",
+    "proof": "203.gz"
+   },
+   {
+    "holes": "0x3428029400014",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 34,
+    "cnf": "30a42569b7166a59ae978ca0bc1d4860008a723aac3899fcb055e3d2a7c2730d",
+    "proof": "204.gz"
+   },
+   {
+    "holes": "0x3482024900104",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 20,
+    "result": false,
+    "conflicts": 50,
+    "cnf": "ec95c424c9d3787b61e7b464404f93263dc1977bf41b69b19ae7eda1837ac54c",
+    "proof": "205.gz"
+   },
+   {
+    "holes": "0x16288081004201",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 28,
+    "cnf": "d280aa9a574daaedb9a76742b58a59531dd5688cc20a5008c0c89260c92f6ce6",
+    "proof": "206.gz"
+   },
+   {
+    "holes": "0x1188060080116",
+    "degrees": [
+     39,
+     40,
+     40,
+     40,
+     43,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 39,
+    "cnf": "a5c13d54d257d5e18481837922b251c3af298899f2bb56952ef98e011df523fe",
+    "proof": "207.gz"
+   },
+   {
+    "holes": "0x1284042800116",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 73,
+    "cnf": "fd3890632f3c6cb0b136b5ccd6ed05f150eb84b01d0c42400e112567ce542b77",
+    "proof": "208.gz"
+   },
+   {
+    "holes": "0x1428028400116",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 99,
+    "cnf": "bcf8fd36b4a8b739e150af957a12c759dd835443c14ebd62d2fdc365a8d5fe22",
+    "proof": "209.gz"
+   },
+   {
+    "holes": "0x1482024800116",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 73,
+    "cnf": "5fad2e6db62eae809cb5d7bf20f2a7b63d6cbdfde5a49ae4abb723489e2b183e",
+    "proof": "210.gz"
+   },
+   {
+    "holes": "0x1284042800116",
+    "degrees": [
+     39,
+     40,
+     40,
+     42,
+     42,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 108,
+    "cnf": "b6af80d7aaf4b0b72718baa8f93110d8aac1ffbadf5938d5ce7b268435e39450",
+    "proof": "211.gz"
+   },
+   {
+    "holes": "0x1248048200116",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 147,
+    "cnf": "676829014252cc21f4dc5d7ecff8bfb707839c14f23876a6a6e88d3b2690fd69",
+    "proof": "212.gz"
+   },
+   {
+    "holes": "0x1188060080116",
+    "degrees": [
+     40,
+     40,
+     40,
+     40,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 94,
+    "cnf": "c3c6698626be9decc3e7797aa318142954fa9bdfcb21f3cc67ab8d1cb22f244e",
+    "proof": "213.gz"
+   },
+   {
+    "holes": "0x1284042800116",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 74,
+    "cnf": "25047fceee537c553ef5afb62899b064040707a98758eb0c66055f9998621f6a",
+    "proof": "214.gz"
+   },
+   {
+    "holes": "0x1188060080116",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 172,
+    "cnf": "654cf01e9dfa50c35c6d48012e9f6059c6c4ee9d59b8c862b2c50144dda35393",
+    "proof": "215.gz"
+   },
+   {
+    "holes": "0x6108081100861",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 123,
+    "cnf": "a86edd8b1a0346f7edc94c6d92170736ae751be91a99d3d8fea5a52b7d4d25ea",
+    "proof": "216.gz"
+   },
+   {
+    "holes": "0x1248048200116",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 92,
+    "cnf": "b65efc26e5b7e76a1d71b41b30a4987697381c4f0b6bec08f4f296d5069cf90c",
+    "proof": "217.gz"
+   },
+   {
+    "holes": "0x1600818800116",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 292,
+    "cnf": "7472b15bb93ff350ffba125e5fff82a89f7346c6145901aeec2c96094953fd38",
+    "proof": "218.gz"
+   },
+   {
+    "holes": "0x14028029024081",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 12,
+    "cnf": "d8cf886ae4299813cc0e9dfcb6b9037f4f8d156fa47bfb30208051c1a89c8d5a",
+    "proof": "219.gz"
+   },
+   {
+    "holes": "0x1248018600412",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 23,
+    "cnf": "f30a81b86dacc13caaf28f19e892f10f96b2a268420ba106f5d3844029e1462f",
+    "proof": "220.gz"
+   },
+   {
+    "holes": "0x12490404802081",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 64,
+    "cnf": "6f2a8365f411a7006032e4d31cd588e194e97bf4914bd8725e9bef3687505b7a",
+    "proof": "221.gz"
+   },
+   {
+    "holes": "0x1188061180006",
+    "degrees": [
+     39,
+     40,
+     40,
+     40,
+     43,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 58,
+    "cnf": "751051c057d05fec9f9518aeb38bfb2f5cc5635f0cf8aab3e82977c6690a1eb1",
+    "proof": "222.gz"
+   },
+   {
+    "holes": "0x1284042940102",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 66,
+    "cnf": "482539cb8dc855df53807cf526630e632f8abad684939fbfd8b1b6c4b54d51db",
+    "proof": "223.gz"
+   },
+   {
+    "holes": "0x1429428400102",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 31,
+    "cnf": "9856c84be60fde28205939f0b935e989482a1a422a3afa37182081cc21190f40",
+    "proof": "224.gz"
+   },
+   {
+    "holes": "0x1492424800012",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 48,
+    "cnf": "9127bc947c0a88642306e211f08d44cf255bfd12e8e4f71e1650f0ea34497b33",
+    "proof": "225.gz"
+   },
+   {
+    "holes": "0x1188061180006",
+    "degrees": [
+     40,
+     40,
+     40,
+     40,
+     42,
+     43
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 68,
+    "cnf": "5d3a5b272803dd86d90b0b381512a1db00e2c29b8a7bc066d160c6cedde64124",
+    "proof": "226.gz"
+   },
+   {
+    "holes": "0x1188660080110",
+    "degrees": [
+     40,
+     40,
+     40,
+     40,
+     42,
+     43
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 191,
+    "cnf": "6a7ea74acef7458ba57a9ac3009cd59b17206b0874d1d67583edee9143d46c96",
+    "proof": "227.gz"
+   },
+   {
+    "holes": "0x1482034800106",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 59,
+    "cnf": "b2041679dda5fa8102922c48293bd97e4833450463e69b99a52deac30dab8dfd",
+    "proof": "228.gz"
+   },
+   {
+    "holes": "0x1168042288001",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 75,
+    "cnf": "10c2569e7ce366d25fcec4a3ac3ff88babdb1929ff3ce11f37ca1ae61a4b6a6e",
+    "proof": "229.gz"
+   },
+   {
+    "holes": "0x118400240022881",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 1,
+    "result": false,
+    "conflicts": 59,
+    "cnf": "9e4382d40d7b46f96908823ea5fbc2edda91b61cc69654914b77d55746a47003",
+    "proof": "230.gz"
+   },
+   {
+    "holes": "0x6188021184001",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 1,
+    "result": false,
+    "conflicts": 152,
+    "cnf": "b334fe08beb7c03e4fe7a6aa15be13e12df38c2d2eb54a8a35dab349d67ce41d",
+    "proof": "231.gz"
+   },
+   {
+    "holes": "0x108201440200883",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 10,
+    "result": false,
+    "conflicts": 89,
+    "cnf": "dcc144dd93ee4c1759318782c06c876b2a7ceecc090d0531bb75bddc7b73a800",
+    "proof": "232.gz"
+   },
+   {
+    "holes": "0x6618090020810",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 14,
+    "cnf": "0d0ab3d714bccd39a8ae5d6dd7f73de275edae4d8dd6fdbf5da4b9dbe28af91b",
+    "proof": "233.gz"
+   },
+   {
+    "holes": "0x6182081100248",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 72,
+    "cnf": "86f7505767606272d1fe889e4ba5efd032109df24c39b8dca8a84a441b53e7bb",
+    "proof": "234.gz"
+   },
+   {
+    "holes": "0x6214818800401",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 30,
+    "cnf": "e8d6479a6c2a08f88edfe90de2617bbe0a53cb963e4800f81d2e4f48a87cdf7f",
+    "proof": "235.gz"
+   },
+   {
+    "holes": "0x6219018204002",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 30,
+    "cnf": "aaacb5041ca500ccea1b5bdc5fbe6d47cc0f2650adb1ecbac20c884124a2c3ef",
+    "proof": "236.gz"
+   },
+   {
+    "holes": "0x12182424800041",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 37,
+    "cnf": "6996ba5142190d9d8229379ed1125684cf098afabefafe1e2e74db7106232b41",
+    "proof": "237.gz"
+   },
+   {
+    "holes": "0x12290406804002",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 32,
+    "cnf": "b49affc785bcae296c7a216fbd23919dbdc6c935f25b50c548e0b15ed3277d01",
+    "proof": "238.gz"
+   },
+   {
+    "holes": "0x6214818800401",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 35,
+    "cnf": "b660c2af8ad39e252506fd07842cf07256779e2bdcfd7bc3734dac248ead43ec",
+    "proof": "239.gz"
+   },
+   {
+    "holes": "0x16092021804001",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 34,
+    "cnf": "9c79d9f2cbfb130e2119c8f606e86624a3affa287fbd9af0a604274687752de1",
+    "proof": "240.gz"
+   },
+   {
+    "holes": "0x12096024801001",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 54,
+    "cnf": "454e5acb43145741706e691c5b461377b47efab8740f30988517d158860eb3a9",
+    "proof": "241.gz"
+   },
+   {
+    "holes": "0x6128029104002",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 42,
+    "cnf": "dc5c70889b38fd14776f774a0725d3e7cefc71d6d19d15a1509d494eab6d8755",
+    "proof": "242.gz"
+   },
+   {
+    "holes": "0x6214818800401",
+    "degrees": [
+     39,
+     41,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 106,
+    "cnf": "5b9c334956e2fcd31b4171dc2b93d8218d11dde13c5fd2fc60eab0a6c64f49aa",
+    "proof": "243.gz"
+   },
+   {
+    "holes": "0x12092424800041",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 54,
+    "cnf": "0bb568791eb622d56ae93700b37b5201809673166bc182e64fdfc1794488cb33",
+    "proof": "244.gz"
+   },
+   {
+    "holes": "0x6211810804802",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 112,
+    "cnf": "733e92536136482cc3b28f63079dfceca1037805b4639fd90ed875bc49b3be8a",
+    "proof": "245.gz"
+   },
+   {
+    "holes": "0x120084040162081",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 52,
+    "cnf": "4221ecbec4faf00b80940b29729ddf3fa496a5b9ada775152bd6feebf5c7caea",
+    "proof": "246.gz"
+   },
+   {
+    "holes": "0x18240041840842",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 45,
+    "cnf": "d31f5a09ad35314f13d8b06d84c51d4b3ce9fb8aba544c34eebb45ebad4ad7f7",
+    "proof": "247.gz"
+   },
+   {
+    "holes": "0x120401608402081",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 114,
+    "cnf": "4bba24793f2e6409ebed27d2cf2384a1a7830250fa4e9b86212045a76d5af6f7",
+    "proof": "248.gz"
+   },
+   {
+    "holes": "0x16810024810042",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 103,
+    "cnf": "625f102fe19a463d357935daac1448373a03d88352454e303110087b93893cf3",
+    "proof": "249.gz"
+   },
+   {
+    "holes": "0x12244182041008",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 94,
+    "cnf": "deae003edf5e28387f2298192efc5b346f4007eb245d9354658f566696f9020f",
+    "proof": "250.gz"
+   },
+   {
+    "holes": "0x12248082044801",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 80,
+    "cnf": "f2f869ca36f15922c2535a58cf7ebbac9243165f0b79e4f73f6db06b282e7a02",
+    "proof": "251.gz"
+   },
+   {
+    "holes": "0x1082042c0200814",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 10,
+    "result": false,
+    "conflicts": 87,
+    "cnf": "42847bdbb64874073767817e4227ca7024bc1e1d39a66cc37877f0cd488c1554",
+    "proof": "252.gz"
+   },
+   {
+    "holes": "0x11068068001042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 74,
+    "cnf": "8a88b042f97f7272a585597000e946d81bf109239952b51a3032a8e6327e0a3c",
+    "proof": "253.gz"
+   },
+   {
+    "holes": "0x6601818800101",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 10,
+    "result": false,
+    "conflicts": 29,
+    "cnf": "ba941a2dcbad06c5512e21b94a306e577c5d019834f3d98fcbe74b92e4f6bcb0",
+    "proof": "254.gz"
+   },
+   {
+    "holes": "0x108204240200c14",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 23,
+    "cnf": "b2bc5c96f1ba9fd76c8267b0938c5d5549c4e26d8d579c784d2ed1ba52874ef8",
+    "proof": "255.gz"
+   },
+   {
+    "holes": "0x12186024800801",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 14,
+    "result": false,
+    "conflicts": 18,
+    "cnf": "5a262a69aab1e38d983e04167c6a098222fcfa82fbfb22abe3bd64ddad1d0209",
+    "proof": "256.gz"
+   },
+   {
+    "holes": "0x12490424802001",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 14,
+    "result": false,
+    "conflicts": 102,
+    "cnf": "535a306cbf06d0fc1fb22674df736eb2e408d7fc1b6ca582a83059e5ed51e77d",
+    "proof": "257.gz"
+   },
+   {
+    "holes": "0x108204040200896",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 18,
+    "result": false,
+    "conflicts": 83,
+    "cnf": "8af5e02d4e4d2f042947db30cd0326ec2c82ade394eb8eb4701e502c870c0bde",
+    "proof": "258.gz"
+   },
+   {
+    "holes": "0x108204040200896",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 18,
+    "result": false,
+    "conflicts": 256,
+    "cnf": "0304ca879bfec3ef4d202d216a461338ed2823a0bc72669a8c981851e083138b",
+    "proof": "259.gz"
+   },
+   {
+    "holes": "0x16240981000042",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 24,
+    "result": false,
+    "conflicts": 295,
+    "cnf": "c7b1b0a920fff4c16861fb5d1b52c55d4087f4b31a265e3f41c7f6779d8ad411",
+    "proof": "260.gz"
+   },
+   {
+    "holes": "0x120400808402096",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 395,
+    "cnf": "81c7447ff915019f17148bc0ac9492708022aff934d5b2ffcea34743fb3eb8fa",
+    "proof": "261.gz"
+   },
+   {
+    "holes": "0x16810024090042",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 612,
+    "cnf": "90d23dcdccbc5c3b8def364a418c0674c27691e9edef2483135a031dc44bda26",
+    "proof": "262.gz"
+   },
+   {
+    "holes": "0x16182181000042",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 1291,
+    "cnf": "05006299046f03679c5d0941cb9528e87eb3f4a56713c546d650811809b0bc3a",
+    "proof": "263.gz"
+   },
+   {
+    "holes": "0x6128081000468",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 31,
+    "cnf": "c8cc18fa6a6a95e670b82cb042fa56dd3a9e806863b1072df8300350529e21d4",
+    "proof": "264.gz"
+   },
+   {
+    "holes": "0x6128081100068",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 25,
+    "cnf": "20503da0f2a437c15c2cb2661e4fc0b47853e8a631c91586b0aac35e124c0684",
+    "proof": "265.gz"
+   },
+   {
+    "holes": "0x6108081400621",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 80,
+    "cnf": "4d57e0883ba9f525b6a5780a343be6dc28b52b04086fb1da8143790894e1b9d0",
+    "proof": "266.gz"
+   },
+   {
+    "holes": "0x12068081040068",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 56,
+    "cnf": "a721d2d69404b522f44dd98113d10e315d25464cf4cf6b2947314d3d59f4eee6",
+    "proof": "267.gz"
+   },
+   {
+    "holes": "0x6148081000268",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 43,
+    "cnf": "7b8a4796bcea58b207538261275ad3dcc2f07a08c7c6ff513a3827a2534113c5",
+    "proof": "268.gz"
+   },
+   {
+    "holes": "0x6108081200641",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 84,
+    "cnf": "a162366c246749bcc42a5288ad79b911da5cadcfae78644324f16e2c9fb50800",
+    "proof": "269.gz"
+   },
+   {
+    "holes": "0x16048081000268",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 45,
+    "cnf": "f8d1b2f0abe96ee47feac1a14451777a746faf79853b3426f3fa0f03c1271d6c",
+    "proof": "270.gz"
+   },
+   {
+    "holes": "0x6128028100481",
+    "degrees": [
+     39,
+     41,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 20,
+    "cnf": "e14591091a697c510216c0b0d9713d7617fc1ebc0d63ad3168b8d8f9b334b9f5",
+    "proof": "271.gz"
+   },
+   {
+    "holes": "0x12068068040081",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 10,
+    "cnf": "b8cb02741663e28d410a106023d8661d76d16357c2d6df34c95c830e7b9c573a",
+    "proof": "272.gz"
+   },
+   {
+    "holes": "0x6128068000481",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 10,
+    "cnf": "2c58ed29f32e0638e3536afc8b44de647dc1e215f681dcf86fa84a36201f7cd9",
+    "proof": "273.gz"
+   },
+   {
+    "holes": "0x14068068020081",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 10,
+    "cnf": "336ed2fda36300b0f13ff4a0337628bae1e6d24d592b68ce569f442224e90bc5",
+    "proof": "274.gz"
+   },
+   {
+    "holes": "0x6128080100429",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 36,
+    "cnf": "d94343ebbea3aa716266deb2def19c0fb2f112d2e497e025f750622b319781da",
+    "proof": "275.gz"
+   },
+   {
+    "holes": "0x6108081100609",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 76,
+    "cnf": "a0edb7f50fa08d932573f6d590b4678b0d0a5310ce705e2f8b3019d26db376fd",
+    "proof": "276.gz"
+   },
+   {
+    "holes": "0x6108081100609",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 108,
+    "cnf": "2b20296c82319bb8266983d84f58de5156c35327f710c8a46209d39883d93d3f",
+    "proof": "277.gz"
+   },
+   {
+    "holes": "0x1600816800910",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 225,
+    "cnf": "676e7fa35ace4c325611fe107a3eb9950ab32e95b3ad5e1282b9c45e97f429b3",
+    "proof": "278.gz"
+   },
+   {
+    "holes": "0x61080c1000618",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 56,
+    "cnf": "f5cc62c0193aaa48e419dd669a436f33312c26048efc42a01f950a01db0ddfb2",
+    "proof": "279.gz"
+   },
+   {
+    "holes": "0x1601816800801",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 111,
+    "cnf": "8dd60448e234815c69eb6f3784d0d8beced9647aa96689de287872cbb82048f1",
+    "proof": "280.gz"
+   },
+   {
+    "holes": "0x6618010810810",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 108,
+    "cnf": "44ac6aadc11eef45259509a59cf05d612a90c4242c4cef9d470c7b6527358721",
+    "proof": "281.gz"
+   },
+   {
+    "holes": "0x1600818800186",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 104,
+    "cnf": "4f5ea4e729a84b96579c726f9d7cfa97d462f3023008123a87f7a18090249c70",
+    "proof": "282.gz"
+   },
+   {
+    "holes": "0x6128081100428",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 54,
+    "cnf": "56a2c00885b9a051aaeb28b38a3ef83183d56ca780cb90398847e604ea728c56",
+    "proof": "283.gz"
+   },
+   {
+    "holes": "0x120400808402017",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 115,
+    "cnf": "73b5c8905e78a8663281171213637783e5219adf182e14992627bc1e3e57679f",
+    "proof": "284.gz"
+   },
+   {
+    "holes": "0x18240042000187",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 101,
+    "cnf": "7013b2b3025d1c25a41964efd27b0c67684204c77ddff958ca55e7bacbeff13f",
+    "proof": "285.gz"
+   },
+   {
+    "holes": "0x18260049020081",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 39,
+    "cnf": "fda01c4f7667efe264d66c38b7690d0fdc06e6593678e16c0f741eea5faf6823",
+    "proof": "286.gz"
+   },
+   {
+    "holes": "0x181620a1000042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 45,
+    "cnf": "0357fabe1d283757581f65b3cfce8c3be1d24ded68f07bc2e5289fe7d763b72d",
+    "proof": "287.gz"
+   },
+   {
+    "holes": "0x18250042040182",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 11,
+    "cnf": "929b904f68c3080d353c1d7c3d82f0f08e0df879c1ce8ec8d368de51ed939653",
+    "proof": "288.gz"
+   },
+   {
+    "holes": "0x122c0881040042",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 95,
+    "cnf": "5012b5eccaabc8b1a1a2c5bd5873742c65e6f44588c53c98ee51ba59294e4020",
+    "proof": "289.gz"
+   },
+   {
+    "holes": "0x1681002480004a",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 50,
+    "cnf": "3298d15f9ee932d326f461d7220d1bf34c30cd000ad76ffc54e9cf7323254b3e",
+    "proof": "290.gz"
+   },
+   {
+    "holes": "0x106204180100608",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 50,
+    "cnf": "051fa35ca49a81a8d3f983862e804755f15d1094d22ecfc89765da9443ed51f7",
+    "proof": "291.gz"
+   },
+   {
+    "holes": "0x106108180100608",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 36,
+    "cnf": "27fd1ca4992f4df50386a3b4398ed30fc3e4e12ca1ceb640587679fe6855784c",
+    "proof": "292.gz"
+   },
+   {
+    "holes": "0x16240181000068",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 88,
+    "cnf": "ed5709c40ad798b7d75647ef03e85f91f1b489530ad3c6915a2265498258f2d1",
+    "proof": "293.gz"
+   },
+   {
+    "holes": "0x16180181000068",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 55,
+    "cnf": "f3a8f97853239767031b99aa8aa9f85fc3806df9a8124c7b95fc6812dee27212",
+    "proof": "294.gz"
+   },
+   {
+    "holes": "0x16180181000068",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 95,
+    "cnf": "a8e56b3de59e52d4ff001abe7af2f6e27e84f2a1fa35b4eefb5715637ebf75e2",
+    "proof": "295.gz"
+   },
+   {
+    "holes": "0x161880a1000042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 23,
+    "cnf": "3c3e5baec9c7402a1c612d6777e6f81438ac6f7b867eccdc44cb6840cc861cd4",
+    "proof": "296.gz"
+   },
+   {
+    "holes": "0x16248089000042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 29,
+    "cnf": "8fe28565e6064445621b5705f0f09da6069a80a5471ee50b4d19f7efe6b2ab4a",
+    "proof": "297.gz"
+   },
+   {
+    "holes": "0x181680a1000042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 41,
+    "cnf": "e17daa54acb57d04b75d16b21037f4e994a52b765e96f26a53433b2d4a99bc63",
+    "proof": "298.gz"
+   },
+   {
+    "holes": "0x18260049200081",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 26,
+    "cnf": "563b3c7897cd4d58eb4b7b397eed5390436ebc0e3ff71f39c56fb2dac48ea4da",
+    "proof": "299.gz"
+   },
+   {
+    "holes": "0x16890024800042",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     41,
+     43
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 38,
+    "cnf": "94fdbd0312799a52692e76699495c676da5d95686b7e5b62d8a123785e748f21",
+    "proof": "300.gz"
+   },
+   {
+    "holes": "0x161880a1000042",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 12,
+    "result": false,
+    "conflicts": 46,
+    "cnf": "823d8aa2a8e86e682e47756a2f5d7ee5a52c51d5946186e8912528709f05b5ea",
+    "proof": "301.gz"
+   },
+   {
+    "holes": "0x181680a1000042",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 83,
+    "cnf": "0757fa7858d256301e83d82693fc38afc47b8bf87f3c490537b205c7ecd68538",
+    "proof": "302.gz"
+   },
+   {
+    "holes": "0x16a10018800042",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 50,
+    "cnf": "10548ccf9902016910ea1b4e9981a856e984f925695fa1c0de698f9d8d105a28",
+    "proof": "303.gz"
+   },
+   {
+    "holes": "0x16890024800042",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 45,
+    "cnf": "794e78469a33c3f78e87192af627fd705f4d5fcffcdad72bf9ad8a508707c15b",
+    "proof": "304.gz"
+   },
+   {
+    "holes": "0x16388081000042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 29,
+    "cnf": "d3ec28cd40b96b95ede46dc13e1fcb7948ccec061df81255d48dc792ced3f039",
+    "proof": "305.gz"
+   },
+   {
+    "holes": "0x162c8081000042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 32,
+    "cnf": "79c692f764dba25acf84b8040c4480002ddcb26903da015d0a4bf526898d8474",
+    "proof": "306.gz"
+   },
+   {
+    "holes": "0x182400492000c2",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 54,
+    "cnf": "9ff6d5bb4cdcc9a7f82222adc7f3d8af75e74f794af57254399d01ce65bf3bc6",
+    "proof": "307.gz"
+   },
+   {
+    "holes": "0x18240043001086",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 42,
+    "cnf": "5df4b073f3a65f40add7b86aad5e6db5d8c565448c43c3349f32c210d17d485d",
+    "proof": "308.gz"
+   },
+   {
+    "holes": "0x16810024800058",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 8,
+    "result": false,
+    "conflicts": 54,
+    "cnf": "1b4261c925b9bdb38edf3ac3a19b2f1f4f5222c41dda4f0c2b3f66d22e5dc8f5",
+    "proof": "309.gz"
+   },
+   {
+    "holes": "0x180680e1000042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 34,
+    "cnf": "a36856a21898c92a48366db6d04faea18c93de056a266f2172b27e9d2c7f9fbb",
+    "proof": "310.gz"
+   },
+   {
+    "holes": "0x16248081000860",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 61,
+    "cnf": "81df6703a94edcd0579fb97369dfbc8f7b097c6dedfed8b3fdb69cfa8da23f0b",
+    "proof": "311.gz"
+   },
+   {
+    "holes": "0x6128068100402",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 53,
+    "cnf": "a25cb0fb697177dcf49db4c9dc61d693fa3699bc388f59e7d291498cc08fd416",
+    "proof": "312.gz"
+   },
+   {
+    "holes": "0x12240849800042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 54,
+    "cnf": "44a03737dd310e36bf289b847fab83aefee5ceed5b8b7da706813b75f6177e77",
+    "proof": "313.gz"
+   },
+   {
+    "holes": "0x6128068100402",
+    "degrees": [
+     39,
+     41,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 165,
+    "cnf": "a3717e786015c488d8821c592cd83d55e718fc62cf6284457899b570a154ea46",
+    "proof": "314.gz"
+   },
+   {
+    "holes": "0x16248081000260",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 69,
+    "cnf": "1b1bc40b3b13427b12589ed0d311e7685cf4a4d3453622c372c2f3bbe86ce6fd",
+    "proof": "315.gz"
+   },
+   {
+    "holes": "0x6128180100428",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 41,
+    "cnf": "62e9f0db14100bd79f68c88927259219d70d37a9655f4f9e649f1d36959a35bc",
+    "proof": "316.gz"
+   },
+   {
+    "holes": "0x6128029100402",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 37,
+    "cnf": "fc9a87b984c29288a5d85e243eded3790fcdf224e2ec7636abf93c19ecfbc57e",
+    "proof": "317.gz"
+   },
+   {
+    "holes": "0x6128029100402",
+    "degrees": [
+     39,
+     41,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 70,
+    "cnf": "90726bb5a3d68f4170796bae34c6a10d47caeb1e06439d1c6ce4120a3b7b5fd2",
+    "proof": "318.gz"
+   },
+   {
+    "holes": "0x6108081180601",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 42,
+    "cnf": "6a660f24842df720f7343511d02667234e91bd554ec7729c5672d596789b3f4f",
+    "proof": "319.gz"
+   },
+   {
+    "holes": "0x6180081180061",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 43,
+    "cnf": "afc60c99eb3479f788de5118505c66f7d3eab75ce5eb4db8452b6632b71870b7",
+    "proof": "320.gz"
+   },
+   {
+    "holes": "0x12240081240049",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 66,
+    "cnf": "441a4b9b43b037dae7097b6da321c2af31716d4b270c3c2b43c21a0df86da09d",
+    "proof": "321.gz"
+   },
+   {
+    "holes": "0x1600816808110",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 162,
+    "cnf": "4ebd17be2375f9142f229785e361f253783a4f0742732216adf0e609694e9403",
+    "proof": "322.gz"
+   },
+   {
+    "holes": "0x16308081000860",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 72,
+    "cnf": "8d4fda2b27f5d27f9b76ff7748247a92c7474277bd66854680e1e35db605a701",
+    "proof": "323.gz"
+   },
+   {
+    "holes": "0x1168018608001",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 129,
+    "cnf": "256f400851ac48354fcac2c21ef166e7a89b82b20dc08f2788dfc2a2e179225c",
+    "proof": "324.gz"
+   },
+   {
+    "holes": "0x1168060188001",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 75,
+    "cnf": "50fd87ba177350dd178108fd140a156af79fb55ae8fb0023bffab839ff383474",
+    "proof": "325.gz"
+   },
+   {
+    "holes": "0x6601818010180",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 102,
+    "cnf": "a59e34a585d34348d74f991668652a2b16c9021ee0273b9dc645f72f690a3ac2",
+    "proof": "326.gz"
+   },
+   {
+    "holes": "0x108204040200887",
+    "degrees": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 384,
+    "cnf": "0c170471847c5ca0ae49a90bf32debef1a881e6d7d48a6d048a300dde60307ca",
+    "proof": "327.gz"
+   },
+   {
+    "holes": "0x18240042000983",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 6,
+    "result": false,
+    "conflicts": 122,
+    "cnf": "da72b68761f15b7a52dd53faf9a28489fdaecb62cfba342bffd53d160cf436b3",
+    "proof": "328.gz"
+   },
+   {
+    "holes": "0x18240042000985",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 67,
+    "cnf": "36ac7e92d53496ec672133985ee75411f40162ff749547f24a46b2b8dd855d32",
+    "proof": "329.gz"
+   },
+   {
+    "holes": "0x180620a1001042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 52,
+    "cnf": "0d42ec5012db866d2d162d7997011adf458d46992204e0b823e02854ae8cc8f9",
+    "proof": "330.gz"
+   },
+   {
+    "holes": "0x6188081100061",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 36,
+    "cnf": "551a62a91f7afcc176bc6044bd119d515149c2fcf32b789e4958d3b5fc739c84",
+    "proof": "331.gz"
+   },
+   {
+    "holes": "0x6188081100601",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 40,
+    "cnf": "73097cd7d799ec8d8230594e18bcf33b65adeca534516168a9c9a68baf15213f",
+    "proof": "332.gz"
+   },
+   {
+    "holes": "0x12248081040049",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 90,
+    "cnf": "36da5d7bc4f93038fee593a270c3f3ea6c0af4a5c85a512269c4926b1f6641bb",
+    "proof": "333.gz"
+   },
+   {
+    "holes": "0x12248081041201",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 57,
+    "cnf": "051f6709ee32daed863140ea6600d7ffea6ddb4d18a70c333ce8322f1ab1a533",
+    "proof": "334.gz"
+   },
+   {
+    "holes": "0x6188081100061",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 48,
+    "cnf": "98343c204dcfff078841c3ca287d5aa9435d74502e40cb38d2cf635ec2309c3d",
+    "proof": "335.gz"
+   },
+   {
+    "holes": "0x180984a4000042",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 21,
+    "cnf": "5654d5f59c9fa79def8c4ec3962df36bc23a08dd3fd19c4bdb5ea101c960705a",
+    "proof": "336.gz"
+   },
+   {
+    "holes": "0x180621a1000042",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 60,
+    "cnf": "bf954f0b778807ccba550ad4d399f3a5a19f01b221642fc302b30723929c287e",
+    "proof": "337.gz"
+   },
+   {
+    "holes": "0x61880c1100021",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 44,
+    "cnf": "8b6a3bebdf37b99ffa9d9a16911414b697b5038bf7c01791d728f8f363edb902",
+    "proof": "338.gz"
+   },
+   {
+    "holes": "0x6182081100248",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 30,
+    "cnf": "85426e6cfb4b1130a203ba514abaae48b2109a6f0414a2c4cc9a6fcb186c4736",
+    "proof": "339.gz"
+   },
+   {
+    "holes": "0x6128081100428",
+    "degrees": [
+     39,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 26,
+    "cnf": "6ee20a88e2b1bb9b80205d6ee7fa2ef0b5b6f93567b2b3e52f66e97a53961408",
+    "proof": "340.gz"
+   },
+   {
+    "holes": "0x12240881040260",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 33,
+    "cnf": "3587987533abfe85af5fdb731c2ee76b8085354e1896497434066d3fae84cfb4",
+    "proof": "341.gz"
+   },
+   {
+    "holes": "0x6128081100428",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 26,
+    "cnf": "c91a474aa24e03144ac253a790e8641ad2c69a4dca7abc8398d593666bd2367c",
+    "proof": "342.gz"
+   },
+   {
+    "holes": "0x6128081100428",
+    "degrees": [
+     39,
+     41,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 80,
+    "cnf": "50ad432ffb6cafd7de540d8d0f20adb365659c7847b532eb4addea3409caf579",
+    "proof": "343.gz"
+   },
+   {
+    "holes": "0x6148081280240",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 77,
+    "cnf": "1ac72914a3efad64edc98d712f8ed49ad458d0aa17fff5c441783b414148daaa",
+    "proof": "344.gz"
+   },
+   {
+    "holes": "0x12148081280240",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 77,
+    "cnf": "16e31de16d9e78e1757c3bbb03684aa10f715dafad7b79f06647a96300612fc1",
+    "proof": "345.gz"
+   },
+   {
+    "holes": "0x16488081000160",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 9,
+    "cnf": "e03ec97bf6af78d666e1cc678753ff6de744bcc1a193294e09b99d06fde6f5cc",
+    "proof": "346.gz"
+   },
+   {
+    "holes": "0x16182060800801",
+    "degrees": [
+     39,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 9,
+    "cnf": "af0039c1fbfac926e24921693232bb0f907d5fbbd8f1dcca4839fdd9d3d3f279",
+    "proof": "347.gz"
+   },
+   {
+    "holes": "0x1902444280210",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 48,
+    "cnf": "ce5f1354d2f40c30e54862107e02d459dbc06497430b063c36b9b2ceb3c24412",
+    "proof": "348.gz"
+   },
+   {
+    "holes": "0x120400880040217",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 115,
+    "cnf": "314b2eb6173b7b760791355b3b791e3b2b0b4aa1ef6da85817c13d78eb4bc9a6",
+    "proof": "349.gz"
+   },
+   {
+    "holes": "0x1824044200008d",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 69,
+    "cnf": "fbcf31ae2028d8f925bc0f10583698d6f09d09b57002811c06e386562a662995",
+    "proof": "350.gz"
+   },
+   {
+    "holes": "0x1881024200002d",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 129,
+    "cnf": "94231a1103e0b1d67c0d7b638c7d0d1d3c980cc84a2e47301d850cac6fda1174",
+    "proof": "351.gz"
+   },
+   {
+    "holes": "0x18240042000887",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 4,
+    "result": false,
+    "conflicts": 217,
+    "cnf": "edee30d8035e2b4c7071a1279ff3aa43d99778d682809183e3d2170ff09f2986",
+    "proof": "352.gz"
+   },
+   {
+    "holes": "0x120400808402087",
+    "degrees": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     42
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 159,
+    "cnf": "214bcfcd8aa01bebac5b3a2be361227f010e1761787a98f5b556969a59679fa6",
+    "proof": "353.gz"
+   },
+   {
+    "holes": "0x18240042000887",
+    "degrees": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "mul": 2,
+    "result": false,
+    "conflicts": 162,
+    "cnf": "098d651ae782e1bdfac66781d796058ea28259a643ec9e3e9fd42783ec5e48d3",
+    "proof": "354.gz"
+   }
+  ]
+ },
+ "cpu_s": 1.850911685
+}

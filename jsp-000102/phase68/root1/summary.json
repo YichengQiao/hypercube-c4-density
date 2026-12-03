@@ -1,0 +1,26 @@
+{
+ "initial_orbits": 1865,
+ "initial_labels": 3708,
+ "closed_orbits": 291,
+ "closed_labels": 578,
+ "remaining_orbits": 1574,
+ "remaining_labels": 3130,
+ "by_slack": [
+  [
+   2,
+   1348,
+   2686
+  ],
+  [
+   3,
+   209,
+   413
+  ],
+  [
+   4,
+   17,
+   31
+  ]
+ ],
+ "raw_sha256": "858cce6626aed75ff8ca873829058c7d3ac87e90d2571f57c08d1ba58c9807fd"
+}

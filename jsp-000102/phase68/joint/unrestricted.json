@@ -1,0 +1,142 @@
+{
+ "checked": {
+  "sorted_sextuples": 58,
+  "excluded_by_four": 49,
+  "Q6_near_slices": {
+   "131": [
+    12114,
+    25,
+    "257e068f0ad3c4f454a86d9a95d2b65473ece7c37d769e5a784a53ba3ed4d3f3"
+   ],
+   "132": [
+    122,
+    25,
+    "3ec1060687e9bd307aa57e90a2643e0d8273c3da1b1a38e0f83514532d17be2c"
+   ]
+  },
+  "matching": [
+   {
+    "near_vector": [
+     39,
+     41,
+     41,
+     41,
+     41,
+     43
+    ],
+    "started": 96000,
+    "surviving_labelled": 384,
+    "expanded_from_packet": 384
+   },
+   {
+    "near_vector": [
+     39,
+     41,
+     41,
+     41,
+     42,
+     42
+    ],
+    "started": 96000,
+    "surviving_labelled": 0,
+    "expanded_from_packet": 0
+   },
+   {
+    "near_vector": [
+     40,
+     40,
+     40,
+     40,
+     43,
+     43
+    ],
+    "started": 18662400,
+    "surviving_labelled": 384,
+    "expanded_from_packet": 384
+   },
+   {
+    "near_vector": [
+     40,
+     40,
+     40,
+     41,
+     42,
+     43
+    ],
+    "started": 18662400,
+    "surviving_labelled": 192,
+    "expanded_from_packet": 192
+   },
+   {
+    "near_vector": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     42
+    ],
+    "started": 18662400,
+    "surviving_labelled": 0,
+    "expanded_from_packet": 0
+   },
+   {
+    "near_vector": [
+     40,
+     40,
+     41,
+     41,
+     41,
+     43
+    ],
+    "started": 18662400,
+    "surviving_labelled": 96,
+    "expanded_from_packet": 96
+   },
+   {
+    "near_vector": [
+     40,
+     40,
+     41,
+     41,
+     42,
+     42
+    ],
+    "started": 18662400,
+    "surviving_labelled": 384,
+    "expanded_from_packet": 384
+   },
+   {
+    "near_vector": [
+     40,
+     41,
+     41,
+     41,
+     41,
+     42
+    ],
+    "started": 18662400,
+    "surviving_labelled": 384,
+    "expanded_from_packet": 384
+   },
+   {
+    "near_vector": [
+     41,
+     41,
+     41,
+     41,
+     41,
+     41
+    ],
+    "started": 210842880,
+    "surviving_labelled": 15360,
+    "expanded_from_packet": 15360
+   }
+  ],
+  "chart_count": 83,
+  "word_count": 55,
+  "capacity_sha256": "b6429abc60ae9e8d72cae126a2191ed8436fa2e4add2ce7015ccf70a4f0f888b",
+  "packet_sha256": "4aeb0145da33da00f36e2fcc4b34e6472f1be8eb13b78a341290ad2eb04a3b56"
+ },
+ "cpu_seconds": 17.685
+}

@@ -1,0 +1,14 @@
+{
+ "checked": {
+  "verified": 355,
+  "min_vars": 840,
+  "max_vars": 1040,
+  "min_clauses": 1891,
+  "max_clauses": 2276,
+  "proof_bytes": 307768,
+  "proofs_sha256": "02d89cc198c30d70d0230375835dda26d6b3be27c65021159a303c78cb69ae7b"
+ },
+ "cpu_s": 15.077055623,
+ "wall_s": 19.79899503296474,
+ "peak_child_kib": 64256
+}

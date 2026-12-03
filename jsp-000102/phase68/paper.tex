@@ -1,0 +1,71 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.88in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Sharp 52- and 53-edge coordinate sections of the seven-cube}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{2em}
+\title{Sharp 52- and 53-edge coordinate sections of the seven-cube and an exclusion in the \(\boldsymbol{(88,85^7)}\) profile of the eight-cube}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Among square-free subgraphs of \(Q_7\) with exactly 53 edges in a specified coordinate, the largest edge count is 297. With exactly 52 edges in the specified coordinate the maximum is 300. Endpoint lists attain both bounds. We exclude 245 edges in the remaining six directions by projecting onto small coordinate cubes and refuting 355 physical Boolean instances. A second enumeration checks the coverage without taking orbits of the two half-masks. In \(Q_8\) this excludes every graph with direction profile \((88,85^7)\) for which one side of a light coordinate contains at most eleven missing heavy edges. The two sides must each contain between 12 and 28. At twelve, their six ordinary direction totals form one of three ordered pairs. We provide Lean statements for the witness, the terminal certificates and the eight-dimensional implication, and identify the finite coverage step checked by external programs. The unrestricted eight-dimensional extremal number remains between 682 and 683.
+\end{abstract}
+
+\section{A prescribed coordinate}
+Write \(Q_n\) for the graph on \(n\)-bit strings joined at Hamming distance one. Along a four-cycle, each traversed coordinate changes an even number of times. A simple cycle cannot immediately retrace an edge, so its directions alternate between two distinct coordinates. Thus the coordinate squares suffice in all checks below.
+
+\begin{theorem}\label{t:seven}
+Fix a direction of \(Q_7\). Among its square-free subgraphs with exactly 53 edges of that direction, the maximum number of edges is 297.
+\end{theorem}
+The sharpness and extremal statement are \code{Witness297.actual} and \code{Paper68.exact53}. The latter takes the computer-assisted upper bound \code{Paper68.ceiling53} as an explicit input. We describe its evidence below. For the lower bound the seven directional counts of the raw edge list are
+\[
+ (39,41,39,43,41,41,53).
+\]
+Lean reads the 297 different unit edges, checks both six-dimensional layers and prohibits a four-cycle using two verticals. Independent endpoint enumeration gives 117 squares with one edge and 555 with three, accounting for all 672 squares. The upper-bound search allows every square occupancy below four.
+
+\section{Proof of the upper bound}
+Designate direction seven as vertical. There are 64 vertical addresses in \(Q_6\). Let \(H\) be the eleven addresses with a missing vertical, let \(e_i\) count horizontal edges of direction \(i\) across both six-cube layers, and let \(E=\sum_i e_i\). If \(E\ge245\), deleting horizontal edges gives \(E=245\) while preserving the vertical column.
+
+Each direction has 32 base slots. Doubling a slot requires a hole at one of its endpoints, and distinct slots in a single direction have disjoint endpoint sets. Thus \(e_i\le43\). Choose any four horizontal directions. They have four parallel address four-cubes. One such cube with \(t\) holes has at most \(36+2t\) horizontal edges. For \(t\le2\) use the slot bound \(32+4t\), and for \(t\ge4\) subtract its \(16-t\) vertical edges from the five-cube maximum of 56. For \(t=3\), the vertical column has 13 edges. The eleven maximum five-cube classes have only 8, 10 or 12 edges in any coordinate, reducing the total bound to 55. Consequently any four of the \(e_i\) sum to at most 166. Of 71 sorted sextuples with sum 245 and entries at most 43, exactly 13 meet this constraint. The physical four-direction argument and the integer reduction appear in \code{Four68.localFour} and \code{Margin68.all245}.
+
+Cut on a least horizontal direction. The five other counts sum to at least 205. The two halves of \(H\) in the address five-cubes have sizes \(k,11-k\), where we place the smaller half first. A half with \(u\) holes has horizontal capacity at most \(80+5u\) by slots and \(100+u\) by the six-cube maximum 132. Thus \(k\le3\) would give a total at most \(191+4k\le203\). The possible splits are \(4+7\) and \(5+6\). For \(u\le6\) its vertical count is \(32-u\ge26\). The complete 131- and 132-edge six-cube catalogues have no such column, giving the stronger capacity \(98+u\).
+
+For a mask \(M\) of holes on a \(d\)-cube, \(c_d(M)\) denotes the maximum number of horizontal edges in two copies over those fixed verticals. At \(d\le4\) we use the earlier, independently recomputed local tables. For each half, the sum of ten four-cube capacities bounds four times the horizontal count, since each edge belongs to four coordinate four-cubes. For \(4+7\) the smaller and larger halves need at least 98 and 105 edges, respectively. For \(5+6\) they need at least 101 and 103. Placing the two halves back in \(Q_6\), for each subset of one through four directions we sum capacities over all its parallel address cubes. The sum must cover the sum of the prescribed counts on those directions.
+
+The first enumerator normalizes only the smaller half by five-coordinate permutations and translations. It retains every labelled larger half and every distinct assignment of the five remaining counts to the axes. A common isometry on the two halves preserves the relative placement, including at a tied minimum. The second enumerator uses explicit lists of vertices and tries both halves in every physical placement with the five counts ordered. It checked 1,166,380,800 half-pair and spectrum combinations after preliminary capacity filters. The 104,352 surviving words counted with their fixed ordered spectrum agreed as sets with the expansion of the first output. There are 3,182 marked records in the latter. Sorting axes, allowing ties to permute, and translating the six address bits gives 355 marked orbits. A separate breadth-first orbit expansion checks membership of every record, disjointness, and multiplicities.
+
+For a terminal record use 384 Booleans, one per horizontal edge in each of two \(Q_6\)'s. The 480 intralayer square clauses and the prohibition against doubling a base slot with both verticals present encode square-freeness. A small sequential counter in each direction bounds the loss from maximal slot occupancy. At a slot incident to a hole the loss is the number of unselected copies. Elsewhere the loss is one exactly when both copies are absent. Lower directional quotas suffice, since edges can be deleted separately in each direction. Across the 355 formulas there are 840--1,040 variables including auxiliaries, and 1,891--2,276 clauses. Each formula is unsatisfiable. This proves the upper bound for every physical placement described above.
+
+\section{The adjacent 52-edge section}
+\begin{theorem}\label{t:fiftytwo}
+With exactly 52 edges in a specified direction, a square-free subgraph of \(Q_7\) has at most 300 edges. This bound is attained.
+\end{theorem}
+The witness has counts \((40,42,42,40,42,42,52)\). Its 672 coordinate squares consist of 108 singletons and 564 triples. The physical endpoint theorem is \code{Witness300.actual}. The extremal statement \code{Paper68.exact52} explicitly takes the computed bound \code{Paper68.ceiling52}.
+
+Thin any proposed improvement to \(E=249\) horizontal edges. Now \(|H|=12\), and cutting on a least horizontal direction gives at least 208 edges on the other five. For any cut let \(k\le 6\) be the smaller half size. For \(k\le3\) the preceding slot and six-cube bounds give at most \(192+4k\le204\). For \(k=4,5,6\), respectively, the two capacities are at most \(100+108,101+107,104+104\). For the five-hole price 101, the four-cube projection of all five-hole sets has just two isometry types priced as high as 102. Two small physical refutations exclude 102 for both. The bounds on the other half sizes follow from the same slot, four-cube and dense six-cube bounds used above.
+
+These inequalities apply to every cut, so every horizontal axis has at least \(249-208=41\) and at most \(32+12=44\) edges. The three sorted spectra are \((41^5,44)\), \((41^4,42,43)\), and \((41^3,42^3)\). On a least-axis cut both halves attain their indicated prices. Two implementations check all 122,100 relative placements after normalizing the smaller half. They agree on the 38 surviving marked records, all of the last spectrum. There are three marked isometry types of multiplicities 12, 14 and 12. All three have complete physical Lean refutations (\code{Holes68.H249.noPhysicalBoard}). A second encoder uses a different counting circuit and checks independent DRATs for all 38 records before the last symmetry reduction.
+
+\section{Application to the eight-cube}
+\begin{theorem}\label{t:eight}
+Let a square-free subgraph of \(Q_8\) have 88 edges in direction \(h\) and 85 in each other direction. For any \(i\ne h\), each of its two \(i\)-facets contains between 12 and 28 missing edges of \(h\). If the chosen side has twelve holes, the common six directions on the chosen and opposite sides contain respectively \((246,264)\), \((247,263)\), or \((248,262)\) edges.
+\end{theorem}
+\begin{proof}
+The six ordinary directions, distinct from \(h,i\), contribute \(510\) edges. In the opposite \(i\)-facet they lie in two six-cubes of capacity 132 each. The selected facet therefore has at least 246 horizontal edges. If at most eleven of its 64 heavy slots were missing, delete vertical edges until 53 remain. The horizontal count is unchanged and contradicts Theorem~\ref{t:seven}. Both facets have at least twelve holes, and together they have \(128-88=40\). At twelve holes the chosen side has exactly 52 heavy edges, so Theorem~\ref{t:fiftytwo} bounds its horizontal count by 248. The two counts sum to 510.
+\end{proof}
+The Lean names are \code{Paper68.threshold}, \code{Paper68.twelve} and \code{Paper68.boundary}. They cover the actual eight-bit endpoints for all 56 ordered choices of \(h,i\) and both facet values. The numerical inputs to the last theorem are the ordinary six-cube maximum and the prescribed seven-cube bound.
+
+\section{Evidence and remaining cases}
+The physical terminal refutations for the 355 cases are \code{Holes68.H245.noPhysicalBoard}. The signed full-formula LRAT statement is \code{Holes68.H245.allFullUnsat}. The general physical assignment used by the checker is \code{Holes68.Physical.graphToFormula}. The source archive records the actual Lean statements, their explicit hypotheses, and the output of \code{\#print axioms}. In particular the hole-set coverage from an arbitrary seven-cube to the listed records uses replayable enumeration. The checked 297-edge construction and the finite refutations can be replayed independently. The 355 DRATs occupy 307,768 compressed bytes. Our independent C replay used approximately 15 CPU seconds and the full-formula Lean replay approximately 67 CPU seconds. A fresh replay of the physical graph semantics together with all 355 certificates used 141.836 CPU seconds and peaked at 811,916 KiB.
+
+There are 1,024 edges and 1,792 coordinate squares in \(Q_8\). A graph with more than 683 edges can be thinned to exactly 683. With every directional count at least 85, subtracting 85 from all eight leaves a partition of three. This is formalized in \code{Q8Directions.counterexample\_profile}. The three possibilities are \((88,85^7)\), \((87,86,85^6)\) and \((86^3,85^5)\). Theorem~\ref{t:eight} leaves the first profile open at 12--28 holes. The other two profiles and graphs with a direction of size at most 84 also remain in the unrestricted problem. The 682-edge witness was independently replayed. The published upper bound 683 is due to Zhou et al.~\cite{zhou}. Their final eight-dimensional upper-bound argument is external to this Lean development.
+
+\begin{thebibliography}{9}
+\bibitem{zhou} Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li, \emph{The Extremal Number \(\mathrm{ex}(Q_7,C_4)\) and Further Bounds for \(C_4\)-Free Hypercube Subgraphs}, v2, 29 November 2026. \url{https://arxiv.org/abs/2611.27284v2}.
+\bibitem{data} M. Minamoto, \emph{\(C_4\)-free subgraph constructions for hypercubes}, 682-edge witness at commit \texttt{918025d}. \url{https://github.com/minamominamoto/c4free-hypercube}.
+\bibitem{repo} yicheng qiao, \emph{Finite hypercube certificates and reproduction code}, tag \texttt{q8-facet53-v1}. \url{https://github.com/YichengQiao/hypercube-c4-density}.
+\end{thebibliography}
+\end{document}

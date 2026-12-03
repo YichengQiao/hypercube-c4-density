@@ -1,0 +1,155 @@
+{
+ "checked": {
+  "rows": [
+   {
+    "holes": 4,
+    "mask": "0x2408001",
+    "estimate": 100,
+    "anchored_labels": 15,
+    "attempts": [
+     {
+      "k": 100,
+      "status": true,
+      "hash": "5e26353293c0e4947a9878d013eb967418e55f8c4f90f6c594c1ac85a6b64f36",
+      "boards": [
+       "0x29fe3773fd7586ecacff",
+       "0xd797e9ccaace7f13531f"
+      ]
+     }
+    ]
+   },
+   {
+    "holes": 5,
+    "mask": "0x88111",
+    "estimate": 101,
+    "anchored_labels": 150,
+    "attempts": [
+     {
+      "k": 101,
+      "status": true,
+      "hash": "a60a6ffd0609ff464d3c385b8cfb9ee0771ea9d90eb2e6112bba5361150bbfa7",
+      "boards": [
+       "0x12a82db9fecef4efb8b7",
+       "0xed57ded6a971ff1fc75b"
+      ]
+     }
+    ]
+   },
+   {
+    "holes": 5,
+    "mask": "0x188101",
+    "estimate": 101,
+    "anchored_labels": 300,
+    "attempts": [
+     {
+      "k": 101,
+      "status": true,
+      "hash": "b3f18498ec6df85a049e0ae975b29eb5beb297dd95fb81092befe78927ed1346",
+      "boards": [
+       "0x12ae7cbefecef51baf93",
+       "0xed51ffd5a971feecd07b"
+      ]
+     }
+    ]
+   },
+   {
+    "holes": 5,
+    "mask": "0x18a001",
+    "estimate": 101,
+    "anchored_labels": 300,
+    "attempts": [
+     {
+      "k": 101,
+      "status": true,
+      "hash": "369f2a42a9f302a4378087bfe56507027e261c95d5d1edcec9c56ad7a02f2997",
+      "boards": [
+       "0x423f7cfef7cf153baf5b",
+       "0xbdc0ff95b972eeecd0bb"
+      ]
+     }
+    ]
+   },
+   {
+    "holes": 5,
+    "mask": "0x82441",
+    "estimate": 101,
+    "anchored_labels": 100,
+    "attempts": [
+     {
+      "k": 101,
+      "status": true,
+      "hash": "262bfca1709a6dddf0604b06f44eb60ccc6249e7c624bcc37fcecc9cb789b6d5",
+      "boards": [
+       "0x12a82db5f93f6bf6d877",
+       "0xed57deda1ffab7abab97"
+      ]
+     }
+    ]
+   },
+   {
+    "holes": 5,
+    "mask": "0x1188001",
+    "estimate": 101,
+    "anchored_labels": 50,
+    "attempts": [
+     {
+      "k": 101,
+      "status": true,
+      "hash": "8097099f12e99aca5c098fd1d2b84011e2a2f15ec05f396dc212d4e2ea00fd01",
+      "boards": [
+       "0x14fe7eb9f9cee4eeb877",
+       "0xeb71fddaae719f19c797"
+      ]
+     }
+    ]
+   },
+   {
+    "holes": 5,
+    "mask": "0x182401",
+    "estimate": 102,
+    "anchored_labels": 150,
+    "attempts": [
+     {
+      "k": 102,
+      "status": false,
+      "hash": "0b8640f702fab353e5120cf92f2dfe3aea9a1e34da1dc8dc470b4eeea548905c",
+      "proof": "00182401-102.drat.gz"
+     },
+     {
+      "k": 101,
+      "status": true,
+      "hash": "01f67f6fb89c1c5bf89887c1f2d602d7a297c4e23933304eba5570de176f2536",
+      "boards": [
+       "0x12ae7cbef93f607efd99",
+       "0xed51ffd51ffabfa98a79"
+      ]
+     }
+    ]
+   },
+   {
+    "holes": 5,
+    "mask": "0x186001",
+    "estimate": 102,
+    "anchored_labels": 150,
+    "attempts": [
+     {
+      "k": 102,
+      "status": false,
+      "hash": "5c608fa90cf1e5836a35765e5d4047d126845c908654dfe501d09aa59e8e8101",
+      "proof": "00186001-102.drat.gz"
+     },
+     {
+      "k": 101,
+      "status": true,
+      "hash": "8046c573b87af1e70780e095d7f9685f7299760eed3e0a32df7a08b4dd793615",
+      "boards": [
+       "0x12ae7cbefe3f256ae79b",
+       "0xed51ffd57ad2dbbd987b"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "cpu_s": 0.112978597
+}
