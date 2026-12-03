@@ -1,0 +1,9 @@
+phase79/gauge/LARGE.md
+phase79/gauge/Large79.lean
+phase79/gauge/LargeChoice79.lean
+phase79/gauge/One79.lean
+phase79/gauge/Pivot79.lean
+phase79/gauge/README.md
+phase79/gauge/Zero79.lean
+phase79/gauge/release.txt
+phase79/gauge/sharp.py

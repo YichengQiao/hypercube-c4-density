@@ -1,0 +1,16 @@
+{
+  "source_normalized_sha": {
+    "altmarks": "37789bb669a44072a62ab0881ab97e0dd180e07bf606ccb4923bb328a6941d59",
+    "local": "050c807f4a3243b90538d54571c9a3c08b35a732072cfcba6f53faf6c94b8fa0"
+  },
+  "counts": [
+    1726,
+    194720,
+    194172,
+    1712,
+    834236
+  ],
+  "survivors": 0,
+  "cpu_s": 3.386660818,
+  "peak_process_kib": 125900
+}

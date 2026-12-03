@@ -1,0 +1,101 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Repair distances in Q8 and a local exclusion in profile (88,85,85,85,85,85,85,85)}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{4em}
+\linespread{1.05}
+\title{Three repair distances in the eight-cube and\\ a local exclusion in direction profile $(88,85^7)$}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For any edge labelling of the eight-cube let $\tau$ be its distance from odd parity on every square. The sum of the corresponding distances on three pairs of opposite faces is at least $\min(2\tau,\tau+16,64)$. Both constants are best possible even for square-free inputs. Lean verifies the proof starting from physical edges. Separate computer-assisted arguments restrict equality at 30 and exclude a column of 38 in any 298-edge face with 51 heavy edges in direction profile $(88,85^7)$. These exclusions use finite results outside Lean. The question of 683 edges remains open.
+\end{abstract}
+\section{Problem and main result}
+A square-free graph on the binary eight-cube labels each of the 1,024 undirected edges by its membership bit. A closed four-step walk uses each coordinate evenly often. A simple cycle cannot immediately reverse a step, so it alternates two axes. The constraint is therefore a sum of at most three on each of $\binom82 2^6=1,792$ coordinate squares. Edge deletion preserves it. The known example and published upper bound leave just size 683 to decide [1,2].
+
+If all direction counts are at least 85, they exceed eight copies of 85 by a total of three. Sorting gives A, B or C, with respective counts $(88,85^7),(87,86,85^6),(86^3,85^5)$ (\id{Q8Directions.counterexample\_profile}). Excluding these three would still leave smaller-column cases.
+
+Let $d_i$ be the minimum number of edge toggles making every square avoiding direction $i$ odd. This tests both opposite seven-cubes and requires no changes along $i$. Define $\tau$ by testing all squares. Odd labellings exist by assigning each edge the parity of the coordinates preceding its axis.
+\begin{theorem}[\id{Envelope79.triple}]
+For any labelling and any three distinct directions, $L=d_i+d_j+d_k$ satisfies
+\[
+ L\ge\min\{2\tau,\ \tau+16,\ 64\}.
+\]
+\end{theorem}
+Lean quantifies over arbitrary repairs and any lower bound for full repair cost. Taking minimum costs gives the displayed statement. In particular $L\le32$ implies the existence of a full repair at cost at most $\lfloor L/2\rfloor$ (\id{Threshold79.half}). Neither claim uses an extremal estimate or a catalogue.
+\newpage
+\section{Small discrepancies}
+Fix three repaired labellings $R_i,R_j,R_k$. On their common six directions any pair differs by an even labelling, hence a vertex cut on each of four six-cubes. To see this, sum edge labels on paths from a fixed vertex modulo two. Commuting successive distinct axes does not change the sum, and repeated steps cancel. Use the smaller of the two vertex classes on each six-cube to represent its cut.
+
+For $u$ sites of a cube, the internal edge count is at most $E(u)$ given by $E(0)=E(1)=0$ and
+\[
+ E(u)=\max_{1\le a\le u/2}\{E(a)+E(u-a)+a\}.
+\]
+Indeed split on any varying coordinate. The corresponding boundary bound in dimension $m$ is $p_m(u)=mu-2E(u)$. The program uses symmetric boundary tables, checked recursively. For $u\le32$, if $p_6(u)\le31$ then $p_6(u)\ge3u$. Thus a pair discrepancy of at most 31 is the boundary of a vertex set $P_{ij}$ of size at most 10 (\id{Cut79.choose}).
+
+Suppose all three discrepancies are this small. The exclusive-or of the three vertex sets has zero boundary in the five common directions, so its size is a multiple of 32. Its size is at most 30, hence it vanishes. Every covered vertex belongs to two sets. Color it by the common index of these two pairs. This partitions a set $F$ of $n\le15$ sites into $F_i,F_j,F_k$. Switching $R_a$ on the boundary of $F_a$ makes the horizontal labellings agree on overlaps. Every square avoids some axis of the triple, so the resulting full labelling $H$ is odd (\id{Pivot79.gauge}).
+
+Let $D_0$ be the distance of $H$ from the input and $D_a$ that of $H$ switched on $F_a$. For a single edge let $b_0,b_a$ be the corresponding disagreement bits. Let $x$ count its endpoints in $F$, put $e=[x=2]$, and put $z=x$ for edges along a distinguished axis and zero otherwise. Write $h$ for the sum of the three switched bits omitting the owner when the edge is distinguished. The following two local bounds hold (\id{Charge79.edge}).
+\[
+ b_0+\sum_a b_a+x\le2h+2e+2z,\qquad
+ 2b_0+2x\le2h+4e+2z .
+\]
+Indeed each $b_a$ is $b_0$ toggled exactly when the two endpoints disagree on membership in color $a$. The Boolean test considers at most one color per endpoint and at most one owner. Sum using $\sum x=8n$, $\sum z=3n$, $\sum e\le E(n)$ to obtain
+\[
+ 4\tau+2n\le D_0+\sum_a D_a+2n\le2L+2E(n),\qquad
+ \tau+5n\le D_0+5n\le L+2E(n).
+\]
+For $n\le5$ one has $E(n)\le n$. For $6\le n\le15$ the table gives $5n-2E(n)\ge16$. This proves the result in this regime (\id{Budget79.total}, \id{Positive79.bound}).
+\newpage
+\section{Two pairs can always be stitched below 64}
+Assume $L<64$. A pair $i,j$ is affordable if a full odd repair costs at most $d_i+d_j$. In particular this holds if the discrepancy $\Delta$ is at least twice the total pivot size. Indeed one repair has at least $\Delta/2$ edits on common directions. Discard those edits, keep the other repair there, and toggle the retained column of the first repair by the pivot cut. At most one edge per pivot vertex changes. The combined labelling is odd except possibly on the $ij$ squares. Their parity is constant since the six parities on each three-cube sum to zero modulo two. If all 64 were even, the third repair would differ on at least 64 edges since these squares are disjoint. The triangle inequality gives an upper bound of $L$.
+
+If the pair is unaffordable, some six-cube chamber has boundary strictly smaller than twice its smaller-side size (\id{LargeChoice79.dichotomy}). Split that chamber along $k$ into two five-cubes. Let $a,b$ count marked sites on them and set $x=\min(a,32-a)$, $y=\min(b,32-b)$, $p=p_5(a)+p_5(b)$ and $v=|a-b|$. Then
+\[
+ p+v<2\min(a+b,64-a-b).
+\]
+The common-direction edits on these two slices cost at least $p$, and the $k$ edits joining them at least $v$.
+
+On any five-cube the three pair potentials sum to a constant modulo two. Their smaller-side sizes therefore satisfy the triangle inequality (\id{Slice79.triangle}). In particular the other two sizes on the first slice sum to at least $x$. Charge each of them to its neighbor outside the chamber, across $i$ or $j$ as appropriate. The cost on the neighbor in common directions is at least its smaller-side size, since $p_5(c)\ge\min(c,32-c)$. The edit cost of the intervening column covers the difference of the sizes. Repeat at the second slice. All four neighbors are distinct and each charge uses different intervening edges. Thus $p+v+x+y\le L<64$.
+
+The two strict inequalities give $p+2v\ge64$ by the $33^2$ integer checks of \id{Slice79.chamber}. Write $C$ for total cost on common axes and $Y_k$ for total cost along $k$ across the three repairs. Thus $C+2Y_k\ge64$ (\id{Pay79.region}). If a second pair failed, adding its inequality would give $L\ge64$. Hence at least two pairs are affordable.
+
+If two costs are at least 16, one affordable pair omits such a cost, giving $L\ge\tau+16$. If exactly one cost is at least 16, the opposite pair costs at most 30 and is affordable by the small-pivot estimate. Otherwise every pair discrepancy is small and Section 2 applies. This proves Theorem 1.
+\newpage
+\section{Sharpness and the extremal application}
+\begin{theorem}[\id{Sharp79.full}, \id{Sharp79.rest}, \id{Witness78.cuts}]
+Neither 16 nor 64 in Theorem 1 can be raised individually, even for square-free graphs.
+\end{theorem}
+For 64, take the prefix-parity labelling and flip the 64 direction-0 edges with bit 1 set. The resulting 512-edge graph has only the 64 disjoint $01$ squares even. Thus $\tau=64$ and the first three costs are $0,0,64$ (\id{Sharp79.free}, \id{Sharp79.zero}, \id{Sharp79.high}). For 16, the preceding release gives a 665-edge graph with $\tau=17$ and three costs of 11 by packing disjoint defective squares (\id{Witness78.freeWitness}, \id{Witness78.lower}, \id{Witness78.upper}). Input tests use compiled evaluation.
+
+\begin{theorem}[\id{Tight79.equality}, \id{Fine79.localRule}, \id{Rigidity79.forced}]
+If $\tau\ge15$ and $L=30$, the color union has size $n=0,4$ or $5$, induces $n$ edges and gives four odd repairs of cost 15. The base repair has exactly $n$ edits outside the three axes.
+\end{theorem}
+This follows by saturation of the two summed inequalities and the first local inequality. Every internal edge is common, and it is edited exactly when its endpoint colors differ. At each colored vertex both distinguished spokes other than its own color are edited. No common edge disjoint from the colored set is edited.
+
+\begin{theorem}[\id{Totals79.evenOne}, \id{Totals79.light}, conditional]
+At size 683 in profiles A and B, assuming the prior distance bound and the exclusion of the two nonempty color unions, any three odd-sized columns have repair cost at least 31. All eight costs sum to at least 86, or at least 90 if any triple costs 30.
+\end{theorem}
+The physical four-site and five-site checks in \id{general/} and \id{lights/} supply the exclusions outside Lean. They use the earlier nine-empty-square and four-edge-cover obstructions [3]. With no colored sites the edits are confined to three axes. All columns of an odd graph have the same parity, forcing the unique even column into the triple and preventing three costs of 10. Two tied triples sharing a pair force both other costs to equal 15 by comparing their common repair (\id{Empty79.overlap}). Thus with a tie all five remaining costs are at least 12. Without a tie the smallest three cost at least 31 and the other five at least 11.
+
+\newpage
+\section{A local matching exclusion for profile A}
+\begin{theorem}[\id{Facet79.middle39}, \id{Facet79.saturated}, conditional]
+In profile $(88,85^7)$ cut along a light axis. If one face has 51 heavy and 247 ordinary edges, each of its six ordinary counts is at least 39. With 246 ordinary edges and a column of 38, every missing edge in any other ordinary column completes a square inside the face.
+\end{theorem}
+The formal implication assumes finite catalogues and rejection predicates. To test a column of 38 split the face along that direction. Two opposite labellings permit joins at an independent set of the intersection graph. Its maximum size equals the number of sites minus the maximum bipartite matching size. The opposite seven-face requires the 131 and 132 six-cube catalogues. The code retains both sheet orders and all compatible relative coordinate placements.
+
+Earlier tests reduced the ordinary spectrum to nine possibilities with the designated 38. This run examined 486,935,919,232 relative placements. Among them 1,184,079 near pairs could admit the joins. The 897,209 grouped subsets all failed the opposite-side or induced matching tests. The main run used 754.67 CPU seconds and a local GPU. The second assertion follows by transferring a parallel edge from the far face if insertion is possible. The accompanying \id{facet/TRIPLE.md} excludes three counts of 38 at 246 using 35 catalogue projections (\id{Triple79.finite}, \id{Triple79.excludes}). Catalogue coverage and the geometric reduction of the projections remain external.
+
+\section{Scope and reproduction}
+The single-file build imports only Lean 4.19.0 with Std. The thirteen listed statements, including Theorem 1, print only \id{propext}, \id{Classical.choice}, and \id{Quot.sound}. Hypotheses such as \id{Empty79.excluded} remain explicit theorem parameters. The modular receipt records compiled evaluations separately. SAT tests on 24 spectra with 246 ordinary edges all reached their budgets without a decision. Of these spectra one is excluded separately above, leaving 23. No unrestricted upper bound is proved here.
+
+\small
+\noindent [1] \href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2}. The upper bound of 683 remains external to Lean.\\
+{}[2] \href{https://github.com/minamominamoto/c4free-hypercube/tree/918025df85b509c4311675e0d1ba65f26f23d98d}{minamominamoto, 682-edge certificate, commit 918025d}.\\
+{}[3] Earlier project arguments and their verification boundaries are listed in \id{README.md}. The 683-edge distance bound is from \id{phase77/prior/39.md}.
+\end{document}

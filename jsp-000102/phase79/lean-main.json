@@ -1,0 +1,23 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "fd7cc22f23c88dd8771732b12d7bdc22de0786ed9339dcfbb5f8104d30d68b47",
+  "cpu_s": 106.141,
+  "wall_s": 101.597,
+  "exit_code": 0,
+  "axioms": [
+    "'Envelope79.triple' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Envelope79.two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Threshold79.half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Threshold79.thirty' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Zero79.stronger' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Tight79.equality' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Fine79.localRule' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Rigidity79.forced' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Light79.profile' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Totals79.generic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Totals79.evenOne' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Totals79.light' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Totals79.profileA' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "peak_kib": 2082108
+}

@@ -1,0 +1,2618 @@
+{
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "modules": {
+  "Core75": {
+   "sha": "f20592ea8c886093dab42e406af90cac5f287c5b058015ce5bdf076db3df2c40",
+   "cpu_s": 1.047,
+   "wall_s": 1.082,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 283388
+  },
+  "Fold75": {
+   "sha": "228745c85b1efa2c8bc29e0577aae8fddcb65c253482e5fe9d7d77cd6e3315d4",
+   "cpu_s": 1.094,
+   "wall_s": 1.159,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 284092
+  },
+  "Degree75": {
+   "sha": "7efecfc3de95f557b09123db045806f345a7b05764e3c4b3a5c21f01d8fbf299",
+   "cpu_s": 0.938,
+   "wall_s": 0.945,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 279056
+  },
+  "Balance75": {
+   "sha": "911488211dadf7783537d0410bdf8f349f382874a01e0a30e058475385428137",
+   "cpu_s": 1.953,
+   "wall_s": 1.949,
+   "exit_code": 0,
+   "axioms": [
+    "'Balance75.identity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 363144
+  },
+  "Bound75": {
+   "sha": "bfc544ce647c84fd858831ffddd49462305714c6e1a1aa6980903b545d86c542",
+   "cpu_s": 1.422,
+   "wall_s": 1.43,
+   "exit_code": 0,
+   "axioms": [
+    "'Bound75.bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Bound75.twoOdd' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 312124
+  },
+  "Gauge75": {
+   "sha": "520778e6e239d6d9d8d22419d9e52a3728453e945bb6ce3d4b54c5567b7e1dbf",
+   "cpu_s": 0.984,
+   "wall_s": 1.04,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 278572
+  },
+  "Witness75": {
+   "sha": "5c20c2e082c3fb7aa3b2c71e634f182522e1e38611dc50246cbdd66dba2709c2",
+   "cpu_s": 1.797,
+   "wall_s": 1.821,
+   "exit_code": 0,
+   "axioms": [
+    "'Witness75.size' depends on axioms: [propext, Quot.sound]",
+    "'Witness75.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 419348
+  },
+  "Repair75": {
+   "sha": "c06ab686c1419fed55a43ebf7d2a14e41842ac2ef35b927a7dbe116971fd14d5",
+   "cpu_s": 1.438,
+   "wall_s": 1.453,
+   "exit_code": 0,
+   "axioms": [
+    "'Repair75.cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Repair75.sparseRepair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Repair75.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 314128
+  },
+  "Exact75": {
+   "sha": "72336fe501eb5e0f25895c7f3a311b0f691d997edf5609c039830f7672575856",
+   "cpu_s": 1.516,
+   "wall_s": 1.545,
+   "exit_code": 0,
+   "axioms": [
+    "'Exact75.exactCut' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Exact75.allAxes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 327344
+  },
+  "Sites75": {
+   "sha": "5433420d931cd7e2774d2d70c07bd433b7170e3c8b5e318abbb7bbe54cc4dfd9",
+   "cpu_s": 0.969,
+   "wall_s": 1.011,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 286456
+  },
+  "Deletion75": {
+   "sha": "fe14c73bd1365b14b64c10d7643cff926bbe00b83c65df3f71deeb2a0c01dfd9",
+   "cpu_s": 1.328,
+   "wall_s": 1.381,
+   "exit_code": 0,
+   "axioms": [
+    "'Deletion75.twoDeletions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Deletion75.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 296312
+  },
+  "Atlas69": {
+   "sha": "e8ad96adfbccf08ee520704b7d6f1e091037ab8ce45114e26891dfdb299d8d56",
+   "cpu_s": 9.703,
+   "wall_s": 9.239,
+   "exit_code": 0,
+   "axioms": [
+    "'Atlas69.physical' depends on axioms: [propext]"
+   ],
+   "peak_kib": 692488
+  },
+  "Balance69": {
+   "sha": "a557f126c2b83cad3eaf5b295d0a06fe27c4d8e5cfb61a41faff86f0b8d1fbf8",
+   "cpu_s": 6.656,
+   "wall_s": 6.835,
+   "exit_code": 0,
+   "axioms": [
+    "'Balance69.balanced' depends on axioms: [propext, Quot.sound]",
+    "'Balance69.uniquePeriod' depends on axioms: [propext, Quot.sound]",
+    "'Balance69.sheets' depends on axioms: [propext, Quot.sound]",
+    "'Balance69.otherCuts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 613648
+  },
+  "Tables70": {
+   "sha": "eca62693799a9359e7a6f4080ffa08a0eb98aeda82cec1376c56edd29ddd94bd",
+   "cpu_s": 3.234,
+   "wall_s": 3.318,
+   "exit_code": 0,
+   "axioms": [
+    "'Tables70.witnesses' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Tables70.checked' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Tables70.mapped' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 275288
+  },
+  "Check68": {
+   "sha": "744db1b1888c7dcadb5b42c6d43f913efa9497f83b93e99451785aa4f86e3eff",
+   "cpu_s": 1.422,
+   "wall_s": 1.469,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 574384
+  },
+  "LocalCaps63": {
+   "sha": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+   "cpu_s": 1.344,
+   "wall_s": 1.341,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 293784
+  },
+  "Bridge68": {
+   "sha": "871cdc16bf9c06d1afd37da8778c49c638e50b9f1587c5950e9338dcfed8972f",
+   "cpu_s": 3.234,
+   "wall_s": 3.277,
+   "exit_code": 0,
+   "axioms": [
+    "'Holes68.Physical.graphToFormula' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 681120
+  },
+  "Tight69Batch0": {
+   "sha": "cf39b4740d81f1415ec2b98f3df99f6a0e89fd2c6df3b87e831093680a77d483",
+   "cpu_s": 4.594,
+   "wall_s": 5.193,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 588944
+  },
+  "Tight69Batch1": {
+   "sha": "3a3f13953cf9946d97456d35c425925ba4c4a3036f587b5586bf01c8f3021cae",
+   "cpu_s": 4.344,
+   "wall_s": 5.234,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 588268
+  },
+  "Tight69Batch2": {
+   "sha": "625d69212382942af3f81543dac5080be130854d4e90f05c97a5edb534e4781c",
+   "cpu_s": 4.672,
+   "wall_s": 5.689,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589292
+  },
+  "Tight69Batch3": {
+   "sha": "14af2a28eb51e3796df422c1efb23f8eee8ddde2a36e869f6cc0ecb0104f6751",
+   "cpu_s": 3.875,
+   "wall_s": 4.792,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 585484
+  },
+  "Tight69Batch4": {
+   "sha": "5049353d800c18eb95a9df6277ba080c366143c439f0fd300602e2e5ac8bd007",
+   "cpu_s": 3.875,
+   "wall_s": 4.814,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 587820
+  },
+  "Tight69Batch5": {
+   "sha": "a51c1e10f96d650557537614bcd8180a2d8baf9a2c406eb11e8c9a2600813a58",
+   "cpu_s": 3.703,
+   "wall_s": 4.45,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 585708
+  },
+  "Tight69Batch6": {
+   "sha": "6c121be937acb23a336947d94b3b7a73e1c37398663a595675bb5bef256f6923",
+   "cpu_s": 4.156,
+   "wall_s": 5.089,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 587188
+  },
+  "Tight69Batch7": {
+   "sha": "c55cce360aeff5b7edbb0834f1b9cdb4624bf1012f56a2a5bffaba164f15b59a",
+   "cpu_s": 3.938,
+   "wall_s": 4.951,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 587656
+  },
+  "Tight69Batch8": {
+   "sha": "13ef2bd5792a59c00df67d6a739180bdcbd3f0d7d32b0e9c24f0676ea0d6d424",
+   "cpu_s": 4.156,
+   "wall_s": 5.205,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 588944
+  },
+  "Tight69Batch9": {
+   "sha": "00302c7b6ec051b8ab7282ef77a54aab53edff18a194e940d5cc1b9d490b2d34",
+   "cpu_s": 4.203,
+   "wall_s": 5.223,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 587372
+  },
+  "Tight69Batch10": {
+   "sha": "24d0ddf89ca6deda553a8ec0dcb0842b714d756e9e90ba39f61af9d9cf6f238f",
+   "cpu_s": 3.688,
+   "wall_s": 4.492,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 608796
+  },
+  "Tight69": {
+   "sha": "e02b788c287432ffc869e589996c6e9110444e7c39dabafe03a75628a36b6ab6",
+   "cpu_s": 2.625,
+   "wall_s": 2.739,
+   "exit_code": 0,
+   "axioms": [
+    "'Holes68.Tight69.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Holes68.Tight69.noPhysicalBoard' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 700992
+  },
+  "Near70Batch0": {
+   "sha": "aaf87cade120f3634b27a49124143647da2cf85468a00193d839c4406ed8b190",
+   "cpu_s": 5.578,
+   "wall_s": 6.374,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593076
+  },
+  "Near70Batch1": {
+   "sha": "6de180f09b571f1d247a694a69d699012be73cb87658b7a682685748d93c0846",
+   "cpu_s": 5.422,
+   "wall_s": 6.668,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593844
+  },
+  "Near70Batch2": {
+   "sha": "a21daecf9c1237508e04873e5cf89ecf75336a749369244efcc9373b4a3ba2b2",
+   "cpu_s": 5.328,
+   "wall_s": 6.389,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 588880
+  },
+  "Near70Batch3": {
+   "sha": "795deaae6d48933b07957b576473431b5f32714d927feb1247e29254de7c0ae8",
+   "cpu_s": 5.234,
+   "wall_s": 6.403,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593052
+  },
+  "Near70Batch4": {
+   "sha": "8dea7bb9ef468ea2b82afc7ffb93ffb18287f5abc975d5b07f46a8f71ebbeaae",
+   "cpu_s": 5.328,
+   "wall_s": 6.548,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589972
+  },
+  "Near70Batch5": {
+   "sha": "463bca0c1163a8452fd80665379929505419104dd36f0d99cc6734557f65d2da",
+   "cpu_s": 5.0,
+   "wall_s": 5.997,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 597868
+  },
+  "Near70Batch6": {
+   "sha": "75c73761f83c5d5a5386b3ece763662a385d043dc0424b77bc7d2da28bfc7793",
+   "cpu_s": 5.328,
+   "wall_s": 6.611,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 588672
+  },
+  "Near70Batch7": {
+   "sha": "2ba63dabbccf96f7e8b998453d307a5d20cab41e97d2529179dcad91e118a5c9",
+   "cpu_s": 5.672,
+   "wall_s": 6.9,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 601900
+  },
+  "Near70Batch8": {
+   "sha": "e7362b0696e225690bddb988e074a72e33e696a72aeed8ae4478d1a49d674d07",
+   "cpu_s": 5.531,
+   "wall_s": 6.718,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 595768
+  },
+  "Near70Batch9": {
+   "sha": "6d14a47acd3fabdc537a5f44ae757a0c0a42f545cf4f3b8f8dfc722896d88e79",
+   "cpu_s": 5.062,
+   "wall_s": 5.861,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591416
+  },
+  "Near70Batch10": {
+   "sha": "842354c9558da4f585bf8cce41ec9ff435d0b36c9cc6f9109036d711b968f273",
+   "cpu_s": 5.188,
+   "wall_s": 6.294,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 597444
+  },
+  "Near70Batch11": {
+   "sha": "37b38acd80abad222527da3a9c6605ddd44544b2602c9699765000c8e06dcf7a",
+   "cpu_s": 5.594,
+   "wall_s": 6.794,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 598144
+  },
+  "Near70Batch12": {
+   "sha": "8cbb869bb2abbff433de2b43970e348200ee9d43d35ec5a1398da719c5a82408",
+   "cpu_s": 5.203,
+   "wall_s": 6.402,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590680
+  },
+  "Near70Batch13": {
+   "sha": "ada5de43559c7150524374fb54a273fb40b316663389cbe097a9ecd46f74dfa0",
+   "cpu_s": 5.531,
+   "wall_s": 6.692,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590968
+  },
+  "Near70Batch14": {
+   "sha": "e54ca3351b34647d599c22b3b6d740a6113f0a58443ea8fd6d2e043123d11152",
+   "cpu_s": 5.672,
+   "wall_s": 6.745,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591528
+  },
+  "Near70Batch15": {
+   "sha": "7d6cde4009c86c603661b95e2a089c7c1ee869989e462679975b9084598013b2",
+   "cpu_s": 5.156,
+   "wall_s": 6.187,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590556
+  },
+  "Near70Batch16": {
+   "sha": "096698e84ca67a7c121035e78ab70b9ad364fb6ef95657bd3382e7b0628e4c41",
+   "cpu_s": 5.5,
+   "wall_s": 6.803,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 596944
+  },
+  "Near70Batch17": {
+   "sha": "e0a9327bc66166201c8f826724f4a91a080f1088243d6f980abdf8b84adb2aac",
+   "cpu_s": 5.688,
+   "wall_s": 6.788,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590592
+  },
+  "Near70Batch18": {
+   "sha": "edd4d3d555238017743060e83a0a9ba9b8e20d327e00c65d84e8af283cb06f97",
+   "cpu_s": 5.75,
+   "wall_s": 6.527,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591236
+  },
+  "Near70Batch19": {
+   "sha": "130d9b78b03d7763e16bcd34babdd52201c17bdfbc7371ccab985d83305a0e0e",
+   "cpu_s": 5.234,
+   "wall_s": 6.247,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589544
+  },
+  "Near70Batch20": {
+   "sha": "e9b2213fe479b8362ec73ad17a6dec3ae5b890119a52ed51d6c1ba8c84284713",
+   "cpu_s": 5.234,
+   "wall_s": 6.229,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589592
+  },
+  "Near70Batch21": {
+   "sha": "5ee29530818478ee7282a162cc7483c2e4801ecce7efe531e8501249aa8b4842",
+   "cpu_s": 5.25,
+   "wall_s": 6.292,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590852
+  },
+  "Near70Batch22": {
+   "sha": "502f59d4f1897b4b99f3acb7679e45b7153c79ca67f88a9a3847881a4d2c5525",
+   "cpu_s": 5.469,
+   "wall_s": 6.59,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 597492
+  },
+  "Near70Batch23": {
+   "sha": "8bc1fa60d11d398315b1b44670168fd21edb12135c60f8621d35eba300adcae4",
+   "cpu_s": 5.719,
+   "wall_s": 6.893,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589996
+  },
+  "Near70Batch24": {
+   "sha": "1a1c069526f66a05f3bfa04746fc01a1e620ef8ca1bed1a0569bef404e313eb7",
+   "cpu_s": 5.156,
+   "wall_s": 6.385,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589848
+  },
+  "Near70Batch25": {
+   "sha": "5fe8946c36f3094a166b24b637388e0d6e7b95185bcd073c2b761ff5e7b0dbb1",
+   "cpu_s": 2.047,
+   "wall_s": 2.6,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 582224
+  },
+  "Near70": {
+   "sha": "0e22586b7b520827a6452c307440ec5e47f76a3cef6a500faf85cca8710527b4",
+   "cpu_s": 1.984,
+   "wall_s": 2.049,
+   "exit_code": 0,
+   "axioms": [
+    "'Holes68.Near70.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Holes68.Near70.noPhysicalBoard' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 623200
+  },
+  "Balanced70Batch0": {
+   "sha": "226321737d2317fac37d4d12e0f8702be6a4fa5f030da0297043ee8c381d0e2f",
+   "cpu_s": 5.016,
+   "wall_s": 6.023,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 633912
+  },
+  "Balanced70": {
+   "sha": "0220bfff19082296e114a02bd495210e39ee650e9192340511756ac840466c29",
+   "cpu_s": 1.484,
+   "wall_s": 1.511,
+   "exit_code": 0,
+   "axioms": [
+    "'Holes68.Balanced70.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Holes68.Balanced70.noPhysicalBoard' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 600396
+  },
+  "Previous70Batch0": {
+   "sha": "f02800df434a8683656db3a8cc862f91e31b7c8265ea9f27e7d95bffab0c2ce8",
+   "cpu_s": 4.797,
+   "wall_s": 5.627,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590404
+  },
+  "Previous70Batch1": {
+   "sha": "b74f5ab5e8e683ad775f1078d9ca55ba23a1fc4bc2b73ba565e5d72e68abd313",
+   "cpu_s": 5.109,
+   "wall_s": 6.084,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591444
+  },
+  "Previous70Batch2": {
+   "sha": "382b79a6695e4befc0abfe63a4a7281ca0737ea7f0f8f8092141a9a01e696ead",
+   "cpu_s": 5.328,
+   "wall_s": 6.433,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589540
+  },
+  "Previous70Batch3": {
+   "sha": "1a18063acb8108988b32fd2045d33eba4c00225f4ee73ea669002b804c653fbf",
+   "cpu_s": 5.266,
+   "wall_s": 6.496,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 597116
+  },
+  "Previous70Batch4": {
+   "sha": "e8e90f179c7a01ed10f2c9f7bae3802913d02e4eb85b4fc414202362dc6378c9",
+   "cpu_s": 5.234,
+   "wall_s": 6.53,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591928
+  },
+  "Previous70Batch5": {
+   "sha": "d49ffa40679608fa1ba5b044f747f8432d61ee97b348ffcf350132dcfb0ba312",
+   "cpu_s": 5.328,
+   "wall_s": 6.551,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591840
+  },
+  "Previous70Batch6": {
+   "sha": "61bee439ef8d47cf509dca404975f3f740df0c3627af64733ba3b06dba597668",
+   "cpu_s": 5.672,
+   "wall_s": 6.662,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589508
+  },
+  "Previous70Batch7": {
+   "sha": "b737b0a5bd4aa928d612141192e658d1d1fe736864c9d2bde68c625e7f16f585",
+   "cpu_s": 6.172,
+   "wall_s": 7.39,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593412
+  },
+  "Previous70Batch8": {
+   "sha": "4a6b6ece1897841d59967d9faa2d1e01cd2992c1415371c91bf78fa3e21b4ceb",
+   "cpu_s": 5.953,
+   "wall_s": 7.195,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590892
+  },
+  "Previous70Batch9": {
+   "sha": "ca034fdd58eeb3ddcf8aec532c8650267744879957c721cc6f19eeeea1bc5ca6",
+   "cpu_s": 5.219,
+   "wall_s": 6.366,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591012
+  },
+  "Previous70Batch10": {
+   "sha": "f66d0cb6616822c6b6bb2ce4df4170721d33b33335d291d3c953ca310d41d095",
+   "cpu_s": 5.125,
+   "wall_s": 6.104,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591424
+  },
+  "Previous70Batch11": {
+   "sha": "296ffb2093ba53ef420471816018ff5764f235487bd967548720c4ba3af7717c",
+   "cpu_s": 5.797,
+   "wall_s": 7.049,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 592288
+  },
+  "Previous70Batch12": {
+   "sha": "a5512771fc10a79cfad32a12766b2113931de02e9f471efe50f392ae9381d1a5",
+   "cpu_s": 5.625,
+   "wall_s": 6.778,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 597448
+  },
+  "Previous70Batch13": {
+   "sha": "0585b625d075f701dd5c3c0ba5c4d72473c132136d352bb12a0a2ab8cc95bf41",
+   "cpu_s": 5.328,
+   "wall_s": 6.354,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 596060
+  },
+  "Previous70Batch14": {
+   "sha": "3b888498cb28b1b9d40aca68f29205b01751f78cb7f01311d45c3c5aa77fec17",
+   "cpu_s": 5.047,
+   "wall_s": 6.095,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591240
+  },
+  "Previous70Batch15": {
+   "sha": "430ab8fbfdbc5a1be3db5de209ca7fd83e5cc53e55750a0a7d6a8c2ebca81312",
+   "cpu_s": 5.203,
+   "wall_s": 6.372,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 587604
+  },
+  "Previous70Batch16": {
+   "sha": "8ffef80db95214b811a8a79ac6af7801de219ec60949e612bf9f461503d6ee2d",
+   "cpu_s": 5.453,
+   "wall_s": 6.654,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589328
+  },
+  "Previous70Batch17": {
+   "sha": "f9a0be014c1a2690bd29c02e31482c0d76acd94d6dd6150317e501e250f57a17",
+   "cpu_s": 5.203,
+   "wall_s": 6.361,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589052
+  },
+  "Previous70Batch18": {
+   "sha": "71b516c66ad36c660f39b0bcf2c45259c975fc3b5af7f398dfbf1716ead2d10a",
+   "cpu_s": 5.188,
+   "wall_s": 6.179,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590620
+  },
+  "Previous70Batch19": {
+   "sha": "c96f5fe2af17c7f2f1a912b11280d3c763c51b0b8a58e53e1d6aad2af189b8c9",
+   "cpu_s": 5.5,
+   "wall_s": 6.341,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 592420
+  },
+  "Previous70Batch20": {
+   "sha": "b8a2669216fedcb41c5d79709d0b4a42a312278049398c95186f5bd24ad15f58",
+   "cpu_s": 5.422,
+   "wall_s": 6.695,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593784
+  },
+  "Previous70Batch21": {
+   "sha": "a44d838c72214fe57a0e04e4741fd24b456d693459e1968e18cacf343a46fa7c",
+   "cpu_s": 5.578,
+   "wall_s": 6.792,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590868
+  },
+  "Previous70Batch22": {
+   "sha": "b418d13ebfa439303d74899cd6cd5bcacd3c464142249b4e993a7680ac3e842f",
+   "cpu_s": 5.625,
+   "wall_s": 6.826,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589812
+  },
+  "Previous70Batch23": {
+   "sha": "c7b624bd087c111552aa3951437a490d5b1495b2c373aeb74e82a4f4b770407b",
+   "cpu_s": 5.5,
+   "wall_s": 6.857,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589400
+  },
+  "Previous70Batch24": {
+   "sha": "099dea9eaed3a0a606eac04c330e8e648707f9dcc81b19a9113666538a645025",
+   "cpu_s": 5.797,
+   "wall_s": 6.917,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593484
+  },
+  "Previous70Batch25": {
+   "sha": "a5e7d55d27cd1d14ee4da6ba00ea87873a86efc1d46381df48610e4646ea8e3b",
+   "cpu_s": 5.141,
+   "wall_s": 6.092,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 595496
+  },
+  "Previous70Batch26": {
+   "sha": "b88e12465559b9019969cbb3838820090b3219cb3ecc6805a81e0f918ea30279",
+   "cpu_s": 5.938,
+   "wall_s": 7.177,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589536
+  },
+  "Previous70Batch27": {
+   "sha": "49633b8b015028a11184bc6d40f0bac0f99e2ca5f3534f1da9004be5f0cb0176",
+   "cpu_s": 5.875,
+   "wall_s": 7.004,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 592712
+  },
+  "Previous70Batch28": {
+   "sha": "83c89776808a1d04244411d8719502f3a9d221b92d7f9f1e12f7d89121c97e08",
+   "cpu_s": 5.703,
+   "wall_s": 6.323,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589284
+  },
+  "Previous70Batch29": {
+   "sha": "c4b2773047f14542afa9b7da52d42af99555dce2f89d5437ed853fbd5a9563be",
+   "cpu_s": 5.562,
+   "wall_s": 6.809,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591420
+  },
+  "Previous70Batch30": {
+   "sha": "fe8023e7e9505dbbd2caee822c33fe26aa45815112d828ce9d0616a17fdb69ef",
+   "cpu_s": 5.672,
+   "wall_s": 6.69,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589120
+  },
+  "Previous70Batch31": {
+   "sha": "7ffb5f076822ff8f8efb3f89fd99b68b82663ac5e2262542cbb4df0662f4939a",
+   "cpu_s": 4.938,
+   "wall_s": 6.032,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589004
+  },
+  "Previous70Batch32": {
+   "sha": "707c54f29eb665329653d5b3b46466d148ff23f8749d33210e7522360a63981d",
+   "cpu_s": 5.0,
+   "wall_s": 6.136,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589124
+  },
+  "Previous70Batch33": {
+   "sha": "c1d92d69f1cc8af2a6d31e82f09b25ff3f87ede3c7832d85b3c9d6a8ade7fd50",
+   "cpu_s": 6.109,
+   "wall_s": 7.153,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 615228
+  },
+  "Previous70Batch34": {
+   "sha": "8cd6a3e5f9538bcaa50917b23cb95b2342ad7767978160eb1b276946e45faa60",
+   "cpu_s": 5.438,
+   "wall_s": 6.61,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 596032
+  },
+  "Previous70": {
+   "sha": "58503bb57b34f7287869e2930f964a0474a7cd55be6df0e2d878167f9662e9d7",
+   "cpu_s": 2.188,
+   "wall_s": 2.195,
+   "exit_code": 0,
+   "axioms": [
+    "'Holes68.Previous70.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Holes68.Previous70.noPhysicalBoard' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 634172
+  },
+  "Proof70": {
+   "sha": "a86d11bffe49c50cca1beccf74774cbf2a622a99cb3a0b5b9109b0228628f491",
+   "cpu_s": 16.641,
+   "wall_s": 16.884,
+   "exit_code": 0,
+   "axioms": [
+    "'Proof70.complete' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Proof70.classify' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Proof70.rawBalanced' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 1389796
+  },
+  "Charges70": {
+   "sha": "5e36bed2ceda4324ed26307d6f07f67d08d36963b2403e4d18223c5d74959b7c",
+   "cpu_s": 1.891,
+   "wall_s": 1.914,
+   "exit_code": 0,
+   "axioms": [
+    "'Charges70.toFormula' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 597684
+  },
+  "Arms70": {
+   "sha": "beb8697493bddf73ee2fd661f0700ccfdce51f92343b7b7d4c90363fc798dac6",
+   "cpu_s": 1.453,
+   "wall_s": 1.46,
+   "exit_code": 0,
+   "axioms": [
+    "'Arms70.lifts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 571992
+  },
+  "Wire70": {
+   "sha": "6cb30bde639665a1b35a704a1bc61ca042e96edd1604196de0bae2af0761766c",
+   "cpu_s": 1.234,
+   "wall_s": 2.175,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 558420
+  },
+  "FourBatch00": {
+   "sha": "45fba150cd5edcff2eb46f60ca75f51b5c4a24d209d248ab3659aeb805755327",
+   "cpu_s": 1.359,
+   "wall_s": 1.779,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 575064
+  },
+  "FourBatch01": {
+   "sha": "7a48ac521073430186a26f10b2995f6db1080023d313a640c521ec20a8e238db",
+   "cpu_s": 1.484,
+   "wall_s": 1.974,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 569440
+  },
+  "FourBatch02": {
+   "sha": "e1560e5c754adedfe84a6bd4b52252df88609f9dd2618c0226384163b9496dcc",
+   "cpu_s": 1.344,
+   "wall_s": 1.838,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 575208
+  },
+  "FourBatch03": {
+   "sha": "2e388719edc79e628718660064af9ab1a3a20c7e9de4dcfcfac3d6ce3971cc9d",
+   "cpu_s": 1.234,
+   "wall_s": 1.64,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 570992
+  },
+  "FourBatch04": {
+   "sha": "bbbbd5329360fb5bc4157da6b56b2e4625cffaaee877837d5b7e87ecb3dfaa65",
+   "cpu_s": 1.281,
+   "wall_s": 1.676,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 567708
+  },
+  "Four70": {
+   "sha": "209c72b6ed27d6b252c58f4342a926c18f544e6c0ac995d506d62ab1179d2e82",
+   "cpu_s": 1.75,
+   "wall_s": 1.764,
+   "exit_code": 0,
+   "axioms": [
+    "'Four70.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 626336
+  },
+  "Wired70": {
+   "sha": "b7c62539e8d38de6d4b147ba336d5fef460921ae368f0ca8ed54eea278f2f5fe",
+   "cpu_s": 2.125,
+   "wall_s": 2.159,
+   "exit_code": 0,
+   "axioms": [
+    "'Wired70.noExtension' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 632840
+  },
+  "Slots70": {
+   "sha": "c708a4c0e30787a9bea89e38d6de1a5023a0569f805090aace978ec01ab7cfb3",
+   "cpu_s": 4.641,
+   "wall_s": 4.643,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 608080
+  },
+  "Physical70": {
+   "sha": "556b45e4053f3b9951d5f9e77afa04ebf01d14475d328f190502de5a61bbac04",
+   "cpu_s": 2.453,
+   "wall_s": 2.465,
+   "exit_code": 0,
+   "axioms": [
+    "'Physical70.noCompletion' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 638628
+  },
+  "Quarter69": {
+   "sha": "c5fe902b60355810a8ed9719ac64f799c2bfcebec0940ed723571df10f599c23",
+   "cpu_s": 2.266,
+   "wall_s": 2.27,
+   "exit_code": 0,
+   "axioms": [
+    "'Quarter69.slotCap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarter69.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarter69.endpoints' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Quarter69.attains' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Quarter69.columns' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Quarter69.exact' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 309496
+  },
+  "Opposite70": {
+   "sha": "f6d61ab93bff09188bb89f7f984055c0fe07a14bdc640b61fe638319c50bffa4",
+   "cpu_s": 1.062,
+   "wall_s": 1.101,
+   "exit_code": 0,
+   "axioms": [
+    "'Opposite70.checked' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Opposite70.bound' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Opposite70.excludes' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 295696
+  },
+  "Transfer63": {
+   "sha": "e5935aeb89aa37be76f2b0b1d78d2a20ddde1eb682f11733248bf8847c4aa4be",
+   "cpu_s": 1.312,
+   "wall_s": 1.335,
+   "exit_code": 0,
+   "axioms": [
+    "'Transfer63.orbitPrice' depends on axioms: [propext, Quot.sound]",
+    "'Transfer63.physicalSplit' depends on axioms: [propext, Quot.sound]",
+    "'Transfer63.requiredCell' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 335816
+  },
+  "Geometry66": {
+   "sha": "32b8696bedfedc903cd1f01789db8010ef66e3d99b54b2b7c6b01b32406fb422",
+   "cpu_s": 12.766,
+   "wall_s": 12.968,
+   "exit_code": 0,
+   "axioms": [
+    "'Geometry66.starBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 297740
+  },
+  "Character66": {
+   "sha": "61a7343cd64fb235217abf4ad67ee8e2109c80ccd01c7dd70b79730f74f78aef",
+   "cpu_s": 2.0,
+   "wall_s": 1.953,
+   "exit_code": 0,
+   "axioms": [
+    "'Character66.characterHigh' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 299672
+  },
+  "Low66": {
+   "sha": "f79cd3e4fb0542defdfd7df747ce0ac228d513131c7d350a785ecc3be09b596a",
+   "cpu_s": 1.656,
+   "wall_s": 1.63,
+   "exit_code": 0,
+   "axioms": [
+    "'Low66.lowPair' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Low66.allCharacters' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 298780
+  },
+  "Full62": {
+   "sha": "14986dd247416cbf51505a02927ffc40bc67819a315e13aed2fe62503f926edb",
+   "cpu_s": 123.719,
+   "wall_s": 125.331,
+   "exit_code": 0,
+   "axioms": [
+    "'Full62.full_iff_degree_eight' depends on axioms: [propext, Quot.sound]",
+    "'Full62.disjointCharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.neighborBudget' depends on axioms: [propext, Quot.sound]",
+    "'Full62.one' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 1569740
+  },
+  "Physical66": {
+   "sha": "420a20d8325f748ed242a2762d668dd00b9365f8003335e4aae6e244f4b054ad",
+   "cpu_s": 2.062,
+   "wall_s": 2.103,
+   "exit_code": 0,
+   "axioms": [
+    "'Physical66.physical' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Physical66.profileA' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Physical66.fullAffineSpan' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 410160
+  },
+  "Normalize66": {
+   "sha": "0576b8ca052ddcb5b8fcbd16c93d742bcceff413452b4d0311e534c41f0c524b",
+   "cpu_s": 1.094,
+   "wall_s": 1.183,
+   "exit_code": 0,
+   "axioms": [
+    "'Normalize66.edge' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Normalize66.squares' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Normalize66.counts' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Normalize66.arbitraryHeavy' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 293160
+  },
+  "Relabel67": {
+   "sha": "bbd1c2b3752d0636863f66004de4d1849ae00541ac84876e36776cea26cb4b12",
+   "cpu_s": 1.281,
+   "wall_s": 1.269,
+   "exit_code": 0,
+   "axioms": [
+    "'Relabel67.squares' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Relabel67.lights' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Relabel67.addressEdge' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Relabel67.addressesPerm' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Relabel67.holes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 332192
+  },
+  "QuarterCuts69": {
+   "sha": "ee239bc68f3661e6e81cc69195c7fb885b1b26e512bd23b02349d89a3abdd1fb",
+   "cpu_s": 2.234,
+   "wall_s": 2.254,
+   "exit_code": 0,
+   "axioms": [
+    "'QuarterCuts69.marginalEq' depends on axioms: [propext, Quot.sound]",
+    "'QuarterCuts69.total' depends on axioms: [propext, Quot.sound]",
+    "'QuarterCuts69.twoTwelves' depends on axioms: [propext, Quot.sound]",
+    "'QuarterCuts69.uniqueTwelve' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 380328
+  },
+  "Lift69": {
+   "sha": "3ca2b0f659e4432c0db22ce1cc19a3376ee8273885de7d2a3db4afd07dd32f83",
+   "cpu_s": 9.797,
+   "wall_s": 9.83,
+   "exit_code": 0,
+   "axioms": [
+    "'Lift69.free' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.holes' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.horizontal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.twoTwelves' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.uniqueTwelve' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 297664
+  },
+  "Boundary69": {
+   "sha": "d398418ee78f2017826c3290a83a2fb9c2b5c59028573b2166df1e49a848fd58",
+   "cpu_s": 0.938,
+   "wall_s": 0.955,
+   "exit_code": 0,
+   "axioms": [
+    "'Boundary69.fourOrFive' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 276600
+  },
+  "Overlap69": {
+   "sha": "e1aa9273d35d3d4ce79696e90e3865d5304d8481acf6baaac43bdce8c303c7fa",
+   "cpu_s": 3.047,
+   "wall_s": 2.953,
+   "exit_code": 0,
+   "axioms": [
+    "'Overlap69.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 432452
+  },
+  "Marked69": {
+   "sha": "f6f7e0e4703b8c1231d488265a620319a90ea27dfaecad31027be11a6e823079",
+   "cpu_s": 1.25,
+   "wall_s": 1.295,
+   "exit_code": 0,
+   "axioms": [
+    "'Marked69.scanned' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Marked69.catalogueBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Marked69.sharp' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 273028
+  },
+  "Interface69": {
+   "sha": "31a6d44b6b2c07819b2fabaaeccb4ab7c465fc123aba33e0642a8d5b0e99c765",
+   "cpu_s": 22.875,
+   "wall_s": 23.14,
+   "exit_code": 0,
+   "axioms": [
+    "'Interface69.chartWeak' depends on axioms: [propext, Quot.sound]",
+    "'Interface69.chartVertical' depends on axioms: [propext, Quot.sound]",
+    "'Interface69.fromCover' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Interface69.clean' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Interface69.count' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Interface69.localBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 292804
+  },
+  "ShoreLower69": {
+   "sha": "6e9ecea49e1371f94589e327375ebc562477dd828a81a7f18bbe60e482ab5a6c",
+   "cpu_s": 1.234,
+   "wall_s": 1.25,
+   "exit_code": 0,
+   "axioms": [
+    "'ShoreLower69.shoreSum' depends on axioms: [propext, Quot.sound]",
+    "'ShoreLower69.floor' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 282864
+  },
+  "Paper69": {
+   "sha": "6d44488258cd3c002696f8b1a55c3454af44cffbbb7c08a0cba876a9d765dc09",
+   "cpu_s": 0.719,
+   "wall_s": 0.743,
+   "exit_code": 0,
+   "axioms": [
+    "'Paper69.twoTwelvesViaWeak' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Paper69.twoTwelves' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 267072
+  },
+  "Paper70": {
+   "sha": "100a36ba2e7018f19e4a0004f40b5ac0239c7fece4120a4b06931b6692a59f58",
+   "cpu_s": 1.891,
+   "wall_s": 1.926,
+   "exit_code": 0,
+   "axioms": [
+    "'Paper70.exactNear' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Paper70.atMostOne' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 641776
+  },
+  "Light71": {
+   "sha": "696ffc40a47ee2f18c1a0f2da18e3242f895ab1434de12bb6986cb869dbbcb81",
+   "cpu_s": 1.922,
+   "wall_s": 1.934,
+   "exit_code": 0,
+   "axioms": [
+    "'Light71.sideTotal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Light71.sumHoles' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Light71.partition' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Light71.smallPair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Light71.smallPairFree' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 634324
+  },
+  "Prism73": {
+   "sha": "c08e56169edae07bc105944fdf9a079c5510f19dacb4c46b86ccae72f189b736",
+   "cpu_s": 1.703,
+   "wall_s": 1.802,
+   "exit_code": 0,
+   "axioms": [
+    "'Prism73.upper211' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Prism73.equality' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 625112
+  },
+  "Charge72": {
+   "sha": "a3ccef31043b72d87acfe03fcc4a63e92c21813a5a52f6050516bed0b9db7639",
+   "cpu_s": 1.203,
+   "wall_s": 1.219,
+   "exit_code": 0,
+   "axioms": [
+    "'Charge72.charge' depends on axioms: [propext, Quot.sound]",
+    "'Charge72.exposed' depends on axioms: [propext, Quot.sound]",
+    "'Charge72.joint' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 293168
+  },
+  "Joint72": {
+   "sha": "b3a0e8ca8a8d1152f7abf695ad512f3553dba2a68c9dd4059f8d77aa13e48541",
+   "cpu_s": 1.25,
+   "wall_s": 1.274,
+   "exit_code": 0,
+   "axioms": [
+    "'Joint72.impossible' depends on axioms: [propext, Quot.sound]",
+    "'Joint72.parentLeft' depends on axioms: [propext, Quot.sound]",
+    "'Joint72.parentRight' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 294788
+  },
+  "Frame72": {
+   "sha": "5f72e584eff125955517fc03d4e8d6794b9855be7c809c1968b003860e0ae205",
+   "cpu_s": 1.906,
+   "wall_s": 1.894,
+   "exit_code": 0,
+   "axioms": [
+    "'Frame72.independent' depends on axioms: [propext]",
+    "'Frame72.square' depends on axioms: [propext, Quot.sound]",
+    "'Frame72.actual' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 621400
+  },
+  "Paper72": {
+   "sha": "3938a091489c0b35271e3720ef119eae71d9a642d77717a3f85d62f19b80cebd",
+   "cpu_s": 1.578,
+   "wall_s": 1.678,
+   "exit_code": 0,
+   "axioms": [
+    "'Paper72.pack' depends on axioms: [propext, Quot.sound]",
+    "'Paper72.noExpansion' depends on axioms: [propext, Quot.sound]",
+    "'Paper72.rigid' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 617924
+  },
+  "Packing73": {
+   "sha": "71d98f8a42f3b2e76d2bc3101d8dadad72f732c3ac62a7e99c303e5632feb10b",
+   "cpu_s": 1.484,
+   "wall_s": 1.611,
+   "exit_code": 0,
+   "axioms": [
+    "'Packing73.pack' depends on axioms: [propext, Quot.sound]",
+    "'Packing73.undo' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 613172
+  },
+  "Columns73": {
+   "sha": "7453fe4a2ba5622fa32665f1368ffea26ccc7388e1729904d545149e38b17ce8",
+   "cpu_s": 1.812,
+   "wall_s": 1.835,
+   "exit_code": 0,
+   "axioms": [
+    "'Columns73.actual' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Columns73.lower37' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 618596
+  },
+  "Joint73": {
+   "sha": "2eaeb773ed4bfe086f9c9e544c8c92d6854dfcb0129b4839d9caf1980abd28ca",
+   "cpu_s": 1.984,
+   "wall_s": 2.06,
+   "exit_code": 0,
+   "axioms": [
+    "'Joint73.impossible' depends on axioms: [propext, Quot.sound]",
+    "'Joint73.physical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 621904
+  },
+  "Small73": {
+   "sha": "0ce41d3c523aa3b4ce392409769a2d5f38a78926865cd6693316808d906f8085",
+   "cpu_s": 1.75,
+   "wall_s": 1.816,
+   "exit_code": 0,
+   "axioms": [
+    "'Small73.fourForces38' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 615240
+  },
+  "Cases73": {
+   "sha": "bc39c0903b259d90a25d81acc98c0dee48e06fba39c86a544b07ae279dbd1aad",
+   "cpu_s": 2.562,
+   "wall_s": 2.58,
+   "exit_code": 0,
+   "axioms": [
+    "'Cases73.seven' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 635004
+  },
+  "Mixed73": {
+   "sha": "0aaaaf39d47a76fc0d59ef336188eea079eb65d9e7719c3451b6d3235acffade",
+   "cpu_s": 1.641,
+   "wall_s": 1.689,
+   "exit_code": 0,
+   "axioms": [
+    "'Mixed73.oddIf37' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 614616
+  },
+  "Terminal73": {
+   "sha": "bdc261de374f9d93c471b8c52cf8500a61c338a99ab001588b9f05db034d1c8f",
+   "cpu_s": 1.438,
+   "wall_s": 1.449,
+   "exit_code": 0,
+   "axioms": [
+    "'Terminal73.top38' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Terminal73.six' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 609960
+  },
+  "Odd58": {
+   "sha": "641358c703d4ecfe3b18c9430bd99baba828cb2c7cbcbbabac7c392aaa58d844",
+   "cpu_s": 1.531,
+   "wall_s": 1.616,
+   "exit_code": 0,
+   "axioms": [
+    "'Odd58.fiveForces38' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 608780
+  },
+  "Final73": {
+   "sha": "e4d5dfb7006a77a492dda101c54ad5b15f4fe149351e5135da571da7a66fafd4",
+   "cpu_s": 1.531,
+   "wall_s": 1.55,
+   "exit_code": 0,
+   "axioms": [
+    "'Final73.five' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 612864
+  },
+  "Move74": {
+   "sha": "4e7a603b002488483cf6b693596e5c35cdcba2c3008b9dc79c563311b745c071",
+   "cpu_s": 1.703,
+   "wall_s": 1.75,
+   "exit_code": 0,
+   "axioms": [
+    "'Move74.preserves' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 628832
+  },
+  "Shift74": {
+   "sha": "57adf33560078ec349b024f69a3ea08192ea910b87f12e33b64bdf82a11b8776",
+   "cpu_s": 2.125,
+   "wall_s": 2.18,
+   "exit_code": 0,
+   "axioms": [
+    "'Shift74.transfer' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 634692
+  },
+  "Three74": {
+   "sha": "cf0bbee9030b98506486256a92aa07ebc23aff931e65f38f430795555edf16ca",
+   "cpu_s": 1.797,
+   "wall_s": 1.853,
+   "exit_code": 0,
+   "axioms": [
+    "'Three74.descend' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Three74.middle' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Three74.three' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 621308
+  },
+  "Facet75": {
+   "sha": "6a3089994d741ce0f45a8e7284d4a1033733aa7992da996384d889083993376f",
+   "cpu_s": 1.5,
+   "wall_s": 1.559,
+   "exit_code": 0,
+   "axioms": [
+    "'Facet75.top39' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 603536
+  },
+  "LeanParity74": {
+   "sha": "b05de34838c4460e246547cb819606d3a7ade39ce5444f5be515faedc780c2cf",
+   "cpu_s": 1.953,
+   "wall_s": 1.981,
+   "exit_code": 0,
+   "axioms": [
+    "'LeanParity74.representative' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 630392
+  },
+  "Strict75": {
+   "sha": "bd612c0979645e42f2380de31252251e666cc743eec6eea19d18be98646b529f",
+   "cpu_s": 3.406,
+   "wall_s": 3.278,
+   "exit_code": 0,
+   "axioms": [
+    "'Strict75.representative' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Strict75.existsIff' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Strict75.strongIff' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 670376
+  },
+  "Link75": {
+   "sha": "14e2c9faba072f29c2aff51f759e54c021f0c46a2e5ad276667d2ad8e6cb3a4c",
+   "cpu_s": 1.25,
+   "wall_s": 1.319,
+   "exit_code": 0,
+   "axioms": [
+    "'Link75.original' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 598364
+  },
+  "Arm75": {
+   "sha": "47eec13e63c5a8e74d07bc994176e610c7e8e3a6b7dde770cfde99ae16b377fa",
+   "cpu_s": 1.25,
+   "wall_s": 1.279,
+   "exit_code": 0,
+   "axioms": [
+    "'Arm75.impossible_of_counts' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 299068
+  },
+  "Original75": {
+   "sha": "c063f6331be327467d34cfd1ea1974d0e7e35ff5332c865cdd12b7f5a335c97e",
+   "cpu_s": 1.453,
+   "wall_s": 1.506,
+   "exit_code": 0,
+   "axioms": [
+    "'Original75.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 599192
+  },
+  "Two74": {
+   "sha": "7edb10ab024682e0f83a4e37e6dcacf61408f260a9418cbfe985ca808816e6a9",
+   "cpu_s": 1.672,
+   "wall_s": 1.682,
+   "exit_code": 0,
+   "axioms": [
+    "'Two74.two' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Two74.finalBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 611884
+  },
+  "Block74": {
+   "sha": "79a64e6294eb84b0c73bc756e3d07a557bc22f4f1e120747d1eee5ac97898d02",
+   "cpu_s": 1.516,
+   "wall_s": 1.486,
+   "exit_code": 0,
+   "axioms": [
+    "'Block74.canonical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 604628
+  },
+  "General74": {
+   "sha": "b4e47854c8cc9152267b45900853cd9f2e3e856ff8e1faeb3c8d5c72c3a65f9e",
+   "cpu_s": 1.516,
+   "wall_s": 1.538,
+   "exit_code": 0,
+   "axioms": [
+    "'General74.exact683' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 616112
+  },
+  "Profile74": {
+   "sha": "ac98032602c0a5645e1f3d2fe008e0c0cd313827f733dc0a34058df954da0308",
+   "cpu_s": 1.484,
+   "wall_s": 1.506,
+   "exit_code": 0,
+   "axioms": [
+    "'Profile74.excludes37' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Profile74.existsIff' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 608456
+  },
+  "Model75": {
+   "sha": "67fd4d8b2dade113a8d1efaffc379b84fa44215cae892cd909e383aaa7a33b17",
+   "cpu_s": 1.594,
+   "wall_s": 1.636,
+   "exit_code": 0,
+   "axioms": [
+    "'Model75.covers' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 605640
+  },
+  "Edge76": {
+   "sha": "b1e0533ceb31b48f8f158da4cb5b45e1ed82a2297cb3fb947de65cba554f3560",
+   "cpu_s": 0.891,
+   "wall_s": 0.911,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 277792
+  },
+  "Budget76": {
+   "sha": "4025d1d761008fc573cc645654139e0114cdfb8c2083a3ce030d97473750201d",
+   "cpu_s": 1.234,
+   "wall_s": 1.256,
+   "exit_code": 0,
+   "axioms": [
+    "'Budget76.cost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 314496
+  },
+  "Problem76": {
+   "sha": "b1f30c823a4eaea63446e9a94b9e58a2ce78be86172e9c313a418212e5d260dc",
+   "cpu_s": 0.953,
+   "wall_s": 0.988,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 282824
+  },
+  "Pay76": {
+   "sha": "66685fcc02fa67b57afff5df707a5ebeb94b7e884b77ca38a81ac9e225b6b03a",
+   "cpu_s": 0.906,
+   "wall_s": 0.963,
+   "exit_code": 0,
+   "axioms": [
+    "'Problem76.Instance.pays' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 281476
+  },
+  "Charges76": {
+   "sha": "1c7aa4140dcd0e8ae1d143de4c035c737c525d29a15462b1b99ef3c6a09d6e82",
+   "cpu_s": 1.938,
+   "wall_s": 2.0,
+   "exit_code": 0,
+   "axioms": [
+    "'Problem76.Instance.separated' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 346000
+  },
+  "Tight76": {
+   "sha": "266b1238ffcf6bf8255ba1471148795853dbe340988f4543035c5b59f300a8d1",
+   "cpu_s": 1.734,
+   "wall_s": 1.754,
+   "exit_code": 0,
+   "axioms": [
+    "'Problem76.Instance.exactVertical' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Problem76.Instance.losses' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 320304
+  },
+  "Layer76": {
+   "sha": "6088ea1d25f61597154640b677f6ad9fd54438e6947a20700792f123168b87f6",
+   "cpu_s": 0.828,
+   "wall_s": 0.832,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 271192
+  },
+  "Zero76": {
+   "sha": "b8f1cb349a13e6bd2fefea8248ba7f31d4963fc0ec4fd0a907dc58cd74ada613",
+   "cpu_s": 4.594,
+   "wall_s": 4.559,
+   "exit_code": 0,
+   "axioms": [
+    "'Zero76.noPure' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 375704
+  },
+  "Terminal176": {
+   "sha": "715393b3b45467f44f97c12897f8fb75ea4429109db8a23baf41a9fcf89cdd5d",
+   "cpu_s": 4.391,
+   "wall_s": 4.408,
+   "exit_code": 0,
+   "axioms": [
+    "'Terminal176.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 325592
+  },
+  "Field76": {
+   "sha": "86bcc3cf9cf326d1a993f4b818d092795dbc290473500d1e60341a77eb465faf",
+   "cpu_s": 1.219,
+   "wall_s": 1.292,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 284604
+  },
+  "Site76": {
+   "sha": "103e643246522d45c925c750e32b2c3e27fbdfcde7bc7fabdfa73c6b44efcc20",
+   "cpu_s": 1.953,
+   "wall_s": 1.972,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 331040
+  },
+  "Terminal276": {
+   "sha": "50e669da02513862cff20aae5f619acc1d02ae15d5fa8db2b80dc4f9de302bc2",
+   "cpu_s": 1.438,
+   "wall_s": 1.484,
+   "exit_code": 0,
+   "axioms": [
+    "'Terminal276.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 307768
+  },
+  "One76": {
+   "sha": "4e42d395db2244c460bc90152339931544b5b310406ea10a90a026ae85f25a3c",
+   "cpu_s": 0.969,
+   "wall_s": 0.988,
+   "exit_code": 0,
+   "axioms": [
+    "'Problem76.Instance.oneImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 283696
+  },
+  "Meet76": {
+   "sha": "2f57e35c56852e1820a4f9ececdd7bfd0723cdb8720d7b9c2488f98566d3403d",
+   "cpu_s": 0.859,
+   "wall_s": 0.895,
+   "exit_code": 0,
+   "axioms": [
+    "'Meet76.nils' depends on axioms: [propext, Quot.sound]",
+    "'Meet76.incident' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 269928
+  },
+  "Incident76": {
+   "sha": "39548ec542350957d4fcc1644ea7e732ad05723e143c15ef10b1b90be9ad34c8",
+   "cpu_s": 1.453,
+   "wall_s": 1.5,
+   "exit_code": 0,
+   "axioms": [
+    "'Incident76.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 298188
+  },
+  "Geometry76": {
+   "sha": "c2008758f034125ee19b7c13ffe8eb38880f9ef2b5a8d59ff9c2a15bc45c5d04",
+   "cpu_s": 1.0,
+   "wall_s": 0.989,
+   "exit_code": 0,
+   "axioms": [
+    "'Geometry76.two' depends on axioms: [propext, Quot.sound]",
+    "'Geometry76.noThird' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 283376
+  },
+  "Actual76": {
+   "sha": "5910efaa86866e6348b168fafe4ce4c9f2a86cadbef2ab69d9ab83794bb23b75",
+   "cpu_s": 0.844,
+   "wall_s": 0.868,
+   "exit_code": 0,
+   "axioms": [
+    "'Actual76.form' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 280384
+  },
+  "Degree276": {
+   "sha": "02ff2a0c969fb2530e88e12eb338d1ed3e146cafc5c911ed1f7b5a12d8c75044",
+   "cpu_s": 1.297,
+   "wall_s": 1.395,
+   "exit_code": 0,
+   "axioms": [
+    "'Degree276.measured' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 303656
+  },
+  "Large76": {
+   "sha": "868292de58e39d03b4d4e75d6dbbe923a3c7e2d05d1713a4cb1eacaf45a4a072",
+   "cpu_s": 0.828,
+   "wall_s": 0.934,
+   "exit_code": 0,
+   "axioms": [
+    "'Large76.physical' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Large76.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 282452
+  },
+  "Sharp76": {
+   "sha": "2f3454c89b769f48b5ab8821c81bbff29e9bc8e2d0c1b48aa43b123f59ef40ad",
+   "cpu_s": 0.969,
+   "wall_s": 0.995,
+   "exit_code": 0,
+   "axioms": [
+    "'Sharp76.threeDeletions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Sharp76.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 283204
+  },
+  "Original76": {
+   "sha": "f79bc1703513be7bfb5cbaaff787d5f88d8157f23b4f2278decfe091ba672de5",
+   "cpu_s": 1.406,
+   "wall_s": 1.465,
+   "exit_code": 0,
+   "axioms": [
+    "'Original76.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 607088
+  },
+  "Sectors76": {
+   "sha": "55bf69669915a5b39398801fd99ce48a48f5335c9ec4b94d0668b6750b0cc73f",
+   "cpu_s": 2.078,
+   "wall_s": 2.158,
+   "exit_code": 0,
+   "axioms": [
+    "'Sectors76.identity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Sectors76.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Sectors76.entire' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 334432
+  },
+  "Shortcut76": {
+   "sha": "6428a37cc442983c799e47a36a9955863597c90f31d4849e961b02553141a8a5",
+   "cpu_s": 0.984,
+   "wall_s": 0.993,
+   "exit_code": 0,
+   "axioms": [
+    "'Shortcut76.disjointImpossible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 284784
+  },
+  "Outside76": {
+   "sha": "2dcf5b76839273d76b48c4db6414f339bbd4475cc59b28ddcb505ba8e30abb4e",
+   "cpu_s": 12.531,
+   "wall_s": 12.778,
+   "exit_code": 0,
+   "axioms": [
+    "'Outside76.upper' depends on axioms: [propext, Quot.sound]",
+    "'Outside76.exactMax' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 308652
+  },
+  "Translate76": {
+   "sha": "9436c2944395c01792ffc061d810db42c0a255557cb4cdea0cae332aacab2817",
+   "cpu_s": 2.672,
+   "wall_s": 2.684,
+   "exit_code": 0,
+   "axioms": [
+    "'Translate76.ordinary' depends on axioms: [propext, Quot.sound]",
+    "'Translate76.hole' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Translate76.bound' depends on axioms: [propext, Quot.sound]",
+    "'Translate76.gap' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 298844
+  },
+  "Facet76": {
+   "sha": "6883abb347cd2a7f9b3c235b7641b717cdf7d0a0f3d5da7a5029fcef1b48c8d0",
+   "cpu_s": 2.25,
+   "wall_s": 2.317,
+   "exit_code": 0,
+   "axioms": [
+    "'Facet76.split' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Facet76.saturated' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Facet76.three' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 640068
+  },
+  "WitnessData": {
+   "sha": "623b243740c155e59a93a7487c43b8c07c4e143f728ca06956a0239551c26194",
+   "cpu_s": 1.484,
+   "wall_s": 1.523,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 290272
+  },
+  "Certificate": {
+   "sha": "692a036a1dede5bb2ea30f24913345fc2ee46a691d7f75a369e05453f3bb9a6e",
+   "cpu_s": 73.938,
+   "wall_s": 74.899,
+   "exit_code": 0,
+   "axioms": [
+    "'Q8Certificate.atLeast682' depends on axioms: [propext, Quot.sound]",
+    "'Q8Certificate.plus08_hasCycle' depends on axioms: [propext]"
+   ],
+   "peak_kib": 4768064
+  },
+  "DirectionProfile": {
+   "sha": "3c005f23ab893c81e58b5888a9fd99282c8e9ce0cd6cdcd270929c8c55ee6a3f",
+   "cpu_s": 2.688,
+   "wall_s": 2.728,
+   "exit_code": 0,
+   "axioms": [
+    "'Q8Directions.axis_spec' depends on axioms: [propext, Quot.sound]",
+    "'Q8Directions.classify_counts' depends on axioms: [propext, Quot.sound]",
+    "'Q8Directions.counterexample_profile' depends on axioms: [propext, Quot.sound]",
+    "'Q8Directions.small_iff_no_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 327336
+  },
+  "Merit77": {
+   "sha": "62d2d8860f67b8a68a9a60d2b61052b545bee159c8eacc0e554f7697a17748dd",
+   "cpu_s": 1.047,
+   "wall_s": 1.053,
+   "exit_code": 0,
+   "axioms": [
+    "'Merit77.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 280620
+  },
+  "Reflect77": {
+   "sha": "c917815d409bfcba8183ad603f39a87e2d0041513c7fe35d3b7bd40d6c893c6a",
+   "cpu_s": 1.078,
+   "wall_s": 1.114,
+   "exit_code": 0,
+   "axioms": [
+    "'Reflect77.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 288444
+  },
+  "Weight77": {
+   "sha": "ecf7810b0d3fb4247d58e8d753241cf8f73c206695275c2377e7f7bddbb1a6ec",
+   "cpu_s": 1.172,
+   "wall_s": 1.212,
+   "exit_code": 0,
+   "axioms": [
+    "'Weight77.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 290788
+  },
+  "Peak77": {
+   "sha": "4c002ba21ce8c878c5a708c9f98e0c26eaf48a262a752d2ccf940cebd8e6283e",
+   "cpu_s": 0.781,
+   "wall_s": 0.816,
+   "exit_code": 0,
+   "axioms": [
+    "'Peak77.oddScore' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Peak77.peak' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 273008
+  },
+  "Half77": {
+   "sha": "c5f449140dd51af85e97b0bdc20b54f2796332897ed420333bbb4dbea5a4f868",
+   "cpu_s": 1.297,
+   "wall_s": 1.358,
+   "exit_code": 0,
+   "axioms": [
+    "'Half77.Instance.pays' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 295712
+  },
+  "Edit77": {
+   "sha": "baf48eb560b530a863ba232711895ba7e5ee89b11ea1c9e2d3b28c34389fe944",
+   "cpu_s": 1.047,
+   "wall_s": 1.088,
+   "exit_code": 0,
+   "axioms": [
+    "'Half77.Instance.edit' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 286424
+  },
+  "OneSide77": {
+   "sha": "a9eb15e72450c03fcee598153ac53045b9ef0ca9f1745f55ddf7193a8e18a50b",
+   "cpu_s": 1.172,
+   "wall_s": 1.217,
+   "exit_code": 0,
+   "axioms": [
+    "'Half77.Instance.rate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Half77.Instance.short' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OneSide77.peak' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 292492
+  },
+  "Subset77": {
+   "sha": "a29589acd60b09a1f72b6a292b9c7de0ec11dbaeaf58cb0b36deeee9fb510f3f",
+   "cpu_s": 0.828,
+   "wall_s": 0.854,
+   "exit_code": 0,
+   "axioms": [
+    "'Subset77.strictSubgraph' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 271196
+  },
+  "Payers77": {
+   "sha": "145137a6722f152c78264af910d6bde521ee43be0fe5403177c10052f7e99608",
+   "cpu_s": 2.25,
+   "wall_s": 2.221,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 382488
+  },
+  "Flat77": {
+   "sha": "2be6737b40ef157d092c622446413292be2c84fd76ee3dbb876455b8ec4df79e",
+   "cpu_s": 1.031,
+   "wall_s": 1.091,
+   "exit_code": 0,
+   "axioms": [
+    "'Payers77.Instance.crossOne' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 296980
+  },
+  "Five77": {
+   "sha": "ff6c87d9631cafa1dca3ff647691d37b9cfcd103481f98446f3ec57be0a8ea1a",
+   "cpu_s": 1.469,
+   "wall_s": 1.491,
+   "exit_code": 0,
+   "axioms": [
+    "'Five77.fourAdditions' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 297464
+  },
+  "Pivot77": {
+   "sha": "732f8b4c03ad0d51de2f630b4a3c30481f7a69016d0cfb107e5f7f7bc7024a5e",
+   "cpu_s": 1.359,
+   "wall_s": 1.423,
+   "exit_code": 0,
+   "axioms": [
+    "'Pivot77.spent' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 309156
+  },
+  "Positive77": {
+   "sha": "c629f9e96c6c357d9482cde60d9b0029422b2cd919e426c5743a04388546eea5",
+   "cpu_s": 1.188,
+   "wall_s": 1.272,
+   "exit_code": 0,
+   "axioms": [
+    "'Five77.positive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 301032
+  },
+  "Board77": {
+   "sha": "29abe514613bc6a5c452efb0311c60c564196aeda121f0bf54beb2ef7c86bb41",
+   "cpu_s": 1.5,
+   "wall_s": 1.511,
+   "exit_code": 0,
+   "axioms": [
+    "'Board77.upper' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 299684
+  },
+  "Data77": {
+   "sha": "f71a0113a3a37f0d038d25b2827565f744de7f7337dd721c2e16748f7456ed18",
+   "cpu_s": 0.703,
+   "wall_s": 0.772,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 259324
+  },
+  "Example77": {
+   "sha": "11beb6858477d926de8d83e25efbb9307ee6ab9c9224349cf72f879d77dc1212",
+   "cpu_s": 0.906,
+   "wall_s": 0.982,
+   "exit_code": 0,
+   "axioms": [
+    "'Example77.optimum' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Example77.reaches' depends on axioms: [propext, Lean.ofReduceBool]"
+   ],
+   "peak_kib": 265408
+  },
+  "Pair77": {
+   "sha": "ed19345e682f3767403a7057d9670554c5ba0dda2c980898ca26276edcf63730",
+   "cpu_s": 1.188,
+   "wall_s": 1.206,
+   "exit_code": 0,
+   "axioms": [
+    "'Pair77.localPrice' depends on axioms: [propext, Quot.sound]",
+    "'Pair77.profile' depends on axioms: [propext, Quot.sound]",
+    "'Pair77.separated' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 285068
+  },
+  "Facet77": {
+   "sha": "8fc5a8a844312318dcd1568fbf55670fe19594717793c80949a25eb28f0c9933",
+   "cpu_s": 2.359,
+   "wall_s": 2.444,
+   "exit_code": 0,
+   "axioms": [
+    "'Facet77.unique' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Facet77.frontier' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 639688
+  },
+  "Spread77": {
+   "sha": "ca3efc85531eee6a2fd2b7f99e50cabe51255b543e926b2823db635e626dfa10",
+   "cpu_s": 1.375,
+   "wall_s": 1.38,
+   "exit_code": 0,
+   "axioms": [
+    "'Spread77.square' depends on axioms: [propext]",
+    "'Spread77.vertex' does not depend on any axioms",
+    "'Spread77.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 314328
+  },
+  "Glue77": {
+   "sha": "30f8fd4cb9bed2b16426321ad6cf9618f075bb4b16bcfaf1978d36156e42cb7c",
+   "cpu_s": 2.297,
+   "wall_s": 2.409,
+   "exit_code": 0,
+   "axioms": [
+    "'Glue77.noEven' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Glue77.noPair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Glue77.noPairDistance' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 305104
+  },
+  "PairEdit77": {
+   "sha": "655d6ca5cbaa90abcd8e02ff4a6d6fb5f415c5271f3fb65043f07c94d9477f22",
+   "cpu_s": 1.656,
+   "wall_s": 1.702,
+   "exit_code": 0,
+   "axioms": [
+    "'PairEdit77.numeric' depends on axioms: [propext, Quot.sound]",
+    "'PairEdit77.sameParity' depends on axioms: [propext, Quot.sound]",
+    "'PairEdit77.lightA' depends on axioms: [propext, Quot.sound]",
+    "'PairEdit77.equality' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 303776
+  },
+  "Shared78": {
+   "sha": "bb21b63771c67dbfa8d8decb56146ff6a5c4764a37cd1d0c85b63162886b5b3a",
+   "cpu_s": 0.625,
+   "wall_s": 0.636,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 258268
+  },
+  "Integrate78": {
+   "sha": "fc67753f2f13d05a309be3e56319db8a14d49e3f8640eb625d2abb7097b04309",
+   "cpu_s": 0.812,
+   "wall_s": 0.793,
+   "exit_code": 0,
+   "axioms": [
+    "'Shared78.discrepancy' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 282944
+  },
+  "Uniform78": {
+   "sha": "f2c07a1158ea739f7ed63edfaa794a0eeb9c0b10c58b6b0d92b64172f13b6d9d",
+   "cpu_s": 0.938,
+   "wall_s": 0.97,
+   "exit_code": 0,
+   "axioms": [
+    "'Shared78.uniform' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 307788
+  },
+  "Stitch78": {
+   "sha": "d54f521131ce6765ac7e8ef181e24244b34edd5821cabaff307c1b41e6452663",
+   "cpu_s": 0.969,
+   "wall_s": 1.059,
+   "exit_code": 0,
+   "axioms": [
+    "'Shared78.shores' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 290764
+  },
+  "Loss78": {
+   "sha": "059e3b0f926725f61e39ea8c5379575ef838f82342857fb08c47572b0eaeae75",
+   "cpu_s": 1.0,
+   "wall_s": 1.079,
+   "exit_code": 0,
+   "axioms": [
+    "'Shared78.cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Shared78.outCost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 283468
+  },
+  "Distance78": {
+   "sha": "29535322ac3ccab99584c597630b9f9d66eb7aee5de46622b12f32c20d93e7b7",
+   "cpu_s": 1.438,
+   "wall_s": 1.48,
+   "exit_code": 0,
+   "axioms": [
+    "'Shared78.glued' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Shared78.uniqueAxis' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 284116
+  },
+  "PairBase78": {
+   "sha": "0fd1ac8464fede69cfe8e58923c1db4e7e71eb401a612556e1a771efd4439f4d",
+   "cpu_s": 0.688,
+   "wall_s": 0.702,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 257696
+  },
+  "Parity78": {
+   "sha": "2bbdf179284e03e5ac08fd30687e04835f1dd49f62d59466db28c5c3d15dd4dc",
+   "cpu_s": 1.328,
+   "wall_s": 1.401,
+   "exit_code": 0,
+   "axioms": [
+    "'PairBase78.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 298884
+  },
+  "Pair78": {
+   "sha": "9dfeb23b9ba5d57f1f38f55bbfad4b8bfc4d5137a0c699cdb80e726a525de75f",
+   "cpu_s": 1.672,
+   "wall_s": 1.738,
+   "exit_code": 0,
+   "axioms": [
+    "'PairBase78.paired' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PairBase78.pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'PairBase78.equality' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 299380
+  },
+  "Profile78": {
+   "sha": "75bab8eed963def7d9b8b34c09fbc800cc20b9aec4ce8db85c3c687f4a682372",
+   "cpu_s": 1.078,
+   "wall_s": 1.144,
+   "exit_code": 0,
+   "axioms": [
+    "'PairBase78.light' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 290984
+  },
+  "Common78": {
+   "sha": "f50d30b26a3fa69a5293683fc633ddabb613d54d52f241a4e5c726930406dee2",
+   "cpu_s": 1.125,
+   "wall_s": 1.182,
+   "exit_code": 0,
+   "axioms": [
+    "'Common78.full' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Common78.commonCost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 302000
+  },
+  "Join78": {
+   "sha": "3a3000ce427c8c9aae5ad4c5541175b62bb3de3ae373ad284916a7260b01e892",
+   "cpu_s": 1.078,
+   "wall_s": 1.202,
+   "exit_code": 0,
+   "axioms": [
+    "'Join78.noEven' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 291988
+  },
+  "Orbit78": {
+   "sha": "ab85568928a03624f48404119503f23ca487ec69b0f1b973609e93cfdabb582c",
+   "cpu_s": 0.906,
+   "wall_s": 0.845,
+   "exit_code": 0,
+   "axioms": [
+    "'Orbit78.limited' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 284004
+  },
+  "Price78": {
+   "sha": "68cd000ccd6a8e59fa303d38be03e4eae0e2f931915d983e8c0e90ed4d772d51",
+   "cpu_s": 2.625,
+   "wall_s": 2.632,
+   "exit_code": 0,
+   "axioms": [
+    "'Price78.recurrence' does not depend on any axioms"
+   ],
+   "peak_kib": 439916
+  },
+  "Boundary78": {
+   "sha": "eb2298f1dff1eeabfae4c4db7cc8818c7c9937c9715103d42c8befee30ec2fc2",
+   "cpu_s": 1.125,
+   "wall_s": 1.154,
+   "exit_code": 0,
+   "axioms": [
+    "'Boundary78.lower' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 290688
+  },
+  "Shrink78": {
+   "sha": "10a589ac6c52142a5b4fe5ef7642ff9622afa53da7cbfa335dbbea84c72b3fae",
+   "cpu_s": 2.062,
+   "wall_s": 2.071,
+   "exit_code": 0,
+   "axioms": [
+    "'Shrink78.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 294208
+  },
+  "Unique78": {
+   "sha": "9541ed03c5bcb7d5a76c4860a018494feaca1a5792bd6d28ace38f7443409ff4",
+   "cpu_s": 0.797,
+   "wall_s": 0.801,
+   "exit_code": 0,
+   "axioms": [
+    "'Unique78.close' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Unique78.unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 265856
+  },
+  "Fiber78": {
+   "sha": "d1d46a37357bb524f90d7e07f3786b34e5f9a8efe43343bfec35801b9f36ce74",
+   "cpu_s": 8.812,
+   "wall_s": 8.95,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 276232
+  },
+  "Six78": {
+   "sha": "4863ec213e65d93a10bd5a9fad3a31d7d43fae35d637f40739d04e3449daec5c",
+   "cpu_s": 1.016,
+   "wall_s": 1.063,
+   "exit_code": 0,
+   "axioms": [
+    "'Six78.incidence' depends on axioms: [propext, Quot.sound]",
+    "'Six78.cap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 286332
+  },
+  "Twin78": {
+   "sha": "481275d8f5b6a63ff1a2fbd5094c5240ee0cd4475d8a1275b9c1140bdf042d3d",
+   "cpu_s": 1.125,
+   "wall_s": 1.154,
+   "exit_code": 0,
+   "axioms": [
+    "'Twin78.stitch' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Twin78.pair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Twin78.light' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Twin78.equality' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 286940
+  },
+  "Refine78": {
+   "sha": "b6b430284ac4e6202e3e33b67bdd6a77ce462b8451308aa0863cc492f479d173",
+   "cpu_s": 1.312,
+   "wall_s": 1.374,
+   "exit_code": 0,
+   "axioms": [
+    "'Refine78.select' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 325372
+  },
+  "BaseTri78": {
+   "sha": "01bb8d41600a97f52afac8a16222ce59328f2601009a1ba3a0c2cf0accaf379d",
+   "cpu_s": 1.453,
+   "wall_s": 1.57,
+   "exit_code": 0,
+   "axioms": [
+    "'BaseTri78.link' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 317512
+  },
+  "Triple78": {
+   "sha": "d3628db9880f092f4290cee1654251705cd9cd3c067a8b822d2dfffd308009d9",
+   "cpu_s": 1.828,
+   "wall_s": 1.883,
+   "exit_code": 0,
+   "axioms": [
+    "'Triple78.three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 330360
+  },
+  "Corner78": {
+   "sha": "9ecf2cbf0747456a757b6a30a86688aea8c020fa9bf49d9299726a25b71fd99e",
+   "cpu_s": 1.766,
+   "wall_s": 1.802,
+   "exit_code": 0,
+   "axioms": [
+    "'Corner78.localSlack' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Corner78.globalSlack' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 291624
+  },
+  "Facet78": {
+   "sha": "4681fc7664b7ab24d1802bf59fc6022e79070a08bbf17b8f58b0fc6501caf6c9",
+   "cpu_s": 3.516,
+   "wall_s": 3.505,
+   "exit_code": 0,
+   "axioms": [
+    "'Facet78.sortedCover' depends on axioms: [propext, Quot.sound]",
+    "'Facet78.odd' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Facet78.threeOdd' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 669168
+  },
+  "Pack78": {
+   "sha": "c027ea399311ca2b6b917a26b72096490931c283ecd71dc8c2ebde32a8ea7777",
+   "cpu_s": 1.156,
+   "wall_s": 1.173,
+   "exit_code": 0,
+   "axioms": [
+    "'Pack78.checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 288648
+  },
+  "Data78": {
+   "sha": "b5abbfc4a6e7e9ad542d60ffe6c06c692f4b89fe84fc367a5a11566f3a92684d",
+   "cpu_s": 0.984,
+   "wall_s": 0.99,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 258612
+  },
+  "Witness78": {
+   "sha": "132588d102fb80ae97226a607d4bd911ee0d8af9df8542cd5eb8dedf70cc5440",
+   "cpu_s": 1.859,
+   "wall_s": 1.959,
+   "exit_code": 0,
+   "axioms": [
+    "'Witness78.lower' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Witness78.upper' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Witness78.freeWitness' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Witness78.cuts' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 273352
+  },
+  "Gauge78": {
+   "sha": "b1274a09ce2d1b1a8306da5cd957cdb5d164b5542c3c60f4ccbb34867fc06fa2",
+   "cpu_s": 2.719,
+   "wall_s": 2.765,
+   "exit_code": 0,
+   "axioms": [
+    "'Gauge78.common' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Gauge78.distinguished' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Gauge78.edgeRec' depends on axioms: [propext, Quot.sound]",
+    "'Gauge78.sixCap' depends on axioms: [propext, Quot.sound]",
+    "'Gauge78.residual' depends on axioms: [propext, Quot.sound]",
+    "'Gauge78.equalSix' depends on axioms: [propext, Quot.sound]",
+    "'Gauge78.other' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 356264
+  },
+  "Threshold78": {
+   "sha": "6db86ce8b1ba6f12adf8d06e32d6f8a637e430903c19041f2716715a950ef547",
+   "cpu_s": 1.266,
+   "wall_s": 1.3,
+   "exit_code": 0,
+   "axioms": [
+    "'Threshold78.three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 272688
+  },
+  "Cut79": {
+   "sha": "38b6241da4a6ce9b95887da1336f74b304cd9c89fcf933459830c56560eaa1e3",
+   "cpu_s": 0.797,
+   "wall_s": 0.857,
+   "exit_code": 0,
+   "axioms": [
+    "'Cut79.choose' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 300320
+  },
+  "Pivot79": {
+   "sha": "0e81d1d822b67237aad71bba526224a0311bc1e6eaacac44aec70741ccde9dc8",
+   "cpu_s": 1.844,
+   "wall_s": 1.938,
+   "exit_code": 0,
+   "axioms": [
+    "'Pivot79.gauge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Pivot79.synchronize' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Pivot79.oddSwitch' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 420960
+  },
+  "Zero79": {
+   "sha": "cf7969ea9a293983e5af6ab664506ef3fdb6f6337adc1c94a79172ffac1e46b4",
+   "cpu_s": 1.031,
+   "wall_s": 1.1,
+   "exit_code": 0,
+   "axioms": [
+    "'Zero79.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Zero79.stronger' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Zero79.short' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 286428
+  },
+  "One79": {
+   "sha": "e15f29c87e47f74ce3511610eff0d00833dfcc1612c02b719c3b718defaf6e7f",
+   "cpu_s": 0.812,
+   "wall_s": 0.847,
+   "exit_code": 0,
+   "axioms": [
+    "'One79.cheaper' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 276532
+  },
+  "Large79": {
+   "sha": "f3ec1da5c280b1c3b3b0ab34d7972e0e7253ffc04ac12f0b3440e7e292353c0a",
+   "cpu_s": 4.656,
+   "wall_s": 4.765,
+   "exit_code": 0,
+   "axioms": [
+    "'Large79.regions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Large79.payment' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 758944
+  },
+  "LargeChoice79": {
+   "sha": "160c6821f077f8d63f73d14b8a68ab2a718472bed90702113189d9782600a40a",
+   "cpu_s": 0.828,
+   "wall_s": 0.898,
+   "exit_code": 0,
+   "axioms": [
+    "'LargeChoice79.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 278368
+  },
+  "Inside79": {
+   "sha": "ab7346cf1aeaea797d220ce179f3312cf00276532101c39017b001e190b6a440",
+   "cpu_s": 0.953,
+   "wall_s": 1.012,
+   "exit_code": 0,
+   "axioms": [
+    "'Inside79.internal' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 282416
+  },
+  "Charge79": {
+   "sha": "1066ae237d0a5b44a06903c8e52482b83be5325ba464f8e1f6d65ede956032c7",
+   "cpu_s": 1.0,
+   "wall_s": 1.076,
+   "exit_code": 0,
+   "axioms": [
+    "'Charge79.edge' does not depend on any axioms"
+   ],
+   "peak_kib": 309032
+  },
+  "Budget79": {
+   "sha": "d31ba95f3560b4ab47842872fa3bfbe1305d2456776af69970de5b04544499c9",
+   "cpu_s": 1.047,
+   "wall_s": 1.079,
+   "exit_code": 0,
+   "axioms": [
+    "'Budget79.total' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 288528
+  },
+  "Positive79": {
+   "sha": "8d1fe8ea6b30b24578e503d886acc93a512cacffeb2680324ba029d4673bbd64",
+   "cpu_s": 1.125,
+   "wall_s": 1.189,
+   "exit_code": 0,
+   "axioms": [
+    "'Positive79.data' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Positive79.bound' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 304384
+  },
+  "Threshold79": {
+   "sha": "0eae97740b2de470ce377e1012896d5e95392912307a7195ac704e565b6a5b42",
+   "cpu_s": 1.562,
+   "wall_s": 1.598,
+   "exit_code": 0,
+   "axioms": [
+    "'Threshold79.triple' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Threshold79.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Threshold79.half' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Threshold79.thirty' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 291044
+  },
+  "Tight79": {
+   "sha": "44a1a2c0f8f8bab830a60f23197c9affd70bbe60599355dc8ed0fb9473daa516",
+   "cpu_s": 1.422,
+   "wall_s": 1.512,
+   "exit_code": 0,
+   "axioms": [
+    "'Tight79.equality' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 295664
+  },
+  "Slice79": {
+   "sha": "f236159cd5319bfbb65d31af5f9d8ff9d9619f513f7a52ac6e43e84ca95b676b",
+   "cpu_s": 1.875,
+   "wall_s": 1.923,
+   "exit_code": 0,
+   "axioms": [
+    "'Slice79.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Slice79.chamber' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 382696
+  },
+  "Pay79": {
+   "sha": "dd504cf5225060dc2f920858133ef24b62433b348f8cd7f4705a42df2e0839c1",
+   "cpu_s": 1.953,
+   "wall_s": 2.004,
+   "exit_code": 0,
+   "axioms": [
+    "'Pay79.region' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 349160
+  },
+  "Pair79": {
+   "sha": "f608ff2e15db560dad764260008c33cd11464350e2258ddca2495ef62822c554",
+   "cpu_s": 0.812,
+   "wall_s": 0.877,
+   "exit_code": 0,
+   "axioms": [
+    "'Pair79.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 282648
+  },
+  "Envelope79": {
+   "sha": "23c551f612da4afe89e691b1c08fc7c7d9c3030fc6efb7ca455d1f1bca765e58",
+   "cpu_s": 1.672,
+   "wall_s": 1.705,
+   "exit_code": 0,
+   "axioms": [
+    "'Envelope79.two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Envelope79.triple' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 318000
+  },
+  "Fine79": {
+   "sha": "f92e80a8e66684844cf6dde21d3fd62bd750d7527f145e00345e749bacb0bb4e",
+   "cpu_s": 1.219,
+   "wall_s": 1.213,
+   "exit_code": 0,
+   "axioms": [
+    "'Fine79.localRule' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 332560
+  },
+  "Slot79": {
+   "sha": "5ace340c90183c762cf34db6ff0e1513e3728df8c3948373750c47452fb1e7d1",
+   "cpu_s": 0.859,
+   "wall_s": 0.88,
+   "exit_code": 0,
+   "axioms": [
+    "'Slot79.fullCost' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 280644
+  },
+  "Rigidity79": {
+   "sha": "2d602dca0f3ce1e3549903132f05c31bc6373fc96fd3cc44f80f26f09350dd47",
+   "cpu_s": 0.953,
+   "wall_s": 1.017,
+   "exit_code": 0,
+   "axioms": [
+    "'Rigidity79.forced' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 300380
+  },
+  "Columns79": {
+   "sha": "92a84e0a259c623cbbcefc01971f0e726d7d6eb3a32467cabd26509f54c8c34b",
+   "cpu_s": 1.562,
+   "wall_s": 1.575,
+   "exit_code": 0,
+   "axioms": [
+    "'Columns79.tally' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 302896
+  },
+  "Square79": {
+   "sha": "ce08393e5711f69d01582d5d235784bcfd06c9fddaa8bac421d24f1d058fce1c",
+   "cpu_s": 1.344,
+   "wall_s": 1.395,
+   "exit_code": 0,
+   "axioms": [
+    "'Square79.square' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 303480
+  },
+  "Shade79": {
+   "sha": "bd7303fd5d75e764893f3aa04fe505c183e0dba639ba31cbcbe4ade755c110c7",
+   "cpu_s": 1.047,
+   "wall_s": 1.071,
+   "exit_code": 0,
+   "axioms": [
+    "'Shade79.oddColor' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 289200
+  },
+  "Light79": {
+   "sha": "10bc9f73a7bcd067e719e97d8080b6aeb94c60bbf6411db3c3e5c375778bc50a",
+   "cpu_s": 2.719,
+   "wall_s": 2.734,
+   "exit_code": 0,
+   "axioms": [
+    "'Light79.profile' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 409868
+  },
+  "Empty79": {
+   "sha": "a2ba85a287328919db016ffe420fb79a391397580d6106fbcec8087220d3b4bb",
+   "cpu_s": 1.047,
+   "wall_s": 1.079,
+   "exit_code": 0,
+   "axioms": [
+    "'Empty79.support' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Empty79.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 290016
+  },
+  "Sum79": {
+   "sha": "07db28d1ab480fc3066e00c662aa36ec5906ee9f0a0f5fddfde95f22dae417bd",
+   "cpu_s": 1.359,
+   "wall_s": 1.422,
+   "exit_code": 0,
+   "axioms": [
+    "'Sum79.ninety' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 301068
+  },
+  "Totals79": {
+   "sha": "aba24e52159c9a9f3f2e6c416b247855ae929d0ffdaabb97fa6803161e72e16e",
+   "cpu_s": 1.031,
+   "wall_s": 1.109,
+   "exit_code": 0,
+   "axioms": [
+    "'Totals79.generic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Totals79.evenOne' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Totals79.light' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Totals79.profileA' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 284872
+  },
+  "Sharp79": {
+   "sha": "e7baeebb58ae4ed58ea93fcb5daeb4e13a3ab37af88fd3f518de8c26e87ad41c",
+   "cpu_s": 1.297,
+   "wall_s": 1.29,
+   "exit_code": 0,
+   "axioms": [
+    "'Sharp79.free' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Sharp79.high' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Sharp79.full' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Sharp79.zero' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Sharp79.rest' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 272860
+  },
+  "Facet79": {
+   "sha": "2e5072a98741c704a82238a8780b28d99512eddf27f72f33baac3f12db1fbf8a",
+   "cpu_s": 1.547,
+   "wall_s": 1.616,
+   "exit_code": 0,
+   "axioms": [
+    "'Facet79.middle39' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Facet79.saturated' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 616920
+  },
+  "Triple79": {
+   "sha": "0924660d14e2dae8359986bfd16418c3932ffd8f2e32e5e70b47f617b760fbee",
+   "cpu_s": 0.812,
+   "wall_s": 0.813,
+   "exit_code": 0,
+   "axioms": [
+    "'Triple79.finite' does not depend on any axioms",
+    "'Triple79.excludes' depends on axioms: [propext, Quot.sound]",
+    "'Triple79.deficits' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 271480
+  },
+  "Lights79": {
+   "sha": "556e7ade1cd7bd57fe06af05d558140d446ced0fa5bc8d01aa18ddff9b4d9f09",
+   "cpu_s": 1.969,
+   "wall_s": 1.958,
+   "exit_code": 0,
+   "axioms": [
+    "'Lights79.projected' depends on axioms: [propext, Quot.sound]",
+    "'Lights79.tie' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Lights79.sum85' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Lights79.sum86' depends on axioms: [propext, Quot.sound]",
+    "'Lights79.light75' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 320540
+  }
+ },
+ "cpu_s": 957.17
+}

@@ -1,0 +1,62 @@
+Independent mathematical review of the three-cut equality argument
+2026-12-04
+Reviewed README.md SHA-256
+844ead5286d0c260e8edc9469ddacc89a56ddbeedbdcdf73eb5c1359e4f8bd52
+
+No gap found in the proof of the bound 85 and the limit of three
+distance-ten axes for direction profile (88,85,85,85,85,85,85,85)
+under the hypothesis that the full odd distance is at least 15.
+
+In particular the following checks depend on keeping one minimizing
+repair per direction fixed for all triples.
+
+1. On a common direction every vertex of a pivot contributes one
+   potential switch. Edges internal to the pivot cancel twice. Thus the
+   discrepancy parity is the pivot-size parity, and is also the xor of
+   the two repaired column parities. Summing the seven column counts
+   after ten toggles gives even parity when cutting a light axis and
+   odd parity when cutting the heavy axis. The threshold for each
+   complementary edit count follows by switching the full odd solution
+   to extend one of the repairs. Its ten prescribed horizontal edits
+   leave at least five edits necessary on the omitted axis.
+
+2. In the four-gauge comparison, an edited common edge with two
+   different colors costs exactly the minimum, whereas leaving it
+   unedited costs one more. A same-color internal edge must stay
+   unchanged at equality. A distinguished edge with just one colored
+   endpoint must stay unchanged along that color's axis and must change
+   along either other distinguished axis. These rules are used only
+   after the colored set is known to lie in a single common five-cube.
+   The mixed internal and common boundary edits then sum to s.
+   For s=5 the five common and ten distinguished edits exhaust the
+   full budget of fifteen.
+
+3. At s=4 with a size-four light pivot, the losses of two edits each
+   on the two cut axes together, on the third distinguished axis, and
+   on a light axis spanned by the square concern disjoint axis sets.
+   They leave at most fourteen discrepancies for a cut of size sixteen.
+   At s=6 the induced-edge bound for a disconnected common graph is
+   at most five. For three nonempty colors, at most four internal edges
+   have both ends in one color. The total cost would be at least 31.
+
+4. In two all-light triples sharing a size-two pivot, the three-site
+   class is recovered from the underlying vertices of the same two
+   directional edit sets. Only the source vertices occur in both sets
+   since the other endpoints flip different distinguished bits. Swapping
+   the two singleton colors changes the internal cut while preserving
+   all unequal-color pairs. Connectivity makes this incompatible with
+   the fixed repair.
+
+5. For a heavy-light-light triple with a size-four light pivot and
+   mixed sizes 3,3, every common column is light. Equal edit parities
+   and five total common edits force one edit in each column. Two
+   differently oriented monochromatic edges of the square would meet,
+   contradicting the maximum class size two. Without such edges a
+   column needs two edits. This leaves mixed sizes 1,5 and the stated
+   incompatibility with a third light direction.
+
+Scope. This is a paper review using the phase-78 three-cut argument.
+The implication from square-freeness at 683 edges to full distance at
+least 15 is inherited from earlier computer-assisted work. No new
+certificate replay or Lean verification of this equality argument was
+performed here. Existence or tightness at 683 remains undecided.

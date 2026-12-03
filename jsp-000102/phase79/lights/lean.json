@@ -1,0 +1,9 @@
+{
+  "version": "4.19.0",
+  "cpu_seconds": 1.953125,
+  "wall_seconds": 1.9203535,
+  "peak_sampled_bytes": 318263296,
+  "source_sha256": "556E7ADE1CD7BD57FE06AF05D558140D446CED0FA5BC8D01AA18DDFF9B4D9F09",
+  "exit_code": 0,
+  "log": "'Lights79.projected' depends on axioms: [propext, Quot.sound]\n'Lights79.tie' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Lights79.sum85' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Lights79.sum86' depends on axioms: [propext, Quot.sound]\n'Lights79.light75' depends on axioms: [propext, Quot.sound]\n"
+}
