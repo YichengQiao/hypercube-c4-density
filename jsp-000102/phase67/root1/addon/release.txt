@@ -1,0 +1,6 @@
+README.md
+SHA256SUMS
+index.json
+release.txt
+row68962.json
+verify.py

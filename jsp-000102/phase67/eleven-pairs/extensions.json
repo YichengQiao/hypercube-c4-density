@@ -1,0 +1,74 @@
+{
+ "input_sha256": "38813fa8537f1ce2960d8aeb81b23097be32e2286f4aa0e72fbfeb3bd08bcd84",
+ "pysat": "1.9.dev25",
+ "solver": "Glucose4",
+ "conflict_budget_per_case": 40000,
+ "rows": [
+  {
+   "variables": 20972,
+   "clauses": 32178,
+   "sha256": "40a9dae5bf84c73d467d2fd3193998c227f57040ba1ab773af4f6d7d19ba4512",
+   "far_directions": [
+    40,
+    43,
+    43,
+    45,
+    45,
+    47,
+    35
+   ],
+   "free_edge_goals": [
+    45,
+    42,
+    42,
+    40,
+    40,
+    38,
+    53,
+    85
+   ],
+   "status": "UNKNOWN",
+   "solver_statistics": {
+    "restarts": 112,
+    "conflicts": 42651,
+    "decisions": 57573,
+    "propagations": 10399288
+   },
+   "solver_cpu_seconds": 0.9761
+  },
+  {
+   "variables": 20972,
+   "clauses": 32178,
+   "sha256": "5061676603198861ec819b0d9bd3372461f6d8498c007c9e1358d0f249c16e25",
+   "far_directions": [
+    40,
+    44,
+    44,
+    44,
+    44,
+    48,
+    35
+   ],
+   "free_edge_goals": [
+    45,
+    41,
+    41,
+    41,
+    41,
+    37,
+    53,
+    85
+   ],
+   "status": "UNKNOWN",
+   "solver_statistics": {
+    "restarts": 156,
+    "conflicts": 40358,
+    "decisions": 69297,
+    "propagations": 9501605
+   },
+   "solver_cpu_seconds": 0.917
+  }
+ ],
+ "cpu_seconds_including_children": 1.9245,
+ "wall_seconds": 1.9344
+}

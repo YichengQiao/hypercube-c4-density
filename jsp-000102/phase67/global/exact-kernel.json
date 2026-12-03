@@ -1,0 +1,23 @@
+{
+ "checked": {
+  "atlas": "bc144f40c1c0a93a7109fc20a948e65388db0ac4b8b4acce1213bbc44e6fb253",
+  "sources": {
+   "Centered67": "1eed79d7d880976841a15b636f936dbc550c0489c4dba44aa6d507b845fc84ec",
+   "ExactCenter67": "006a46be02be832bb7658a9878a27428404f425ad172942def86604f117b3ab4"
+  },
+  "axioms": [
+   "'Centered67.table' depends on axioms: [propext, Lean.ofReduceBool]",
+   "'Centered67.noFullImage' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+   "'Centered67.upper' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+   "'Centered67.construction' depends on axioms: [propext]",
+   "'ExactCenter67.translatedEdge' depends on axioms: [propext, Lean.ofReduceBool]",
+   "'ExactCenter67.attains' depends on axioms: [propext, Lean.ofReduceBool]",
+   "'ExactCenter67.prescribed' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+  ]
+ },
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "wall_seconds_by_module": [
+  3.567,
+  10.467
+ ]
+}

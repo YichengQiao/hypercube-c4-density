@@ -1,0 +1,40 @@
+{
+ "checked": {
+  "input": 18798,
+  "allowed_three_faces": 1624,
+  "prices": 26,
+  "moments": 1,
+  "linear": {
+   "linear_boards": 168,
+   "linear_vectors": 9434
+  },
+  "remaining": 9416,
+  "remaining_boards": 167,
+  "by_marginal": {
+   "0": 8,
+   "1": 25,
+   "2": 14,
+   "3": 3,
+   "4": 55,
+   "5": 6,
+   "6": 4,
+   "7": 19,
+   "8": 9,
+   "10": 24
+  },
+  "fillings_by_marginal": {
+   "0": 774,
+   "1": 1584,
+   "2": 444,
+   "3": 54,
+   "4": 2082,
+   "5": 756,
+   "6": 252,
+   "7": 2054,
+   "8": 162,
+   "10": 1254
+  },
+  "digest": "defb61723050f41813816f31ed3d4dca15c3786f56500e2275dc927638dd266b"
+ },
+ "cpu": 1.766
+}

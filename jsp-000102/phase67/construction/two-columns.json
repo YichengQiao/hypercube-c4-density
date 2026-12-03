@@ -1,0 +1,2186 @@
+{
+ "checked": {
+  "0-0": [
+   {
+    "axes": [
+     0,
+     1
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     2
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     3
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     4
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     5
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     6
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     7
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     2
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     3
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     4
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     5
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     6
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     7
+    ],
+    "upper_at_root": 683,
+    "first_overlap": [
+     19
+    ],
+    "optimum": 682,
+    "nodes": 5,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     3
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     4
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     5
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     6
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     7
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     4
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     5
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     6
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     7
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     5
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     6
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     7
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     6
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     7
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     6,
+     7
+    ],
+    "upper_at_root": 682,
+    "first_overlap": [],
+    "optimum": 682,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   }
+  ],
+  "0-1": [
+   {
+    "axes": [
+     0,
+     1
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     2
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     3
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     4
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     5
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     6
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     7
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     2
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     3
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     4
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     5
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     6
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     7
+    ],
+    "upper_at_root": 681,
+    "first_overlap": [
+     19
+    ],
+    "optimum": 680,
+    "nodes": 5,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     3
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     4
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     5
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     6
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     7
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     4
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     5
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [
+     41
+    ],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     6
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     7
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     5
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     6
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     7
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     6
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     7
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     6,
+     7
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   }
+  ],
+  "0-2": [
+   {
+    "axes": [
+     0,
+     1
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     2
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     3
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     4
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     5
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     6
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     7
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     2
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     3
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     4
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     5
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     6
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     7
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [
+     19,
+     20
+    ],
+    "optimum": 678,
+    "nodes": 21,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     3
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     4
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     5
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     6
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     7
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     4
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     5
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     6
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     7
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     5
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     6
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     7
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     6
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     7
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     6,
+     7
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [
+     31
+    ],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   }
+  ],
+  "1-0": [
+   {
+    "axes": [
+     0,
+     1
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     2
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     3
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     4
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     5
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     6
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     2
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     3
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     4
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [
+     37
+    ],
+    "optimum": 680,
+    "nodes": 5,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     5
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     6
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     7
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     3
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     4
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [
+     8
+    ],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     5
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     6
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     4
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     5
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [
+     35
+    ],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     6
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     5
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     6
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [
+     21
+    ],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     6
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     6,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [
+     19
+    ],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   }
+  ],
+  "1-1": [
+   {
+    "axes": [
+     0,
+     1
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      37,
+      39
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     2
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [
+     8
+    ],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     3
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     4
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     5
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     6
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     2
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      37,
+      39
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     3
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      37,
+      39
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     4
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [
+     37
+    ],
+    "optimum": 680,
+    "nodes": 5,
+    "add": [
+     [
+      37,
+      39
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     5
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      37,
+      39
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     6
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      37,
+      39
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     7
+    ],
+    "upper_at_root": 680,
+    "first_overlap": [],
+    "optimum": 680,
+    "nodes": 1,
+    "add": [
+     [
+      37,
+      39
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     3
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     4
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [
+     8
+    ],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     5
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     6
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     4
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     5
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [
+     35
+    ],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     6
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     5
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     6
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [
+     21
+    ],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     6
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     6,
+     7
+    ],
+    "upper_at_root": 679,
+    "first_overlap": [
+     19
+    ],
+    "optimum": 679,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   }
+  ],
+  "1-2": [
+   {
+    "axes": [
+     0,
+     1
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     2
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [
+     8
+    ],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     3
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     4
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     5
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     6
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     0,
+     7
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     2
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ],
+     [
+      161,
+      165
+     ]
+    ],
+    "drop": [
+     [
+      225,
+      229
+     ]
+    ]
+   },
+   {
+    "axes": [
+     1,
+     3
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     4
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     5
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     6
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     1,
+     7
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [],
+    "optimum": 678,
+    "nodes": 1,
+    "add": [
+     [
+      0,
+      2
+     ]
+    ],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     3
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     4
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     5
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     6
+    ],
+    "upper_at_root": 678,
+    "first_overlap": [
+     49
+    ],
+    "optimum": 677,
+    "nodes": 5,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     2,
+     7
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [
+     14
+    ],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     4
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     5
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     6
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     3,
+     7
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     5
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     6
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     4,
+     7
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     6
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     5,
+     7
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   },
+   {
+    "axes": [
+     6,
+     7
+    ],
+    "upper_at_root": 677,
+    "first_overlap": [],
+    "optimum": 677,
+    "nodes": 1,
+    "add": [],
+    "drop": []
+   }
+  ]
+ },
+ "cpu_seconds": 0.2948
+}

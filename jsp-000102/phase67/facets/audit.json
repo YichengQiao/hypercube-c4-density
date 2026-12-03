@@ -1,0 +1,102 @@
+{
+ "checked": {
+  "q6": [
+   {
+    "parity": 0,
+    "distance_cliques": [
+     1,
+     32,
+     256,
+     480,
+     120,
+     0
+    ],
+    "physical_five_masks_tested": 20160
+   },
+   {
+    "parity": 1,
+    "distance_cliques": [
+     1,
+     32,
+     256,
+     480,
+     120,
+     0
+    ],
+    "physical_five_masks_tested": 20160
+   }
+  ],
+  "q3": {
+   "c4free_3cube_hist": {
+    "0": 1606,
+    "1": 1008,
+    "2": 288
+   },
+   "vertical_3cubes": 240,
+   "potential_rooted_triples": 1920,
+   "upper": 480
+  },
+  "algebra": {
+   "prices_by_degree": [
+    0,
+    0,
+    0,
+    9,
+    21,
+    45,
+    87
+   ],
+   "nonhole_slack": [
+    174,
+    90,
+    26,
+    0,
+    0,
+    44,
+    144
+   ],
+   "hole_slack": [
+    330,
+    246,
+    162,
+    96,
+    36,
+    0,
+    0
+   ],
+   "degree_lower": 492,
+   "price_upper": 3168,
+   "rooted_triples_upper": 480,
+   "slack_upper_at_h_0_to_11": [
+    -3120,
+    -2808,
+    -2496,
+    -2184,
+    -1872,
+    -1560,
+    -1248,
+    -936,
+    -624,
+    -312,
+    0,
+    312
+   ],
+   "equality_z5_z6_o3_o4": [
+    [
+     4,
+     16,
+     56,
+     52
+    ]
+   ],
+   "general_integer_bound": "7E <= 13h + 1592",
+   "conditional_minimum_h_at_facet_size": {
+    "302": 13,
+    "303": 14,
+    "304": 15
+   }
+  }
+ },
+ "cpu_s": 0.01571,
+ "peak_KiB": 13760
+}

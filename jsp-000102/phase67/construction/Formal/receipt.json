@@ -1,0 +1,38 @@
+{
+  "lean": "4.19.0",
+  "scope": "all 28 pairs, seed-positive edges compulsory on the two axes, other edges free",
+  "edges": 1024,
+  "squares": 1792,
+  "witness_edges": 682,
+  "zero_full_squares": true,
+  "positive_weights": 19413,
+  "min_numerator": 682000040,
+  "max_numerator": 682000109,
+  "denominator": 1000000,
+  "successful_process_cpu_seconds": {
+    "Keep67.lean": 0.734375,
+    "Boards67.lean": 16.140625
+  },
+  "discovery_lean_cpu_seconds_including_edit_iterations": 19.171875,
+  "axioms": {
+    "Keep67.weakDual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Keep67.Q8.atMost682": [
+      "propext",
+      "Lean.ofReduceBool",
+      "Quot.sound"
+    ],
+    "Keep67.Q8.witness": [
+      "propext",
+      "Lean.ofReduceBool"
+    ]
+  },
+  "external_face_bounds": {
+    "3": 9,
+    "4": 24,
+    "5": 56,
+    "6": 132
+  }
+}

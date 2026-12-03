@@ -1,0 +1,54 @@
+{
+ "total_cpu_s": 8.1978,
+ "steps": [
+  {
+   "step": "phase53 ledger",
+   "wall_s": 2.1579,
+   "cpu_s": 2.1573,
+   "cumulative_child_peak_kib": 32516,
+   "stdout": "new 1638 remaining distance >=2 3521 recorded CPU 84.966"
+  },
+  {
+   "step": "original 682",
+   "wall_s": 0.0298,
+   "cpu_s": 0.0294,
+   "cumulative_child_peak_kib": 32516,
+   "stdout": "{\n  \"accepted\": true,\n  \"errors\": [],\n  \"dimension\": 8,\n  \"ambient_vertices\": 256,\n  \"vertices_incident\": 256,\n  \"ambient_edges\": 1024,\n  \"distinct_unit_edges\": 682,\n  \"direction_counts_lsb_first\": [\n    82,\n    86,\n    82,\n    86,\n    88,\n    84,\n    86,\n    88\n  ],\n  \"degree_histogram\": {\n    \"4\": 2,\n    \"5\": 168,\n    \"6\": 86\n  },\n  \"coordinate_faces_checked\": 1792,\n  \"face_histogram_0_through_4\": [\n    0,\n    301,\n    0,\n    1491,\n    0\n  ],\n  \"four_cycles_via_common_neighbors\": 0,\n  \"first_four_cycle\": null,\n  \"sha256\": \"edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d\"\n}"
+  },
+  {
+   "step": "negative controls",
+   "wall_s": 0.0775,
+   "cpu_s": 0.0772,
+   "cumulative_child_peak_kib": 32516,
+   "stdout": "{\n  \"Q2\": {\n    \"graphs_checked\": 16,\n    \"maximum\": 3,\n    \"number_attaining_maximum\": 4\n  },\n  \"Q3\": {\n    \"graphs_checked\": 4096,\n    \"maximum\": 9,\n    \"number_attaining_maximum\": 8\n  },\n  \"malformed_input_rejections\": 8,\n  \"old_witness_plus_0_8\": {\n    \"accepted\": false,\n    \"errors\": [\n      \"found 5 four-cycles\"\n    ],\n    \"dimension\": 8,\n    \"ambient_vertices\": 256,\n    \"vertices_incident\": 256,\n    \"ambient_edges\": 1024,\n    \"distinct_unit_edges\": 683,\n    \"direction_counts_lsb_first\": [\n      82,\n      86,\n      82,\n      87,\n      88,\n      84,\n      86,\n      88\n    ],\n    \"degree_histogram\": {\n      \"4\": 2,\n      \"5\": 167,\n      \"6\": 86,\n      \"7\": 1\n    },\n    \"coordinate_faces_checked\": 1792,\n    \"face_histogram_0_through_4\": [\n      0,\n      299,\n      2,\n      1486,\n      5\n    ],\n    \"four_cycles_via_common_neighbors\": 5,\n    \"first_four_cycle\": [\n      0,\n      1,\n      9,\n      8\n    ]\n  }\n}"
+  },
+  {
+   "step": "A model and all Q3 cases",
+   "wall_s": 0.1165,
+   "cpu_s": 0.1162,
+   "cumulative_child_peak_kib": 32516,
+   "stdout": "{\"exact_physical_faces\": 1792, \"exact_physical_edges\": 1024, \"type_A\": [88, 85, 85, 85, 85, 85, 85, 85], \"physical_hash\": \"edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d\", \"seed_edges\": 682, \"seed_profile\": [82, 86, 82, 86, 88, 84, 86, 88], \"seed_full_squares\": 0, \"extra_edge\": [0, 8], \"planted_square_count\": 5, \"exact_A_counter_control_full_squares\": 940, \"Q3\": {\"complete_E_inputs\": 4096, \"with_and_without_flips\": 6998, \"all_profiles\": 125, \"feasible_profiles\": 91}}"
+  },
+  {
+   "step": "all character masks and control",
+   "wall_s": 0.0861,
+   "cpu_s": 0.0858,
+   "cumulative_child_peak_kib": 32516,
+   "stdout": "{\n \"witness\": {\n  \"source_sha256\": \"edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d\",\n  \"edges\": 682,\n  \"vertices\": 256,\n  \"directions\": [\n   82,\n   86,\n   82,\n   86,\n   88,\n   84,\n   86,\n   88\n  ],\n  \"square_histogram\": [\n   0,\n   301,\n   0,\n   1491,\n   0\n  ],\n  \"append_0_8\": [\n   0,\n   299,\n   2,\n   1486,\n   5\n  ],\n  \"character_sides\": 254\n },\n \"rank2\": {\n  \"input_classes\": 3043,\n  \"input_labelled\": 447413120,\n  \"removed\": [\n   [\n    0,\n    18623555,\n    80640,\n    126\n   ],\n   [\n    0,\n    18625603,\n    80640,\n    126\n   ],\n   [\n    0,\n    18625729,\n    80640,\n    126\n   ],\n   [\n    2,\n    18252393,\n    161280,\n    123\n   ],\n   [\n    2,\n    18256993,\n    161280,\n    123\n   ],\n   [\n    2,\n    554964073,\n    161280,\n    123\n   ],\n   [\n    3,\n    19150019,\n    80640,\n    126\n   ],\n   [\n    7,\n    18256425,\n    80640,\n    63\n   ],\n   [\n    7,\n    18256481,\n    80640,\n    63\n   ]\n  ],\n  \"remaining_classes\": 3034,\n  \"remaining_labelled\": 446445440\n },\n \"cpu_s\": 0.0587\n}"
+  },
+  {
+   "step": "448 physical prices",
+   "wall_s": 4.4038,
+   "cpu_s": 4.4006,
+   "cumulative_child_peak_kib": 32516,
+   "stdout": "[[0, False, 139776], [1, False, 4096], [4, False, 4075], [4, True, 21]] {'01': 9145, '10': 5425, '13': 971, '22': 5013, '31': 11094} 4.376"
+  },
+  {
+   "step": "independent 448 including all eight exceptional axes",
+   "wall_s": 2.5273,
+   "cpu_s": 1.3313,
+   "cumulative_child_peak_kib": 109132,
+   "stdout": "all labelled: 168448 84 five gaps: [9145, 5425, 971, 5013, 11094] {'cpu': 1.301, 'wall': 2.497, 'peak_kib': 109132}"
+  }
+ ]
+}

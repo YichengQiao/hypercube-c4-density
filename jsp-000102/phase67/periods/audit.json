@@ -1,0 +1,27 @@
+{
+ "checked": {
+  "input_orbits": 3034,
+  "input_labelled": 446445440,
+  "minimum_coordinate_half": [
+   [
+    16,
+    843,
+    127659840
+   ],
+   [
+    20,
+    2191,
+    318785600
+   ]
+  ],
+  "removed_orbits": 0,
+  "removed_labelled": 0,
+  "removed": [],
+  "input_sha256": {
+   "remaining.json.gz": "70a3ab26f064a3aafae6dfac018570e99e3d08fc20de7383d119a4ffc1238207",
+   "count.json": "6a6148a1317bd2cafca7c2ae122482c3cac7ed87e04f97dc0260c3c3de468e01",
+   "front.json": "e65934ab69c75b4b14c3dc091f23f56c5cf9fe84248c3ed2206f7b1819d4ff3e"
+  }
+ },
+ "cpu_seconds": 0.1562
+}

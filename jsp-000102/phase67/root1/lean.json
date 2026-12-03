@@ -1,0 +1,24 @@
+{
+ "checked": {
+  "root": 1,
+  "row": 515240,
+  "mask": "8148128102248110",
+  "variables": 42342,
+  "clauses": 119442,
+  "formula_sha256": "e265929d085ab1b5a0c534fa333f350ce5469ee7304c5a94733d2839cc49e08d",
+  "trace_sha256": "e8068bda22ec11c19ad6edd6e4c8db39071b37e35b3688726a749dfc904b293e",
+  "trace_bytes": 2004458,
+  "checker": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "axioms": "'Affine67.Board515240.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Affine67.Board515240.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+ },
+ "cost": {
+  "cpu_s": 3.687125,
+  "peak_KiB": 625604,
+  "lean": {
+   "cpu_s": 1.640625,
+   "wall_s": 1.9122563999844715,
+   "peak_KiB": 625604
+  }
+ }
+}

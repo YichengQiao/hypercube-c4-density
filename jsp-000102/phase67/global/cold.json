@@ -1,0 +1,20 @@
+{
+  "standard_checks": [
+    "center.py",
+    "exact.py",
+    "verify.py",
+    "sym.py"
+  ],
+  "command": "python3 -B replay.py",
+  "environment": "WSL, /usr/bin/time, includes child processes and compiler",
+  "cpu_user_seconds": 6.05,
+  "cpu_system_seconds": 0.15,
+  "wall_seconds": 10.72,
+  "maxrss_KiB": 69728,
+  "rooted_Q6_max": 130,
+  "loss_orbits_in": 307,
+  "loss_orbits_out": 166,
+  "integer_fillings_out": 9372,
+  "lean_separate": "kernel.json"
+}
+

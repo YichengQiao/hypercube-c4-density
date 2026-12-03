@@ -1,0 +1,29 @@
+[
+ {
+  "model": "compact",
+  "solver": "Glucose4",
+  "sha256": "ecbeb0211d8b04ef770885dd832bc74c6c45c8b23a975bba771c2c88403ce9f4",
+  "requested_conflicts": 125000,
+  "wall_limit_for_search_s": 6.0,
+  "answer": "UNKNOWN",
+  "search_cpu_s": 1.0899,
+  "search_wall_s": 1.0901,
+  "stats": {
+   "restarts": 841,
+   "conflicts": 125587,
+   "decisions": 865369,
+   "propagations": 5441762
+  },
+  "before_search": {
+   "restarts": 0,
+   "conflicts": 0,
+   "decisions": 0,
+   "propagations": 64
+  },
+  "total_cpu_s": 1.1044,
+  "total_wall_s": 1.126,
+  "raw_dimacs_bytes": 398805,
+  "max_resident_bytes": 36544512,
+  "full_type_A_branches_certified_unsat": 0
+ }
+]

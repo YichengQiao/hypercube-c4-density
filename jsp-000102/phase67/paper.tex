@@ -1,0 +1,236 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.87in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\title{Eleven missing edges per light-normal facet in the\\
+\((88,85^7)\) direction profile of the square-free eight-cube}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We exclude all square-free eight-cube graphs of direction profile
+\((88,85,85,85,85,85,85,85)\) in which some facet perpendicular to an
+85-edge direction contains at most ten missing edges of the 88-edge
+direction. The result holds for arbitrary facets and both coordinate
+values. We derive a trade-off between the horizontal edge count and the
+number of missing edges using a one-sided six-face inequality of Zhou et
+al. At eleven missing edges, the opposite horizontal six-cubes must have
+131 and 132 edges, or 132 and 132. We give a Lean 4 development, independent
+physical enumerations and restricted refutations. Whether a square-free
+eight-cube has 683 edges remains open.
+\end{abstract}
+
+\section{The decision problem}
+Let \(Q_n\) have binary words as vertices and unit Hamming steps as edges.
+In a closed walk every coordinate flips an even number of times. A simple
+four-cycle must therefore alternate two different coordinates. The
+\(\binom82 2^6=1792\) coordinate squares are all its possible four-cycles.
+Square-freeness is preserved under edge deletion, so exactly 683 suffices.
+If all eight directional counts are at least 85, subtracting 85 gives a
+partition of three. In descending order the three possibilities are
+\((88,85^7)\), \((87,86,85^6)\), and \((86^3,85^5)\). The physical
+classification is \code{Q8Directions.counterexample\_profile}. We study
+the first profile, A. The public bounds are \(682\le\mathrm{ex}(Q_8,C_4)\le683\)
+\cite{zhou,min}. Our 682 control has 682 distinct unit edges and zero
+complete squares. Adding the edge \((0,8)\) creates five squares.
+
+Call the 88-edge direction heavy. Removing it gives a seven-bit address
+for each of its 128 possible edges. Let \(H\) denote the 40 omitted
+addresses. A light direction is any of the other seven. Fix its value.
+Its seven-dimensional facet has 64 heavy addresses. Write \(h\) for the
+number omitted there and \(E\) for the number of edges in the two
+horizontal six-cubes obtained by removing the heavy direction.
+\begin{theorem}
+Every such facet satisfies \(h\ge11\) and \(7E\le13h+1592\).
+At \(h=11\), the two horizontal six-cubes of the opposite facet have
+edge counts \(\{131,132\}\) or \(\{132,132\}\).
+\end{theorem}
+Theorem 1 is \code{Paper67.facet}. Its bound \code{Eleven67.profileA}
+starts with the actual eight-cube
+edge set, covers all 56 ordered heavy and light axis choices and both values,
+and bounds the measured hole count between 11 and 29. The price is
+\code{Layer67.facetPrice}; the physical equality-case conclusion is
+\code{Eleven67.opposite}.
+The two published six-cube inequalities used as premises are specified
+in the proof. Neither a regularity assumption nor a catalogue of
+seven-dimensional facets is needed.
+
+\newpage
+\section{Proof on the two horizontal sheets}
+At each of the 128 vertices let \(d\) be its degree within its horizontal
+six-cube. Write \(z_d,o_d\) for the populations at missing and present
+heavy edges. Then \(\sum z_d=2h\), \(\sum(z_d+o_d)=128\), and
+\(\sum d(z_d+o_d)=2E\). The six horizontal directions have \(510\)
+edges throughout \(Q_8\). The two opposite sheets have at most 132
+each \cite{zhou}, hence \(E\ge246\).
+
+Put \(p_d=4\binom d3+2[d=6]-5[d\le2]+5\).
+On any one parity side of a square-free six-cube, Lemma 5.1 of
+Zhou et al.\ gives \(\sum p_d\le632+5\cdot32=792\) \cite{six}.
+Thus \(P=\sum p_d(z_d+o_d)\le3168\). Put \(T=\sum\binom d2 o_d\).
+A term counts a three-star containing the heavy edge. Each pair of
+horizontal axes and the heavy axis determines sixteen three-cubes in
+this facet. On one parity side of such a cube any two different centers
+would be opposite corners of a square. Two full three-stars there would
+include the entire square. Each cube contributes at most two, giving
+\(T\le2\binom62 16=480\). The physical counting bijection and the
+square argument are \code{Tripod67.physicalPairBound}.
+
+For \(\epsilon=1\) at a hole and \(0\) elsewhere, assign a vertex of degree
+\(d\) the residual \(156\epsilon+174+2p_d+20(1-\epsilon)\binom d2-84d\).
+Its seven values are
+\[
+\begin{array}{c|rrrrrrr}
+ d&0&1&2&3&4&5&6\\ \hline
+ \epsilon=1&330&246&162&96&36&0&0\\
+ \epsilon=0&174&90&26&0&0&44&144 .
+\end{array}
+\]
+Their sum \(R\ge0\) satisfies
+\(R+168E=312h+174\cdot128+2P+20T\).
+Substitution gives \(7E\le13h+1592\), hence \(h\ge10\).
+If \(h=10\), all inequalities are equalities. A hole endpoint then
+has degree five or six, every other endpoint has degree three or four,
+and \(E=246,T=480\). Solving the mass, degree and triple equations gives
+\((z_5,z_6,o_3,o_4)=(4,16,56,52)\), as in \code{Facet67.equalityData}.
+
+On one parity side full vertices have mutual distance at least four.
+Five such points would have sum of pairwise distances at least 40;
+each of six coordinates contributes at most six, giving at most 36.
+With four points, both bounds on the six distances equal 24. Each pair
+is distance four and each coordinate splits the four points evenly.
+Translate one to zero. The complements of the three weight-four supports
+are three disjoint pairs. Thus the four words are constant on these
+pairs and have an even number of double ones. Another same-parity word
+either is constant on all pairs, or has two mixed pairs. In the first
+case it has three full neighbors at distance two. In the second case it
+has two, obtained by matching the constant pair. Any two of these
+distance-two differences have disjoint supports. At least one edge
+must be missing in each support to avoid closing a square with the
+corresponding full center. The word therefore has degree at most four.
+Lean also checks this directly in \code{Shore67.fourMax} and
+\code{Shore67.fourNoFive}. Sixteen full vertices force four on each
+of the four shores, leaving no place for the four degree-fives.
+Finally \(h=11\) gives \(E\le247\); at least 263 edges remain on the
+opposite sheets, proving the last assertion.
+
+\newpage
+\section{Consequences and independently checked computations}
+A facet of total size \(f=E+64-h\) satisfies \(7f\le6h+2040\)
+(\code{Facet67.facetTrade}). In particular \(f=302,303,304\)
+requires at least 13, 14, 15 holes, respectively. On the earlier
+3,034 two-period mask orbits, the smaller coordinate-half count is
+already 16 on 843 orbits and 20 on 2,191. This application eliminates
+zero additional orbits.
+
+A separate six-cube result sharpens the eleven-hole frontier.
+\begin{theorem}
+Among square-free six-cube graphs with all six edges at a prescribed
+vertex, the maximum number of edges is 130.
+\end{theorem}
+Theorem 2 is \code{ExactCenter67.prescribed}, including a witness at each
+of the 64 possible roots. The earlier isometry catalogues at 131 and 132 edges have
+12,114 and 122 representatives. Scanning all 64 vertices in each gives
+maximum degree at most five. At 130 edges the archived physical graph
+has degree six at vertex 16; translation puts it at any prescribed
+vertex. \code{Centered67.upper} imports the completeness of the two
+catalogues and the known 132 upper bound as explicit hypotheses.
+\code{Centered67.table} checks their entries and
+\code{Centered67.construction} verifies the six incident edges, edge
+count and absence of squares in the actual witness. Consequently a
+full vertex in either opposite sheet implies \(h\ge12\).
+Both high-edge pairs themselves admit 35 heavy joins: the archived 298-
+and 299-edge seven-cubes pass all 672 squares. The remaining eleven-hole
+question requires compatibility with the other facet. Fixing each of these
+two concrete facets in the full eight-cube model gave UNKNOWN after
+42,651 and 40,358 conflicts, respectively.
+
+\paragraph{Fixed facets.}
+The preceding catalogue of twenty specified regular 302-edge facets
+had one oriented type where the fourteen heavy holes in the opposite
+296-edge facet could have proper affine span. Its 2,007 candidate
+orbits represented 3,988 labelled masks. For a triple of light axes,
+the eight disjoint four-cubes including the heavy axis have known
+local capacities. If the sum of these capacities equals demand,
+all eight must attain their individual capacities. Exhaustive local
+enumeration and signed physical CNFs exclude all 141 orbits of minimum
+slack zero (279 labels). The C verifier checked each DRAT proof.
+\code{Affine67.Board515240.full\_unsat} and
+\code{Affine67.Board68962.full\_unsat} are Lean LRAT replays of two
+distinct signed formulas. The geometric reduction and the preceding
+facet classification are checked separately. A further orbit, 536452,
+is excluded by exact matching equalities followed by exhaustive native
+propagation. The residual is 1,865 orbits (3,708 labels). Full-span
+holes in all twenty types and facets outside this catalogue remain open.
+
+\paragraph{Full vertices and constructions.}
+For A with three full vertices on one parity side at mutual distances
+\(4,4,6\), integer support and second-moment tests for the 34 missing
+three-stars remove 141 of the previous 307 signed loss-array orbits.
+The surviving 166 orbits admit 9,372 integral fillings; realizability
+remains unknown. In a separate construction experiment, 1,648 labelled
+seven-cube layers yielded 1,237,278,720 compatible relative placements.
+The best physical graphs with one or both layers certified outside the
+comparison library had 680 or 678 edges, respectively. For one specified
+682-edge source, all 28 choices of two directions give upper bound 682
+when every old edge in those directions must remain. The certificates
+permit all other edges to vary. Any 683-edge graph must therefore delete
+an old source edge in at least seven directions. The price calculation
+uses dimension-two through dimension-six face capacities.
+\code{Keep67.Q8.atMost682} proves the upper bound for all 28 direction
+pairs using 19,413 weights; \code{Keep67.Q8.witness} verifies the seed.
+
+\newpage
+\section{Verification and the open problem}
+All calculations concern the finite eight-cube. The unrestricted A
+formula has 1,024 physical variables, 1,792 square clauses, 3,056
+variables in total, and 17,664 clauses. \code{Sorted66.physicalA}
+moves any heavy direction to the chosen position, without eliminating
+any graph within the seven tied columns. Independent Q3 calibration
+covers all 4,096 edge subsets. A 683-edge negative control with the
+exact A direction counts has 940 complete squares. Our latest
+unrestricted search stopped at 125,587 conflicts (1.09 search CPU
+seconds, about 35 MiB resident). It certified no unrestricted UNSAT
+branch. Profiles B and C were deferred.
+
+The additional 141 DRAT refutations consumed 83.124 CPU seconds for
+discovery and C checks; their compressed proof members occupy
+8,194,613 bytes. The more expensive of the two individually replayed
+Lean rows peaked at 625,604 KiB. The second fixed-facet tranche used
+about 28 CPU seconds including trials that stopped without an answer.
+Replaying the \(4,4,6\) integer tests took 6.20 CPU seconds. The entire
+relative-placement scan was repeated in 11.73 CPU seconds, including
+compilation. These timings concern separate tasks. They do not predict
+the runtime or certificate size for unrestricted A.
+
+The release includes source, dependency versions, clean-build commands,
+proof archives, checksums, positive and negative controls, and axiom
+reports. Lean 4.19.0 uses native reflection for several finite
+enumerations, visible as \code{Lean.ofReduceBool}. The two explicit
+six-cube inputs have independent mathematical or computational
+provenance. The external general eight-cube upper bound has no
+end-to-end Lean derivation in this work. Its flag matrix, price
+checks and 27 supplementary six-cube cases have earlier local audit
+receipts. The 3,521 canonical inputs to the historical phase-53
+residual were also replayed; their earlier A exclusion remains a
+separate result. Complete elimination of A, a 683-edge construction,
+and the general assertion that an 85-or-larger minimum direction is
+impossible all remain open.
+
+\begin{thebibliography}{9}
+\bibitem{zhou} Z. Zhou et al.,
+\emph{The extremal number \(\mathrm{ex}(Q_7,C_4)\) and further bounds for
+\(C_4\)-free hypercube subgraphs}, v2, 29 November 2026.
+\href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}.
+\bibitem{six} Z. Zhou et al., one-sided six-face proof, Lemma 5.1,
+repository revision \code{47fa3532}, 29 November 2026.
+\href{https://github.com/zhelizhou/hypercube-c4/blob/47fa353234ddb9adeab83dd91abbae16e649a52b/q8/proof/six-face-bound.md}{Proof and computational inputs}.
+\bibitem{min} Minamoto, square-free hypercube construction and
+682-edge certificate, revision \code{918025df}.
+\href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{Physical edge list}.
+\end{thebibliography}
+\end{document}
