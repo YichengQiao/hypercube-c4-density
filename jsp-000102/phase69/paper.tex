@@ -1,0 +1,195 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.87in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={At most two light directions with a twelve-hole side in the (88,85^7) profile of the eight-cube}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{2em}
+\title{At most two light directions with a twelve-hole side in profile \(\boldsymbol{(88,85^7)}\) of the eight-cube}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In a square-free subgraph of the eight-cube with direction profile \((88,85^7)\), call a missing edge in the unique 88-edge direction a hole. At most two of the seven 85-edge directions can cut off a side with exactly twelve holes. Two such sides have four or five holes in common. Every six-cube formed by fixing two light coordinates has at least three holes. The exclusion of three simultaneous twelve-hole sides uses 120 signed refutations and an invariant of overlapping five-cubes. We also exclude a particular four--eight split of a twelve-hole side with 246 ordinary edges and a 38-edge column, and classify the 74 isometry classes of square-free seven-cubes with 300 edges and a 52-edge column. All their squares have odd occupancy. The formal results separate checked terminal certificates from census and model coverage. The unrestricted eight-dimensional maximum remains 682 or 683.
+\end{abstract}
+
+\section{Profiles and coordinate sections}
+The edges of \(Q_n\) join bit strings differing in exactly one coordinate. A closed four-step walk flips each coordinate an even number of times. In a simple four-cycle, adjacent flips have different coordinates, including at the starting vertex. Thus the directions alternate between two coordinates. In \(Q_8\) the 1,024 unit edges and all \(\binom82 2^6=1,792\) coordinate squares give an exact Boolean model. Deleting edges preserves square-freeness.
+
+Suppose a 683-edge graph has no direction of size at most 84. Subtracting 85 from all eight direction counts leaves a partition of three. The resulting sorted profiles are \((88,85^7)\), \((87,86,85^6)\) and \((86^3,85^5)\). The Lean statement on actual graphs is \id{Q8Directions.counterexample\_profile}. We investigate the first profile, called A. A coordinate permutation can put its unique heavy direction first. This extends to all vertices and preserves every square. No stabilizer of an unknown graph is assumed.
+
+Deleting the 85 joining edges leaves two seven-cubes with 598 edges between them. A \emph{hole} is a missing heavy edge at its six- or seven-bit address, according to the ambient shore. There are 40 holes in the whole graph. Every side of a light direction has 12 through 28 holes by the preceding section bound \cite{phase68}. With twelve on the near side, the heavy counts are 52 and 36, and the six ordinary directions contribute 510 in total. The ordered possibilities are
+\[
+\begin{array}{c|ccc}
+\text{near and far ordinary edges}&246+264&247+263&248+262\\
+\text{near and far total edges}&298+300&299+299&300+298 .
+\end{array}
+\]
+The upper bounds used here are 132 on \(Q_6\) and 300 on \(Q_7\) with a prescribed 52-edge direction.
+
+\newpage
+\section{A sharp six-dimensional section price}
+\begin{theorem}
+Suppose a designated direction of a square-free \(Q_6\) has \(32-k\) edges. The maximum number of edges in the other five directions, allowing the missing positions to vary, is
+\[
+C(k)=
+\begin{cases}
+80+5k &0\le k\le4,\\
+101 &k=5,\\
+104 &k=6,\\
+100+k &7\le k\le12,\\
+112 &13\le k\le32 .
+\end{cases}
+\]
+\end{theorem}
+Across two copies of \(Q_5\) a pair of parallel edges in any fixed ordinary direction can both occur only if one of the two incident vertical positions is missing. Its 16 address edges form a perfect matching, giving a column bound \(16+k\). The layer and cube maxima give \(112\) and \(100+k\). The census of all 131- and 132-edge six-cubes has no column above 25. Thus at \(k=6\), at most 130 edges in total are possible. The five-hole physical enumeration excludes 102 horizontal edges \cite{phase68}. These are the four external premises of \id{Quarter69.exact}. All 33 lower bounds have explicit endpoint lists. The independent programs and \id{Quarter69.attains} check the \(33\cdot240=7,920\) squares on these graphs.
+
+\begin{theorem}
+If selected sides of two distinct light directions both contain twelve heavy holes, their intersection contains four or five. In particular a twelve-hole side which divides its holes six and six across every other light direction is unique in A.
+\end{theorem}
+Choose the two indicated bits as a pair of cuts. The five other ordinary axes supply \(5\cdot85=425\) edges in their four induced six-cubes. Let \(k\) count the common holes. The four hole counts are \(k,12-k,12-k,16+k\), hence
+\[
+425\le C(k)+2C(12-k)+112 .
+\]
+For \(k=0,\ldots,12\) the right side is respectively
+\[
+416,\ 419,\ 422,\ 425,\ 428,\ 427,\ 424,\ 421,\ 420,\ 411,\ 402,\ 393,\ 384 .
+\]
+This calculation leaves only 3, 4 and 5. The Lean theorems \id{Lift69.twoTwelves} and \id{Lift69.uniqueTwelve} take the four uniform six-cube inputs from the previous theorem. Their source constructs each six-cube from the original labelled eight-cube, embeds its lower endpoints, transfers square-freeness, and proves equality of both counts. The capacity premises apply uniformly to every hole placement. We exclude 3 in the next section. The final theorem on arbitrary labelled eight-cubes is \id{Paper69.twoTwelves}. In addition to the four numerical inputs, it requires that every square-free six-cube with 23 vertical and 109 ordinary edges has an isometric chart in the indicated 132-edge census. The Lean proof transports both the vertex and direction labels and permits exchange of the two sheets. It needs the seven light counts of 85 and the two twelve-hole margins. The heavy total need not be fixed in the formal statement.
+
+\newpage
+\section{Two small intersections excluded}
+
+\paragraph{Two holes in any of the 84 sections.}
+Fix the values of two light coordinates. If the resulting six-cube has at most one heavy hole, the four horizontal totals sum to at most \(85+3\cdot112<425\). Suppose it has two. Its horizontal total is 89 or 90. At 89 the six other five-dimensional sheets are all extremal with 56 edges. Their columns are all even by the five-cube census. Each of the five low columns would have to be odd and at most 18, hence at most 17, a contradiction. Thus the four totals are \(90,112,112,111\). In the low prism every slot incident to either hole has both copies. The two holes have distance at least three. Adjacency would cost an incidence, and distance two would double a square. The five 56-edge sheets have even columns, so the exceptional 55-edge sheet has all columns odd.
+
+For an adjacent prism write \(h\) for its number of heavy edges and \(p\) for the number of joins to the low prism. At a site charge two minus the three indicators for its heavy edge and its two joins. The charge is nonnegative outside the two holes. Whenever a low hole meets a bond present in both adjacent sheets, the sum of the charges on this bond is at least one because each of the three types of edge can occur at most once on its endpoints. The two hole neighborhoods are disjoint. Thus \(h+p\le62\) when both holes meet a common bond, and \(h+p\le64\) if at least one does. Two 56-edge sheets have a common bond at every site because both have minimum degree three in \(Q_5\).
+
+The opposite parallel join has at most 20 edges between two 56-edge sheets and at most 21 between a 55- and a 56-edge sheet, by the 132-edge \(Q_6\) bound. The adjacent joins therefore have \(p\ge44\), improved to 45 when they lead to the exceptional prism. If the exceptional prism is diagonal to the low prism, the heavy direction contains at most \(30+18+18+21=87\) edges. Otherwise the adjacent exceptional prism needs \(h\ge20\) and \(h+p\ge65\). Both holes must be isolated in the common graph of its two sheets. In the 55-edge sheet both consequently have degree two. Exactly four all-odd-column 55-edge isometry types qualify. Developing all 10,160 labelled 56-edge sheets over each leaves 196 pairs after the isolation test. Each common graph contains an explicitly listed matching of size 13, so its independent sets have size at most 19. This contradicts \(h\ge20\). Every choice of the two light coordinates and their values has thereby been covered. \id{ThinData69.all\_terminals} verifies the 196 explicit 13-edge matchings and applies \id{Thin69.matching13} to the actual common-edge masks. The archived native census supplies the exhaustive list of qualifying pairs.
+
+\paragraph{Three holes shared by two twelve-hole sides.}
+At \(k=3\) in the price calculation all four bounds must be tight. The four horizontal counts are \(95,109,109,112\). Either adjacent 109-edge room has 23 heavy edges and therefore 132 edges in total. The low room has 29 heavy edges, 95 ordinary edges and three mutually distance-at-least-three holes. To reach 246 on the first twelve-hole shore it needs at least \(246-95-109=42\) joins across the interface.
+
+Of the 129 marked heavy axes in the 132-edge census with column 23, each has at most one address incident to no common bond of its two horizontal sheets. Pick a common incident bond at two of the three low holes. These bonds are disjoint. On each, at most one high heavy edge and at most one join in each heavy layer can be used. The two endpoints hence contribute at least two to the sum of low-hole indicators plus missing joins minus high heavy indicators. On all other sites this quantity is nonnegative by square-freeness. If there are \(p\) joins, the sum equals \(3+64-p-23\), so \(p\le40\). A 296-edge seven-cube attains 40. This excludes the overlap of three. Only four and five remain. The interface bound is \id{Overlap69.bound}. The scan and equality graph are \id{Marked69.scanned} and \id{Marked69.sharp}. Together with \id{ShoreLower69.floor}, these supply the local steps of Theorem 2.
+
+\newpage
+\section{How many directions can have a twelve-hole side?}
+
+\begin{theorem}
+In profile A, at most three light directions have a side with twelve heavy holes. Thus at least four light directions have between 13 and 27 heavy holes on each side.
+\end{theorem}
+
+Assume four light coordinates have such sides and orient the chosen sides as one. This independently changes the names of zero and one in those coordinates. Project the 40 holes onto these four bits. Each of the 16 patterns contains at most eight holes since there are three unused address bits. All one-bit selected margins have size twelve. Each two-bit selected margin has size four or five by Theorem 2.
+
+First take any three of the four coordinates. Write \(u,v,w\) for the three selected pair intersections, and \(t\) for the number of holes on all three selected sides. In binary order, with the first coordinate the low bit, the counts in the eight cells are
+\[
+\begin{array}{c|cccc}
+\text{pattern} & 000&001&010&011\\ \hline
+\text{holes} &4+u+v+w-t&12-u-v+t&12-u-w+t&u-t\\[2pt]
+\text{pattern} &100&101&110&111\\ \hline
+\text{holes} &12-v-w+t&v-t&w-t&t
+\end{array}
+\]
+In a cell with \(n\) holes the four ordinary coordinates contribute at most
+\[
+D(n)=\min\{32+4n,\ 40+n-(n\bmod2),\ 48\}.
+\]
+The first bound counts doubled slots. The second applies the five-cube ceiling of 56, reduced to 55 when the vertical count \(16-n\) is odd because every extremal five-cube has even columns. The last uses the four-cube ceiling of 24 in both layers. The eight prices must sum to at least \(4\cdot85=340\). Taking \(0\le t\le\min(u,v,w)\), and requiring all counts to be at most 16, leaves the following possibilities up to reordering.
+\[
+\begin{array}{c|cccc}
+(u,v,w)&(4,4,4)&(4,4,5)&(4,5,5)&(5,5,5)\\ \hline
+t&0,1,2&1,2,3&2,3&3
+\end{array}
+\]
+The all-zero cell always has at least 14 holes.
+
+Return to four coordinates. Let \(z\le8\) be the number of all-zero holes and \(a_i\) the count for the pattern with only bit \(i\) set. Omitting bit \(i\) gives \(z+a_i\ge14\). Thus \(z+\sum_i a_i\ge56-3z\ge32\). At most eight holes are left in the other eleven cells. Now there are just three ordinary axes. In a four-dimensional cell their count is bounded by \(18\) from two three-cubes and by \(12+3n\) from doubled slots. Their total is at most
+\[
+5\cdot18+11\cdot12+3\cdot8=246 < 3\cdot85 .
+\]
+This contradiction proves the bound. \id{FourCuts69.noFour} formalizes this calculation on arbitrary \(16\times8\) Boolean hole positions, with the margin and projected capacity inequalities as inputs. The four- and five-cube facts and preceding pair theorem supply those inputs.
+
+\newpage
+\section{Excluding three simultaneous twelve-hole directions}
+
+\begin{theorem}
+No compatible assignment exists for any of the 109 surviving three-axis count tables. Together with the finite reduction below, this rules out three distinct twelve-hole light directions in A. At least five of the seven light directions have 13 to 27 holes on each side.
+\end{theorem}
+
+Use the nine triple count types in the preceding section. A table gives the eight hole counts, the ordinary edge totals on the four unused axes in each cell, and twelve counts of joins between neighboring cells. Each of the three joining directions has total 85. The six-cube capacities constrain adjacent cells together. Whenever a six-cube has 131 or 132 edges, its marked projections must occur in the census. In particular, on each opposite seven-face the two horizontal sheets have 263 or 264 edges together. A near total of 248 is impossible with another twelve-hole face, by the independent classification in the next section. The four--eight exclusion below rules out a 38-edge joining column at a four-hole intersection.
+
+These integer tests leave 420 count tables. In each cell the parity of each of its four ordinary columns gives a four-bit word. Propagating feasible pairs of words across adjacent maximal cells and requiring the XOR of all eight words to be \(1111\) leaves 123 tables. Mark the two other selected axes in every surviving physical near-shore record of total 247, allowing every sign and axis order. Requiring the resulting hole and quota signatures leaves 109 tables. Two independent implementations reproduce the tables, signed predictions and survivor IDs.
+
+Of these tables, 106 require at least one shore of total 247. Each of the 32 requests specifies four hole counts, two column counts and eight regional edge totals. The physical charts also specify the counts on the other four axes. Normalization leaves 120 instances. Their complete square and quota CNFs have independently checked LRAT refutations, \id{Holes68.Three247.noAssignment}.
+
+The remaining IDs 114, 256 and 384 have only 246-edge near totals. In each, cells 0 through 3 jointly have 264 ordinary edges, forcing both heavy layers to be extremal six-cubes. Cells 2 and 3 have 11 and 14 heavy edges, 44 and 40 ordinary edges, and 23 joins. Together they form another extremal six-cube. Fixing a heavy bit gives a five-cube \(F\). Record its two ordinary totals, its joins and the oriented statistic
+\[
+       \sum_{xy\in E(F),\, x\in 3,\, y\in 2} d_F(x)^2 d_F(y).
+\]
+In order from cell 3 to 2, the two signatures are \((20,22,11,441)\) and \((20,22,12,463)\). Across all 14,640 marked views of the 132-edge census these require at least 13 and 12 joins from cell 1 to 3. All three tables allow just 23. The Lean obstruction is \id{Moment69.excludes}.
+
+\id{Triple69.noCompatibleRow} computes the required signatures from the actual 109 tables and combines the two refutations. Its premises on a compatible assignment identify the selected physical formulas and shared marked sections. The reduction to the 109 tables, graph-to-CNF translation and census completeness use the paper argument and independently replayed native code. The 120 Lean proofs refute the signed formulas.
+
+\newpage
+\section{Classification at 248 ordinary edges}
+For an arbitrary seven-cube with a designated column of 52 and 248 other edges, write \(H\subset Q_6\) for its twelve missing vertical positions. Every ordinary direction has at most 44 edges. Cutting along a least ordinary coordinate, the five other columns have at most \(208\) by \(C(k)+C(12-k)\). The least column is 40 or 41. Sorting the six ordinary counts leaves 13 possibilities.
+
+We normalize one smaller half-mask by an isometry of \(Q_5\) and retain all relative placements of the other half. Projected capacities on every subset of one through four ordinary axes are necessary for any actual graph. Two implementations produce the same 7,868 ordered mask and quota records. Translations and coordinate permutations acting simultaneously on the mask and directions give 597 representative records. Each transformation extends over both horizontal sheets. The physical formulas admit arbitrary ordinary edges in both sheets and enforce every square, including those meeting vertical edges. Of the 597 records, 592 have independently replayed DRAT refutations. Five survive. Adding an existential even-square selector refutes all five enlarged instances.
+\[
+\begin{array}{ccc}
+\toprule
+\text{near ordinary counts} & \text{required far ordinary counts (sorted)}
+   &\text{near classes}\\
+\midrule
+40,40,40,40,44,44&41,41,45,45,45,45&18\\
+40,40,40,42,42,44&41,43,43,45,45,45&40\\
+40,40,42,42,42,42&43,43,43,43,45,45&16\\
+\bottomrule
+\end{array}
+\]
+Odd edge signs are vertex switchings of a reference signing, since the square boundaries span the cycle space. Enumeration of signs and the physical quotas yields 1,280 edge words in the five fixed charts. A second encoding forces the graph outside those lists using a binary decision diagram. All five such formulas have independent DRAT refutations. Taking the stabilizers of both the marked mask and its quota vector gives 74 isometry classes, or 5,529,600 labelled graphs for a fixed heavy coordinate. The heavy coordinate is unique. Lean checks every representative and its odd squares in \id{Atlas69.physical}. Completeness of the list and the isometry count use the accompanying native enumerations.
+
+\begin{theorem}
+Every listed representative splits its twelve holes six and six along each of its six ordinary coordinates. Its two heavy layers have 124 ordinary edges each. Its holes have exactly one nonzero translation period, of weight five or six.
+\end{theorem}
+Direct evaluation on the representative endpoints proves the assertions (\id{Balance69.balanced}, \id{Balance69.sheets} and \id{Balance69.uniquePeriod}). For the corresponding A extension, the other six directions therefore have 13 to 27 holes on either side. A near ordinary column of 44 improves this to 15 through 25. Indeed, if its near column is \(q\), the far shore has \(177+q\) edges along the other five axes. One far quadrant of at most six holes would give at most \(104+112=216\), whereas \(q\ge40\). At \(q=44\) even eight holes give at most \(108+112=220\). Add the six near holes and apply the argument for either side. The numerical implication is \id{Balance69.otherCuts}.
+
+\newpage
+\section{The four--eight exclusion in profile A}
+In the \(246+264\) case suppose an ordinary direction on the twelve-hole near shore has size 38. The other five have 208 edges. A cut along that direction with \(k\le6\) holes in its smaller half requires \(C(k)+C(12-k)\ge208\), leaving \(k=4,5,6\). We exclude \(k=4\).
+
+The four-hole prism saturates all 20 slots incident to a hole and uses each other slot once. All five ordinary columns have 20 edges. Its normalized realizations give 209 classes. The eight-hole prism has 108 ordinary and 24 heavy edges, hence belongs to the full 132-edge six-cube catalogue. We develop all placements relative to the first prism, including exchange of heavy layers. In their common graph on 64 sites we need an independent set of size 38. The graph is bipartite, so this is equivalent to a matching of size at most 26. All passing pairs have matching number 26. Enumerating the two possible endpoint choices per matched edge with propagation yields 3,648 distinct normalized near graphs. Of these, 416 contain two-edge squares. All their 298 edges and all 672 squares were read back directly.
+
+The far side must consist of two 132-edge horizontal sheets. Write the near sheets as \(P,Q\), the far sheets as \(F,G\). Let \(X,Y\) be the two sets of joining positions and \(Z\) the set of far heavy edges. Given square-free sheets and a square-free near shore, the remaining square tests are exactly
+\[
+ X\text{ independent in }P\cap F,\quad
+ Y\text{ independent in }Q\cap G,\quad
+ Z\text{ independent in }F\cap G,\quad X\cap Y\cap Z\subseteq H.
+\]
+This equivalence is \id{Join69.squareFree\_iff\_three}. The required sizes are \(|X|+|Y|=85\) and \(|Z|=36\). Every compatible arrangement of both far sheets is included before applying matching tests. These tests leave 13,176 pairs for exact branching. The first cover run finishes all but 117. Two independent searches on precisely those 117 triples of graphs close them all. One branches on which of \(X,Y,Z\) omits a forbidden common vertex, using maximum independent sets as bounds. The other enumerates far covers and uses disjoint edges of the crossing graph. The complete search and its coverage ledger are native evidence. The Lean equivalence identifies its physical meaning. Five--seven and six--six remain possible at this stage.
+
+\section{The middle pair}
+For 247 ordinary near edges, 21 unordered six-column spectra pass the elementary bounds. Nine are impossible, ten have explicit 299-edge near graphs, and existence of a near graph remains undetermined for two spectra,
+\[
+(40,40,41,41,42,43),\qquad (40,41,41,41,42,42).
+\]
+One of the nine exclusions is \((41,41,41,41,41,42)\). Consequently, any square-free seven-cube with one direction of size at least 52 and each remaining direction of size at least 41 has exactly 41 in each of those six directions. Otherwise thinning the columns separately gives the excluded spectrum. For this spectrum a native projection reduces the problem to 87 physical masks. An independent axis-major encoding supplies a signed LRAT check and the physical semantic theorem \id{Holes68.Tight69.noPhysicalBoard} for every one of the 87 masks. Universal coverage by those masks is a separate enumerated step.
+
+\newpage
+\section{Reproduction and scope}
+The release contains the original endpoint lists, both certificate encodings, the compressed proofs, pinned Lean and Python inputs, and commands for a clean build. The manifest records which statements are checked by the kernel, which use native Boolean reduction in Lean, and which rely on an external census. Lean's printed axioms for the physical 87-case refutation are \id{propext}, \id{Classical.choice}, \id{Lean.ofReduceBool}, and \id{Quot.sound}. The same four axioms occur in \id{Paper69.twoTwelves} and \id{Triple69.noCompatibleRow}. The axioms for \id{Atlas69.physical} consist of \id{propext}. Neither output includes a placeholder axiom.
+
+A direct eight-cube search fixed each of the 74 near classes in turn. Its opposite 448 edges and all 128 crossing positions were free subject to A and the physical squares. All 74 runs ended at the solver budget. An additional full A model enforces the four-section capacity on each of the 21 pairs of light axes. Its 16,496 variables and 81,462 clauses project onto the original 1,024 edges. Adding the 84 three-hole lower bounds and 84 forbidden overlap boxes gives 81,630 clauses. Both solvers returned unknown on each version with a request of 50,000 conflicts per run. Fixing the two residual intersection sizes 4 and 5 in separate formulas likewise gave four unknown returns at 45,000 requested conflicts each. Neither experiment supplies a refutation of A.
+
+The prior 3,521-type ledger has also been replayed. Its previous A exclusion requires 53 even squares, minimum directional defect nine, a \(16+28\) split, parameters \((9,2)\) and distance two. It uses a mixture of Lean and native certificates \cite{phase58}. Bounds on a single restricted chart do not determine either of the other direction profiles or the graphs with a direction of size at most 84.
+
+The first 74-class physical decision sweep used 26.214 CPU seconds and the independent membership refutations used 31.697. Eight shards of the four--eight computation used 156.269 single-core seconds and the terminal checks used a further 11.861 and 0.716 seconds. The complete independent physical Lean run for the 87 charts used 49.570 CPU seconds and peaked at 701,092 KiB. The release gives separate discovery and replay receipts, including redundant runs. The 682-edge witness is due to earlier work \cite{min}. We cite the upper bound 683 of Zhou and coauthors \cite{zhou}. Our prior independent replay covers the matrix, rational query, four-cube maximum and 27 auxiliary formulas. A Lean proof of the entire published 683 upper bound is still outstanding. No 683-edge witness has resulted from these searches.
+
+\begin{thebibliography}{9}
+\bibitem{zhou} Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li, \emph{The Extremal Number \(\mathrm{ex}(Q_7,C_4)\) and Further Bounds for \(C_4\)-Free Hypercube Subgraphs}, \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}, 2026.
+\bibitem{min} M. Minamoto, \href{https://github.com/minamominamoto/c4free-hypercube/tree/918025df85b509c4311675e0d1ba65f26f23d98d}{Hypercube constructions and 682-edge certificate}, 2026.
+\bibitem{phase68} yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-facet53-v1/jsp-000102/phase68}{Sharp 52- and 53-edge coordinate sections of the seven-cube}, data and software, 2026.
+\bibitem{phase58} yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-facet53-v1/jsp-000102/phase58}{Specified distance-two syndromes in profile A}, data and software, 2026.
+\end{thebibliography}
+\end{document}

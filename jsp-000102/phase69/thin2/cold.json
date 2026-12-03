@@ -1,0 +1,25 @@
+{
+ "checked": {
+  "Thin69": {
+   "sha256": "fbe863d62ff0e3b8a7d6b49cc20028e16ec320f742998cd03759480ebf1e83a2",
+   "axioms": [
+    "'Thin69.matching13' depends on axioms: [propext, Quot.sound]",
+    "'Thin69.diagonal_impossible' depends on axioms: [propext, Quot.sound]",
+    "'Thin69.adjacent_requires_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Thin69.any_hit_impossible' depends on axioms: [propext, Quot.sound]"
+   ]
+  },
+  "ThinData69": {
+   "sha256": "ba5f9d15f9e9be6fe9eeddb2e0bc473710020538aa92e7e55d30000c2bd19e55",
+   "axioms": [
+    "'ThinData69.all_ready' does not depend on any axioms",
+    "'ThinData69.all_terminals' depends on axioms: [propext, Quot.sound]"
+   ]
+  }
+ },
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "wall_seconds": {
+  "Thin69": 1.817,
+  "ThinData69": 15.448
+ }
+}

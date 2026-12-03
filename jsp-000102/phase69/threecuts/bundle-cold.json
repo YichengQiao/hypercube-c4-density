@@ -1,0 +1,94 @@
+{
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "sha256": "0695ceebd622bd82425ea4fb1804be48259dce1af6a70aa5274522f555f1870d",
+ "zip_bytes": 3410862,
+ "cpu_s": 36.984,
+ "wall_s": 48.534,
+ "peak_kib": 608692,
+ "modules": {
+  "Check68": {
+   "cpu_s": 1.4844,
+   "wall_s": 1.5537,
+   "peak_KiB": 574132,
+   "output": ""
+  },
+  "Three247Batch0": {
+   "cpu_s": 1.5625,
+   "wall_s": 2.7022,
+   "peak_KiB": 573300,
+   "output": ""
+  },
+  "Three247Batch1": {
+   "cpu_s": 1.6406,
+   "wall_s": 2.862,
+   "peak_KiB": 572660,
+   "output": ""
+  },
+  "Three247Batch2": {
+   "cpu_s": 1.9375,
+   "wall_s": 2.7875,
+   "peak_KiB": 572404,
+   "output": ""
+  },
+  "Three247Batch3": {
+   "cpu_s": 2.1406,
+   "wall_s": 3.0716,
+   "peak_KiB": 573032,
+   "output": ""
+  },
+  "Three247Batch4": {
+   "cpu_s": 2.0781,
+   "wall_s": 3.0519,
+   "peak_KiB": 575424,
+   "output": ""
+  },
+  "Three247Batch5": {
+   "cpu_s": 1.9531,
+   "wall_s": 3.0774,
+   "peak_KiB": 575344,
+   "output": ""
+  },
+  "Three247Batch6": {
+   "cpu_s": 2.1094,
+   "wall_s": 3.4146,
+   "peak_KiB": 573492,
+   "output": ""
+  },
+  "Three247Batch7": {
+   "cpu_s": 2.1875,
+   "wall_s": 3.3681,
+   "peak_KiB": 573356,
+   "output": ""
+  },
+  "Three247Batch8": {
+   "cpu_s": 1.7812,
+   "wall_s": 2.8737,
+   "peak_KiB": 572640,
+   "output": ""
+  },
+  "Three247Batch9": {
+   "cpu_s": 1.7656,
+   "wall_s": 2.8578,
+   "peak_KiB": 572352,
+   "output": ""
+  },
+  "Three247": {
+   "cpu_s": 1.8594,
+   "wall_s": 1.9871,
+   "peak_KiB": 587592,
+   "output": "'Holes68.Three247.count' depends on axioms: [propext, Quot.sound]\n'Holes68.Three247.noAssignment' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+  },
+  "Moment69": {
+   "cpu_s": 11.8438,
+   "wall_s": 12.1764,
+   "peak_KiB": 281464,
+   "output": "'Moment69.excludes' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'Moment69.anchored' depends on axioms: [propext, Lean.ofReduceBool]\n'Moment69.completion' depends on axioms: [propext, Lean.ofReduceBool]\n'Moment69.interface' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+  },
+  "Triple69": {
+   "cpu_s": 2.6406,
+   "wall_s": 2.7498,
+   "peak_KiB": 608692,
+   "output": "'Triple69.manifest' depends on axioms: [propext, Lean.ofReduceBool]\n'Triple69.noCompatibleRow' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+  }
+ }
+}

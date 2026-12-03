@@ -1,0 +1,11 @@
+{
+ "checked": {
+  "rows": 7868,
+  "rows_sha": "48c205dcf5d340462f454ef293ad3250b754d37fb776ea1eca4fdfd1aac08a63",
+  "src_sha": "a40150854958b363b03dd6882c1a5cebc1300ccca99e2e26787dccafd5771578"
+ },
+ "usage": {
+  "cpu": 2.207,
+  "wall": 3.074
+ }
+}

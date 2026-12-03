@@ -1,0 +1,107 @@
+{
+ "checked": {
+  "source_sha256": "def1d2f039be2c4856d1c76175e4583e60a48e7311364971ddd0a87958250a78",
+  "degree_two_distribution": [
+   [
+    0,
+    32
+   ],
+   [
+    1,
+    34
+   ],
+   [
+    2,
+    12
+   ]
+  ],
+  "labelled_maxima": 10160,
+  "cases": [
+   {
+    "word": "0x16bdbde97ef7e76ebd6b",
+    "holes": [
+     8,
+     15
+    ],
+    "candidates": 14,
+    "matching": [
+     [
+      14,
+      5
+     ],
+     [
+      15,
+      9
+     ]
+    ],
+    "rem": []
+   },
+   {
+    "word": "0x17aebdfb7ee5e779bd6b",
+    "holes": [
+     4,
+     15
+    ],
+    "candidates": 14,
+    "matching": [
+     [
+      14,
+      8
+     ],
+     [
+      15,
+      6
+     ]
+    ],
+    "rem": []
+   },
+   {
+    "word": "0x3ddb9ee7e6db79e7977e",
+    "holes": [
+     22,
+     29
+    ],
+    "candidates": 84,
+    "matching": [
+     [
+      13,
+      9
+     ],
+     [
+      14,
+      13
+     ],
+     [
+      15,
+      62
+     ]
+    ],
+    "rem": []
+   },
+   {
+    "word": "0x6bbd7e97977e9ee7db6d",
+    "holes": [
+     15,
+     26
+    ],
+    "candidates": 84,
+    "matching": [
+     [
+      13,
+      17
+     ],
+     [
+      14,
+      12
+     ],
+     [
+      15,
+      55
+     ]
+    ],
+    "rem": []
+   }
+  ]
+ },
+ "cpu_seconds": 0.106
+}

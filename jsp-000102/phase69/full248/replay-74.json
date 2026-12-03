@@ -1,0 +1,2912 @@
+{
+ "checked": {
+  "pysat": "1.9.dev25",
+  "solver": "CaDiCaL 1.9.5",
+  "requested_conflicts": 3000,
+  "controls": [
+   [
+    true,
+    0
+   ],
+   [
+    false,
+    3
+   ]
+  ],
+  "rows": [
+   {
+    "id": 0,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x655a9965696ffff6aa7ff5db46f9eb794f9b9ba9fb6fbb5ea5b76e9aa7679759775edada959bffd96a67cffc6ad976f6",
+    "orbit_in_chart": 8,
+    "edge_sha256": "2d0b3c92dc349e8919c7fbfa9e6ccee4a0c2f587121046eca2785e7d14015801",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "e0c4ac04ae5ca268ff4afd0358479b05d6e5c133257c15ea09d97ed5867b9373",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 142,
+     "conflicts": 3000,
+     "decisions": 17246,
+     "propagations": 792415
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 1,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x655a9965696ffff6aa7ff5db46f9eb79b39797a9fb6fbb5ea5b76e9a5b6b9b59775edada959bffd96a67cff395e6b6f9",
+    "orbit_in_chart": 16,
+    "edge_sha256": "512aaeeef41d2df56f9d3b37dd460108d6a0b7005b127b1b30a9ddfac341db0a",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "7295c7e17968dff608c6a52be2d95a5c50c7fb2d862bff66fdf706240511196a",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 135,
+     "conflicts": 3000,
+     "decisions": 22396,
+     "propagations": 1326638
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 2,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x655a9965696ffff6aa7ff5dbb9f9eb864f9b9b59fb6fbb5e5ab76e65a76797a9775edad96a67cfda959bfffc65dab9f9",
+    "orbit_in_chart": 16,
+    "edge_sha256": "c1b477029b9d2d8745800b95820b90a6d7eb7423f0068ceecc2af7ab9c7a15df",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "e19f0c15d653390623f8dc6bcf5236c026a7f258ce82868f33b9441c0e66eab2",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 101,
+     "conflicts": 3002,
+     "decisions": 18234,
+     "propagations": 1250300
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 3,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x655a9965696ffff6aa7ff5dbb9f9eb86b3979759fb6fbb5e5ab76e655b6b9ba9775edad96a67cfda959bfff39ae579f6",
+    "orbit_in_chart": 8,
+    "edge_sha256": "aec0118167739e9c128d3320797e84153cd583dfa8793cd95b3a89ab73efe9b7",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "c79a08957cd5090a07231faadaadff3e1cef1cd370d3997ec2f9222480c122f2",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 128,
+     "conflicts": 3001,
+     "decisions": 17495,
+     "propagations": 848321
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 4,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x655aa665566ffff9aa7ff5db79f9eb464f9b9ba6fb6fbb5e9ab76ea5a7679756775edad96a67cfda959bfffc65dab6f9",
+    "orbit_in_chart": 8,
+    "edge_sha256": "f07dece594540049383e9038eacce56a337c66f60ca9f56498d2861a01eb8d70",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "03429db85d20a95331f91ff89797a3d10d38032722cb578a88e463867aa1c5b4",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 130,
+     "conflicts": 3002,
+     "decisions": 19534,
+     "propagations": 1056197
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 5,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x655aa665566ffff9aa7ff5db79f9eb46b39797a6fb6fbb5e9ab76ea55b6b9b56775edad96a67cfda959bfff39ae576f6",
+    "orbit_in_chart": 16,
+    "edge_sha256": "b1038d484550375a7abb1755cf1d3a9e7b91e289ccff546c983e9ae9213f09d1",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "3cebbd7bf3972f8ecf349aebcd4999f15cbae9d779e18ce170fa44504be23c04",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 118,
+     "conflicts": 3000,
+     "decisions": 20786,
+     "propagations": 1184811
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 6,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x655aa665566ffff9aa7ff5db86f9ebb94f9b9b56fb6fbb5e65b76e5aa76797a6775edada959bffd96a67cffc6ad979f6",
+    "orbit_in_chart": 16,
+    "edge_sha256": "91ebdca288a9dd8442dd1859efd51aa1a92c679db08bbf60d283c6e94b3672ab",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "ce39378b686fa4c815b8225b6e5ef1a1c140bc7fb32e13aa237b2616c1cf136b",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 113,
+     "conflicts": 3001,
+     "decisions": 21319,
+     "propagations": 1311553
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 7,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x655aa665566ffff9aa7ff5db86f9ebb9b3979756fb6fbb5e65b76e5a5b6b9ba6775edada959bffd96a67cff395e6b9f9",
+    "orbit_in_chart": 8,
+    "edge_sha256": "1a6e6e51c1bcc4c9c5cd6553f99e07cdda3c4a1de3cc3a1367d207a9ddd05637",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "3192856c0aaf5b14345c1a017f6c50493da3c76effdd37fa30b582c0e3cdc824",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 148,
+     "conflicts": 3002,
+     "decisions": 18956,
+     "propagations": 1121370
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 8,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x659659a9a99ffff666bffae749f6d7768f6767a9fb6f7b5ea5776e9a5b6b9b59b75edae59a97ffe6656bcffc95e6b6f9",
+    "orbit_in_chart": 8,
+    "edge_sha256": "f8321016fbecc4b42a740fb4e69f6528ea68382bb932f2a0eae07e583344bce6",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "52e4c496a913e85f0b6273f4b612738846a5f71ae9055cb8fc64a15bb02a6709",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 138,
+     "conflicts": 3001,
+     "decisions": 17630,
+     "propagations": 817365
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 9,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x659659a9a99ffff666bffae7b6f6d789736b6b59fb6f7b5e5a776e65a76797a9b75edae6656bcfe59a97fff365dab9f9",
+    "orbit_in_chart": 8,
+    "edge_sha256": "0dda93b2e0a90e1e007703ae8528d9682aabb6066a17ece4a8883222f90d9bf9",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "98782210a21df249280d60d8ffb73fd17aa0f0d3adba2c6de42a6b55fb987c6e",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 134,
+     "conflicts": 3001,
+     "decisions": 20972,
+     "propagations": 1211260
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 10,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x659666a9969ffff966bffae776f6d7498f6767a6fb6f7b5e9a776ea55b6b9b56b75edae6656bcfe59a97fffc9ae576f6",
+    "orbit_in_chart": 8,
+    "edge_sha256": "8d2f0ef37288ab2679a432ea56946f2f0581a557ee8fb07116d08ac8396ecfca",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "aa3885b5ebfc49cd5c374712b578183e01d2de282fcef0af93649dd043c57bdb",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 129,
+     "conflicts": 3001,
+     "decisions": 19661,
+     "propagations": 921466
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 11,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x659666a9969ffff966bffae789f6d7b6736b6b56fb6f7b5e65776e5aa76797a6b75edae59a97ffe6656bcff36ad979f6",
+    "orbit_in_chart": 8,
+    "edge_sha256": "d4fb158aae1b63b2b362c140142e93b48a2ba2c0bc81dac5821564151f719284",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "09f63add0cc8048cb13f2d78a677b0739e088aa7f6f821bf82e8e5cedb1b716d",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 123,
+     "conflicts": 3001,
+     "decisions": 19015,
+     "propagations": 1103400
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 12,
+    "chart": 14,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61b35bfd357aee9676de9ea6a97cfeee9b9a9d58695dad7fff29f7db6fcf16dadb6fe5e9db96f7a5d6d9a",
+    "orbit_in_chart": 16,
+    "edge_sha256": "b7b01a71c4ab608b3e284ac2e304047c0cdefc4abe98e6829155a81899fbd645",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "f4cd6c033764df0eb3aa02d5bdffb54362f8ccab76edd0b9a32d7b29c6b7d3e3",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 119,
+     "conflicts": 3001,
+     "decisions": 18439,
+     "propagations": 717475
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 13,
+    "chart": 14,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61b35bfd3a76de997aee9d66a97cfeee9496ad57656daebfff29f7db6fcfe9e5db9f1ad6db69f759e9d9a",
+    "orbit_in_chart": 32,
+    "edge_sha256": "d8e4aadeb5e6d4ebb6a3f8b8e3cac1a0e01f20f305bb0b85437400428db7e8a1",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "34534c3a036e1c8c68784cf7f7fea39a46f696d8f34c9b8c5982ca358975551a",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 125,
+     "conflicts": 3002,
+     "decisions": 18655,
+     "propagations": 1108921
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 14,
+    "chart": 14,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61b35bfec57aed9676dd9ea6a97cfeed6b9a9e58695ead7fff29f7db6f3f16dae79fe5e9e766f7a5d6d6a",
+    "orbit_in_chart": 32,
+    "edge_sha256": "b8edccd801a290b396530480a95f2384e31bd1b063fd8fae4bccbd1a25c0da87",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "effe2c7d85b3bd27ced97ca0df677c25eb6a731fbd7fbf24a8c92e81ecaeed4b",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 145,
+     "conflicts": 3001,
+     "decisions": 17756,
+     "propagations": 845008
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 15,
+    "chart": 14,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61bcabfd3a76de997aee9d5956b3feee9496ad57656daebfff19f7db6fcfe9e5db9f1ad6db69fb5ae9e65",
+    "orbit_in_chart": 16,
+    "edge_sha256": "65aaad8b8d11c5c23da8e0e14ae1e3e53dfa2e5cdcbcc7dead82aa10eec0cacd",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "5f728199f72f4cc4898457098ca95ee3442aedebae41750df244f990554fd879",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 160,
+     "conflicts": 3000,
+     "decisions": 19428,
+     "propagations": 939840
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 16,
+    "chart": 14,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61bcabfec57aed9676dd9e9956b3feed6b9a9e58695ead7fff19f7db6f3f16dae79fe5e9e766fba6d6e95",
+    "orbit_in_chart": 16,
+    "edge_sha256": "0a56881ea4caae6e0b2ac09c544e928540b24c3135a21239d45dd597c7e10efb",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "70047bb02260d893f19e84ffa250e1f536ac0d8e37b0928e418b00f3ad3ed163",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 123,
+     "conflicts": 3002,
+     "decisions": 18029,
+     "propagations": 861969
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 17,
+    "chart": 14,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff9e4c5bfd357aee9676de9ea966b3feee9b656da896ad5d7f3fe6f7db6fcf1ad6db6fe9e5db96f759e9d6a",
+    "orbit_in_chart": 16,
+    "edge_sha256": "6798fe891e6ca53256155308e96c732e7b095e5a81cba4b6c81f9c4d77f50d2a",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "5c6160702bed08513eba25440dfbe376a5c9e88809d9596ecc3a841d07dde067",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 138,
+     "conflicts": 3000,
+     "decisions": 20127,
+     "propagations": 1185428
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 18,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655a9965696ffff6fb6fbb5e5ab76e655b6b9ba9aa7ff5dbb9f9eb79b3979769dd767a7969a7cf7a965b3ff36ad976f6",
+    "orbit_in_chart": 16,
+    "edge_sha256": "c749108429e8d812c6bd8c615c09ab0c56bd3e0d8cd781e2433f9462d01e9fe2",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "091e871f7469c2769e1c9f5e4805ade72ed21bda8d71166dc83c37eb4485c075",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 113,
+     "conflicts": 3002,
+     "decisions": 16457,
+     "propagations": 1094357
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 19,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655a9965696ffff6fb6fbb5e5ab76e65a76797a9aa7ff5dbb9f9eb794f9b9b69dd767a7969a7cf7a965b3ffc95e6b6f9",
+    "orbit_in_chart": 16,
+    "edge_sha256": "afec4e6a200851ed85132cbb4475579dbaa4bc39735bfb3b2fb70fcc6d1a2db6",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "cae476d3a4fc0e5ffc3aa3c224ee43ea40b3e7bfd33787c7a74c7df50fb60b05",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 87,
+     "conflicts": 3003,
+     "decisions": 13559,
+     "propagations": 821362
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 20,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655a9965696ffff6fb6fbb5e5ab76e9a5b6b9b99aa7ff5dbb9f9eb79b3979769dd76857969a7ff7969a7fff369d9b6c6",
+    "orbit_in_chart": 16,
+    "edge_sha256": "41ee4b02374d9d33fcedfa2d14665a569c0800079aeca53342e398101a8a981e",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "329a15a00c8d024e0415ffc5bb42aff787bb105230cead3457edc0c1c6f8a7fc",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 162,
+     "conflicts": 3000,
+     "decisions": 17393,
+     "propagations": 887269
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 21,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655a9965696ffff6fb6fbb5e5ab76e9aa7679799aa7ff5dbb9f9eb794f9b9b69dd76857969a7ff7969a7fffc96e676c9",
+    "orbit_in_chart": 16,
+    "edge_sha256": "b5a9d04654e66b3aaaba6269711c4380119d838fac50ba4bcb93e790f481b14c",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "3d45aea004a42a59fb23460d0932e25fcaf1e9596bc4f3cc59b8cb725acb65cc",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 140,
+     "conflicts": 3000,
+     "decisions": 19067,
+     "propagations": 1212026
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 22,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655a9965696ffff6fb6fbb5ea5b76e9a5b6b9b59aa7ff5db46f9eb79b39797a9dd767a869a57ff7969a7cfff65dab9f9",
+    "orbit_in_chart": 16,
+    "edge_sha256": "007bde659ff0a349442fca9ac3825d65144b1122ef2404a087294b07eae36f6b",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "2d821cb7060f3d786cd074fefe8a69674e77676e57e39c20b11198f528fe00c3",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 132,
+     "conflicts": 3001,
+     "decisions": 17724,
+     "propagations": 1022759
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 23,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655a99a9a95ffff6fb6fbb5e5a776e65a76797a966bfc5dbb9f6d789bfa7a759ed767a7969a7cfb65a97ffcf95e6b6f9",
+    "orbit_in_chart": 16,
+    "edge_sha256": "109850c80c3d78035de51362d67119e76a940a20d9b91912acf7d309f89bc056",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "58d8c4f4b0b621d05825be222e42c1e1223f9f665a79364b57e85790b3aca972",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 120,
+     "conflicts": 3002,
+     "decisions": 16946,
+     "propagations": 1222829
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 24,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655aa665566ffff9fb6fbb5e65b76e5a5b6b9ba6aa7ff5db86f9ebb9b3979756dd767a869a57ff7969a7cfff65dab6f9",
+    "orbit_in_chart": 16,
+    "edge_sha256": "7461580ff5e203e407c6d8f2cdd635ac840b2ff96998252a9551520fe8ae9964",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "f7e996b37db1dae5ffa9873a188fa3b4a3db4b3310f6d4a8f9b7b510dd71a580",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 129,
+     "conflicts": 3000,
+     "decisions": 16832,
+     "propagations": 1042554
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 25,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655aa665566ffff9fb6fbb5e9ab76e5a5b6b9b66aa7ff5db79f9ebb9b3979796dd76857969a7ff7969a7fff369d9b9c6",
+    "orbit_in_chart": 16,
+    "edge_sha256": "150b05a9892f3d27f985545d84a77c660bc0b5b5309f4910d5de595bd90a80b6",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "347cb1874ae61e7067fff6e9d9020c6f2ae0ad0f399823938ab57288517b8c26",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 154,
+     "conflicts": 3003,
+     "decisions": 19338,
+     "propagations": 1164210
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 26,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655aa665566ffff9fb6fbb5e9ab76e5aa7679766aa7ff5db79f9ebb94f9b9b96dd76857969a7ff7969a7fffc96e679c9",
+    "orbit_in_chart": 8,
+    "edge_sha256": "74d367c336bdd43f247da3065c1101277b8ddaeccee12ec8913e10d3c847f9a0",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "31b7c75e6c4b9f5de01a697adc22308a68c9280b5093100d9a285a8adc6fa863",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 134,
+     "conflicts": 3000,
+     "decisions": 18703,
+     "propagations": 997060
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 27,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655aa665566ffff9fb6fbb5e9ab76ea55b6b9b56aa7ff5db79f9eb46b39797a6dd767a8565abcf7a965bffff6ad979f6",
+    "orbit_in_chart": 8,
+    "edge_sha256": "8d2d72294f677b7c8e006ca27b9070c9d1901209dd59cbf3dfcc40c6934a5a27",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "fa1ce7719f328ff512ba28f991bc52f1b3d56da7c8fc4e52422b11025137af98",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 114,
+     "conflicts": 3002,
+     "decisions": 16816,
+     "propagations": 1176374
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 28,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655aa665566ffff9fb6fbb5e9ab76ea55b6b9b56aa7ff5db79f9ebb9b3979796dd767a7969a7cf7a965b3ff36ad979f6",
+    "orbit_in_chart": 8,
+    "edge_sha256": "1e0ac2c0360a7cccccf5336536293c387f33dc4fa12e1f8ddb907093fbf2bea8",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "d7e9d6ec24bc739d619c48ce526f361487adfa23357edea8415a85c9ad7a1f8c",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 159,
+     "conflicts": 3000,
+     "decisions": 23199,
+     "propagations": 1371510
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 29,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x655aa6a9965ffff9fb6fbb5e65776e5aa76797a666bfc5db86f6d7b6bfa7a756ed767a7a965bffb5a56bcfcf9ae576f6",
+    "orbit_in_chart": 8,
+    "edge_sha256": "c78f7360c0e3fa2c9aa473b61d85150d3be5b84c19fbc779075c2a3ac3a00901",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "8d108bd8e57765e7e25420d7c307773ecc5a3f63eec84ae6b0c447ba228894e9",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 117,
+     "conflicts": 3000,
+     "decisions": 15834,
+     "propagations": 957938
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 30,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x6565565aa69ffff9fb6fb76e5abb5e659b9767a6aa7ff9ebb9f5db79736b6b66dd767a7969a7cf7a965b3ff39ae576f6",
+    "orbit_in_chart": 8,
+    "edge_sha256": "b4039bd040bda84bf6ce0ee060c5a8a450fa10dab403064348996e9a14010356",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "7668a5f43264930719a54e649c849004686c08c160fee86a62686b1debb43a27",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 136,
+     "conflicts": 3001,
+     "decisions": 17383,
+     "propagations": 802602
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 31,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x6565565aa69ffff9fb6fb76e5abb5e659b9767a6aa7ff9ebb9f5db86736b6b56dd767a8565abcf7a965bffff9ae576f6",
+    "orbit_in_chart": 8,
+    "edge_sha256": "dd02bb6ae943f806ebad55bade46813b8a2c4c3ee52879138491c87e94878207",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "3045daf081822fd0ef6f87c3f9646175c23f1e5d047c44206fc349c060f997c7",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 126,
+     "conflicts": 3000,
+     "decisions": 20328,
+     "propagations": 1294923
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 32,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x6565565aa69ffff9fb6fb76e5abb5e9a679b6b96aa7ff9ebb9f5db798f676766dd76857969a7ff7969a7fffc66da76c9",
+    "orbit_in_chart": 8,
+    "edge_sha256": "dee0fe99f47a5aa22a7972ba2d3e8c49d267ba8ba1ce280c84bc8978c7ad7337",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "9a8a4dec593e966b5495203e03c619c52e27214de1aefba9f5c530f463d4f3fc",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 166,
+     "conflicts": 3001,
+     "decisions": 21289,
+     "propagations": 1285790
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 33,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x6565569666affff9fb6fb76ea57b5e9a679b6b5666bfc9eb46fae7767f5b5ba6ed767a7a965bffb5a56bcfcf6ad979f6",
+    "orbit_in_chart": 8,
+    "edge_sha256": "2d1567097ae7e041b542e1daaab884c9cd0061f7b01c78e7549389da20773009",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "e6e75eff56d968172ae2776c1ad11c2df365b533c25737684353d8e315506334",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 156,
+     "conflicts": 3001,
+     "decisions": 20542,
+     "propagations": 1222898
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 34,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x6565695a999ffff6fb6fb76e9abb5e5a679b6b69aa7ff9eb79f5dbb98f676799dd76857969a7ff7969a7fffc66da79c9",
+    "orbit_in_chart": 16,
+    "edge_sha256": "5bec7181d2888e5e816815ede429cd21e5b1f70788b26d12bfa4be846093b63f",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "f628c1c1c720509c823f2cce9c4ed134ae94185240bb73e8c721a86409a84b7c",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 179,
+     "conflicts": 3002,
+     "decisions": 22286,
+     "propagations": 1214337
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 35,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x6565695a999ffff6fb6fb76e9abb5ea59b976759aa7ff9eb79f5db46736b6ba9dd767a8565abcf7a965bffff9ae579f6",
+    "orbit_in_chart": 16,
+    "edge_sha256": "1387849305705b4891acab8197e97e13d90f9bc1f661174e8c9bbb1fc005d88b",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "eee2e401115aa487373743ee6221b9b0265ec344151ef57aa35a1abce7f9cb72",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 147,
+     "conflicts": 3002,
+     "decisions": 18181,
+     "propagations": 1041125
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 36,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x6596666556affff9fb6f7b5e9ab76ea55b6b9b56aa7fcae776f9eb467f5b5ba6dd767ab5a56bcf7a965bffcf6ad979f6",
+    "orbit_in_chart": 16,
+    "edge_sha256": "a3af4c7c5a26144cdbb8cc90e42184ee297b9daafb1b12700a1e1ef1502473e4",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "333e85229fca886b41bd676f83669c83262ebe919b5b5da1a378d79a4a5cb394",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 150,
+     "conflicts": 3000,
+     "decisions": 21693,
+     "propagations": 1414365
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 37,
+    "chart": 55,
+    "holes": "0x7e00018800118",
+    "word": "0x659666a9969ffff9fb6f7b5e9a776e5aa767976666bffae776f6d7b6736b6b96ed7685b5a56bffb5a56bfff396e679c9",
+    "orbit_in_chart": 16,
+    "edge_sha256": "39d1a8283cd7435a2e6324011688367655e1c692c9135d2e0e5779be6692dfca",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "6ea693828a771a270d0a5b4a5d97d6699fffbed997e4de51cd95838355e157f2",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 138,
+     "conflicts": 3001,
+     "decisions": 22222,
+     "propagations": 1386045
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 38,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x565a4fa97ff5d4fabfd35b9ed6676de9ea9668ffeee9ba66e5896ad5d7f3fdaf7db6fcf1ad6e76fe9e5db96f759e9d6a",
+    "orbit_in_chart": 16,
+    "edge_sha256": "ed34c5b340b311d4fe701c6df8fb37a52035f2b5f4647a79d7ca89667d154f4e",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "367ebcbf060b080c08896c51a9b67a4924de813ac3ba61406d718052053638c8",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 164,
+     "conflicts": 3000,
+     "decisions": 20333,
+     "propagations": 1237285
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 39,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x565a4fa97ff5d4fabfd3ab5dd697aee9d69668ffeee94aa5e579a9d5ebf3fdaf7db6fcfe5e9e79f16dadb69f7a5d6d6a",
+    "orbit_in_chart": 16,
+    "edge_sha256": "46117fd753f6db2157e246e76f40c2e5bdb2580ff35269091c69ba83342c2d45",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "7a761574b1383e475987306075cd8f1b6199eedda35fbaa9c2041db2bba4af8d",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 160,
+     "conflicts": 3007,
+     "decisions": 21421,
+     "propagations": 1004644
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 40,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x565a4fa97ff5d4fabfec5b9ee6676dd9ea9668ffeed6ba66d5896ae5d7f3fdaf7db6f3f1ad6db9fe9e5e766f759e9d9a",
+    "orbit_in_chart": 16,
+    "edge_sha256": "726f53759613f39928b18844c4e89a6c0f3667de26c43baff12765d542e95058",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "b55c19f48ca55745db516a89e980bf415fedf0bd61fa1b6c46dc5be16d202709",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 144,
+     "conflicts": 3001,
+     "decisions": 17734,
+     "propagations": 994323
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 41,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x565a4fa97ff5d4fabfecab5de697aed9d69668ffeed64aa5d579a9e5ebf3fdaf7db6f3fe5e9db6f16dae799f7a5d6d9a",
+    "orbit_in_chart": 8,
+    "edge_sha256": "02132b5673ae92af67ac35d7e89c58112167dae8546031cf2596b390efb1341d",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "2f3c377805da69eeb491f92843a08190ba30c0a1c89ed5efed79da245efe10a8",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 69,
+     "conflicts": 3001,
+     "decisions": 13128,
+     "propagations": 733166
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 42,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x565a4fa97ffa2bf5bfd35b9ed6676de9e99568ffeee9b599ea8695dad7fff25f7db6fcf16dae76fe5e9db96fba6d6e65",
+    "orbit_in_chart": 16,
+    "edge_sha256": "d3447f75f9155c8d747dfa727345526a299bdfcec266d2a3bd034eded20bf784",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "87047180d3f10b3ceaa1dea7ff1a8523fb547836a703f6c71026dc2ca0c9eec7",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 87,
+     "conflicts": 3002,
+     "decisions": 15376,
+     "propagations": 801595
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 43,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x565a4fa97ffa2bf5bfd3ab5dd697aee9d59568ffeee9455aea7656daebfff25f7db6fcfe9e5e79f1ad6db69fb5ae9e65",
+    "orbit_in_chart": 8,
+    "edge_sha256": "97dddb87fa0d3089ab4eb03c9ec78900540d80b4413a7aab70451192888a1e4a",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "66d48b7991d5f7bc6afa6858e10f19d13091cd6143f105ee04fc8335951f5ce0",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 144,
+     "conflicts": 3002,
+     "decisions": 19997,
+     "propagations": 1099835
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 44,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x565a4fa97ffa2bf5bfec5b9ee6676dd9e99568ffeed6b599da8695ead7fff25f7db6f3f16dadb9fe5e9e766fba6d6e95",
+    "orbit_in_chart": 16,
+    "edge_sha256": "9a460ca88eba410b2f56d74c6db5dda22c4a6c9060dcde62abc3f034b4495e22",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "6173e18a24054ee1b1bb8f4d28fa541fb9055d5bc2183ef6850abc5f0e1fc88f",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 122,
+     "conflicts": 3002,
+     "decisions": 17960,
+     "propagations": 1184547
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 45,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x565a4fa97ffa2bf5bfecab5de697aed9d59568ffeed6455ada7656eaebfff25f7db6f3fe9e5db6f1ad6e799fb5ae9e95",
+    "orbit_in_chart": 16,
+    "edge_sha256": "0585853383c82778f542c3f67e67bbd35e570889cf29e325dffeeffc84f7d930",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "31563d057a7114300aecb16b3f4bcea2d23d2d34441402f87bb18fca444a9017",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 125,
+     "conflicts": 3003,
+     "decisions": 17339,
+     "propagations": 1153529
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 46,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61b35bfd357aee9676de9ea6a97cfeee9b9a9d57656dadbfff29f7db6fcf16dadb6ce5e9db96f7a5d6d9a",
+    "orbit_in_chart": 16,
+    "edge_sha256": "030085a00b3c856840b67bc78c81465e66c23c1a3b5c851f4f76eab479153d58",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "4fb664da91efd80b98111f6598121369e452ba6ae0e86b6d68d48b0c2604a1ae",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 130,
+     "conflicts": 3000,
+     "decisions": 18118,
+     "propagations": 1320802
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 47,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61b35bfd357aee997aee9e66a97cfeee9b9a9d57656dadbfff29f8d75fcfd6dadb6fdad6db66c795dad9a",
+    "orbit_in_chart": 8,
+    "edge_sha256": "6e990674f777705b0bf947c1c683ea16624c5fe2a63088a6d287eabf6b5bc2df",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "5d153bb4b6d4be87e7ec7aee9368dda669dae497e706a5945ef1072ba2e04567",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 176,
+     "conflicts": 3000,
+     "decisions": 18780,
+     "propagations": 980732
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 48,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61b35bfec57aed9676dd9ea6a97cfeed6b9a9e57656eadbfff29f7db6f3f16dae79ce5e9e766f7a5d6d6a",
+    "orbit_in_chart": 16,
+    "edge_sha256": "f13584ef150d3535b1cf470717854230a3a7c1d127bd49e70b1f8a21835b7a51",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "477f8d56b52ce5dd03634e9672c117965eb23c7df6d25d7cb7e7b50222754463",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 156,
+     "conflicts": 3000,
+     "decisions": 21407,
+     "propagations": 1143226
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 49,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61bcabfd357ae16676de9e9956bffeee9b9a9d58695dad7fff19f7db6fcf16daeb6fe5e9db96fba6d6e65",
+    "orbit_in_chart": 8,
+    "edge_sha256": "3335312c9ccbf6a21d2c1344c148aa87f70b071b69eb523713f22a88225e8593",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "f672cf7e4de07819e6e8abe2728e45cc22ca80a7cfdf40a21ebd0d5951ed2760",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 134,
+     "conflicts": 3000,
+     "decisions": 20374,
+     "propagations": 1000680
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 50,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61bcabfd357aee9676de9e9956b3feee9b9a9d57656dadbfff19f7db6fcf16dadb6ce5e9db96fba6d6e65",
+    "orbit_in_chart": 8,
+    "edge_sha256": "5c19afd66f90f3a37ddec32bf98f570522c1281354dcf05388c751dd0262b7da",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "96ce63ca55c69e627c630f2b18c8d826eef4e864474077fc7c7022992c78de50",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 145,
+     "conflicts": 3000,
+     "decisions": 18311,
+     "propagations": 903169
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 51,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61bcabfec57ae26676dd9e9956bffeed6b9a9e58695ead7fff19f7db6f3f16dad79fe5e9e766fba6d6e95",
+    "orbit_in_chart": 16,
+    "edge_sha256": "683f3d55cccd84647603cd18318f04348c8a51b2959d17d3ab9e443da226f509",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "e2612bd5ecbbe7e6ed309df53098494d77f73fcd2c372c1c8614076efc0f1d9b",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 128,
+     "conflicts": 3000,
+     "decisions": 18380,
+     "propagations": 1179678
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 52,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff61bcabfeca76d2697aed9d5956bffeed6496ae57656eaebfff19f7db6f3fe9e5d76f1ad6e799fb5ae9e95",
+    "orbit_in_chart": 16,
+    "edge_sha256": "e329c439093e6f562146057209c8a3683367ceb8621fc8b7f8123dbc49c826b2",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "f13034661f520c3e3ec153d055e63b28be8b576cb2628a0a0a73683a6a527b7b",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 126,
+     "conflicts": 3000,
+     "decisions": 17975,
+     "propagations": 975058
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 53,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff9e43abfec57aed9676dd9e96997cfeed6b656ea79a9e5dbf3fd6f7db6f3f1ad6e79ce9e5e766fb5ae9e65",
+    "orbit_in_chart": 16,
+    "edge_sha256": "7adb424543d438d386dbaac0d0ceb6a7ec3f00404a49588349cda8c58ec6cd4b",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "6cce8eb0ccf6cbb15b2f7417a1deb1a3309f46f73bca48501341cda5ee9b0077",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 158,
+     "conflicts": 3000,
+     "decisions": 16439,
+     "propagations": 824174
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 54,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff9e43abfec57aed997aed9e56997cfeed6b656ea79a9e5dbf3fd6f8d75f3fdad6e79fd6dae796cb6ae5e65",
+    "orbit_in_chart": 8,
+    "edge_sha256": "e692ba0373265840fd7bc76dabdbcbb015790e5a48c60e769161b58cc36a46e7",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "21c7599c04fa41f1ea1a66b7bdfab6402595b2c7e48e8ec0f4b22b5c8cc63d41",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 125,
+     "conflicts": 3001,
+     "decisions": 17626,
+     "propagations": 1049092
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 55,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff9e4c5bfd357ae16676de9ea966bffeee9b656da896ad5d7f3fe6f7db6fcf1ad6eb6fe9e5db96f759e9d6a",
+    "orbit_in_chart": 16,
+    "edge_sha256": "9ca066e5fb30c0d5c06dfdd8003ecb67816a2ab5249526eb1fe9f64eeee198cb",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "2cd1018886a3aba4cb3193d4cd2b7da19476b38e257953cfd6041f48e6af2f85",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 122,
+     "conflicts": 3000,
+     "decisions": 20108,
+     "propagations": 1336869
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 56,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff9e4c5bfec57ae26676dd9ea966bffeed6b656ea896ae5d7f3fe6f7db6f3f1ad6d79fe9e5e766f759e9d9a",
+    "orbit_in_chart": 8,
+    "edge_sha256": "20ae2b42c5042a63f86888558e641777f8f58ec311b928e25681c34939eb7ccb",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "d4962fc0b285f43ee902c99ab918ccd17b7200cfb8ad096906a0bb3a1d1057f0",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 149,
+     "conflicts": 3000,
+     "decisions": 19557,
+     "propagations": 1068731
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 57,
+    "chart": 91,
+    "holes": "0x118600180061880",
+    "word": "0x5665bfa97ff9e4c5bfec57aed9676dd9ea966b3feed6b656ea79a9e5dbf3fe6f7db6f3f1ad6e79ce9e5e766f759e9d9a",
+    "orbit_in_chart": 8,
+    "edge_sha256": "b2fae6393bc874c667550641c9dc3ea901399b77e35dc748809dfe8a4dfb8ad3",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "8b031e606daf66df56f2952a2c1dea5097b3fc0c098f3fa8c5959b12f649c671",
+    "near_column": [
+     40,
+     40,
+     40,
+     42,
+     42,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     43,
+     43,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 130,
+     "conflicts": 3001,
+     "decisions": 17961,
+     "propagations": 1036996
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 58,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5659b3abd75fd1eebd6efb1bda677aa5b76668ffeee9b5a9d58975fcab97fdbb727c67dbfd79adfeadbdd6979d9e6da6",
+    "orbit_in_chart": 32,
+    "edge_sha256": "a6a965a96747ac47762507742ba21d7344a6f5bb9795d030ca30dd3f0e94b6ea",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "e3ccef71aec47e8bab1d88ac546e0ba7e96128d7de6459821aaa946148eb3aa7",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 185,
+     "conflicts": 3001,
+     "decisions": 21063,
+     "propagations": 959933
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 59,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5659b3abd75fd1eebeadfb17da97b5a5bb6668ffed2ab5a5d579bafca797fdbb727f9bdbfeb59ef15e7de96b9e5d9da6",
+    "orbit_in_chart": 32,
+    "edge_sha256": "6140ca0f23d29fe03275f12249b1d5c460e63f515f94253a7a03168bd1b2e945",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "52a366e7cc44587e4747d6c62bda96526c25a0ddbe61d4dddace09e925cb02da",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 103,
+     "conflicts": 3000,
+     "decisions": 17191,
+     "propagations": 1167975
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 60,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5659b3abd75feeedbd6ef4dbd6677aa5b7a568ffeee9ba56da894aff575bfdb87dbc6bdbf1ba5efe9d7dd6a76e6d9d69",
+    "orbit_in_chart": 32,
+    "edge_sha256": "b550209fd45db9bb77312ff1303d837b2f05148fc16ce6f91c362d92a784a30a",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "8da25e808277275e583f988ac1508cd4975a474b94eae696a5b980b08451e87a",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 127,
+     "conflicts": 3000,
+     "decisions": 17292,
+     "propagations": 1052853
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 61,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5659b3abd75feeedbd6ef4dbd6677aa5b7a568ffeee9ba69d98975fcab54fdbb7dbc6bdbf17a5efe9dbdd6976e5e6d6a",
+    "orbit_in_chart": 32,
+    "edge_sha256": "a6117e0e738800baef63716bc5aad6d22b2a0e24daaf2bcd9caac8a61b3a6f6c",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "18004d181c34e1c053b8d4b69fd9f7bd0d1f429a468718c107bcdea5b60068c6",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 123,
+     "conflicts": 3001,
+     "decisions": 24421,
+     "propagations": 1258805
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 62,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5659b3abd75feeedbd6efb1bda677aa5b76568ffeee9b596d6894aff579bfdb87dbc6bdbcdb9adfe9d7dd6a79dad9da5",
+    "orbit_in_chart": 32,
+    "edge_sha256": "8abaf8fa11e9354dea3ebc2409c514b76517644cde3bebceb2993782f2c70fce",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "62ec4eb2064f1f1cb37359b842b7f036af7e5372bd2e9b4fef07f0554436383f",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 153,
+     "conflicts": 3003,
+     "decisions": 21543,
+     "propagations": 1295884
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 63,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5659b3abd75feeedbd6efb1bda677aa5b76568ffeee9b5a9d58975fcab94fdbb7dbc6bdbcd79adfe9dbdd6979d9e6da6",
+    "orbit_in_chart": 32,
+    "edge_sha256": "631b3373766977695dfb766031115f2a76526922b1a20010294f347319ae5eff",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "7096eec5b346b0dccf1129bc66aff840fd28c417d62aaf0983d4f97660dcb610",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 134,
+     "conflicts": 3001,
+     "decisions": 22342,
+     "propagations": 1083163
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 64,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5659b3abd75feeedbeadf4d7d697b5a5bba568ffed2aba5ada7985ff5b5bfdb87dbf97dbf2766df16ebde95b6dae6d69",
+    "orbit_in_chart": 32,
+    "edge_sha256": "7a0ea5c38064a4de05ccf94725c03f5db11a9711a47f70b5c8446cac0106c419",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "d855684ca66e86a35c1ee87852b970c320c769419ed74470bb90f5d499080700",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 163,
+     "conflicts": 3002,
+     "decisions": 18175,
+     "propagations": 936663
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 65,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5659b3abd75feeedbeadf4d7d697b5a5bba568ffed2aba65d979bafca754fdbb7dbf97dbf2b66df16e7de96b6d9d9d6a",
+    "orbit_in_chart": 32,
+    "edge_sha256": "665ac6811017e53f36277f1cfe68fa7e33932b1ce63206378bdf2df30c29b688",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "a6caced7df79e3dfaabef3382b5d2ff9d192a2709c8549ab12e2fe07ab901d8d",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 130,
+     "conflicts": 3000,
+     "decisions": 20095,
+     "propagations": 1222423
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 66,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5659b3abe85feeddbeadfb17da97b565bb6568ffed15b59ae6767aff5babce77727fabdbfe759ef19e7ed65b9e6e6e95",
+    "orbit_in_chart": 32,
+    "edge_sha256": "cd8d287dd71308b2860a89beb2b2873dff67811904988deeb51e4d7745f115d3",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "28d9be4a10da27caa14199c460911e97c73167adc11264cabe3aa270035af7fe",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 166,
+     "conflicts": 3001,
+     "decisions": 17158,
+     "propagations": 850502
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 67,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5665bf97dbafd21dbd6ef71bda6b7aa5779a6bf3eee9b9a9d575b6fc676bfeb7727c67dbfd79adceadbdd6976d9e6da6",
+    "orbit_in_chart": 32,
+    "edge_sha256": "2d0e306138608978a9ceab44837732fede42b5e70b8c79da012ea589f67bd578",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "9e869ae3be16834499076150e247189c6a0d1051ff865b3afa15700f882e033a",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 136,
+     "conflicts": 3004,
+     "decisions": 20337,
+     "propagations": 1139312
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 68,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5665bf97dbafd2e2bd6ef71b256b7a5a779997ffeee9b9a9d58575fc6b6bfdb7727c67dbfd7aadfeadbed6976dae6e59",
+    "orbit_in_chart": 32,
+    "edge_sha256": "3b10ffbf94431928ff637a6a6f7239d2922f2464654be6856c4d26f9f67b2d00",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "9f1411a4b8440b9a88290974c28fdaf6776bc620a8021d2e6a136952a706ccdf",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 136,
+     "conflicts": 3000,
+     "decisions": 19363,
+     "propagations": 1023415
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 69,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5665bf97dbafd2e2bd6ef71bda9bb95a7b99973feee9b9a9d575b6fc676bfdb782bf67d7fd79adfd5db2da6b6e6e5e59",
+    "orbit_in_chart": 32,
+    "edge_sha256": "e146d217ef1390046dc82e83e8b699bfc43125639235b3cb48987906f2a08b62",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "60933e8a973511f55a4e3be3c1f8a45a70c44b1bffba340972f899960fb7afc5",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 125,
+     "conflicts": 3001,
+     "decisions": 20278,
+     "propagations": 1176251
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 70,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5665bf97dbafed1ebd6ef71bda6b7aa577996bf3eee9b996d67589ff9b67feb47dbc6bdbcdb9adce9d7dd6a76dad9da5",
+    "orbit_in_chart": 32,
+    "edge_sha256": "b1325678c700e0d8cbe054e73851f4d711e8077a1b3e4098af6db96928c7a5be",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "08b76e0879e68a50ccf01941bb3f295e94a266abc1c957f1f5e431f6649ab2cb",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 144,
+     "conflicts": 3001,
+     "decisions": 21548,
+     "propagations": 1175506
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 71,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5665bf97dbafede1bd6ef71bda9bb95a7b9a973feee9b996d67589ff9b67fdb48d7f6bd7cdb9adfd6d72da5b6e5dae5a",
+    "orbit_in_chart": 32,
+    "edge_sha256": "bf9fa7c88847ff8223d2ab0f626a540f4490de0c15d41697055184c82a21301d",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "abbf76dd74014516ead7c5bb7b4f38e22d014bc199317081adf0f7d144974d42",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 135,
+     "conflicts": 3000,
+     "decisions": 22429,
+     "propagations": 1444257
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 72,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5665bf97dbafede1bd6ef8db296b7a5a775a97ffeee9b656da854aff97a7fdb47dbc6bdbf1b95efe9d7ed6a79e5d9e96",
+    "orbit_in_chart": 32,
+    "edge_sha256": "600c7d818dbdf354814630defa1f363f4081aa54d45006e129d4d2125198485b",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "fba056864ef9b04a8c6b91f55d41aea19f6937ba25eddabbd7e85a8ccdbff462",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 161,
+     "conflicts": 3000,
+     "decisions": 23303,
+     "propagations": 1256611
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 73,
+    "chart": 261,
+    "holes": "0x124480180122480",
+    "word": "0x5665bf97dbafede1bd6ef8dbd69bb95a7b5a973feee9b656da7589ff9ba7fdb48d7f6bd7f1ba5efd6d72da5b9d9dae96",
+    "orbit_in_chart": 32,
+    "edge_sha256": "113e8ccad9aac66ef963f4746d1b753c909f255752d37a781e94bf65de2bd866",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "f3ce1b038e7ac354323422cb3f12b0fedd2cba5903c7202f85b20e07a68a5d3d",
+    "near_column": [
+     40,
+     40,
+     42,
+     42,
+     42,
+     42,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     43,
+     43,
+     43,
+     43,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 168,
+     "conflicts": 3000,
+     "decisions": 21252,
+     "propagations": 1413215
+    },
+    "status": "UNKNOWN"
+   }
+  ]
+ },
+ "usage": {
+  "cpu_seconds": 14.8488,
+  "wall_seconds": 14.8722,
+  "peak_kib": 67344,
+  "per_model_cpu": [
+   0.2067,
+   0.2082,
+   0.2057,
+   0.1957,
+   0.1863,
+   0.1989,
+   0.2088,
+   0.1935,
+   0.1888,
+   0.1905,
+   0.1858,
+   0.1966,
+   0.1841,
+   0.2105,
+   0.1818,
+   0.1909,
+   0.1921,
+   0.2027,
+   0.2115,
+   0.1778,
+   0.1833,
+   0.1947,
+   0.2022,
+   0.2101,
+   0.1877,
+   0.2062,
+   0.1877,
+   0.2054,
+   0.2148,
+   0.198,
+   0.1999,
+   0.2139,
+   0.2237,
+   0.2108,
+   0.2008,
+   0.2123,
+   0.2169,
+   0.2115,
+   0.1958,
+   0.1815,
+   0.195,
+   0.1981,
+   0.1945,
+   0.1982,
+   0.196,
+   0.1993,
+   0.2227,
+   0.2035,
+   0.2098,
+   0.2067,
+   0.1797,
+   0.2026,
+   0.1913,
+   0.1845,
+   0.1996,
+   0.1983,
+   0.1965,
+   0.1938,
+   0.1992,
+   0.2057,
+   0.208,
+   0.2197,
+   0.2287,
+   0.2121,
+   0.194,
+   0.198,
+   0.1884,
+   0.1973,
+   0.1923,
+   0.1962,
+   0.1952,
+   0.2007,
+   0.1888,
+   0.1905
+  ]
+ }
+}

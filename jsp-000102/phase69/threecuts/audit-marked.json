@@ -1,0 +1,51 @@
+{
+ "checked": {
+  "balanced248": 74,
+  "front": [
+   95,
+   3470,
+   0
+  ],
+  "classes": 74,
+  "charts": 8775,
+  "signature_pass": 238,
+  "physical_pass": 238,
+  "joint": 109,
+  "no247": [
+   114,
+   256,
+   384
+  ],
+  "types": [
+   [
+    [
+     4,
+     4,
+     5,
+     2
+    ],
+    36
+   ],
+   [
+    [
+     4,
+     5,
+     5,
+     2
+    ],
+    37
+   ],
+   [
+    [
+     5,
+     5,
+     5,
+     3
+    ],
+    36
+   ]
+  ],
+  "joint_sha256": "cd57e6b5ac085c03ebd61ec85286bb934aa4ad3bf2159acbdd94efc26c96bb0b"
+ },
+ "cpu_seconds": 0.295
+}

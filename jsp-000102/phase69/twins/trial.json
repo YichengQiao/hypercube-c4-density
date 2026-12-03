@@ -1,0 +1,254 @@
+{
+ "encoding": {
+  "base": {
+   "physical_edges": 1024,
+   "physical_squares": 1792,
+   "two_axis_cuts": 21,
+   "rejected_truncated_tuples": 23943,
+   "maximal_boxes": 414,
+   "variables": 16496,
+   "clauses": 81630,
+   "original_sha": "ecbeb0211d8b04ef770885dd832bc74c6c45c8b23a975bba771c2c88403ce9f4",
+   "cnf_sha": "fbc4cabbbed0f35f2a42b4bf4999601fae204b6ab658aa0c0cb2f367fc13ae96"
+  },
+  "physical_groups": [
+   [
+    1,
+    53,
+    97,
+    141,
+    177,
+    221,
+    257,
+    293,
+    321,
+    365,
+    401,
+    437,
+    465,
+    501,
+    529,
+    557,
+    577,
+    621,
+    657,
+    693,
+    721,
+    757,
+    785,
+    813,
+    833,
+    869,
+    897,
+    925,
+    945,
+    973,
+    993,
+    1013
+   ],
+   [
+    29,
+    77,
+    121,
+    161,
+    201,
+    241,
+    277,
+    309,
+    345,
+    385,
+    421,
+    453,
+    485,
+    517,
+    545,
+    569,
+    601,
+    641,
+    677,
+    709,
+    741,
+    773,
+    801,
+    825,
+    853,
+    885,
+    913,
+    937,
+    961,
+    985,
+    1005,
+    1021
+   ],
+   [
+    16,
+    66,
+    110,
+    152,
+    190,
+    232,
+    268,
+    302,
+    334,
+    376,
+    412,
+    446,
+    476,
+    510,
+    538,
+    564,
+    590,
+    632,
+    668,
+    702,
+    732,
+    766,
+    794,
+    820,
+    844,
+    878,
+    906,
+    932,
+    954,
+    980,
+    1000,
+    1018
+   ],
+   [
+    42,
+    88,
+    132,
+    170,
+    212,
+    250,
+    286,
+    316,
+    356,
+    394,
+    430,
+    460,
+    494,
+    524,
+    552,
+    574,
+    612,
+    650,
+    686,
+    716,
+    750,
+    780,
+    808,
+    830,
+    862,
+    892,
+    920,
+    942,
+    968,
+    990,
+    1010,
+    1024
+   ]
+  ],
+  "threshold_tests": 264,
+  "cases": [
+   {
+    "holes": [
+     4,
+     8,
+     8,
+     20
+    ],
+    "units": [
+     -3213,
+     -3369,
+     -3529,
+     -3677
+    ],
+    "variables": 16496,
+    "clauses": 81634,
+    "bytes": 1646373,
+    "sha256": "9ad4680ec84344d69169e8d30c8bf832b17e2243fc1f7a9a14dd211b63be453a"
+   },
+   {
+    "holes": [
+     5,
+     7,
+     7,
+     21
+    ],
+    "units": [
+     -3212,
+     -3370,
+     -3530,
+     -3676
+    ],
+    "variables": 16496,
+    "clauses": 81634,
+    "bytes": 1646373,
+    "sha256": "bbb89ad03389afa0950f607fbf0759e914baac47bb22f35a70bb9711c19e0b7b"
+   }
+  ],
+  "pysat": "1.9.dev25"
+ },
+ "solves": [
+  {
+   "k": 4,
+   "solver": "cadical195",
+   "requested_conflicts": 45000,
+   "stats": {
+    "restarts": 3306,
+    "conflicts": 45000,
+    "decisions": 475083,
+    "propagations": 26034741
+   },
+   "answer": "UNKNOWN"
+  },
+  {
+   "k": 4,
+   "solver": "glucose4",
+   "requested_conflicts": 45000,
+   "stats": {
+    "restarts": 324,
+    "conflicts": 45029,
+    "decisions": 315473,
+    "propagations": 20568489
+   },
+   "answer": "UNKNOWN"
+  },
+  {
+   "k": 5,
+   "solver": "cadical195",
+   "requested_conflicts": 45000,
+   "stats": {
+    "restarts": 3333,
+    "conflicts": 45000,
+    "decisions": 542122,
+    "propagations": 25053543
+   },
+   "answer": "UNKNOWN"
+  },
+  {
+   "k": 5,
+   "solver": "glucose4",
+   "requested_conflicts": 45000,
+   "stats": {
+    "restarts": 319,
+    "conflicts": 45031,
+    "decisions": 340243,
+    "propagations": 21098309
+   },
+   "answer": "UNKNOWN"
+  }
+ ],
+ "usage": {
+  "cpu_seconds": 10.0986,
+  "wall_seconds": 10.1231,
+  "peak_kib": 74232,
+  "solver_seconds": [
+   3.5101,
+   1.627,
+   3.0828,
+   1.5452
+  ]
+ }
+}

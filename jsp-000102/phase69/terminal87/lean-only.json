@@ -1,0 +1,97 @@
+{
+ "zip_sha256": "af8d51de9915f6c2140ec99e8e6ed6841b23aa7d6d2c846bf9064953338f63f5",
+ "zip_bytes": 4413458,
+ "total_cpu_s": 49.203,
+ "modules": {
+  "Check68": {
+   "cpu_s": 1.4062,
+   "wall_s": 1.4319,
+   "peak_KiB": 574096,
+   "output": ""
+  },
+  "LocalCaps63": {
+   "cpu_s": 1.3594,
+   "wall_s": 1.3236,
+   "peak_KiB": 295128,
+   "output": ""
+  },
+  "Bridge68": {
+   "cpu_s": 2.9531,
+   "wall_s": 2.9896,
+   "peak_KiB": 683724,
+   "output": "'Holes68.Physical.graphToFormula' depends on axioms: [propext, Quot.sound]"
+  },
+  "Tight69Batch0": {
+   "cpu_s": 3.8438,
+   "wall_s": 4.9296,
+   "peak_KiB": 589120,
+   "output": ""
+  },
+  "Tight69Batch1": {
+   "cpu_s": 4.25,
+   "wall_s": 5.3958,
+   "peak_KiB": 588372,
+   "output": ""
+  },
+  "Tight69Batch2": {
+   "cpu_s": 3.7969,
+   "wall_s": 5.035,
+   "peak_KiB": 589044,
+   "output": ""
+  },
+  "Tight69Batch3": {
+   "cpu_s": 3.7344,
+   "wall_s": 4.8341,
+   "peak_KiB": 585456,
+   "output": ""
+  },
+  "Tight69Batch4": {
+   "cpu_s": 3.3906,
+   "wall_s": 4.6062,
+   "peak_KiB": 587508,
+   "output": ""
+  },
+  "Tight69Batch5": {
+   "cpu_s": 3.4219,
+   "wall_s": 4.4692,
+   "peak_KiB": 585948,
+   "output": ""
+  },
+  "Tight69Batch6": {
+   "cpu_s": 3.4062,
+   "wall_s": 4.5089,
+   "peak_KiB": 587252,
+   "output": ""
+  },
+  "Tight69Batch7": {
+   "cpu_s": 3.8594,
+   "wall_s": 4.8439,
+   "peak_KiB": 587644,
+   "output": ""
+  },
+  "Tight69Batch8": {
+   "cpu_s": 3.9219,
+   "wall_s": 5.3394,
+   "peak_KiB": 588784,
+   "output": ""
+  },
+  "Tight69Batch9": {
+   "cpu_s": 3.6406,
+   "wall_s": 4.6621,
+   "peak_KiB": 587608,
+   "output": ""
+  },
+  "Tight69Batch10": {
+   "cpu_s": 3.3125,
+   "wall_s": 4.2398,
+   "peak_KiB": 609672,
+   "output": ""
+  },
+  "Tight69": {
+   "cpu_s": 2.9062,
+   "wall_s": 3.0922,
+   "peak_KiB": 701084,
+   "output": "'Holes68.Tight69.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Holes68.Tight69.noPhysicalBoard' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+  }
+ }
+}

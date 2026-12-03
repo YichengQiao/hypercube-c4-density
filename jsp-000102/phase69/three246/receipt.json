@@ -1,0 +1,100 @@
+{
+  "checked": {
+    "anchors": [
+      [
+        73,
+        5,
+        4,
+        1
+      ],
+      [
+        91,
+        5,
+        4,
+        1
+      ]
+    ],
+    "cubic_counts": [
+      {
+        "13": 2,
+        "14": 2
+      },
+      {
+        "12": 5,
+        "13": 35,
+        "14": 26
+      }
+    ],
+    "physical": [
+      [
+        {
+          "13": 1,
+          "14": 1
+        },
+        {
+          "12": 2,
+          "13": 10,
+          "14": 2
+        }
+      ],
+      [
+        {
+          "13": 1,
+          "14": 1
+        },
+        {
+          "12": 1,
+          "13": 11,
+          "14": 2
+        }
+      ]
+    ],
+    "positive": {
+      "axes": [
+        42,
+        42,
+        40,
+        42,
+        52,
+        40,
+        40
+      ],
+      "squares": {
+        "1": 114,
+        "3": 558
+      }
+    },
+    "pure": [
+      114,
+      256,
+      384
+    ],
+    "sha256": {
+      "Moment69.lean": "77021f663dad61580a48b8e381181671daf942d449aa32582bbb2c3ca0a57e17",
+      "align.py": "a53319dcb5f8bdbfb58fc00153c48e2bbe3e8f1a38bc721dd909f58729bf6e0e",
+      "atlas132.json.gz": "3ec1060687e9bd307aa57e90a2643e0d8273c3da1b1a38e0f83514532d17be2c",
+      "base.json.gz": "7d05e58b33d97acc002212f96b66f164c14dd1dac9b35c4eda49ba8f00b6b013",
+      "far.py": "bc059d4c608d775e7eb398455e1f00d159d772cc46442151ebcab2ea01b339d6",
+      "geometry247.json": "8d558399e0a63935f6d57c0176da10250ac320def08b38596807375bb7e2492d",
+      "marked.txt": "ca696d264a66ba2454ac4068ce233f620abde8a23ccfbb10e8951d51542f49c3",
+      "near.edges": "f9c98aee1b193fb48c666743a814e60f15c4444a1d134df36d42529bc20c2354",
+      "replay.py": "85049c37278fa6d2fd04cb83f40c409de3b183ff6e37e9cef702059f4db3682d",
+      "scan.py": "038227de96d6d49ba3050b8af918557a11d57543d84ce1d8c2ddedb6d8ec6ca1"
+    },
+    "signatures": [
+      [
+        20,
+        22,
+        11,
+        441
+      ],
+      [
+        20,
+        22,
+        12,
+        463
+      ]
+    ]
+  },
+  "cpu_s": 1.562
+}

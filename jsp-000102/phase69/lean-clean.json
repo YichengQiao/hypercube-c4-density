@@ -1,0 +1,876 @@
+{
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "lock_sha256": "87771e1d909fbbce9573acd8e201a9c0eaf25a87d2e22ce0ee7dfc2591115cfd",
+ "modules": [
+  {
+   "module": "WitnessData",
+   "source": "phase56/formal/WitnessData.lean",
+   "sha256": "623b243740c155e59a93a7487c43b8c07c4e143f728ca06956a0239551c26194",
+   "imports": [],
+   "includes": [],
+   "cpu_s": 1.406,
+   "wall_s": 1.55,
+   "exit_code": 0,
+   "axioms": []
+  },
+  {
+   "module": "Certificate",
+   "source": "phase56/formal/Certificate.lean",
+   "sha256": "692a036a1dede5bb2ea30f24913345fc2ee46a691d7f75a369e05453f3bb9a6e",
+   "imports": [
+    "WitnessData"
+   ],
+   "includes": [],
+   "cpu_s": 50.828,
+   "wall_s": 52.177,
+   "exit_code": 0,
+   "axioms": [
+    "'Q8Certificate.atLeast682' depends on axioms: [propext, Quot.sound]",
+    "'Q8Certificate.plus08_hasCycle' depends on axioms: [propext]"
+   ]
+  },
+  {
+   "module": "DirectionProfile",
+   "source": "phase56/formal/DirectionProfile.lean",
+   "sha256": "3c005f23ab893c81e58b5888a9fd99282c8e9ce0cd6cdcd270929c8c55ee6a3f",
+   "imports": [
+    "Certificate"
+   ],
+   "includes": [],
+   "cpu_s": 2.672,
+   "wall_s": 2.786,
+   "exit_code": 0,
+   "axioms": [
+    "'Q8Directions.axis_spec' depends on axioms: [propext, Quot.sound]",
+    "'Q8Directions.classify_counts' depends on axioms: [propext, Quot.sound]",
+    "'Q8Directions.counterexample_profile' depends on axioms: [propext, Quot.sound]",
+    "'Q8Directions.small_iff_no_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "CubeGeometry",
+   "source": "phase56/formal/CubeGeometry.lean",
+   "sha256": "fdfaa2c25c46a665d75ad38665da2b653b24b139e42bca535ca4f1f33d003379",
+   "imports": [],
+   "includes": [],
+   "cpu_s": 0.875,
+   "wall_s": 0.971,
+   "exit_code": 0,
+   "axioms": []
+  },
+  {
+   "module": "Thinning",
+   "source": "phase56/formal/Thinning.lean",
+   "sha256": "dd2f5e23869e1912d0ae2b9a051253435e8d47d7d9a8a0146c58233e6a9182fe",
+   "imports": [
+    "Certificate"
+   ],
+   "includes": [],
+   "cpu_s": 1.0,
+   "wall_s": 0.968,
+   "exit_code": 0,
+   "axioms": [
+    "'Q8Certificate.question683_iff_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Full62",
+   "source": "phase62/global/Full62.lean",
+   "sha256": "14986dd247416cbf51505a02927ffc40bc67819a315e13aed2fe62503f926edb",
+   "imports": [],
+   "includes": [],
+   "cpu_s": 76.266,
+   "wall_s": 78.161,
+   "exit_code": 0,
+   "axioms": [
+    "'Full62.full_iff_degree_eight' depends on axioms: [propext, Quot.sound]",
+    "'Full62.disjointCharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.neighborBudget' depends on axioms: [propext, Quot.sound]",
+    "'Full62.one' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Transfer63",
+   "source": "phase63/transfer/Transfer63.lean",
+   "sha256": "e5935aeb89aa37be76f2b0b1d78d2a20ddde1eb682f11733248bf8847c4aa4be",
+   "imports": [],
+   "includes": [],
+   "cpu_s": 1.438,
+   "wall_s": 1.45,
+   "exit_code": 0,
+   "axioms": [
+    "'Transfer63.orbitPrice' depends on axioms: [propext, Quot.sound]",
+    "'Transfer63.physicalSplit' depends on axioms: [propext, Quot.sound]",
+    "'Transfer63.requiredCell' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Geometry66",
+   "source": "phase66/characters/Geometry66.lean",
+   "sha256": "32b8696bedfedc903cd1f01789db8010ef66e3d99b54b2b7c6b01b32406fb422",
+   "imports": [
+    "Transfer63"
+   ],
+   "includes": [],
+   "cpu_s": 9.406,
+   "wall_s": 9.64,
+   "exit_code": 0,
+   "axioms": [
+    "'Geometry66.starBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Character66",
+   "source": "phase66/characters/Character66.lean",
+   "sha256": "61a7343cd64fb235217abf4ad67ee8e2109c80ccd01c7dd70b79730f74f78aef",
+   "imports": [
+    "Geometry66"
+   ],
+   "includes": [],
+   "cpu_s": 2.016,
+   "wall_s": 2.156,
+   "exit_code": 0,
+   "axioms": [
+    "'Character66.characterHigh' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Low66",
+   "source": "phase66/characters/Low66.lean",
+   "sha256": "f79cd3e4fb0542defdfd7df747ce0ac228d513131c7d350a785ecc3be09b596a",
+   "imports": [
+    "Character66"
+   ],
+   "includes": [],
+   "cpu_s": 1.516,
+   "wall_s": 1.496,
+   "exit_code": 0,
+   "axioms": [
+    "'Low66.lowPair' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Low66.allCharacters' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Physical66",
+   "source": "phase66/characters/Physical66.lean",
+   "sha256": "420a20d8325f748ed242a2762d668dd00b9365f8003335e4aae6e244f4b054ad",
+   "imports": [
+    "Low66",
+    "Full62"
+   ],
+   "includes": [],
+   "cpu_s": 2.188,
+   "wall_s": 2.244,
+   "exit_code": 0,
+   "axioms": [
+    "'Physical66.physical' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Physical66.profileA' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Physical66.fullAffineSpan' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Normalize66",
+   "source": "phase66/characters/Normalize66.lean",
+   "sha256": "0576b8ca052ddcb5b8fcbd16c93d742bcceff413452b4d0311e534c41f0c524b",
+   "imports": [
+    "Physical66"
+   ],
+   "includes": [],
+   "cpu_s": 1.078,
+   "wall_s": 1.093,
+   "exit_code": 0,
+   "axioms": [
+    "'Normalize66.edge' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Normalize66.squares' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Normalize66.counts' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Normalize66.arbitraryHeavy' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Sorted66",
+   "source": "phase66/characters/Sorted66.lean",
+   "sha256": "46381d033dbf56cce3551c89845ca13111f314d8ff7bc3e3ac697d60b6745921",
+   "imports": [
+    "Normalize66"
+   ],
+   "includes": [],
+   "cpu_s": 0.719,
+   "wall_s": 0.772,
+   "exit_code": 0,
+   "axioms": [
+    "'Sorted66.physicalA' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Sorted66.physicalEdge' depends on axioms: [propext, Lean.ofReduceBool]"
+   ]
+  },
+  {
+   "module": "Shore67",
+   "source": "phase67/facets/Shore67.lean",
+   "sha256": "4f024c9f61ec3e077ae3e88496b5e9eb0012fa34498ad1665f4a4ddc2d2c4dfd",
+   "imports": [],
+   "includes": [],
+   "cpu_s": 1.547,
+   "wall_s": 1.607,
+   "exit_code": 0,
+   "axioms": [
+    "'Shore67.fourMax' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Shore67.fourNoFive' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Facet67",
+   "source": "phase67/facets/Facet67.lean",
+   "sha256": "6005cb110ed125e49b1ed07f86b695a300cd63e436cdf14d5395c162fd90f302",
+   "imports": [
+    "Shore67"
+   ],
+   "includes": [],
+   "cpu_s": 7.516,
+   "wall_s": 7.655,
+   "exit_code": 0,
+   "axioms": [
+    "'Facet67.trade' depends on axioms: [propext, Quot.sound]",
+    "'Facet67.oppositeAtEleven' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Facet67.facetTrade' depends on axioms: [propext, Quot.sound]",
+    "'Facet67.identity' depends on axioms: [propext, Quot.sound]",
+    "'Facet67.equalityData' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Facet67.eleven' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Columns67",
+   "source": "phase67/facets/Columns67.lean",
+   "sha256": "78e466ba0c6512f7d56f4cd5d2bd07500bbbcb40f4d49b88026a1bc5a2e329b5",
+   "imports": [
+    "Facet67"
+   ],
+   "includes": [],
+   "cpu_s": 1.234,
+   "wall_s": 1.31,
+   "exit_code": 0,
+   "axioms": [
+    "'Columns67.shore_eq' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Columns67.four510' depends on axioms: [propext, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Tripod67",
+   "source": "phase67/facets/Tripod67.lean",
+   "sha256": "e841f9165ccbf8a85175b317c2d31e65b9abd133d83a6c19a29a99113407a1cd",
+   "imports": [
+    "Facet67"
+   ],
+   "includes": [],
+   "cpu_s": 1.344,
+   "wall_s": 1.309,
+   "exit_code": 0,
+   "axioms": [
+    "'Tripod67.physicalPairBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Tripod67.elevenFromPhysicalTripods' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Measure67",
+   "source": "phase67/facets/Measure67.lean",
+   "sha256": "0f412d29539b5c00f2208ee5f1a0f34b5a9c592a91f9ac1e76a904414dc6d451",
+   "imports": [
+    "Facet67"
+   ],
+   "includes": [],
+   "cpu_s": 2.641,
+   "wall_s": 2.61,
+   "exit_code": 0,
+   "axioms": [
+    "'Measure67.budgets' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Measure67.fourShorePrice' depends on axioms: [propext, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Layer67",
+   "source": "phase67/facets/Layer67.lean",
+   "sha256": "68c4783374648397e34d21ba49135b656a93eae7b7a4011ef7ecd58da9af6ae1",
+   "imports": [
+    "Columns67",
+    "Tripod67",
+    "Measure67"
+   ],
+   "includes": [],
+   "cpu_s": 1.016,
+   "wall_s": 1.076,
+   "exit_code": 0,
+   "axioms": [
+    "'Layer67.twice' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Layer67.facetPrice' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Layer67.profileA' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Address67",
+   "source": "phase67/facets/Address67.lean",
+   "sha256": "8785e0642628548749c769122123c3fbe51aaf046407ef59ee9c8e8ec31ea5a6",
+   "imports": [
+    "Layer67",
+    "Physical66"
+   ],
+   "includes": [],
+   "cpu_s": 1.516,
+   "wall_s": 1.54,
+   "exit_code": 0,
+   "axioms": [
+    "'Address67.readEdge' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Address67.consistent' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Address67.horizontalClean' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Address67.verticalClean' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Address67.direction_eq' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Address67.profileA' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Address67.physicalCharacter' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Relabel67",
+   "source": "phase67/facets/Relabel67.lean",
+   "sha256": "bbd1c2b3752d0636863f66004de4d1849ae00541ac84876e36776cea26cb4b12",
+   "imports": [
+    "Normalize66"
+   ],
+   "includes": [],
+   "cpu_s": 1.188,
+   "wall_s": 1.146,
+   "exit_code": 0,
+   "axioms": [
+    "'Relabel67.squares' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Relabel67.lights' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Relabel67.addressEdge' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Relabel67.addressesPerm' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Relabel67.holes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Eleven67",
+   "source": "phase67/facets/Eleven67.lean",
+   "sha256": "3427449143a2ffde14215e302adf5b8b16ff1ef49e2c1f53915de9792535b537",
+   "imports": [
+    "Address67",
+    "Relabel67"
+   ],
+   "includes": [],
+   "cpu_s": 0.938,
+   "wall_s": 0.958,
+   "exit_code": 0,
+   "axioms": [
+    "'Eleven67.elevenEvery' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Eleven67.forty' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Eleven67.profileA' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Eleven67.opposite' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Paper67",
+   "source": "phase67/facets/Paper67.lean",
+   "sha256": "9da161f53c66044426d8a6f4b33ccde5a44d35856d77bb49d10900770435bc23",
+   "imports": [
+    "Eleven67"
+   ],
+   "includes": [],
+   "cpu_s": 0.625,
+   "wall_s": 0.644,
+   "exit_code": 0,
+   "axioms": [
+    "'Paper67.facet' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Parity68",
+   "source": "phase68/cuts/Parity68.lean",
+   "sha256": "836c6d57fe07c196702f8622b661fccc00d969d4befea4ed7564bfcd71695df5",
+   "imports": [
+    "Physical66"
+   ],
+   "includes": [],
+   "cpu_s": 7.562,
+   "wall_s": 7.667,
+   "exit_code": 0,
+   "axioms": [
+    "'Parity68.equality' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Parity68.cut' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Slots68",
+   "source": "phase68/joint/Slots68.lean",
+   "sha256": "ac99001554d2cb5f12da3fa2bcb6a9be637c95bdbfe5f3641ef4b067c18b529b",
+   "imports": [
+    "Address67",
+    "Relabel67"
+   ],
+   "includes": [],
+   "cpu_s": 1.484,
+   "wall_s": 1.515,
+   "exit_code": 0,
+   "axioms": [
+    "'Slots68.nearColumn' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Slots68.physical42' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Slots68.every42' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Four68",
+   "source": "phase68/joint/Four68.lean",
+   "sha256": "7c410209bcf7afb861fa5f81d816eae7f441411a9e279305a041dce980482f22",
+   "imports": [
+    "Slots68"
+   ],
+   "includes": [],
+   "cpu_s": 1.391,
+   "wall_s": 1.386,
+   "exit_code": 0,
+   "axioms": [
+    "'Four68.physicalCell' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Four68.localFour' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Four68.physical174' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Margin68",
+   "source": "phase68/joint/Margin68.lean",
+   "sha256": "a3b00b71494205ffbc054066bd0ea06ccc28664f8c666a1d5cbfc565591af41e",
+   "imports": [],
+   "includes": [],
+   "cpu_s": 6.016,
+   "wall_s": 6.259,
+   "exit_code": 0,
+   "axioms": [
+    "'Margin68.all246' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Margin68.fourOrFive' depends on axioms: [propext, Quot.sound]",
+    "'Margin68.fiveNeed' depends on axioms: [propext, Quot.sound]",
+    "'Margin68.all245' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Margin68.fiveNeed245' depends on axioms: [propext, Quot.sound]",
+    "'Margin68.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Slices68",
+   "source": "phase68/joint/Slices68.lean",
+   "sha256": "73c3016907d3d5463c1ad91f8cebaab10432f63ef6cfcbc8da8df9315f6a6da7",
+   "imports": [
+    "Four68"
+   ],
+   "includes": [],
+   "cpu_s": 0.828,
+   "wall_s": 0.891,
+   "exit_code": 0,
+   "axioms": [
+    "'Slices68.partition' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Slices68.project' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Witness297",
+   "source": "phase68/construction/Witness297.lean",
+   "sha256": "dbcc9099cfb8857bfaf28387ce8206ada19e12fa22e7e674a86163bcc54a085e",
+   "imports": [
+    "Layer67"
+   ],
+   "includes": [
+    "h11-297.edges"
+   ],
+   "cpu_s": 0.891,
+   "wall_s": 0.945,
+   "exit_code": 0,
+   "axioms": [
+    "'Witness297.actual' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Witness300",
+   "source": "phase68/next12/Witness300.lean",
+   "sha256": "26b60fc59b497854f132d9206766454c426a9a51eff4eae98652acd1ae33aaf4",
+   "imports": [
+    "Layer67"
+   ],
+   "includes": [
+    "h12-300.edges"
+   ],
+   "cpu_s": 0.844,
+   "wall_s": 0.861,
+   "exit_code": 0,
+   "axioms": [
+    "'Witness300.actual' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Paper68",
+   "source": "phase68/eleven/Paper68.lean",
+   "sha256": "3bc99b56116b34374ed95e893eb41fbadfe95a63531417e845d1d8eb4f219450",
+   "imports": [
+    "Witness297",
+    "Witness300",
+    "Eleven67"
+   ],
+   "includes": [],
+   "cpu_s": 2.141,
+   "wall_s": 2.172,
+   "exit_code": 0,
+   "axioms": [
+    "'Paper68.exact52' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Paper68.boundary' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Paper68.exact53' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Paper68.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Paper68.twelve' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Atlas69",
+   "source": "phase69/near248/Atlas69.lean",
+   "sha256": "e8ad96adfbccf08ee520704b7d6f1e091037ab8ce45114e26891dfdb299d8d56",
+   "imports": [],
+   "includes": [],
+   "cpu_s": 7.203,
+   "wall_s": 6.901,
+   "exit_code": 0,
+   "axioms": [
+    "'Atlas69.physical' depends on axioms: [propext]"
+   ]
+  },
+  {
+   "module": "Balance69",
+   "source": "phase69/balance/Balance69.lean",
+   "sha256": "a557f126c2b83cad3eaf5b295d0a06fe27c4d8e5cfb61a41faff86f0b8d1fbf8",
+   "imports": [
+    "Atlas69"
+   ],
+   "includes": [],
+   "cpu_s": 5.234,
+   "wall_s": 5.258,
+   "exit_code": 0,
+   "axioms": [
+    "'Balance69.balanced' depends on axioms: [propext, Quot.sound]",
+    "'Balance69.uniquePeriod' depends on axioms: [propext, Quot.sound]",
+    "'Balance69.sheets' depends on axioms: [propext, Quot.sound]",
+    "'Balance69.otherCuts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Join69",
+   "source": "phase69/matching/Join69.lean",
+   "sha256": "dcd7bcea2a39871ef1cb7831d182d3ef5f4a8b3e14428728c7f5483e616f5b6c",
+   "imports": [],
+   "includes": [],
+   "cpu_s": 0.625,
+   "wall_s": 0.673,
+   "exit_code": 0,
+   "axioms": [
+    "'Join69.squareFree_iff_three' depends on axioms: [propext]"
+   ]
+  },
+  {
+   "module": "Quarter69",
+   "source": "phase69/quarter/Quarter69.lean",
+   "sha256": "c5fe902b60355810a8ed9719ac64f799c2bfcebec0940ed723571df10f599c23",
+   "imports": [],
+   "includes": [
+    "graphs.edges"
+   ],
+   "cpu_s": 2.391,
+   "wall_s": 2.472,
+   "exit_code": 0,
+   "axioms": [
+    "'Quarter69.slotCap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarter69.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarter69.endpoints' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Quarter69.attains' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Quarter69.columns' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Quarter69.exact' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "QuarterCuts69",
+   "source": "phase69/quadrants/QuarterCuts69.lean",
+   "sha256": "ee239bc68f3661e6e81cc69195c7fb885b1b26e512bd23b02349d89a3abdd1fb",
+   "imports": [
+    "Relabel67"
+   ],
+   "includes": [],
+   "cpu_s": 2.141,
+   "wall_s": 2.171,
+   "exit_code": 0,
+   "axioms": [
+    "'QuarterCuts69.marginalEq' depends on axioms: [propext, Quot.sound]",
+    "'QuarterCuts69.total' depends on axioms: [propext, Quot.sound]",
+    "'QuarterCuts69.twoTwelves' depends on axioms: [propext, Quot.sound]",
+    "'QuarterCuts69.uniqueTwelve' depends on axioms: [propext, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Lift69",
+   "source": "phase69/quadrants/Lift69.lean",
+   "sha256": "3ca2b0f659e4432c0db22ce1cc19a3376ee8273885de7d2a3db4afd07dd32f83",
+   "imports": [
+    "QuarterCuts69",
+    "Quarter69"
+   ],
+   "includes": [],
+   "cpu_s": 6.281,
+   "wall_s": 6.321,
+   "exit_code": 0,
+   "axioms": [
+    "'Lift69.free' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.holes' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.horizontal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.twoTwelves' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.uniqueTwelve' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Thin69",
+   "source": "phase69/thin2/Thin69.lean",
+   "sha256": "fbe863d62ff0e3b8a7d6b49cc20028e16ec320f742998cd03759480ebf1e83a2",
+   "imports": [],
+   "includes": [],
+   "cpu_s": 1.484,
+   "wall_s": 1.487,
+   "exit_code": 0,
+   "axioms": [
+    "'Thin69.matching13' depends on axioms: [propext, Quot.sound]",
+    "'Thin69.diagonal_impossible' depends on axioms: [propext, Quot.sound]",
+    "'Thin69.adjacent_requires_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Thin69.any_hit_impossible' depends on axioms: [propext, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Boundary69",
+   "source": "phase69/quadrants/Boundary69.lean",
+   "sha256": "d398418ee78f2017826c3290a83a2fb9c2b5c59028573b2166df1e49a848fd58",
+   "imports": [
+    "Lift69"
+   ],
+   "includes": [],
+   "cpu_s": 2.234,
+   "wall_s": 2.75,
+   "exit_code": 0,
+   "axioms": [
+    "'Boundary69.fourOrFive' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "ThinData69",
+   "source": "phase69/thin2/ThinData69.lean",
+   "sha256": "ba5f9d15f9e9be6fe9eeddb2e0bc473710020538aa92e7e55d30000c2bd19e55",
+   "imports": [
+    "Thin69"
+   ],
+   "includes": [],
+   "cpu_s": 15.328,
+   "wall_s": 15.696,
+   "exit_code": 0,
+   "axioms": [
+    "'ThinData69.all_ready' does not depend on any axioms",
+    "'ThinData69.all_terminals' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 894472
+  },
+  {
+   "module": "Overlap69",
+   "source": "phase69/overlap3/Overlap69.lean",
+   "sha256": "e1aa9273d35d3d4ce79696e90e3865d5304d8481acf6baaac43bdce8c303c7fa",
+   "imports": [
+    "Quarter69"
+   ],
+   "includes": [],
+   "cpu_s": 4.094,
+   "wall_s": 4.022,
+   "exit_code": 0,
+   "axioms": [
+    "'Overlap69.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 431952
+  },
+  {
+   "module": "Marked69",
+   "source": "phase69/overlap3/Marked69.lean",
+   "sha256": "f6f7e0e4703b8c1231d488265a620319a90ea27dfaecad31027be11a6e823079",
+   "imports": [
+    "Overlap69"
+   ],
+   "includes": [
+    "marked.txt",
+    "witness.edges"
+   ],
+   "cpu_s": 1.453,
+   "wall_s": 1.547,
+   "exit_code": 0,
+   "axioms": [
+    "'Marked69.scanned' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Marked69.catalogueBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Marked69.sharp' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 272928
+  },
+  {
+   "module": "ShoreLower69",
+   "source": "phase69/quadrants/ShoreLower69.lean",
+   "sha256": "6e9ecea49e1371f94589e327375ebc562477dd828a81a7f18bbe60e482ab5a6c",
+   "imports": [
+    "Boundary69"
+   ],
+   "includes": [],
+   "cpu_s": 1.797,
+   "wall_s": 1.936,
+   "exit_code": 0,
+   "axioms": [
+    "'ShoreLower69.shoreSum' depends on axioms: [propext, Quot.sound]",
+    "'ShoreLower69.floor' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 282840
+  },
+  {
+   "module": "Interface69",
+   "source": "phase69/quadrants/Interface69.lean",
+   "sha256": "31a6d44b6b2c07819b2fabaaeccb4ab7c465fc123aba33e0642a8d5b0e99c765",
+   "imports": [
+    "Boundary69",
+    "Marked69"
+   ],
+   "includes": [],
+   "cpu_s": 13.125,
+   "wall_s": 13.243,
+   "exit_code": 0,
+   "axioms": [
+    "'Interface69.chartWeak' depends on axioms: [propext, Quot.sound]",
+    "'Interface69.chartVertical' depends on axioms: [propext, Quot.sound]",
+    "'Interface69.fromCover' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Interface69.clean' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Interface69.count' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Interface69.localBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 293408
+  },
+  {
+   "module": "Paper69",
+   "source": "phase69/quadrants/Paper69.lean",
+   "sha256": "6d44488258cd3c002696f8b1a55c3454af44cffbbb7c08a0cba876a9d765dc09",
+   "imports": [
+    "Interface69",
+    "ShoreLower69"
+   ],
+   "includes": [],
+   "cpu_s": 0.797,
+   "wall_s": 0.822,
+   "exit_code": 0,
+   "axioms": [
+    "'Paper69.twoTwelvesViaWeak' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Paper69.twoTwelves' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 267040
+  }
+ ],
+ "cpu_s": 280.333,
+ "wall_s": 288.499,
+ "additional_groups": [
+  {
+   "initial_lock_sha256": "97ffa8a8a8dccc4b52aacb24dbf45eb770e1e8b7cbbb9c363bd7dae04281b3c3",
+   "notes": "Boundary69 was included after the first 38 modules completed. The additional build used only oleans copied from the first empty-directory build and a fresh build of Lift69. Repeated dependencies are reported separately and included in total times.",
+   "rebuilt": [
+    {
+     "module": "Lift69",
+     "cpu_s": 13.828,
+     "wall_s": 15.765,
+     "exit_code": 0,
+     "axioms": [
+      "'Lift69.free' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "'Lift69.holes' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "'Lift69.horizontal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'Lift69.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'Lift69.twoTwelves' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'Lift69.uniqueTwelve' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+     ]
+    }
+   ]
+  },
+  {
+   "initial_lock_sha256": "4a62646e164db6450331bb482496137eff9041bcc30a0b884b3b9bc2011320c8",
+   "notes": "ThinData69 was added after the earlier group and compiled together with its sole dependency from source in a new empty directory.",
+   "rebuilt": [
+    {
+     "module": "Thin69",
+     "cpu_s": 1.391,
+     "wall_s": 1.48,
+     "exit_code": 0,
+     "axioms": [
+      "'Thin69.matching13' depends on axioms: [propext, Quot.sound]",
+      "'Thin69.diagonal_impossible' depends on axioms: [propext, Quot.sound]",
+      "'Thin69.adjacent_requires_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Thin69.any_hit_impossible' depends on axioms: [propext, Quot.sound]"
+     ],
+     "peak_kib": 284168
+    }
+   ]
+  },
+  {
+   "initial_lock_sha256": "cf47faff3b11edebc4fc3b63b8c467d1f694a03797e03571e9b8d2d9f6ef3ba3",
+   "notes": "The Marked69, Overlap69 group was compiled with all of its dependencies from source in a separate empty directory.",
+   "rebuilt": [
+    {
+     "module": "Quarter69",
+     "cpu_s": 2.844,
+     "wall_s": 2.775,
+     "exit_code": 0,
+     "axioms": [
+      "'Quarter69.slotCap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Quarter69.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Quarter69.endpoints' depends on axioms: [propext, Lean.ofReduceBool]",
+      "'Quarter69.attains' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "'Quarter69.columns' depends on axioms: [propext, Lean.ofReduceBool]",
+      "'Quarter69.exact' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+     ],
+     "peak_kib": 333928
+    }
+   ]
+  },
+  {
+   "initial_lock_sha256": "ac735863ca8145c46e517256525b5a3f380df26970693a07b53b966085af7cf5",
+   "notes": "The ShoreLower69 module was added in a new temporary directory reusing the compiled modules only from the first clean build and the Boundary69 additional group.",
+   "rebuilt": []
+  },
+  {
+   "initial_lock_sha256": "b6fe7c64ef07ccf4e874a92921074d988f5c09bee8d7490488b443e70f5ceded",
+   "notes": "The Interface69, Paper69 group was compiled in a separate empty directory, using oleans only from the initial and Boundary69 cold-build groups. All other dependencies were rebuilt, with costs included below.",
+   "rebuilt": [
+    {
+     "module": "Overlap69",
+     "cpu_s": 3.203,
+     "wall_s": 3.174,
+     "exit_code": 0,
+     "axioms": [
+      "'Overlap69.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+     ],
+     "peak_kib": 430516
+    },
+    {
+     "module": "Marked69",
+     "cpu_s": 1.359,
+     "wall_s": 1.405,
+     "exit_code": 0,
+     "axioms": [
+      "'Marked69.scanned' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "'Marked69.catalogueBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+      "'Marked69.sharp' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+     ],
+     "peak_kib": 272892
+    },
+    {
+     "module": "ShoreLower69",
+     "cpu_s": 1.391,
+     "wall_s": 1.586,
+     "exit_code": 0,
+     "axioms": [
+      "'ShoreLower69.shoreSum' depends on axioms: [propext, Quot.sound]",
+      "'ShoreLower69.floor' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+     ],
+     "peak_kib": 283032
+    }
+   ]
+  }
+ ]
+}

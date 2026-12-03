@@ -1,0 +1,43 @@
+{
+ "checked": {
+  "labelled_graphs": 3648,
+  "distinct_pairs": 3595,
+  "join_count_distribution": [
+   [
+    1,
+    3542
+   ],
+   [
+    2,
+    53
+   ]
+  ],
+  "counts": [
+   [
+    [
+     40,
+     40,
+     42,
+     42,
+     44
+    ],
+    2510
+   ],
+   [
+    [
+     40,
+     42,
+     42,
+     42,
+     42
+    ],
+    1138
+   ]
+  ],
+  "sha256": "59283684fa6a872dea072243edc477a94221bbbe81d67ed6f079ca7897793604"
+ },
+ "usage": {
+  "cpu_seconds": 1.746,
+  "peak_kib": 133992
+ }
+}

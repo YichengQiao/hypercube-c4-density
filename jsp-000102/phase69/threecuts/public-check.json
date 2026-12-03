@@ -1,0 +1,137 @@
+{
+ "total_cpu_s": 11.149,
+ "sum_wall_s": 16.259,
+ "peak_child_kib": 90016,
+ "steps": [
+  {
+   "group": "triple",
+   "command": [
+    "phase69/threecuts/trial.py"
+   ],
+   "script_sha256": "79eb697cd1ae8970a9c416448a91d19a2e6e74c157fe918320f7127e5f0b34e4",
+   "exit_code": 0,
+   "wall_s": 1.649,
+   "cpu_s": 0.873,
+   "cumulative_peak_child_kib": 90004,
+   "stdout": "bank sizes [(131, 4024), (132, 540)]\n{'cases': [[[4, 4, 4, 0], 0], [[4, 4, 4, 1], 27], [[4, 4, 4, 2], 36], [[4, 4, 5, 1], 48], [[4, 4, 5, 2], 124], [[4, 4, 5, 3], 0], [[4, 5, 5, 2], 149], [[4, 5, 5, 3], 0], [[5, 5, 5, 3], 36]], 'sha256': 'c8656d3b833e8328a571bb68e625c5aaba4a9f30fa5cf23f36bf20e1f568811e', 'sizes': [4024, 540], 'count': 420} 0.826",
+   "stderr": ""
+  },
+  {
+   "group": "triple",
+   "command": [
+    "phase69/threecuts/parity.py"
+   ],
+   "script_sha256": "e50055ac3f6948ed07c977806e31f59f22095d37465d3ac4be212df9df95711f",
+   "exit_code": 0,
+   "wall_s": 0.509,
+   "cpu_s": 0.145,
+   "cumulative_peak_child_kib": 90004,
+   "stdout": "123 [[[4, 4, 4, 0], 0], [[4, 4, 4, 1], 0], [[4, 4, 4, 2], 0], [[4, 4, 5, 1], 2], [[4, 4, 5, 2], 36], [[4, 4, 5, 3], 0], [[4, 5, 5, 2], 49], [[4, 5, 5, 3], 0], [[5, 5, 5, 3], 36]] 0.102",
+   "stderr": ""
+  },
+  {
+   "group": "triple",
+   "command": [
+    "phase69/threecuts/near247.py"
+   ],
+   "script_sha256": "833732368780a0c13f5ccdb2322e7030c25a55302645b9dca8cbc88e0488365f",
+   "exit_code": 0,
+   "wall_s": 0.479,
+   "cpu_s": 0.094,
+   "cumulative_peak_child_kib": 90004,
+   "stdout": "retained 238 of 420 [[[4, 4, 4, 1], 1], [[4, 4, 4, 2], 36], [[4, 4, 5, 1], 1], [[4, 4, 5, 2], 91], [[4, 5, 5, 2], 73], [[5, 5, 5, 3], 36]] [[0, 11], [1, 46], [2, 101], [3, 80]]",
+   "stderr": ""
+  },
+  {
+   "group": "triple",
+   "command": [
+    "phase69/threecuts/geometry247.py"
+   ],
+   "script_sha256": "47f84667c78baa18a788b129f91337d42970e9c80ff46e2ef1006378449ad345",
+   "exit_code": 0,
+   "wall_s": 0.435,
+   "cpu_s": 0.238,
+   "cumulative_peak_child_kib": 90004,
+   "stdout": "238 109 [[[4, 4, 5, 2], 36], [[4, 5, 5, 2], 37], [[5, 5, 5, 3], 36]]",
+   "stderr": ""
+  },
+  {
+   "group": "triple",
+   "command": [
+    "phase69/threecuts/audit_base.py"
+   ],
+   "script_sha256": "2f2941a23e156c50b4f17690d8117513e87d4c04f3a981a27d7bbb5ff2356063",
+   "exit_code": 0,
+   "wall_s": 2.123,
+   "cpu_s": 1.202,
+   "cumulative_peak_child_kib": 90016,
+   "stdout": "{'scalar': 420, 'parity': 123, 'negative_types': [4024, 540], 'prism_keys': 90, 'sha256': '95f177d84c627feee7cb62fb509d53f5768be8b9627f2f7bb47992d9d1211d62'} 1.15",
+   "stderr": ""
+  },
+  {
+   "group": "triple",
+   "command": [
+    "phase69/threecuts/audit_marked.py"
+   ],
+   "script_sha256": "334cd9fe6b7f7d23f6e60ee4c30745df34260477a887f6cdefe7acd147b8213f",
+   "exit_code": 0,
+   "wall_s": 0.556,
+   "cpu_s": 0.324,
+   "cumulative_peak_child_kib": 90016,
+   "stdout": "{'balanced248': 74, 'front': [95, 3470, 0], 'classes': 74, 'charts': 8775, 'signature_pass': 238, 'physical_pass': 238, 'joint': 109, 'no247': [114, 256, 384], 'types': [[[4, 4, 5, 2], 36], [[4, 5, 5, 2], 37], [[5, 5, 5, 3], 36]], 'joint_sha256': 'cd57e6b5ac085c03ebd61ec85286bb934aa4ad3bf2159acbdd94efc26c96bb0b'} 0.291",
+   "stderr": ""
+  },
+  {
+   "group": "triple",
+   "command": [
+    "phase69/threecuts/solve247.py"
+   ],
+   "script_sha256": "0a9d4801b694430df983f464ebddf58da3cf547f4937b6446954280dcb9c4c14",
+   "exit_code": 0,
+   "wall_s": 8.164,
+   "cpu_s": 6.987,
+   "cumulative_peak_child_kib": 90016,
+   "stdout": "chart outcomes Counter({False: 120}) query outcomes Counter({False: 32}) remaining 3 [114, 256, 384] {'cpu': 6.911, 'wall': 7.919, 'max_child_kib': 64512}",
+   "stderr": ""
+  },
+  {
+   "group": "triple",
+   "command": [
+    "phase69/threecuts/control247.py"
+   ],
+   "script_sha256": "78b094a618da11529e9fdae441f150810df0d787fe7ef56ec86ca3517ee16217",
+   "exit_code": 0,
+   "wall_s": 0.365,
+   "cpu_s": 0.066,
+   "cumulative_peak_child_kib": 90016,
+   "stdout": "299 edges, 672 squares, SAT [4, 2, 2, 4] [40, 40, 42, 42, 41, 42] [42, 40, 40, 42, 21, 20, 20, 22] 2328 6610 0.0087",
+   "stderr": ""
+  },
+  {
+   "group": "triple",
+   "command": [
+    "phase69/threecuts/bundle.py"
+   ],
+   "script_sha256": "abb194e33dc0bc39296167cdee15e02f4a3ce4dba0fb790569293630816e094d",
+   "exit_code": 0,
+   "wall_s": 0.572,
+   "cpu_s": 0.159,
+   "cumulative_peak_child_kib": 90016,
+   "stdout": "109 physical count rows, 32 charts of quotas, archive 0695ceebd622bd82425ea4fb1804be48259dce1af6a70aa5274522f555f1870d",
+   "stderr": ""
+  },
+  {
+   "group": "residual",
+   "command": [
+    "phase69/three246/replay.py"
+   ],
+   "script_sha256": "85049c37278fa6d2fd04cb83f40c409de3b183ff6e37e9cef702059f4db3682d",
+   "exit_code": 0,
+   "wall_s": 1.407,
+   "cpu_s": 1.061,
+   "cumulative_peak_child_kib": 90016,
+   "stdout": "{'checked': {'anchors': [[73, 5, 4, 1], [91, 5, 4, 1]], 'cubic_counts': [{'13': 2, '14': 2}, {'12': 5, '13': 35, '14': 26}], 'physical': [[{'13': 1, '14': 1}, {'12': 2, '13': 10, '14': 2}], [{'13': 1, '14': 1}, {'12': 1, '13': 11, '14': 2}]], 'positive': {'axes': [42, 42, 40, 42, 52, 40, 40], 'squares': {'1': 114, '3': 558}}, 'pure': [114, 256, 384], 'sha256': {'Moment69.lean': '77021f663dad61580a48b8e381181671daf942d449aa32582bbb2c3ca0a57e17', 'align.py': 'a53319dcb5f8bdbfb58fc00153c48e2bbe3e8f1a38bc721dd909f58729bf6e0e', 'atlas132.json.gz': '3ec1060687e9bd307aa57e90a2643e0d8273c3da1b1a38e0f83514532d17be2c', 'base.json.gz': '7d05e58b33d97acc002212f96b66f164c14dd1dac9b35c4eda49ba8f00b6b013', 'far.py': 'bc059d4c608d775e7eb398455e1f00d159d772cc46442151ebcab2ea01b339d6', 'geometry247.json': '8d558399e0a63935f6d57c0176da10250ac320def08b38596807375bb7e2492d', 'marked.txt': 'ca696d264a66ba2454ac4068ce233f620abde8a23ccfbb10e8951d51542f49c3', 'near.edges': 'f9c98aee1b193fb48c666743a814e60f15c4444a1d134df36d42529bc20c2354', 'replay.py': '85049c37278fa6d2fd04cb83f40c409de3b183ff6e37e9cef702059f4db3682d', 'scan.py': '038227de96d6d49ba3050b8af918557a11d57543d84ce1d8c2ddedb6d8ec6ca1'}, 'signatures': [[20, 22, 11, 441], [20, 22, 12, 463]]}, 'cpu_s': 1.006}",
+   "stderr": ""
+  }
+ ]
+}

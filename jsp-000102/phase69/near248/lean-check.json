@@ -1,0 +1,9 @@
+{
+ "version": "Lean 4.19.0",
+ "command": "lean -j1 Atlas69.lean",
+ "theorem": "Atlas69.physical",
+ "output": "'Atlas69.physical' depends on axioms: [propext]",
+ "exit_code": 0,
+ "wall_seconds": 5.8052801,
+ "scope": "74 deposited physical representatives have the displayed profile and odd occupancy on all coordinate squares"
+}

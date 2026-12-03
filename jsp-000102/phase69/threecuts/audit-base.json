@@ -1,0 +1,13 @@
+{
+ "checked": {
+  "scalar": 420,
+  "parity": 123,
+  "negative_types": [
+   4024,
+   540
+  ],
+  "prism_keys": 90,
+  "sha256": "95f177d84c627feee7cb62fb509d53f5768be8b9627f2f7bb47992d9d1211d62"
+ },
+ "cpu_seconds": 1.122
+}

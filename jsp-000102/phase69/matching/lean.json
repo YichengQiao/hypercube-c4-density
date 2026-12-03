@@ -1,0 +1,10 @@
+{
+ "version": "4.19.0",
+ "source": "Join69.lean",
+ "theorem": "Join69.squareFree_iff_three",
+ "axioms": [
+  "propext"
+ ],
+ "wall_seconds": 0.6352324,
+ "command": "lean Join69.lean"
+}

@@ -1,0 +1,851 @@
+{
+ "checked": {
+  "table": [
+   80,
+   85,
+   90,
+   95,
+   100,
+   101,
+   104,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112,
+   112
+  ],
+  "cases": [
+   {
+    "k": 0,
+    "edges": 112,
+    "axes": [
+     16,
+     16,
+     16,
+     16,
+     16,
+     32
+    ],
+    "horizontal": 80,
+    "squares": [
+     0,
+     80,
+     0,
+     160,
+     0
+    ],
+    "origin": {
+     "prism": "02408001-100",
+     "restored": [
+      0,
+      15,
+      22,
+      25
+     ]
+    }
+   },
+   {
+    "k": 1,
+    "edges": 116,
+    "axes": [
+     17,
+     17,
+     17,
+     17,
+     17,
+     31
+    ],
+    "horizontal": 85,
+    "squares": [
+     0,
+     70,
+     0,
+     170,
+     0
+    ],
+    "origin": {
+     "prism": "02408001-100",
+     "restored": [
+      15,
+      22,
+      25
+     ]
+    }
+   },
+   {
+    "k": 2,
+    "edges": 120,
+    "axes": [
+     18,
+     18,
+     18,
+     18,
+     18,
+     30
+    ],
+    "horizontal": 90,
+    "squares": [
+     0,
+     60,
+     0,
+     180,
+     0
+    ],
+    "origin": {
+     "prism": "02408001-100",
+     "restored": [
+      22,
+      25
+     ]
+    }
+   },
+   {
+    "k": 3,
+    "edges": 124,
+    "axes": [
+     19,
+     19,
+     19,
+     19,
+     19,
+     29
+    ],
+    "horizontal": 95,
+    "squares": [
+     0,
+     50,
+     0,
+     190,
+     0
+    ],
+    "origin": {
+     "prism": "02408001-100",
+     "restored": [
+      25
+     ]
+    }
+   },
+   {
+    "k": 4,
+    "edges": 128,
+    "axes": [
+     20,
+     20,
+     20,
+     20,
+     20,
+     28
+    ],
+    "horizontal": 100,
+    "squares": [
+     0,
+     40,
+     0,
+     200,
+     0
+    ],
+    "origin": {
+     "prism": "02408001-100",
+     "restored": []
+    }
+   },
+   {
+    "k": 5,
+    "edges": 128,
+    "axes": [
+     21,
+     21,
+     19,
+     19,
+     21,
+     27
+    ],
+    "horizontal": 101,
+    "squares": [
+     0,
+     30,
+     20,
+     190,
+     0
+    ],
+    "origin": {
+     "prism": "01188001-101"
+    }
+   },
+   {
+    "k": 6,
+    "edges": 130,
+    "axes": [
+     22,
+     20,
+     22,
+     20,
+     20,
+     26
+    ],
+    "horizontal": 104,
+    "squares": [
+     0,
+     35,
+     0,
+     205,
+     0
+    ],
+    "origin": {
+     "prism": "00182441-104"
+    }
+   },
+   {
+    "k": 7,
+    "edges": 132,
+    "axes": [
+     21,
+     21,
+     21,
+     21,
+     23,
+     25
+    ],
+    "horizontal": 107,
+    "squares": [
+     0,
+     30,
+     0,
+     210,
+     0
+    ],
+    "origin": {
+     "atlas_index": 26,
+     "original_axis": 5
+    }
+   },
+   {
+    "k": 8,
+    "edges": 132,
+    "axes": [
+     20,
+     22,
+     22,
+     22,
+     22,
+     24
+    ],
+    "horizontal": 108,
+    "squares": [
+     0,
+     30,
+     0,
+     210,
+     0
+    ],
+    "origin": {
+     "atlas_index": 0,
+     "original_axis": 5
+    }
+   },
+   {
+    "k": 9,
+    "edges": 132,
+    "axes": [
+     21,
+     21,
+     21,
+     23,
+     23,
+     23
+    ],
+    "horizontal": 109,
+    "squares": [
+     0,
+     30,
+     0,
+     210,
+     0
+    ],
+    "origin": {
+     "atlas_index": 10,
+     "original_axis": 3
+    }
+   },
+   {
+    "k": 10,
+    "edges": 132,
+    "axes": [
+     20,
+     24,
+     22,
+     22,
+     22,
+     22
+    ],
+    "horizontal": 110,
+    "squares": [
+     0,
+     30,
+     0,
+     210,
+     0
+    ],
+    "origin": {
+     "atlas_index": 0,
+     "original_axis": 1
+    }
+   },
+   {
+    "k": 11,
+    "edges": 132,
+    "axes": [
+     23,
+     21,
+     21,
+     23,
+     23,
+     21
+    ],
+    "horizontal": 111,
+    "squares": [
+     0,
+     30,
+     0,
+     210,
+     0
+    ],
+    "origin": {
+     "atlas_index": 10,
+     "original_axis": 0
+    }
+   },
+   {
+    "k": 12,
+    "edges": 132,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     20
+    ],
+    "horizontal": 112,
+    "squares": [
+     0,
+     30,
+     0,
+     210,
+     0
+    ],
+    "origin": {
+     "atlas_index": 0,
+     "original_axis": 0
+    }
+   },
+   {
+    "k": 13,
+    "edges": 131,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     19
+    ],
+    "horizontal": 112,
+    "squares": [
+     0,
+     30,
+     5,
+     205,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 1
+    }
+   },
+   {
+    "k": 14,
+    "edges": 130,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     18
+    ],
+    "horizontal": 112,
+    "squares": [
+     0,
+     30,
+     10,
+     200,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 2
+    }
+   },
+   {
+    "k": 15,
+    "edges": 129,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     17
+    ],
+    "horizontal": 112,
+    "squares": [
+     0,
+     32,
+     11,
+     197,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 3
+    }
+   },
+   {
+    "k": 16,
+    "edges": 128,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     16
+    ],
+    "horizontal": 112,
+    "squares": [
+     1,
+     31,
+     15,
+     193,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 4
+    }
+   },
+   {
+    "k": 17,
+    "edges": 127,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     15
+    ],
+    "horizontal": 112,
+    "squares": [
+     1,
+     33,
+     16,
+     190,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 5
+    }
+   },
+   {
+    "k": 18,
+    "edges": 126,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     14
+    ],
+    "horizontal": 112,
+    "squares": [
+     1,
+     35,
+     17,
+     187,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 6
+    }
+   },
+   {
+    "k": 19,
+    "edges": 125,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     13
+    ],
+    "horizontal": 112,
+    "squares": [
+     3,
+     33,
+     20,
+     184,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 7
+    }
+   },
+   {
+    "k": 20,
+    "edges": 124,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     12
+    ],
+    "horizontal": 112,
+    "squares": [
+     4,
+     33,
+     22,
+     181,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 8
+    }
+   },
+   {
+    "k": 21,
+    "edges": 123,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     11
+    ],
+    "horizontal": 112,
+    "squares": [
+     5,
+     33,
+     24,
+     178,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 9
+    }
+   },
+   {
+    "k": 22,
+    "edges": 122,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     10
+    ],
+    "horizontal": 112,
+    "squares": [
+     5,
+     34,
+     27,
+     174,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 10
+    }
+   },
+   {
+    "k": 23,
+    "edges": 121,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     9
+    ],
+    "horizontal": 112,
+    "squares": [
+     5,
+     37,
+     26,
+     172,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 11
+    }
+   },
+   {
+    "k": 24,
+    "edges": 120,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     8
+    ],
+    "horizontal": 112,
+    "squares": [
+     6,
+     36,
+     30,
+     168,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 12
+    }
+   },
+   {
+    "k": 25,
+    "edges": 119,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     7
+    ],
+    "horizontal": 112,
+    "squares": [
+     6,
+     38,
+     31,
+     165,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 13
+    }
+   },
+   {
+    "k": 26,
+    "edges": 118,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     6
+    ],
+    "horizontal": 112,
+    "squares": [
+     6,
+     40,
+     32,
+     162,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 14
+    }
+   },
+   {
+    "k": 27,
+    "edges": 117,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     5
+    ],
+    "horizontal": 112,
+    "squares": [
+     6,
+     41,
+     35,
+     158,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 15
+    }
+   },
+   {
+    "k": 28,
+    "edges": 116,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     4
+    ],
+    "horizontal": 112,
+    "squares": [
+     7,
+     42,
+     35,
+     156,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 16
+    }
+   },
+   {
+    "k": 29,
+    "edges": 115,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     3
+    ],
+    "horizontal": 112,
+    "squares": [
+     8,
+     42,
+     37,
+     153,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 17
+    }
+   },
+   {
+    "k": 30,
+    "edges": 114,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     2
+    ],
+    "horizontal": 112,
+    "squares": [
+     9,
+     41,
+     41,
+     149,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 18
+    }
+   },
+   {
+    "k": 31,
+    "edges": 113,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     1
+    ],
+    "horizontal": 112,
+    "squares": [
+     10,
+     40,
+     45,
+     145,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 19
+    }
+   },
+   {
+    "k": 32,
+    "edges": 112,
+    "axes": [
+     24,
+     22,
+     22,
+     22,
+     22,
+     0
+    ],
+    "horizontal": 112,
+    "squares": [
+     10,
+     44,
+     42,
+     144,
+     0
+    ],
+    "origin": {
+     "trim_from": 12,
+     "removed": 20
+    }
+   }
+  ],
+  "sha256": {
+   "prisms.json": "3c14ff9cc459715cf5c791520791ffd3c67cfa5548837a15f7086d1ba043e327",
+   "atlas132.json.gz": "3ec1060687e9bd307aa57e90a2643e0d8273c3da1b1a38e0f83514532d17be2c",
+   "graphs.edges": "1bfafd59e7555f1a5eb3d721e2f7cfd8dbd06e3055092b66de3f72d44dc4fcc2"
+  }
+ },
+ "cpu_s": 0.0312
+}

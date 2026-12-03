@@ -1,0 +1,104 @@
+{
+ "checked": {
+  "pysat": "1.9.dev25",
+  "solver": "CaDiCaL 1.9.5",
+  "requested_conflicts": 3000,
+  "controls": [
+   [
+    true,
+    0
+   ],
+   [
+    false,
+    3
+   ]
+  ],
+  "rows": [
+   {
+    "id": 0,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x655a9965696ffff6aa7ff5db46f9eb794f9b9ba9fb6fbb5ea5b76e9aa7679759775edada959bffd96a67cffc6ad976f6",
+    "orbit_in_chart": 8,
+    "edge_sha256": "2d0b3c92dc349e8919c7fbfa9e6ccee4a0c2f587121046eca2785e7d14015801",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "e0c4ac04ae5ca268ff4afd0358479b05d6e5c133257c15ea09d97ed5867b9373",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 142,
+     "conflicts": 3000,
+     "decisions": 17246,
+     "propagations": 792415
+    },
+    "status": "UNKNOWN"
+   },
+   {
+    "id": 1,
+    "chart": 9,
+    "holes": "0x71880e0000118",
+    "word": "0x655a9965696ffff6aa7ff5db46f9eb79b39797a9fb6fbb5ea5b76e9a5b6b9b59775edada959bffd96a67cff395e6b6f9",
+    "orbit_in_chart": 16,
+    "edge_sha256": "512aaeeef41d2df56f9d3b37dd460108d6a0b7005b127b1b30a9ddfac341db0a",
+    "variables": 21168,
+    "clauses": 32472,
+    "bytes": 529315,
+    "sha256": "7295c7e17968dff608c6a52be2d95a5c50c7fb2d862bff66fdf706240511196a",
+    "near_column": [
+     40,
+     40,
+     40,
+     40,
+     44,
+     44,
+     52
+    ],
+    "goals": [
+     45,
+     45,
+     45,
+     45,
+     41,
+     41,
+     36,
+     85
+    ],
+    "stats": {
+     "restarts": 135,
+     "conflicts": 3000,
+     "decisions": 22396,
+     "propagations": 1326638
+    },
+    "status": "UNKNOWN"
+   }
+  ]
+ },
+ "usage": {
+  "cpu_seconds": 0.4698,
+  "wall_seconds": 0.491,
+  "peak_kib": 56932,
+  "per_model_cpu": [
+   0.1948,
+   0.2027
+  ]
+ }
+}

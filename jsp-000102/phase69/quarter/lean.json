@@ -1,0 +1,19 @@
+{
+  "checked": {
+    "axioms": [
+      "'Quarter69.slotCap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Quarter69.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Quarter69.endpoints' depends on axioms: [propext, Lean.ofReduceBool]",
+      "'Quarter69.attains' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+      "'Quarter69.columns' depends on axioms: [propext, Lean.ofReduceBool]",
+      "'Quarter69.exact' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    ],
+    "sha256": {
+      "graphs.edges": "1bfafd59e7555f1a5eb3d721e2f7cfd8dbd06e3055092b66de3f72d44dc4fcc2",
+      "Quarter69.lean": "c5fe902b60355810a8ed9719ac64f799c2bfcebec0940ed723571df10f599c23"
+    }
+  },
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "cpu_s": 1.953,
+  "wall_s": 2.142
+}

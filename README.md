@@ -3,7 +3,7 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
-**Finite eight-cube result.** Prescribing a direction of size 53 or 52 in a square-free seven-cube gives sharp total edge counts of 297 or 300, respectively. For the eight-cube profile (88,85,85,85,85,85,85,85), each side of every 85-edge coordinate contains 12 to 28 missing edges in the 88-edge direction. The global bounds remain 682 and 683. [Paper, endpoint witnesses, Lean theorems and certificates](jsp-000102/phase68/README.md) · [Previous eleven-hole bound](jsp-000102/phase67/README.md)
+**Finite eight-cube result.** For direction profile (88,85⁷), every six-cube obtained by fixing two light coordinates has at least three missing heavy edges. At most two light directions have a twelve-hole side. Their intersection, if present, has four or five holes. The 246+264 four–eight split of a 38-edge column is excluded. All 300-edge square-free seven-cubes with a 52-edge direction fall into 74 isometry classes. The eight-cube maximum remains 682 or 683. [Paper, Lean source and replayable evidence](jsp-000102/phase69/README.md) · [Previous sharp section bounds](jsp-000102/phase68/README.md)
 
 How much of a hypercube can survive after deleting enough edges to break every four-cycle? For the maximum number of surviving edges in dimension $n$, write $e_n=\operatorname{ex}(Q_n,C_4)$. The results here give
 

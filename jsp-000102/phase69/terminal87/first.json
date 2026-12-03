@@ -1,0 +1,24 @@
+{
+ "checked": {
+  "rows": [
+   [
+    0,
+    "0x1168018608018",
+    "e11631c645ad2150ad4cc765810272bc0ac3c236a14aaec153bd08a25d05da13",
+    "4cac9a7802607931137c3ca6d3d672e73da0989b1f56538a55df4c206f51c737",
+    "9de2a8e69183b8e13dca815665ce29e70072dc73862bd0d160aa5a2c1c633714"
+   ]
+  ],
+  "axioms": "'Holes68.Tight69.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Holes68.Tight69.noPhysicalBoard' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+  "sources": {
+   "Check68": "744db1b1888c7dcadb5b42c6d43f913efa9497f83b93e99451785aa4f86e3eff",
+   "LocalCaps63": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+   "Bridge68": "871cdc16bf9c06d1afd37da8778c49c638e50b9f1587c5950e9338dcfed8972f",
+   "Tight69Batch0": "ed765c487149e4daf33387842fb4fdb1366f4f9ab66a72fc0eb6e45e3a64a9a7",
+   "Tight69": "e723170da61c6cc9727dc734d7f83feb9a508edf6e71df2994d26119872da5c6"
+  }
+ },
+ "cpu_s": 9.281,
+ "wall_s": 11.437,
+ "peak_lean_kib": 680432
+}

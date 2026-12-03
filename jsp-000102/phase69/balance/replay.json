@@ -1,0 +1,57 @@
+{
+ "checked": {
+  "physical": [
+   {
+    "id": 9,
+    "mask": "0x71880e0000118",
+    "period": 47,
+    "weight": 5,
+    "orbits": 12
+   },
+   {
+    "id": 14,
+    "mask": "0x118600180061880",
+    "period": 63,
+    "weight": 6,
+    "orbits": 6
+   },
+   {
+    "id": 55,
+    "mask": "0x7e00018800118",
+    "period": 31,
+    "weight": 5,
+    "orbits": 20
+   },
+   {
+    "id": 91,
+    "mask": "0x118600180061880",
+    "period": 63,
+    "weight": 6,
+    "orbits": 20
+   },
+   {
+    "id": 261,
+    "mask": "0x124480180122480",
+    "period": 63,
+    "weight": 6,
+    "orbits": 16
+   }
+  ],
+  "source_sha256": {
+   "Atlas69.lean": "e8ad96adfbccf08ee520704b7d6f1e091037ab8ce45114e26891dfdb299d8d56",
+   "Balance69.lean": "a557f126c2b83cad3eaf5b295d0a06fe27c4d8e5cfb61a41faff86f0b8d1fbf8"
+  },
+  "printed_axioms": [
+   "'Atlas69.physical' depends on axioms: [propext]",
+   "'Balance69.balanced' depends on axioms: [propext, Quot.sound]",
+   "'Balance69.uniquePeriod' depends on axioms: [propext, Quot.sound]",
+   "'Balance69.sheets' depends on axioms: [propext, Quot.sound]",
+   "'Balance69.otherCuts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+ },
+ "wall_seconds": [
+  6.239,
+  4.63
+ ],
+ "toolchain": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+}

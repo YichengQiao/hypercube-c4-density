@@ -1,0 +1,104 @@
+{
+  "checked": {
+    "inputs_sha256": "e24e58b9a72debef4b2f8665acf32c1df3167a656f64c02812e853942628b221",
+    "sizes": {
+      "core.ids": 125676,
+      "core.txt": 293435,
+      "dense.lrat": 985974,
+      "full.txt": 9941936
+    },
+    "sources": {
+      "Check68": "744db1b1888c7dcadb5b42c6d43f913efa9497f83b93e99451785aa4f86e3eff",
+      "Three247Batch0": "741770006a25548eba9cb93729c92a6183b2b87efe5d89cb72265aeeae6ce3fa",
+      "Three247Batch1": "1805d2d389c236fc37e88062dccfe2e501e191c616a2ae4695068afae2fafa51",
+      "Three247Batch2": "b236e903eb737f16df70d1069b5d7230f91dc115578e789c32b0c7a75d9f5a44",
+      "Three247Batch3": "c85dab05d61c1e331d9fcc04636bb51c9e7a1be0a1609f8e8ee9fb30d6676632",
+      "Three247Batch4": "ed9ebeaf7c5c0ec383793b3248b23d6df112afba0e0ad6429b31493470aba848",
+      "Three247Batch5": "8a43d8ca2165026490e0770ec66a057ab5fa2ea2a724566d3a87360c3faa893f",
+      "Three247Batch6": "5f926bc35107a30813b030baa7b537e0b6e8c0b45c995ff4080a2700ecf9ffbb",
+      "Three247Batch7": "885223557d3a49bf74be88fa7e6cd11e9e8debda3a8ea8895ad21bf0d8030ee3",
+      "Three247Batch8": "5028db37238e22a8893844002cb9b2b253d8fdcc659ae942aee71589dd4bd29b",
+      "Three247Batch9": "7f988dce6b03f0783f7fe22ad6b6e69786c0f86d6eba87509e223464da866b9a",
+      "Three247": "1ae1da0ca3d36e036a57dc577fd4e1125f25c8bf40a0ac239f9411f5840392bd"
+    },
+    "axioms": "'Holes68.Three247.count' depends on axioms: [propext, Quot.sound]\n'Holes68.Three247.noAssignment' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+  },
+  "lean_version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "modules": {
+    "Check68": {
+      "cpu_s": 1.625,
+      "wall_s": 1.7098,
+      "peak_KiB": 574092,
+      "output": ""
+    },
+    "Three247Batch0": {
+      "cpu_s": 1.9062,
+      "wall_s": 1.9701,
+      "peak_KiB": 573256,
+      "output": ""
+    },
+    "Three247Batch1": {
+      "cpu_s": 1.9375,
+      "wall_s": 2.0394,
+      "peak_KiB": 572880,
+      "output": ""
+    },
+    "Three247Batch2": {
+      "cpu_s": 2.0469,
+      "wall_s": 2.1651,
+      "peak_KiB": 572432,
+      "output": ""
+    },
+    "Three247Batch3": {
+      "cpu_s": 1.9062,
+      "wall_s": 1.9831,
+      "peak_KiB": 573248,
+      "output": ""
+    },
+    "Three247Batch4": {
+      "cpu_s": 2.0469,
+      "wall_s": 2.1076,
+      "peak_KiB": 575532,
+      "output": ""
+    },
+    "Three247Batch5": {
+      "cpu_s": 2.0312,
+      "wall_s": 2.0541,
+      "peak_KiB": 575268,
+      "output": ""
+    },
+    "Three247Batch6": {
+      "cpu_s": 1.9844,
+      "wall_s": 2.044,
+      "peak_KiB": 573348,
+      "output": ""
+    },
+    "Three247Batch7": {
+      "cpu_s": 1.9219,
+      "wall_s": 1.9672,
+      "peak_KiB": 572848,
+      "output": ""
+    },
+    "Three247Batch8": {
+      "cpu_s": 1.6562,
+      "wall_s": 1.771,
+      "peak_KiB": 572564,
+      "output": ""
+    },
+    "Three247Batch9": {
+      "cpu_s": 1.9688,
+      "wall_s": 2.0527,
+      "peak_KiB": 572408,
+      "output": ""
+    },
+    "Three247": {
+      "cpu_s": 1.7656,
+      "wall_s": 1.7947,
+      "peak_KiB": 587404,
+      "output": "'Holes68.Three247.count' depends on axioms: [propext, Quot.sound]\n'Holes68.Three247.noAssignment' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    }
+  },
+  "cpu_s": 33.126,
+  "wall_s": 44.385,
+  "peak_lean_kib": 587404
+}
