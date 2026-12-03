@@ -1,0 +1,122 @@
+{
+ "steps": [
+  {
+   "group": "adjacent",
+   "command": [
+    "phase70/adj/weak.py"
+   ],
+   "script_sha256": "0e8f96db0b681e807c4f9949d4109f7541a64b94dd093f555e0a16476aaf7508",
+   "exit_code": 0,
+   "wall_s": 0.386,
+   "cpu_s": 0.304,
+   "cumulative_peak_child_kib": 21968,
+   "stdout": "[{'n': 132, 'weak': [[22, 0, 219], [22, 1, 42], [22, 2, 11], [23, 0, 99], [23, 1, 30]], 'triples': [[22, False, 272], [23, False, 129]]}, {'n': 131, 'weak': [[23, 0, 8889], [23, 1, 5620], [23, 2, 857], [23, 3, 13]], 'triples': [[23, False, 15379]]}] 0 0.266",
+   "stderr": ""
+  },
+  {
+   "group": "adjacent",
+   "command": [
+    "phase70/adj/far.py"
+   ],
+   "script_sha256": "a3c09da59c1c35a5234e8c508bb5fd70b4eab6a6bb65e8d9881f8115024ee653",
+   "exit_code": 0,
+   "wall_s": 3.366,
+   "cpu_s": 2.513,
+   "cumulative_peak_child_kib": 308584,
+   "stdout": "6 4 ['high 28 28 4 0', 'low 46080 27648 0 0'] 2.478",
+   "stderr": ""
+  },
+  {
+   "group": "adjacent",
+   "command": [
+    "phase70/adj/audit.py"
+   ],
+   "script_sha256": "af524938f4e3da64afdcbdedf6274d0d7b8e3581cf60d364e0c2cabcbb2692fe",
+   "exit_code": 0,
+   "wall_s": 3.726,
+   "cpu_s": 2.695,
+   "cumulative_peak_child_kib": 317916,
+   "stdout": "{'low': 46080, 'high': 28, 'rows': 4, 'physical_sha': '582ccc1a0254d65ab6aea0928ca3ad3bccc19ebc7d17930576791b1091479905'} 2.661",
+   "stderr": ""
+  },
+  {
+   "group": "adjacent",
+   "command": [
+    "phase70/adj/project.py"
+   ],
+   "script_sha256": "a0be484b065fef327039d44f394ad65c1e586e37bed61d43af290af4d5eef3fd",
+   "exit_code": 0,
+   "wall_s": 5.201,
+   "cpu_s": 3.092,
+   "cumulative_peak_child_kib": 317916,
+   "stdout": "6 71440 45 71440 1055120\n0 35 1055120 511354 258308\n\n78284 1.41820823\n218520 22600 33676\n\n2365 Counter({1: 1860, 0: 505}) 2.565808603",
+   "stderr": ""
+  },
+  {
+   "group": "adjacent",
+   "command": [
+    "phase70/adj/prove.py"
+   ],
+   "script_sha256": "ee4a114f59cb6d6041198a67b085267be846597e78852720b58c7897c2451278",
+   "exit_code": 0,
+   "wall_s": 15.637,
+   "cpu_s": 14.924,
+   "cumulative_peak_child_kib": 317916,
+   "stdout": "{'checked': {'file': 'b0b3216c9ac053c9a01449f243dc44428924e7448c400462a04582aac32a3371', 'size': 3213114, 'conflicts': 143681, 'verified': 266}, 'cpu_s': 14.867}",
+   "stderr": ""
+  },
+  {
+   "group": "adjacent",
+   "command": [
+    "phase70/next/replay.py"
+   ],
+   "script_sha256": "b06dde697918eccc026942be5edba633f79f6515cc7aa94a7d5fd0210060e9df",
+   "exit_code": 0,
+   "wall_s": 8.844,
+   "cpu_s": 6.304,
+   "cumulative_peak_child_kib": 317916,
+   "stdout": "{'57': 112, '58': 368, '59': 1200, '60': 2272, '61': 3736, '62': 6488, '63': 8152, '64': 10440} 6.23 8.361 276736",
+   "stderr": ""
+  },
+  {
+   "group": "adjacent",
+   "command": [
+    "phase70/next/extra/replay.py"
+   ],
+   "script_sha256": "26d177e685fcc088ca606d039ac0f90aab7b09599c52b91347ebaee83ed52360",
+   "exit_code": 0,
+   "wall_s": 31.75,
+   "cpu_s": 27.473,
+   "cumulative_peak_child_kib": 317916,
+   "stdout": "['near 73728', 'near 49152', 'near 98304', '374464144 368 0 0 0'] [10.488, 9.147, 0.15, 1.343, 0.883, 5.393] 27.417 31.531 294748",
+   "stderr": ""
+  },
+  {
+   "group": "adjacent",
+   "command": [
+    "phase70/last/fast.py"
+   ],
+   "script_sha256": "ce967588cd760cafacaf672b73fb9d0aa4c8de494e5798fa10c9c910b8fe5e29",
+   "exit_code": 0,
+   "wall_s": 25.654,
+   "cpu_s": 24.816,
+   "cumulative_peak_child_kib": 338480,
+   "stdout": "107 42 ['near 40 40 40 42 44 49152', 'near 40 40 42 42 42 98304', 'families 38 placements 2752512 buckets 2722806 29424 280 2 0', 'families 0 placements 0 buckets 0 0 0 0 0']\n107 40 ['near 40 40 40 44 44 73728', 'near 40 40 42 42 44 49152', 'near 40 42 42 42 42 98304', 'families 704 placements 44752896 buckets 44041689 701266 9701 240 0', 'families 13008 placements 1250426880 buckets 1250426295 585 0 0 0']\n106 40 ['near 40 40 40 44 44 73728', 'near 40 40 42 42 44 49152', 'near 40 42 42 42 42 98304', 'families 2190 placements 136593408 buckets 134107115 2448494 37483 316 0', 'families 0 placements 0 buckets 0 0 0 0 0']\n{'cpu_s': 24.809, 'wall_s': 25.256, 'peak_child_kib': 338480}",
+   "stderr": ""
+  },
+  {
+   "group": "adjacent",
+   "command": [
+    "phase70/last/summary.py"
+   ],
+   "script_sha256": "cd67c9b045be3ae1d9433e38211fadc398b476aa5fd5ac8125ee131906650188",
+   "exit_code": 0,
+   "wall_s": 0.56,
+   "cpu_s": 0.16,
+   "cumulative_peak_child_kib": 338480,
+   "stdout": "{'sources': {'phase69/near248/catalogue.json.gz': 'fcb0498666c46d27557bcdee3411d9111091fd5c5469b430c0bf20d42f496f2e', 'phase69/near248/classes.json.gz': '8077eb18f2b9ac41db442670b93135293701aae7d0956184dac4ac0234863853', 'phase63/nextfaces/high-five.json': 'def1d2f039be2c4856d1c76175e4583e60a48e7311364971ddd0a87958250a78', 'phase64/census/atlas132.json.gz': '3ec1060687e9bd307aa57e90a2643e0d8273c3da1b1a38e0f83514532d17be2c', 'phase64/census/atlas131.json.gz': '257e068f0ad3c4f454a86d9a95d2b65473ece7c37d769e5a784a53ba3ed4d3f3'}, 'C107_D112': [137, 2629632, 231320, 492, 0], 'C107_D110': [9154560, 1431943, 7931, 4, 186336, 2832, 0, 0], 'C106_D111': [163332096, 525210, 36, 0, 0, 0, 0, 0]}",
+   "stderr": ""
+  }
+ ],
+ "cpu_s": 82.281
+}

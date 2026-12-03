@@ -1,0 +1,34 @@
+{
+ "WitnessData": {
+  "sha": "623b243740c155e59a93a7487c43b8c07c4e143f728ca06956a0239551c26194",
+  "cpu_s": 1.484,
+  "wall_s": 1.542,
+  "exit_code": 0,
+  "axioms": [],
+  "peak_kib": 290208
+ },
+ "Certificate": {
+  "sha": "692a036a1dede5bb2ea30f24913345fc2ee46a691d7f75a369e05453f3bb9a6e",
+  "cpu_s": 53.016,
+  "wall_s": 54.643,
+  "exit_code": 0,
+  "axioms": [
+   "'Q8Certificate.atLeast682' depends on axioms: [propext, Quot.sound]",
+   "'Q8Certificate.plus08_hasCycle' depends on axioms: [propext]"
+  ],
+  "peak_kib": 4767800
+ },
+ "DirectionProfile": {
+  "sha": "3c005f23ab893c81e58b5888a9fd99282c8e9ce0cd6cdcd270929c8c55ee6a3f",
+  "cpu_s": 2.453,
+  "wall_s": 2.539,
+  "exit_code": 0,
+  "axioms": [
+   "'Q8Directions.axis_spec' depends on axioms: [propext, Quot.sound]",
+   "'Q8Directions.classify_counts' depends on axioms: [propext, Quot.sound]",
+   "'Q8Directions.counterexample_profile' depends on axioms: [propext, Quot.sound]",
+   "'Q8Directions.small_iff_no_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "peak_kib": 327216
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "checked": {
+    "both": [
+      "19 19 21 23 23  : 273380",
+      "19 21 21 21 23  : 113284",
+      "low 51 14 9963 386664 0",
+      "19 19 21 23 23  : 11972699",
+      "19 21 21 21 23  : 19898821",
+      "21 21 21 21 21  : 2316452",
+      "low 52 752 4900 34187972 0"
+    ],
+    "summary": [
+      "52 28 28 38720 180 212",
+      "53 137 137 756576 949 975",
+      "54 2053 2716 14490320 1215 2184",
+      "55 301 1783 2580464 162 996",
+      "56 66 3960 645600 66 1372"
+    ],
+    "intermediate_hashes": [
+      "b3483ab0de9526b530984c69648f5bc633608d1a8a68ae4940a105629b63f3ee",
+      "3121f7e4517dd912d4136f487efb4f322b846cab73fff692f2d5912634c1b008",
+      "d7e85577bf562040ad8c1ce044342498b58f2efcce11c4c64b13872e6eff1157"
+    ],
+    "terminal": [
+      "near 73728",
+      "near 49152",
+      "near 98304",
+      "374464144 368 0 0 0"
+    ],
+    "files": {
+      "phase70/next/extra/both.cpp": "9ce06ee115180dc074b264b8dadb7c605156a6b2d76e1d384c7c4e06cfae3214",
+      "phase70/next/extra/fill.cpp": "11d6170e473dbd0f34999620503473cceb3a653bc634391354a09b8141e1cd83",
+      "phase70/next/extra/other.cpp": "a62d8980045a45aefd8ab3e75969666fc6c2182a2d63f6efd0acd4bfcffc8885",
+      "phase70/next/extra/rows.cpp": "e9fb414b09a0715fa00bed5a7b5f7edeb5d6bc31b214f8a75e775d91f0fcf8a3",
+      "phase70/next/extra/seeds.cpp": "d5f0c4067f0c73e6cd019f3c386a4300b0c41ac2ea16a60b3888e3126751a193",
+      "phase70/next/extra/match.h": "31924fef84ffc8b001751e4efe329371657a4fcfa2395599cd19a3626eb01652",
+      "phase70/next/extra/replay.py": "26d177e685fcc088ca606d039ac0f90aab7b09599c52b91347ebaee83ed52360",
+      "phase70/next/extra/data.py": "9c3776b5099e214804d19cfc406141a964638392e2902118a7d0dc754e503aa9",
+      "phase70/deg/make.py": "7d15e362762bfc6eeadd64e223f70b61b374fa80dee0d8ad4af839c6b525cf86",
+      "phase70/deg/extend.cpp": "8e69a52241e9f32101f3d2625559c7eace616fd90fed264c27422079e522a83d",
+      "phase69/near248/classes.json.gz": "8077eb18f2b9ac41db442670b93135293701aae7d0956184dac4ac0234863853",
+      "phase69/near248/catalogue.json.gz": "fcb0498666c46d27557bcdee3411d9111091fd5c5469b430c0bf20d42f496f2e",
+      "phase64/census/atlas131.json.gz": "257e068f0ad3c4f454a86d9a95d2b65473ece7c37d769e5a784a53ba3ed4d3f3",
+      "phase64/census/atlas132.json.gz": "3ec1060687e9bd307aa57e90a2643e0d8273c3da1b1a38e0f83514532d17be2c",
+      "phase63/nextfaces/high-five.json": "def1d2f039be2c4856d1c76175e4583e60a48e7311364971ddd0a87958250a78"
+    }
+  },
+  "times": [
+    9.36,
+    7.714,
+    0.09,
+    1.202,
+    0.696,
+    3.886
+  ],
+  "cpu_s": 22.955,
+  "wall_s": 27.191,
+  "max_child_kib": 295184
+}

@@ -1,0 +1,37 @@
+{
+ "group": {
+  "inputs": "a592b0bb87d60e0141db30922f371763d7a81a9726e8e09f679dbb5e832e0d20",
+  "files": 5320,
+  "bytes": 375448971,
+  "cpu_s": 14.563,
+  "wall_s": 42.346
+ },
+ "adj": {
+  "inputs": "9fce316a89ade463be679c8f2eefea45d75006a1f865942bc17a92b69b704490",
+  "files": 1627,
+  "bytes": 76095636,
+  "cpu_s": 26.139,
+  "wall_s": 34.191
+ },
+ "four": {
+  "inputs": "699811d7f3c93876e0b168d7da60ae5226ad42d856524c9d83124d0ba3b139ee",
+  "files": 11320,
+  "bytes": 410287892,
+  "cpu_s": 191.76,
+  "wall_s": 229.797
+ },
+ "five": {
+  "inputs": "ec2e7db4a3f32ea82481daec8127f5a9417cc809c3f487ad48c1571e102636ae",
+  "files": 6372,
+  "bytes": 181604168,
+  "cpu_s": 34.295,
+  "wall_s": 51.07
+ },
+ "j42": {
+  "inputs": "3d44a9638cc58c0cb5c817599d2c7f4c3eb8394e7a9c93d99540da576023a2d3",
+  "files": 5705,
+  "bytes": 212595748,
+  "cpu_s": 114.456,
+  "wall_s": 134.763
+ }
+}

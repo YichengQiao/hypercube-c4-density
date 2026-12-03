@@ -1,0 +1,57 @@
+{
+ "inputs": {
+  "Bridge68.lean": "871cdc16bf9c06d1afd37da8778c49c638e50b9f1587c5950e9338dcfed8972f",
+  "c50-0-core.txt": "0f72f1997006b1a02c0aaf0bc5c93cea815e35bcae72e18a38bd8187715bdf98",
+  "c50-0-goals.txt": "e648c2378bc6193e1cc49ec6c0741e8c05621ff9a667e8c768cbfdac125bf024",
+  "c50-0-lines.txt": "7fa635bf16e8f179c9af3127f43f3cc517058a482f7729aefe24422c2e0837a0",
+  "c50-0-tags.txt": "d0db167134fdc2a0be921b2d660eb3713cf8c146c580f575c01594293166120b",
+  "c50-0-trace.lrat": "0c1d746d589706c6b15d08eb5d3973387e56b04b426bd200c9967e8aa9f9a39c",
+  "c50-1-core.txt": "ec6bf2463a3d4249376666a07a014df37af6ddb94be6f77196c80f93ef837be7",
+  "c50-1-goals.txt": "e24067d4f40c7f76ab43f9a722ea3c8d449968149c8a02d83353cb55e5315c73",
+  "c50-1-lines.txt": "b900db8340c59223264ce420550862eb4b9e115e8fb475d04bc82d81a6e9ee88",
+  "c50-1-tags.txt": "5832f7eda542c2fdf40414f9332ec0aba6eda8e4ab314472cb0d12eb50b4da19",
+  "c50-1-trace.lrat": "80b75b947f455ee938da519dde90ee19dd29233729f0a955e025358649157911",
+  "c50-2-core.txt": "29abdb3d39d49d0d841dec785f2b8de8a29cb89c48f4e1626a20ba2764c149c5",
+  "c50-2-goals.txt": "e24067d4f40c7f76ab43f9a722ea3c8d449968149c8a02d83353cb55e5315c73",
+  "c50-2-lines.txt": "2bdf9688d928d5d35ca5a1c31b9fc8b7c3d9072e8e141dc6f9aaa91a3d385542",
+  "c50-2-tags.txt": "384a41f58d071691e27a27caa8fab268aaa0aaa7077494362634a1f21438ee96",
+  "c50-2-trace.lrat": "7ec4035438b12cf8be7f6716ea66abff5f86e694e995558145011f193b64180c",
+  "C50.lean": "4dcf1f56b374f61d49bafa98dd6d2f44cb2e47067eccad254b2f9c51f90a4373",
+  "Check68.lean": "744db1b1888c7dcadb5b42c6d43f913efa9497f83b93e99451785aa4f86e3eff",
+  "ColumnGroup71.lean": "04b27fb3d94c65cc7d17d81dab11f49a07efca0488c812c2309d3d88ef08150f",
+  "LocalCaps63.lean": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+  "q7.edges": "127e7c8bc6057e03463018d67617e0cab4de98873053d313e9613bb3f54314b6",
+  "Winner72.lean": "6386e4a37b54ffea315d21f5336894030b5bd5cbd7961f8e62796846ff763ceb",
+  "Sharp71.lean": "5fcf1b12dd1c8a1d3305467f24baa453f63518abba0d82b5f22786955a42b958"
+ },
+ "modules": {
+  "C50": {
+   "cpu_s": 2.234,
+   "wall_s": 2.527,
+   "exit_code": 0,
+   "axioms": [
+    "'C50.noPhysicalSheet' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 607056
+  },
+  "Winner72": {
+   "cpu_s": 1.531,
+   "wall_s": 1.637,
+   "exit_code": 0,
+   "axioms": [
+    "'Winner72.winner' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 582944
+  },
+  "Sharp71": {
+   "cpu_s": 2.281,
+   "wall_s": 2.364,
+   "exit_code": 0,
+   "axioms": [
+    "'Sharp71.exact50' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Sharp71.exact51' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 643892
+  }
+ }
+}

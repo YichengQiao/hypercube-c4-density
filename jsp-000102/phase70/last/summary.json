@@ -1,0 +1,36 @@
+{
+  "sources": {
+    "phase69/near248/catalogue.json.gz": "fcb0498666c46d27557bcdee3411d9111091fd5c5469b430c0bf20d42f496f2e",
+    "phase69/near248/classes.json.gz": "8077eb18f2b9ac41db442670b93135293701aae7d0956184dac4ac0234863853",
+    "phase63/nextfaces/high-five.json": "def1d2f039be2c4856d1c76175e4583e60a48e7311364971ddd0a87958250a78",
+    "phase64/census/atlas132.json.gz": "3ec1060687e9bd307aa57e90a2643e0d8273c3da1b1a38e0f83514532d17be2c",
+    "phase64/census/atlas131.json.gz": "257e068f0ad3c4f454a86d9a95d2b65473ece7c37d769e5a784a53ba3ed4d3f3"
+  },
+  "C107_D112": [
+    137,
+    2629632,
+    231320,
+    492,
+    0
+  ],
+  "C107_D110": [
+    9154560,
+    1431943,
+    7931,
+    4,
+    186336,
+    2832,
+    0,
+    0
+  ],
+  "C106_D111": [
+    163332096,
+    525210,
+    36,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

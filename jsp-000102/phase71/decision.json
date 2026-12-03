@@ -1,0 +1,82 @@
+{
+ "cases": [
+  {
+   "formula": {
+    "twelve_axes": 0,
+    "variables": 52868,
+    "clauses": 308192,
+    "bytes": 6339918,
+    "sha256": "79cf2d966fdbe0ee7e6e1fbcc404c865c03f3668e3abf92a3c665414c9f31ec8",
+    "parent_sha256": "8a159522ef23b682fb090ddeffdef2f678575e6304e1c9829ff174d59fd665ab",
+    "half_bounds": 84
+   },
+   "runs": [
+    {
+     "solver": "cadical195",
+     "requested_conflicts": 80000,
+     "answer": "UNKNOWN",
+     "cpu_s": 5.718,
+     "stats": {
+      "restarts": 5861,
+      "conflicts": 80000,
+      "decisions": 1536230,
+      "propagations": 34407093
+     }
+    },
+    {
+     "solver": "glucose4",
+     "requested_conflicts": 80000,
+     "answer": "UNKNOWN",
+     "cpu_s": 2.328,
+     "stats": {
+      "restarts": 500,
+      "conflicts": 80358,
+      "decisions": 501943,
+      "propagations": 23885763
+     }
+    }
+   ]
+  },
+  {
+   "formula": {
+    "twelve_axes": 1,
+    "variables": 57306,
+    "clauses": 335624,
+    "bytes": 6907902,
+    "sha256": "a14b249cffe29429f42763d4ce36b39bbe67d2150e927ca9df51458d962c1607",
+    "parent_sha256": "a05a4333aae983af0870ed5e757a9284ccd81376c67fc446c07e4030c64dd66f",
+    "half_bounds": 96
+   },
+   "runs": [
+    {
+     "solver": "cadical195",
+     "requested_conflicts": 80000,
+     "answer": "UNKNOWN",
+     "cpu_s": 5.778,
+     "stats": {
+      "restarts": 6338,
+      "conflicts": 80001,
+      "decisions": 1669847,
+      "propagations": 37147483
+     }
+    },
+    {
+     "solver": "glucose4",
+     "requested_conflicts": 80000,
+     "answer": "UNKNOWN",
+     "cpu_s": 4.21,
+     "stats": {
+      "restarts": 490,
+      "conflicts": 80082,
+      "decisions": 404982,
+      "propagations": 54835544
+     }
+    }
+   ]
+  }
+ ],
+ "threshold_tests": 65,
+ "cpu_s": 19.053,
+ "wall_s": 19.098,
+ "peak_kib": 225412
+}

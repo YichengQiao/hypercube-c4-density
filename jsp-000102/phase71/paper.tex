@@ -1,0 +1,145 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.94in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Excluding simultaneous twelve- and thirteen-hole sides in profile (88,85,85,85,85,85,85,85) of the eight-cube}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{8em}
+\title{Excluding simultaneous twelve- and thirteen-hole sides\\
+ in profile \(\boldsymbol{(88,85^7)}\) of the eight-cube}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Suppose a square-free subgraph of the eight-cube has 88 edges in one direction and 85 in each of the other seven. Call the 40 missing edges of the first direction holes. If a coordinate cut separates 12 holes from 28, we show that every other cut transverse to the first direction has at least 14 holes on each side. We also determine the maximum size of a square-free seven-cube with 51 or 50 edges in a prescribed direction. The respective maxima are 299 and 302. The proofs combine exhaustive geometric reductions, matching obstructions and Lean-checked certificates. The eight-dimensional existence problem at 683 edges remains open.
+\end{abstract}
+
+\section{Statement and consequences}
+
+The vertices of \(Q_n\) are bit strings of length \(n\). An edge flips one coordinate. In a four-cycle each coordinate flips an even number of times, and consecutive flips in the same coordinate would retrace an edge. Exactly two coordinates therefore alternate. In \(Q_8\), a graph is square-free precisely when none of the \(\binom82 2^6=1,792\) coordinate squares has all four edges selected.
+
+Call the 88-edge direction of profile \((88,85^7)\) heavy and the rest ordinary. Its edges are indexed by the seven ordinary bits. Fixing one ordinary bit selects a seven-dimensional \emph{side}. We count holes by restricting their indices to that side.
+
+\begin{theorem}
+In a square-free graph of profile \((88,85^7)\), a twelve-hole side and a thirteen-hole side cannot occur together. If a twelve-hole side exists, both sides of every other ordinary cut have between 14 and 26 holes.
+\end{theorem}
+
+The first assertion is \id{Paper71.noAdjacent}. For the second, combine it with the earlier lower limit of 12 and uniqueness of the twelve-hole cut \cite{sections,unique}. Opposite hole counts sum to 40. The corresponding deduction is \id{Paper71.otherSides}. These Lean theorems carry explicit coverage hypotheses.
+
+\begin{corollary}
+In any square-free eight-cube with at least 683 edges, if two directions have combined size at most 170, each has at most 50 edges on either side of the other cut. In particular two 85-edge directions split one another into counts from 35 to 50.
+\end{corollary}
+
+\newpage
+\section{Sharp bounds on one seven-dimensional side}
+
+\begin{theorem}
+Prescribe a direction of a square-free seven-cube. If its size is 51, the other six directions have at most 248 edges in total. If its size is 50, they have at most 252. Both bounds are attained. The conditional statements are \id{Sharp71.exact51} and \id{Sharp71.exact50}.
+\end{theorem}
+
+Delete excess ordinary edges to test the first forbidden totals \(N=249,253\), respectively. With \(t=13,14\) designated holes, the two copies of an ordinary edge of the address cube \(Q_6\) form a \emph{slot}. Selecting both copies requires a hole at one endpoint. Each ordinary direction has at most \(32+t\) edges. Any four directions have at most \(144+2t\), by summing the four-face capacity \(36+2k\) for a face with \(k\) holes. We use the complete table of capacities for individual hole sets on up to four address axes \cite{census}.
+
+For a five-dimensional address face let \(C(k)\) bound the number of ordinary edges in its two sheets. For \(k=0,\ldots,11\) the bounds are \cite{sections}
+\[
+80,85,90,95,100,101,104,107,108,109,110,111,
+\]
+and \(C(k)=112\) for \(k\ge12\). Cut along a \emph{minimum} ordinary column. Its complement contributes at least \(N-\lfloor N/6\rfloor\), which must fit within \(C(k)+C(t-k)\). Here \(k\) is the smaller hole count. This requirement on \(k\) is used only for the chosen cut.
+
+\begin{center}
+\begin{tabular}{rrrrrr}
+\toprule
+\(t\) & \(N\) & Minimum complement & Possible \(k\) & Sorted spectra & Surviving rows\\
+\midrule
+13 & 249 & 208 & 4, 5, 6 & 45 & 555,242\\
+14 & 253 & 211 & 6, 7 & 31 & 25\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Use a signed permutation of five bits to normalize the smaller half. For equal sizes put a half with sufficient capacity first. Try every eligible labelled mask on the second half and every order of the other five quotas. Test sums of parallel face capacities on every subset of axes. For a prism with seven to nine holes and 131 or 132 edges, its designated mask must occur in the corresponding six-cube census. This gives the last column of the table.
+
+For 13 holes, splitting quotas into feasible integer vectors at each cut leaves 62,791 rows. Explicit isometries give 7,379 marked representatives grouped by 1,055 hole sets. For 14 holes, all 25 rows already fail integer splitting. An independent route skips that step and sends them to three physical representatives. Section~5 describes the certificate checks. The attaining spectra in address order are
+\[
+(40,42,42,40,42,42,51),\qquad(42,40,44,42,42,42,50).
+\]
+For the corollary, one side with at least 51 edges in the counted direction allows at most 248 in the other six, by trimming. The opposite side allows at most \(2\cdot132\). Thus the whole graph has at most \(170+248+264=682\) edges (\id{Light71.smallPair}).
+
+\newpage
+\section{Reducing two intersecting cuts}
+
+Suppose a twelve-hole side and a thirteen-hole side coexist. They must have different normals, since opposite sides have 40 holes between them. Use the following names for the four six-dimensional regions. Entries show the region and its hole count, where \(k\) counts holes in the intersection.
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+ & Thirteen-hole side & Opposite side\\
+\midrule
+Twelve-hole side & \(D,\ k\) & \(B,\ 12-k\)\\
+Opposite side & \(C,\ 13-k\) & \(A,\ 15+k\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each region consists of two five-cube sheets along the heavy direction. Lowercase \(a,b,c,d\) count only edges in their five common ordinary directions. Thus
+\[
+425=a+b+c+d\le C(k)+C(12-k)+C(13-k)+112.
+\]
+Only \(k=3,4,5,6\) pass (\id{Bounds71.overlap}). Let \(u\) count the six ordinary directions on \(DB\). Then \(u\ge510-264=246\). The 52 heavy edges there imply \(u\le248\). On \(DC\) there are 51 heavy edges, so Theorem~3 also gives at most 248 ordinary edges on \(DC\), and hence at least 262 on \(AB\).
+
+\paragraph{Earlier exclusions.}
+For \(u\ge247\), the twelve holes split evenly along every ordinary cut \cite{unique}, so \(k=6\). The calculations in \id{phase70/next} and \id{phase70/last} rule out \(u=247,248\) respectively by matching compatible high six-cube sheets against the near-side catalogue. For \(u=246\), the opposite side \(AC\) has 264 ordinary edges, so each of its two sheets is a 132-edge six-cube.
+
+At \(k=3\), \(d+b\) can only be \(95+109,94+109,95+108\). The first choice requires 42 joins and admits at most 40 \cite{sections}. In the other two, an incident slot doubled in both regions costs at least two of the 44 potential joins, short of the 43 required. The marked six-cube census supplies the doubled-slot witness. At \(k=6,u=246\), only four opposite-side descriptions remain. Their required near-side spectra reduce to 266 impossible physical inputs (\id{Holes68.Adj70.noPhysicalBoard}). The checks are in \id{phase70/adj}.
+
+\paragraph{Remaining joins.}
+Write \(z\) for the number of selected edges joining \(D\) to \(B\). Now \(b+d=246-z\), \(a+c=179+z\), and \(AC\) has \(85-z\) joins. From the four capacities we obtain
+\[
+\begin{array}{c|c|c}
+ k & (d_{\max},b_{\max},c_{\max},a_{\max}) & z\\ \hline
+4 &(100,108,109,112)&38,\ldots,42\\
+5 &(101,107,108,112)&38,\ldots,41 .
+\end{array}
+\]
+The earlier matching calculation excludes \(z=38\) at \(k=4\) \cite{sections}. The two remaining families use 6,676 and 445 opposite-side records. They include relaxed states and need not count distinct graphs.
+
+\newpage
+\section{How the joining sets conflict}
+
+Identifying the sites of two parallel faces \(X,Y\), their selected joins must form an independent set in the graph of common edges \(X\cap Y\). Otherwise two joins and a common edge complete a square. Every matching costs at least its size in omitted joins. In particular
+\[
+\nu(A\cap B)+\nu(C\cap D)\le43,\qquad \nu(B\cap D)\le64-z,
+\]
+where \(\nu\) denotes maximum matching size. Any explicitly exhibited matching suffices for a lower bound. We test relative translations, permutations and sheet exchanges. Each permutation transports the directional requirements together with the edges.
+
+\paragraph{Four common holes.}
+For \(z=39,41\) the complete near-side lists contain 216 and 1,208 assignments. Matching rejects all 368,640 and 67,416,064 compatible placements respectively. For \(z=40\), certify a list of 9,608 projections onto \(B\). If \(d=100\), every slot incident to a hole must be doubled, and the four holes must be pairwise at distance at least three. This gives one hole-set orbit and 11,104 sheet colourings at its representative. If \(d=98,99\), at most \(100-d\) such copies can be lost. Matching in the forced part of \(D\), together with the 262 bound on \(AB\), reduces the two branches to twenty refutations. These and the list-completeness formulas total 2,786.
+
+For \(z=42\), 1,404 refutations certify coverage by projected lists. Of 1,364,548,608 quota-compatible alignments, 890 meet the matching limit on \(AB\). Restoring hole and join words and removing duplicates yields 448 marked cases. In each sheet of \(AB\), equality in the matching bound forces every unmatched site to be a join. A site omitted from even one matching of the required size is therefore forced. Lean checks 8,915 such matchings.
+
+At each address there are four possible joins into \(D\), two from each neighbour. Their count is bounded both by the two heavy-square capacities and by four minus the number of sheets on which \(AB\) and \(AC\) are both present. If the two sheet matchings have sizes \(m_0,m_1\), the sum must reach \(42+85-(64-m_0-m_1)\). It falls short in 440 cases. The other eight require equality at every site and in a 20-edge column of \(D\). In each case a specified slot cannot be saturated at both ends without completing a square (\id{Matches71.noPhysical}).
+
+\paragraph{Five common holes.}
+The odd join counts require 501 impossible near-side inputs. Both even counts occur in isolated near sides. For \(z=38\), \(b=107,d=101\). For \(z=40\), \(b\) ranges from 105 to 107. Use the matching limits simultaneously, and retain any case where bounded branching stops before a contradiction. Joint tests on feasible splits of \(D\) and the joins leave 184 and 706 refutations at \(b\ge106\). For \(b=105\), extension of \(AB\) to two high sheets fails, leaving sizes 132 and 130. A further 177 refutations finish this branch. Thus 1,568 negative formulas suffice.
+
+\newpage
+\section{What is checked and what remains open}
+
+The formal statements distinguish three levels of certification.
+\begin{enumerate}
+\item For fixed positions of the designated holes, a feasible seven-cube chooses one quota selector and sets the others false. Losses are omitted copies in double-capacity slots and empty slots elsewhere. Each auxiliary threshold records the actual loss over its interval. This assignment satisfies both the chosen quota bound and the unconditional maximum over the quotas. \id{ColumnGroup71.excludes} validates the physical meaning of each retained clause. The LRAT checks give \id{Grouped71\_0\_1055.noPhysicalSheet} and \id{C50.noPhysicalSheet}. The lower bounds are \id{Winner71.winner} and \id{Winner72.winner}.
+\item The negative formulas for the four- and five-hole intersections include blocks excluding every listed projection. Refuting such a formula proves coverage by the list. The formula-level checks are \id{FourCase71.impossible}, \id{FiveCase71.impossible} and \id{EndCase71.impossible}. The last 448 marked cases also have a direct physical check using \id{Sites71.sound} and \id{Matches71.oneMatch}.
+\item The hypothesis of \id{Paper71.column51} is \id{Paper71.columnCover}. The graph theorem \id{Paper71.noAdjacent} takes both \id{Quarter69.UpperInputs} and \id{Paper71.Inputs}. Completeness of the geometric scans, extraction of charts, the implications from graphs to blocked formulas, and earlier cube bounds enter through external arguments and native computations. They cannot be inferred solely from the printed axiom lists.
+\end{enumerate}
+The concrete checks use Lean 4.19.0 compiled evaluation (\id{Lean.ofReduceBool}) alongside standard logical axioms. The 1,055 grouped refutations occupy 98,332,072 compressed bytes. Their clean Lean run used 197.843 CPU seconds with a peak working set of 712,140 KiB. For the three 50-edge charts, discovery, C verification and a clean Lean build together used 18.624 CPU seconds. The check of the 448 matching cases used 6.531 CPU seconds. These are component costs.
+
+The evidence is in \id{phase71} and \id{phase72/c50}. The latter includes its own attaining edge list and three certificates. The two profile-A formulas in \id{phase71/decision.json} distinguish zero and one twelve-hole cut. Both solvers returned \emph{unknown} on each at 80,000 requested conflicts, using 19.053 CPU seconds in all. The interval \(682\le\mathrm{ex}(Q_8,C_4)\le683\) relies on the reported external upper bound \cite{zhou}. This work does not reprove it.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{zhou} Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li,
+\emph{The Extremal Number \(\mathrm{ex}(Q_7,C_4)\) and Further Bounds for \(C_4\)-Free Hypercube Subgraphs}, \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}, 2026.
+\bibitem{census} yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-twelve-facet-catalogue-v1/jsp-000102/phase64/censuscheck}{Six-cube census audit} and local capacities (phases 63--64), 2026.
+\bibitem{sections} yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-twelve-facet-catalogue-v1/jsp-000102/phase69}{Coordinate sections, prism bounds and matching exclusions} (phases 68--69), 2026.
+\bibitem{unique} yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-unique-twelve-v1/jsp-000102/phase70}{Excluding two twelve-hole sides in profile \((88,85^7)\) of the eight-cube} (phase 70), 2026.
+\end{thebibliography}
+\end{document}

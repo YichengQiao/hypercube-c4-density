@@ -1,0 +1,38 @@
+{
+  "checked": {
+    "hashes": {
+      "sites.json.gz": "089c7ead58f60e2d0bc27b3e1e9dbab50db49a71e5360f119e8ab4c7f0d5ec33",
+      "compile.py": "0f9d539b4ed0f62557710185d548611a42e73e307325dfb91797eee629d82030",
+      "export.py": "91255a2c24a36d52231263a3c5104c810468cf1be699b4a900eec44dcfff2ddb",
+      "replay.py": "7ac3f022c918fd54751bde6f9df9cd84cd31a2b7fd935eaa3d8987926263ea6c",
+      "rows.txt": "eb65c1c2980c6f9906dbbeef14fbd5bdc1c0fa8614ce394998b330e974aaa86a",
+      "matches.txt": "ccdea6dbe1279bd240128ead1730c62ea7dfd7fb51477479fe29c49152cdfd93",
+      "Sites71.lean": "4b8ca9edf4aeb3adf79ce8377954d6c103e60a7a29bc2beeb24ac4b90350ed6c",
+      "Matches71.lean": "04058fd43f0fd5aa04c8895ca74b90a24a9b2aa344ba87dfd7d10ac29a3340db"
+    },
+    "rows": 448,
+    "strict": 440,
+    "matchings": 8915,
+    "generated_bytes": 369320
+  },
+  "cost": {
+    "cpu_s": 6.531,
+    "wall_s": 6.737,
+    "maxLeanKiB": 302668
+  },
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "modules": {
+    "Sites71": {
+      "cpu_s": 2.1719,
+      "wall_s": 2.2273,
+      "peak_KiB": 288688,
+      "output": "'Sites71.sound' depends on axioms: [propext, Quot.sound]\n'Sites71.counts' depends on axioms: [propext, Lean.ofReduceBool]\n'Sites71.noCompletion' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+    },
+    "Matches71": {
+      "cpu_s": 3.6719,
+      "wall_s": 3.7215,
+      "peak_KiB": 302668,
+      "output": "'Matches71.noPhysical' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Matches71.oneMatch' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Matches71.scannedMatches' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "results": {
+    "107-42": [
+      "near 40 40 40 42 44 49152",
+      "near 40 40 42 42 42 98304",
+      "families 38 placements 2752512 buckets 2722806 29424 280 2 0",
+      "families 0 placements 0 buckets 0 0 0 0 0"
+    ],
+    "107-40": [
+      "near 40 40 40 44 44 73728",
+      "near 40 40 42 42 44 49152",
+      "near 40 42 42 42 42 98304",
+      "families 704 placements 44752896 buckets 44041689 701266 9701 240 0",
+      "families 13008 placements 1250426880 buckets 1250426295 585 0 0 0"
+    ],
+    "106-40": [
+      "near 40 40 40 44 44 73728",
+      "near 40 40 42 42 44 49152",
+      "near 40 42 42 42 42 98304",
+      "families 2190 placements 136593408 buckets 134107115 2448494 37483 316 0",
+      "families 0 placements 0 buckets 0 0 0 0 0"
+    ]
+  },
+  "usage": {
+    "cpu_s": 17.813,
+    "wall_s": 18.543,
+    "peak_child_kib": 339128
+  }
+}

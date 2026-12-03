@@ -1,0 +1,9 @@
+{
+ "checked": {
+  "low": 46080,
+  "high": 28,
+  "rows": 4,
+  "physical_sha": "582ccc1a0254d65ab6aea0928ca3ad3bccc19ebc7d17930576791b1091479905"
+ },
+ "cpu_s": 2.566
+}
