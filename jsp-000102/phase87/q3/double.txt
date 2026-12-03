@@ -1,0 +1,13 @@
+chambers 230 prior Counter({1: 19944, 2: 6700}) eligible Counter({1: 13268, 2: 4912})
+considered 388520 pairs oriented high at zero 970484 requests 2672
+atlas 65729 graphs used 65729 views 309814 keys 1800
+pairs 885636 first-cut arrays 10876
+130 25 303672
+130 26 308800
+131 24 23264
+131 25 191020
+132 24 9264
+132 25 49616
+
+4274d1054f18f9beefefe9c040cab78f7019f23feee678ec1fb41543e9e59e3f 2.345174351
+CPU 5.5107989150000005

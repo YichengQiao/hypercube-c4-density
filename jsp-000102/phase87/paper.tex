@@ -1,0 +1,111 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Two forbidden facets of profile (88,85,85,85,85,85,85,85) in the eight-cube}}
+\newtheorem{thm}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{3em}
+\linespread{1.10}
+\title{Excluding the $(38,40,40,41,43,44,51)$ and\\
+ $(38,40,40,42,43,43,51)$ facets\\ in profile $(88,85^7)$ of the eight-cube}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We exclude two seven-dimensional facet distributions, $(38,40,40,41,43,44,51)$ and $(38,40,40,42,43,43,51)$, for a four-cycle-free eight-cube graph with direction counts $(88,85^7)$. In each case the obstruction is a matching of size at least 44 in the intersection of the opposite facets. Separately, in any 683-edge example with exactly 57 squares of even occupancy, every direction must belong to at least seven such squares. We distinguish kernel-checked Lean reductions from the native finite computations on which these results depend. The existence of a 683-edge example remains open.
+\end{abstract}
+
+\section{The decision problem}
+Each edge flips one bit of an eight-bit string. Every bit flips an even number of times on a four-cycle, and consecutive flips cannot agree. The four flips must therefore alternate between two bits. This gives one of the $28\cdot 64=1,792$ coordinate squares. Each of the $8\cdot128=1,024$ edge variables is Boolean and each square permits at most three selected edges. Deletion preserves this property, so a threshold of 683 can be tested at equality.
+
+The published interval is 682 to 683 [1]. Suppose a 683-edge graph has at least 85 edges on each axis. The three units in excess of $8\cdot85$ give the sorted profiles $(88,85^7)$, $(87,86,85^6)$ and $(86^3,85^5)$ by \id{Q8Directions.counterexample\_profile}. Powers denote repetition. We focus on the first profile, called A. Write \emph{ordinary} for an axis of size 85.
+
+\begin{thm}[Computer-assisted, \id{Atlas87.forbidden}]
+In profile A, a facet perpendicular to an ordinary axis cannot have either distribution in the title, with 51 on the size-88 axis. Equivalently, for any two free seven-cubes with these and the aligned complementary counts, their common graph has matching number at least 44.
+\end{thm}
+A pair of sites joined across the cut forms a square precisely when the corresponding edge belongs to both facets. Thus the possible joins are independent sets of their common graph. By the bipartite matching theorem their maximum size is 128 minus the matching number.
+\newpage
+
+\section{Testing two readings of each pair}
+The two facets have sizes 297 and 301. In the latter, 37 edges use the size-88 axis. Each of the two remaining six-cubes has 132 edges by the six-dimensional bound. The phase-84 census [2] lists the possible 301-edge facets. A change of frame acts simultaneously on both facets and all join sites. After fixing a representative of the 301-edge facet, we allow every relative placement of the opposite facet. No symmetry of that opposite facet is required.
+
+Call the first three axes $x,y,z$. Cut the 297-edge facet by $x,y$ to form four five-cubes. Cutting by $x,z$ gives a second reading of the same graph. For each reading the earlier chamber bound gives $2\le h\le4$ missing distinguished edges per chamber and at most $36+2h$ ordinary edges there. The total number of holes is 13. The ordinary capacities sum to 170 and the number needed is 168. Thus the four deficits sum to two. The complete placement banks for deficits zero through two are inherited from [2].
+
+For the first distribution we compare the readings on the eight four-dimensional cells they share. Testing possible count vectors in these cells leaves 790,746 label--array entries across both orientations. For the second we compare both projections on the larger of the two six-cubes cut by $x$. Their total is 259, so exactly one has at least 130 edges. The joint projection check and an applicable 129-edge test leave 885,636 array pairs with the larger cube on the zero side. We restore both placements of this side before combining with the fixed opposite graph.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Last ordinary counts & Opposite types & Groups & Group--array tests\\
+\midrule
+$41,43,44$ & 128 & 56 & 159,918\\
+$42,43,43$ & 99 & 33 & 257,754\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Use the intersection of the opposite graphs in each group. It gives a necessary subgraph test. The bound on join omissions on each side of $x$ is the larger of the two bounds from the readings. Their sum cannot exceed 43. On a placed chamber in the first search, charge the larger of its common matching size and the smallest valid price of the original labels. If the latter is larger, use no compulsory sites there. In the second search recompute the prices of the intersections. These precautions matter because a common chamber can differ from every original.
+
+For each remaining placement require independent join sets of the appropriate sizes on the three cut axes. When a rectangle uses four chosen edges, branch over its possible omissions. All rows fail, including 18 that required a larger search limit. For nonvacuity, explicit compatible pairs achieve 77 and 76 joins respectively. We do not claim sharpness of 84.
+\newpage
+
+\section{Consequences for a 297-edge facet}
+\begin{thm}[Computer-assisted, \id{Pair87.survivor}]
+Suppose a 297-edge facet of profile A has 51 distinguished edges and ordinary counts including $38,40,40$. Its other three counts must be $42,42,44$ in some order.
+\end{thm}
+The earlier spectrum bound puts each remaining count between 40 and 44. They sum to 128. The four triples from \id{Pair87.partition} are $(40,44,44)$, $(41,43,44)$, $(42,42,44)$ and $(42,43,43)$. The first is excluded in phase 83 and Theorem 1 excludes the second and fourth.
+
+In the broader setting of 51 distinguished edges, 246 ordinary edges and a count of 38, six spectra remain. For two with all ordinary counts even we extended the census. The table is a native computation. It gives the complete opposite-facet lists from the earlier 132-edge atlas, without testing extensions.
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Counts after 38 & Sheet-pair orbits & Eligible pairs & Opposite facets\\
+\midrule
+$40,40,42,42,44$ & 12,338,496 & 49,211 & 101,003\\
+$40,42,42,42,42$ & 6,590,592 & 32,953 & 63,234\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+First fix the two vectors of sheet counts up to the permitted permutations and interchange. Normalize the first sheet and quotient the second by its stabilizer. Interchange cannot fix the pair of vectors up to permutation because the unique column with sum 47 has unequal counts. All eligible pairs have trivial joint stabilizer. A matching partitions the 64 sites into $c$ singletons or matched pairs. An independent set of size 37 skips $c-37$ parts and takes one site in each remaining part. Enumerate the skipped parts and propagate conflicts before branching. A second calculation branches directly on sites. It recovers even the 1,480 maximal sets of size 37 lying below the maximum.
+
+Let $D$ be the number of even-occupancy squares, $v_i$ the number using axis $i$, and $T$ the minimum number of toggles making all squares odd. If $r$ is the corresponding minimum for a facet, $r\le T\le 2r+v_i$ by restriction and copying [2]. In particular for $T=15$ and $v_i\le9$, one needs $3\le r\le15$ by \id{Even87.trim}. Branching on the four edges of an even square computes $r$ up to 20. Of the 164,237 facets only 8,286 pass this necessary test. Ten of the discarded facets have $r>20$, with their exact distances undetermined. The cut need not have $v_i\le9$.
+\newpage
+
+\section{Five crossings at distance fifteen}
+\begin{thm}[Computer-assisted, \id{Five87.seven}]
+Every free 683-edge graph with $D=57$ has $T=15$ and $\min_i v_i\in\{7,9,11,13\}$.
+\end{thm}
+Phase 86 [2] gives $T=15$ and the same list with 5 included. Suppose $v_i=5$ is minimal. Choose a shortest repair minimizing its number $z$ of edits parallel to $i$. Copying gives at least five edits in each shore. The strict copying bound gives at least six when $z>0$, hence $z\le3$. At $z=0$ the two horizontal edit sets have symmetric difference of size five, so they share five slots. The three splits and the positive case exhaust the possibilities by \id{Five87.cover}.
+
+At positive $z$, let $Z$ be the set of vertical sites and $A,B$ the horizontal words. The crossing defects are $A\triangle B\triangle\partial Z$. Each shore uses at most two edges incident to any one site in $Z$, by a star switch and the choice of $z$. Thus $7z-2|E(Z)|-4z\le5$. For $z=1,2,3$ this and triangle-freeness give $|E(Z)|=z-1$. We also use the nonnegativity of
+\[
+ |A\setminus(B\triangle\partial Z)|=|A|-5-3z+|E(Z)|+|B\cap\partial Z|
+\]
+and its counterpart with $A,B$ interchanged. They restrict the allowable overlaps by \id{Arms83.pack}. The independent placement search sends 2,343,175 words to tested square lists and shortens 2,536,533 on explicit cuts.
+
+At $z=0$, first try every nested five-slot subset of a ten-edit word. In the $6+9$ case, shortening the six-edit shore would give a $5+10$ case by copying. Thus its degrees are at most three. Its one noncommon edit meets a square with one of the five common edits by the earlier positive-loss bound. Try all such neighbours. Choose the least defect count on a six-edit shore among all available flat $6+9$ representations. This justifies skipping a word with a strictly better such cut. The $7+8$ search similarly allows transfers to either smaller split.
+
+For every retained parity pattern assign roles as additions or deletions relative to an all-odd source. Bound the charge for squares with a sole addition by \id{Sole87.price}. Changes of an equally short repair at a vertex star preserve the target, so the possible roles on common slots must agree. The independent costs and the odd-source propagation of [2] reject all remaining assignments. Every depth-limited survivor was retried. The final 120 positive-column and $6+9$ decisions were also rerun with the earlier scalar worker.
+\newpage
+
+\section{Verification boundary and remaining cases}
+The formal versions of the three theorems take the finite results as hypotheses. No Lean axiom asserting a search result is added. Here are the precise divisions of responsibility.
+
+\begin{itemize}
+\item \id{Swap87.involution}, \id{Swap87.freeSwap}, \id{Swap87.count}, \id{Swap87.joinCount} and \id{Swap87.far} act on physical edges. \id{Atlas87.checked} and the two coverage lemmas check all 227 stored labels and containment of their group intersections. \id{Atlas87.bothWays} supplies either orientation. The hypotheses of \id{Atlas87.forbidden} still require orbit coverage and rejection tests. \id{Price87.four} and \id{Price87.twoViews} take valid matchings and prices as inputs.
+\item \id{Pair87.survivor} additionally requires the earlier bounds and the three-40 exclusion. No part of Theorem 2 asserts that its facet must exist.
+\item \id{Five87.excluded} combines four branch premises, with the dependence of $6+9$ and $7+8$ explicit. \id{Five87.seven} additionally uses \id{Depth86.Inputs}. The numerical census and field decisions are outside the kernel. Block hashes support deterministic replay and do not constitute Lean refutation certificates.
+\end{itemize}
+
+The two facet sweeps used about 1,070 and 1,095 CPU seconds, with extra preparation and checking costs listed separately. The positive-column and $6+9$ searches tested 900,703 and 4,012,933 chart records. They used about 269 and 1,005 CPU seconds including geometry and their respective audits. These records need not be distinct orbits. The two other splits used about 1,313 CPU seconds. The independent census checker compared all 164,237 masks and all 672 squares of each seven-cube.
+
+The entire profile-A model after these cuts has 41,454 variables. Three runs of 100,000 conflicts each returned UNKNOWN. The new cuts do not exclude A, B or C. We have neither a 683-edge graph nor a proof that every such graph has a direction of size at most 84. The upper bound of 683 remains external to Lean.
+
+\subsection*{Sources and reproducibility}
+\small
+\noindent [1] \href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2}, \href{https://github.com/lisresearchgroup/math-rsi/tree/v6/plugins/hypercube-extremal/archive/q8-683}{eight-cube archive}, and the \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{682-edge construction}.\\{}
+[2] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-forbidden-facet-v1/jsp-000102}{prior bounds, atlases and proofs through phase 86}.\\{}
+[3] \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-two-facets-v1/jsp-000102/phase87}{Phase 87 source, replay commands, hypotheses and build receipts}. Lean 4.19.0, standard library only.
+\end{document}

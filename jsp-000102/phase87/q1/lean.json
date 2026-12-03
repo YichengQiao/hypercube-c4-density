@@ -1,0 +1,17 @@
+{
+  "checked": {
+    "sha256": {
+      "Rect85.lean": "0df2f393d3858aa43ad695fd87c0d3f8c88af7811c136e5f14fed2cf640d5c84",
+      "Price87.lean": "1374c07f3861466e222e7016c335e1aec5a3da50e2ba639d686da5453571a5aa"
+    },
+    "axioms": [
+      "'Price87.chamber' depends on axioms: [propext, Quot.sound]",
+      "'Price87.unforced' depends on axioms: [propext, Quot.sound]",
+      "'Price87.four' depends on axioms: [propext, Quot.sound]",
+      "'Price87.twoViews' depends on axioms: [propext, Quot.sound]",
+      "'Price87.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "wall": 3.5638429999817163
+}

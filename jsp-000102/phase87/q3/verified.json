@@ -1,0 +1,648 @@
+{
+  "summary": {
+    "peak_kib": 1805232,
+    "shards": 76,
+    "cpu_ms": 997146,
+    "steps": 4507479995,
+    "leaves": 2500453,
+    "coherent": 0,
+    "capped": 18,
+    "arrays": 257754,
+    "labels": 99,
+    "open": 0
+  },
+  "workers": {
+    "turbo": 57,
+    "scalar": 5,
+    "base": 14
+  },
+  "groups": [
+    {
+      "group": 0,
+      "members": [
+        0,
+        9
+      ],
+      "side": 0,
+      "pairs": 683017,
+      "shards": 5,
+      "cpu_ms": 34759,
+      "steps": 314332636,
+      "leaves": 11259,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 8737,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 1,
+      "members": [
+        1,
+        2,
+        10
+      ],
+      "side": 0,
+      "pairs": 517523,
+      "shards": 1,
+      "cpu_ms": 19678,
+      "steps": 83171501,
+      "leaves": 2156,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 9617,
+      "labels": 3,
+      "open": 0
+    },
+    {
+      "group": 2,
+      "members": [
+        3,
+        11
+      ],
+      "side": 0,
+      "pairs": 1087714,
+      "shards": 6,
+      "cpu_ms": 99507,
+      "steps": 676292015,
+      "leaves": 681868,
+      "coherent": 0,
+      "capped": 18,
+      "arrays": 12111,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 3,
+      "members": [
+        4,
+        5,
+        6,
+        7,
+        12,
+        13
+      ],
+      "side": 0,
+      "pairs": 1015503,
+      "shards": 5,
+      "cpu_ms": 61182,
+      "steps": 347631066,
+      "leaves": 3806,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 13190,
+      "labels": 6,
+      "open": 0
+    },
+    {
+      "group": 4,
+      "members": [
+        8,
+        14
+      ],
+      "side": 0,
+      "pairs": 610057,
+      "shards": 5,
+      "cpu_ms": 43616,
+      "steps": 518989105,
+      "leaves": 162943,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 10943,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 5,
+      "members": [
+        15,
+        16
+      ],
+      "side": 0,
+      "pairs": 224005,
+      "shards": 1,
+      "cpu_ms": 12186,
+      "steps": 10402089,
+      "leaves": 688,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 3895,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 6,
+      "members": [
+        17,
+        28
+      ],
+      "side": 0,
+      "pairs": 547264,
+      "shards": 1,
+      "cpu_ms": 42262,
+      "steps": 40305569,
+      "leaves": 141,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 6964,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 7,
+      "members": [
+        18,
+        29
+      ],
+      "side": 0,
+      "pairs": 601578,
+      "shards": 1,
+      "cpu_ms": 33196,
+      "steps": 74284263,
+      "leaves": 34665,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 8488,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 8,
+      "members": [
+        19,
+        30
+      ],
+      "side": 0,
+      "pairs": 622510,
+      "shards": 1,
+      "cpu_ms": 24542,
+      "steps": 52500035,
+      "leaves": 12133,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 6439,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 9,
+      "members": [
+        20,
+        21,
+        22,
+        23,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "side": 0,
+      "pairs": 257246,
+      "shards": 1,
+      "cpu_ms": 25551,
+      "steps": 17468867,
+      "leaves": 4300,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 5954,
+      "labels": 10,
+      "open": 0
+    },
+    {
+      "group": 10,
+      "members": [
+        24,
+        25,
+        26,
+        27,
+        37,
+        38
+      ],
+      "side": 0,
+      "pairs": 209751,
+      "shards": 1,
+      "cpu_ms": 11980,
+      "steps": 4481942,
+      "leaves": 308,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 3083,
+      "labels": 6,
+      "open": 0
+    },
+    {
+      "group": 11,
+      "members": [
+        39,
+        40
+      ],
+      "side": 0,
+      "pairs": 320077,
+      "shards": 1,
+      "cpu_ms": 21270,
+      "steps": 65684796,
+      "leaves": 29015,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 4436,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 12,
+      "members": [
+        41,
+        56,
+        57
+      ],
+      "side": 1,
+      "pairs": 636371,
+      "shards": 5,
+      "cpu_ms": 39830,
+      "steps": 146309599,
+      "leaves": 383256,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 9511,
+      "labels": 3,
+      "open": 0
+    },
+    {
+      "group": 13,
+      "members": [
+        42,
+        43,
+        58,
+        59
+      ],
+      "side": 0,
+      "pairs": 921788,
+      "shards": 5,
+      "cpu_ms": 58115,
+      "steps": 564760207,
+      "leaves": 192116,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 13679,
+      "labels": 4,
+      "open": 0
+    },
+    {
+      "group": 14,
+      "members": [
+        44,
+        60
+      ],
+      "side": 0,
+      "pairs": 844589,
+      "shards": 5,
+      "cpu_ms": 31126,
+      "steps": 344795630,
+      "leaves": 191711,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 11736,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 15,
+      "members": [
+        45,
+        46,
+        61
+      ],
+      "side": 0,
+      "pairs": 732779,
+      "shards": 5,
+      "cpu_ms": 20356,
+      "steps": 89522270,
+      "leaves": 8568,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 9215,
+      "labels": 3,
+      "open": 0
+    },
+    {
+      "group": 16,
+      "members": [
+        47,
+        62
+      ],
+      "side": 0,
+      "pairs": 561285,
+      "shards": 1,
+      "cpu_ms": 30384,
+      "steps": 25477045,
+      "leaves": 990,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 7389,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 17,
+      "members": [
+        48,
+        49,
+        50,
+        51,
+        63,
+        64
+      ],
+      "side": 0,
+      "pairs": 541631,
+      "shards": 5,
+      "cpu_ms": 21005,
+      "steps": 147318686,
+      "leaves": 94518,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 8918,
+      "labels": 6,
+      "open": 0
+    },
+    {
+      "group": 18,
+      "members": [
+        52,
+        53,
+        54,
+        55,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "side": 1,
+      "pairs": 481166,
+      "shards": 5,
+      "cpu_ms": 23380,
+      "steps": 98686562,
+      "leaves": 55785,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 7408,
+      "labels": 10,
+      "open": 0
+    },
+    {
+      "group": 19,
+      "members": [
+        71,
+        73
+      ],
+      "side": 1,
+      "pairs": 246548,
+      "shards": 1,
+      "cpu_ms": 34134,
+      "steps": 63462220,
+      "leaves": 37581,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 7410,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 20,
+      "members": [
+        72,
+        74
+      ],
+      "side": 1,
+      "pairs": 218354,
+      "shards": 1,
+      "cpu_ms": 19227,
+      "steps": 16792545,
+      "leaves": 630,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 4851,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 21,
+      "members": [
+        75,
+        81
+      ],
+      "side": 0,
+      "pairs": 502526,
+      "shards": 1,
+      "cpu_ms": 19892,
+      "steps": 76203781,
+      "leaves": 137258,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 8478,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 22,
+      "members": [
+        76,
+        82
+      ],
+      "side": 0,
+      "pairs": 776885,
+      "shards": 1,
+      "cpu_ms": 19867,
+      "steps": 65409130,
+      "leaves": 1078,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 10194,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 23,
+      "members": [
+        77,
+        83
+      ],
+      "side": 0,
+      "pairs": 447634,
+      "shards": 3,
+      "cpu_ms": 43017,
+      "steps": 250847578,
+      "leaves": 6995,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 7880,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 24,
+      "members": [
+        78,
+        84
+      ],
+      "side": 0,
+      "pairs": 608686,
+      "shards": 1,
+      "cpu_ms": 28073,
+      "steps": 47055906,
+      "leaves": 5383,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 7509,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 25,
+      "members": [
+        79,
+        85
+      ],
+      "side": 0,
+      "pairs": 354166,
+      "shards": 1,
+      "cpu_ms": 19390,
+      "steps": 17943805,
+      "leaves": 878,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 6135,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 26,
+      "members": [
+        80,
+        86
+      ],
+      "side": 0,
+      "pairs": 102642,
+      "shards": 1,
+      "cpu_ms": 23128,
+      "steps": 38027024,
+      "leaves": 28612,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 3795,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 27,
+      "members": [
+        87,
+        89
+      ],
+      "side": 0,
+      "pairs": 264181,
+      "shards": 1,
+      "cpu_ms": 22470,
+      "steps": 38776171,
+      "leaves": 52905,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 6510,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 28,
+      "members": [
+        88,
+        90
+      ],
+      "side": 0,
+      "pairs": 260433,
+      "shards": 1,
+      "cpu_ms": 19023,
+      "steps": 16411256,
+      "leaves": 724,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 3890,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 29,
+      "members": [
+        91,
+        95
+      ],
+      "side": 0,
+      "pairs": 633578,
+      "shards": 1,
+      "cpu_ms": 21654,
+      "steps": 20524110,
+      "leaves": 9627,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 6567,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 30,
+      "members": [
+        92,
+        96
+      ],
+      "side": 1,
+      "pairs": 474764,
+      "shards": 1,
+      "cpu_ms": 21953,
+      "steps": 128698083,
+      "leaves": 131246,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 9474,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 31,
+      "members": [
+        93,
+        97
+      ],
+      "side": 1,
+      "pairs": 339143,
+      "shards": 1,
+      "cpu_ms": 24825,
+      "steps": 49754382,
+      "leaves": 6185,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 4598,
+      "labels": 2,
+      "open": 0
+    },
+    {
+      "group": 32,
+      "members": [
+        94,
+        98
+      ],
+      "side": 0,
+      "pairs": 494991,
+      "shards": 1,
+      "cpu_ms": 26568,
+      "steps": 55160121,
+      "leaves": 211125,
+      "coherent": 0,
+      "capped": 0,
+      "arrays": 8750,
+      "labels": 2,
+      "open": 0
+    }
+  ]
+}

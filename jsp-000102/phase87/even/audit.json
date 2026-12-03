@@ -1,0 +1,71 @@
+{
+  "checked": {
+    "2": {
+      "quota": [
+        38,
+        40,
+        40,
+        42,
+        42,
+        44
+      ],
+      "arms": 6,
+      "all_labelled_pairs": 6317309952,
+      "pair_orbits": 12338496,
+      "tested_after_first_sheet_normalization": 14874624,
+      "eligible_before_second_sheet_normalization": 57818,
+      "pairs": {
+        "37": 49124,
+        "38": 27,
+        "39": 60
+      },
+      "facets": {
+        "37": 51773,
+        "38": 1202,
+        "39": 48028
+      },
+      "can_add_one_join": {
+        "38": 1174,
+        "39": 47123
+      },
+      "vertex_nodes": 2497373,
+      "e_sha256": "9efe78c80f19337180554e27977022f11065fa831e41b8efd8d27310b2b8f652",
+      "stat_sha256": "7e665976dfd4d383b82881f2f0d9c8ea4ba5fb8a3384225a9dfc566cfebf8ea7"
+    },
+    "7": {
+      "quota": [
+        38,
+        40,
+        42,
+        42,
+        42,
+        42
+      ],
+      "arms": 5,
+      "all_labelled_pairs": 20246298624,
+      "pair_orbits": 6590592,
+      "tested_after_first_sheet_normalization": 6912000,
+      "eligible_before_second_sheet_normalization": 34349,
+      "pairs": {
+        "37": 32892,
+        "38": 29,
+        "39": 32
+      },
+      "facets": {
+        "37": 35100,
+        "38": 1519,
+        "39": 26615
+      },
+      "can_add_one_join": {
+        "38": 1472,
+        "39": 26115
+      },
+      "vertex_nodes": 1683635,
+      "e_sha256": "a90855ad722305c9466c822f011239606607d69e95997adf58a112038b9cfd92",
+      "stat_sha256": "8f615bfbe9aff91eae8f24581c8496d7be4933b5da79d2371514b83dc5611a19"
+    }
+  },
+  "cpu_s": 6.686910280000001,
+  "wall_s": 7.298277874011546,
+  "child_maxrss_kib": 590252
+}
