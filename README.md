@@ -3,6 +3,8 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
+**New restrictions at 55 even squares.** A sharp Lean inequality counts separated groups of edits in a nearest odd-square labelling. With external finite checks, every hypothetical 683-edge graph at 55 even squares needs exactly 15 edits and has at least five even squares crossing each axis. A local matching test in profile (88,85⁷) leaves two chamber distributions. The full profile remains open. [Paper](jsp-000102/phase82/paper.pdf) · [Proofs and reproduction](jsp-000102/phase82/)
+
 **At least 55 even squares.** Computer-assisted exclusions rule out 53 even squares in every hypothetical 683-edge graph. Lean proves a sharp bound on the number of edits required along one chosen direction. On a specific profile-A facet, an ordinary count of 38 forces all others to be at least 40. The finite threshold and matching results still use external hypotheses. Existence remains undecided. [Paper](jsp-000102/phase81/paper.pdf) · [Proofs and reproduction](jsp-000102/phase81/)
 
 **A kernel proof for one Q8 parity class and new computational exclusions.** With 53 even squares and a minimum crossing count of nine, only the 18+26 split remains. Of 23 open spectra containing 38 on an A facet with 51 heavy and 246 ordinary edges, eleven remain. If 39 also occurs, only (38,39,41,42,43,43) remains. The large enumerations are external to Lean. The full A model returned UNKNOWN. [Paper](jsp-000102/phase80/paper.pdf) · [Proofs and reproduction](jsp-000102/phase80/)

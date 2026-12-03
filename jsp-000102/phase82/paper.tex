@@ -1,0 +1,115 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Repair components, 55 even squares and local exclusions for profile A}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{3em}
+\linespread{1.04}
+\title{Repair components in $Q_8$, the case of 55 even squares and local exclusions for $(88,85^7)$}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We give a sharp bound on the number of separated groups of edits in one direction of a nearest odd-square labelling. Using earlier bounds and new finite computations, we show that any square-free 683-edge graph with exactly 55 even squares needs exactly 15 edits and has at least five even squares crossing each direction. Separately, for direction profile $(88,85^7)$, in a seven-face with 51 heavy and 246 ordinary edges, cutting at ordinary counts 38 and 40 excludes hole distributions $(1,4,4,4)$, $(2,2,3,6)$, $(2,2,4,5)$ and $(2,3,3,5)$. The two finite conclusions have explicit external premises in Lean. The full profile and the existence question remain open here.
+\end{abstract}
+\section{Separated groups of edits}
+Vertices are bit strings. A simple four-cycle toggles each bit an even number of times. Consecutive toggles differ, so two coordinates alternate and the cycle is a coordinate square. Thus on 1,024 edges we require each of $\binom82 2^6=1,792$ squares to have at most three edges. Deleting edges preserves this condition.
+
+Call a square even if its edge count is even. Fix any graph $G$ and axis $i$. Among all edge sets $H$ odd on every square choose one minimizing $T=|G\triangle H|$, breaking ties by minimizing the number $z$ of edits parallel to $i$. Such odd sets exist, for example by labelling each edge by the parity of the bits preceding its direction. Project the $z$ sites to a seven-cube as $S$. Write $R=\partial S$ for its edge boundary and $A,B$ for the two horizontal edit sets in common coordinates. Let $v$ count even squares crossing $i$.
+
+\begin{theorem}[\id{Component82.components}]
+Split $S$ into $c$ nonempty parts with no edges between parts. Then
+\[
+ v\ \ge\ z+2c+2|A\cap B\cap R|+|(A\triangle B)\setminus R|.
+\]
+\end{theorem}
+\begin{proof}
+Switch the cut of one part $U$ on just the first layer of $H$. Every square meets a cut evenly. This removes $|U|$ vertical edits and changes the total by $|\partial U|-2|A\cap\partial U|-|U|$. The change is even by eight-regularity and positive by the tie rule. Repeat on the other layer starting again from $H$, then average the two bounds. Thus
+\[
+ |\partial U\setminus(A\cup B)|\ge |U|+2+|\partial U\cap A\cap B|.
+\]
+The boundaries are disjoint and partition $R$. Count the crossing defects on $R$ where both horizontal edit bits agree and off $R$ where they differ.
+\end{proof}
+
+\newpage
+\section{Attainment and equality}
+\begin{theorem}[\id{Component82.equality}, \id{Rows82.flat}]
+If $z>0$ and $v=z+2$, the sites have no separated bipartition. The two horizontal words agree off $R$, are disjoint on $R$ and have equal length $(T-z)/2$. Each is shortest for its own layer. If $z=0$ then $2|A\cap B|+v=T$.
+\end{theorem}
+\begin{proof}
+With a nonempty set there is at least one part. Both surplus terms in the bound must vanish and a split into two parts would violate the bound. To see the length assertion, let $P$ be the projected crossing defects. Given any repair $J$ on one layer, use $J\triangle P$ on the other and zero vertical edits. This corrects every crossing square. In a three-cube the sum of all six square parities is zero, so the opposite layer is corrected as well. The tie rule gives $2|J|+v>T$. Parity and $|A|+|B|=T-z$ now give both claims about length. For $z=0$, $P=A\triangle B$.
+\end{proof}
+
+\begin{theorem}[\id{Example82.family}]
+For each $1\le k\le16$ there is a square-free graph with a preferred repair for axis 3 having $k$ isolated sites, $T=5k$, $v=3k$ and $23k$ even squares. Its size is
+\[
+ 682-3\min(k,7)-5\max(0,k-7).
+\]
+\end{theorem}
+
+Start from the 682-edge certificate in [1]. Use the 16 positions of a coset of the binary Hamming code of length seven with parity-check columns 1 through 7 and syndrome 6, interpreted as three-bit strings. At each position flip the vertical edge and two horizontal spokes at each endpoint. The complete ordered list of addresses is in \id{Example82.blocks}. Its prefixes produce the graphs. The count and freedom claims are finite evaluations, checked again on vertex pairs in \id{sharp/check.py}.
+
+For optimality give a crossing defect weight two and any other defect weight one. The sum of weights is $26k$. The weighted count incident with a single edge is at most five except at the $k$ vertical edits, where it is at most six. Any repair of cost $T'$ with $z'$ vertical edits hits every defect, so
+\[
+ 26k\le 5T'+\min(k,z').
+\]
+It follows that $T'\ge5k$, and equality requires $z'\ge k$. The implication is \id{Pack82.optimal}. The finite checks in the example use Lean's native evaluator. The examples illustrate sharpness at lower edge counts.
+
+\subsection*{Scale factors in the Lean statements}
+An undirected edge has two endpoints. Each horizontal slot has four lifted vertex incidences. Thus \id{slots} counts four times the projected quantity, and \id{Defect80.scaled} counts each square eight times by vertex and order of its axes. The inequalities apply to physical graphs without any bound on their edge count.
+
+\newpage
+\section{Fifty-five even squares}
+\begin{theorem}[\id{Fifty82.remaining}, conditional]
+For a square-free graph of size 683 with 55 even squares, the radius and exclusion premises below imply $T=15$ and $v_i\ge5$ on every axis. On a minimizing axis one can take a shortest repair with at most four vertical edits.
+\end{theorem}
+
+Here $v_i$ counts even squares containing the direction, independently of its edge count. Each $v_i$ is odd since each edge parallel to $i$ occurs seven times and each other edge once in the 448 crossing squares. The sum is 110. A minimum is odd and at most 13. The formal implication chooses a preferred repair and invokes the earlier boundary bound \id{Budget81.short}. The external inputs are as follows.
+
+\begin{center}\small
+\begin{tabular}{@{}llr@{}}
+\toprule
+Scope & New computation & Cases tested\\
+\midrule
+$T\ge19$ & Radius and degree bounds & 109 classes\\
+$T=17,\ v=1,3$ & Costs and checked SAT tails & 500 and 5,009 classes\\
+$T=17,\ v\ge5$ & Degree bounds & 18,783 new classes\\
+$T=15,\ v=1$ & $z=0$, two layers & 10,545 words\\
+$T=15,\ v=3$ & $z=0$, two layers & 445,001 words\\
+$T=15,\ v=3$ & $z=1$, two pairs of spokes & see \id{high/}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Radius uses the earlier universal lower bound $T\ge15$ and the parity of $T$. For the upper bound on $T$, the new enumeration first covers repair syndromes (sets of even squares) by slicing on a minimum axis and solving the parity equations on the two faces. For distance at least 17, 96 additional representatives at $v=5$ have 19 edits and match already excluded radius classes. At $v=11,13$ no representative survives the geometric test.
+
+At $T=15$ the component bound allows only $z=0$ at one crossing and $z\le1$ at three. In the flat case the layers share seven or six edits. The smaller layer can be taken shortest. Indeed, copying a shortening to the other side gives total cost at most twice the shorter length plus $v$. At three crossings a shortening from seven to six can tie, in which case use the resulting split $6+9$. We enumerate the shared subset and arbitrary outside edges. An independent check of the quotient by cube isometries counts 9,681 and 434,336 distinct square patterns. At one vertical edit equality forces two disjoint pairs of spokes and identical edits away from that site.
+
+The density tests use degree charges, possible additions and deletions and bounded searches for an odd source. Earlier empty-square, distance and defect floors and the external 683 upper bound enter some tests. All 255 SAT tails were rejected by a separate C proof checker. The remaining finite tests use native enumerators. No Lean refutation of the entire finite search is asserted.
+
+\newpage
+\section{A local restriction in profile A}
+If all eight directional edge counts are at least 85, subtracting 85 leaves a partition of three. Profiles A, B and C correspond respectively to partitions $(3)$, $(2,1)$ and $(1,1,1)$. We treat one geometry in A, where the direction of count 88 is called heavy. An ordinary cut leaves 598 edges in its two faces.
+
+\begin{theorem}[\id{Forty82.range}, conditional]
+Assume profile A, no full squares, and the facet, price and matching inputs of the Lean statement. On an ordinary facet with heavy count 51 and ordinary sum 246, cut along ordinary columns of counts 38 and 40. In each of the four resulting chambers, between two and four of its potential sixteen heavy edges are absent.
+\end{theorem}
+
+Write $h$ for the number absent in a chamber. The four remaining ordinary directions contribute at most
+\[
+ \min(32+4h,40+h-(h\bmod2),48)
+\]
+there. The four chambers need 168 ordinary edges and have 13 holes altogether. Earlier bounds and the four prices leave six multisets. The four tight multisets in the abstract require equality in every chamber. The new sweep places all compatible tight chambers in one common frame. To join two layers, the join positions must be independent in the graph of common layer edges, since using both ends of a common edge completes a square. Its maximum independent set size is the number of positions minus the maximum matching size by bipartiteness. Further tests enforce compatible joins around the four chambers and to the opposite facet. Full placement and matching rules are in \id{forty/TIGHT.md}.
+
+For the seven additional ordered sweeps, 14,232 residual decisions were rejected by seed matchings, bounds on available joins or exhaustive branching. The surviving multisets are $(2,3,4,4)$ and $(3,3,3,4)$. This argument is independent of the assumption of 55 even squares.
+
+\section{Verification and open cases}
+The standalone Lean 4.19.0 file uses only \id{propext}, \id{Classical.choice} and \id{Quot.sound}. The example and chamber modules also use \id{Lean.ofReduceBool}. Explicit theorem hypotheses remain inputs even when absent from an axiom printout. The clean logs and replay commands accompany the source. We neither exclude profile A globally nor supply a 683-edge example. Larger defect counts, the residual distance-15 cases and profiles B and C remain outside the exclusions.
+
+\small
+\noindent [1] \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{Original odd-square 682-edge certificate}, commit \id{918025d}.\\{}
+[2] \href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2}, and the \href{https://github.com/lisresearchgroup/math-rsi/tree/v6/plugins/hypercube-extremal/archive/q8-683}{authors' eight-cube archive}.\\{}
+[3] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-defect55-v1/jsp-000102/phase81}{previous computations, phase 81}. References to earlier bounds follow the dependency record there.
+\end{document}

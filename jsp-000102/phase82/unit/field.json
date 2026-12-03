@@ -1,0 +1,127 @@
+{
+ "rows": [
+  {
+   "start": 0,
+   "words": 2000,
+   "masks": 250740,
+   "active": 2000,
+   "nodes": 344709,
+   "hashes": [
+    "89af79d151e49685165ef9555d732df11e340d8be8c476a65a0e8bd2e3410524",
+    "ed8cf60d0256ba8668a97a59ece1cbd7b5de8be19c0f0ab33d07bd5c022f3c37",
+    "34d5568342672e4999a9d443bae478432aa699a326a3154e253dafca09507531"
+   ],
+   "tail": []
+  },
+  {
+   "start": 2000,
+   "words": 2000,
+   "masks": 255494,
+   "active": 2000,
+   "nodes": 470365,
+   "hashes": [
+    "afd8b99785d2e83bb13f833d4a8759e79a4ae657bbf26c1627de3d8cd93d9a7a",
+    "479dd7ad24c9b3f6680ab101e8ebb8604b35e301128156baf3e0d4204a8e5c82",
+    "32299b430f912bd601834441a6a93b3ebcd981b2d74f9e3f03d8e601332346b1"
+   ],
+   "tail": [
+    [
+     1111,
+     9508
+    ]
+   ],
+   "deep": [
+    [
+     1111,
+     1,
+     494
+    ]
+   ]
+  },
+  {
+   "start": 4000,
+   "words": 2000,
+   "masks": 243567,
+   "active": 2000,
+   "nodes": 337258,
+   "hashes": [
+    "c216a0ba206cd3d1f8a4e7f436cd19c8c3ab6eb1ecc476f5ea1fe8b81fa6cd58",
+    "688f9a46e3e429da9c58a37109ef8165c0b89247071eb19b48420b18a9e9bcf5",
+    "4717ab8182aa7d962fdf34602c28e4d2fb6e8c514f9eaa20365199ed18a11764"
+   ],
+   "tail": []
+  },
+  {
+   "start": 6000,
+   "words": 2000,
+   "masks": 304900,
+   "active": 2000,
+   "nodes": 639779,
+   "hashes": [
+    "7d009adecf301917dcb8d1fe965efed359d45da786588cf05f3d7733b8134863",
+    "9e859016c9c973504b3d19561d201c8bcc6992e2669386e3a595eff955bd67b5",
+    "0302ad84aa4892cffec9c40a00c6c7be915d1062bfb51bbf32d63f2d9d2834e0"
+   ],
+   "tail": []
+  },
+  {
+   "start": 8000,
+   "words": 2000,
+   "masks": 263797,
+   "active": 2000,
+   "nodes": 356373,
+   "hashes": [
+    "4ded56696ce61009d9dd312df752378f9eb4dd2c84e9a6065fc6a7caeadfd517",
+    "0e68bd5ff249ca7101f119d63d15447a48190540e8889ad9c19668417080b1b9",
+    "6a984fad688c7d87ebd9dfbeaef789348282d723617f2a88c6ea5ae26a8af531"
+   ],
+   "tail": [
+    [
+     165,
+     2404
+    ],
+    [
+     462,
+     6788
+    ],
+    [
+     481,
+     1444
+    ]
+   ],
+   "deep": [
+    [
+     165,
+     1,
+     226
+    ],
+    [
+     462,
+     1,
+     453
+    ],
+    [
+     481,
+     1,
+     643
+    ]
+   ]
+  },
+  {
+   "start": 10000,
+   "words": 545,
+   "masks": 54998,
+   "active": 545,
+   "nodes": 132011,
+   "hashes": [
+    "5d9b3553cd2d5d4df2ebf1a2b6a224daa3da0a26ee7e40ab6253ce549fddea3a",
+    "027421680b60eca6314aba7d5b899e35c90cc315b7ea986b1c5d13595ee74626",
+    "9c6b6c2e4fb3e2fbcbf8d2772186dabb9bf8e20658ff5eb5f0a0c47ec474e2c7"
+   ],
+   "tail": []
+  }
+ ],
+ "cpu_s": 20.845234551,
+ "wall_s": 14.246711643005256,
+ "peak_kib": 153904
+}

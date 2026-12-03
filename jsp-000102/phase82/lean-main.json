@@ -1,0 +1,19 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "572b3dbbef2fa7a3fd57d559f085c2097be11f95f7da6db244d1c898b1f8bee8",
+  "cpu_s": 167.953,
+  "wall_s": 163.401,
+  "exit_code": 0,
+  "axioms": [
+    "'Panel82.pay' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Load82.subset' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Group82.many' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Component82.components' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Component82.equality' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Rows82.flat' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Pack82.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Fifty82.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Fifty82.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "peak_kib": 2429788
+}

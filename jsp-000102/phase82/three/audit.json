@@ -1,0 +1,27 @@
+{
+  "checked": [
+    {
+      "v": 1,
+      "rows": 10545,
+      "literal": 10545,
+      "terminal": 10545,
+      "classes": 9681,
+      "roles": 1373496,
+      "deep": 4,
+      "assignment_sha": "d8392fcae54ac2d04e0252e41c75f89576db24305c540d5433b917024777652f"
+    },
+    {
+      "v": 3,
+      "rows": 589838,
+      "literal": 589838,
+      "terminal": 445001,
+      "classes": 434336,
+      "roles": 48993624,
+      "deep": 62,
+      "assignment_sha": "ad72ad1e44dde6268d2853d4ca48dfd9724e4b46c2110f248b312ed3d6ec66f1"
+    }
+  ],
+  "cpu": 22.747018889,
+  "wall": 20.239324791007675,
+  "peak_kib": 325180
+}

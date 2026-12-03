@@ -1,0 +1,24 @@
+{
+ "Q3": 134,
+ "runs": [
+  {
+   "model": {
+    "name": "A55",
+    "variables": 33022,
+    "clauses": 217896,
+    "bytes": 5780970,
+    "sha256": "2048988eede498b7f3c3b24cc4769b88ec7c1a7e0bd410f5d6159c95550ed31d"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 5.878907918,
+   "stats": {
+    "restarts": 8759,
+    "conflicts": 120001,
+    "decisions": 1758941,
+    "propagations": 34724956
+   }
+  }
+ ],
+ "cpu_s": 6.571850346,
+ "peak_kib": 141860
+}
