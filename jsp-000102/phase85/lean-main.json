@@ -1,0 +1,31 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "f0b7ee50948a1f99a06c0b8c906ec94957af87d4029185b13b3d4dd305fd1adc",
+  "cpu_s": 182.641,
+  "wall_s": 179.182,
+  "exit_code": 0,
+  "axioms": [
+    "'Layers85.split' depends on axioms: [propext]",
+    "'Layers85.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Layers85.fortyThree' depends on axioms: [propext, Quot.sound]",
+    "'Exchange85.replace' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Exchange85.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Subset85.unionBound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Subset85.core' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Subset85.noEleven' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Cases85.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Cases85.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Cases85.fiveSeven' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Minima85.three' depends on axioms: [propext, Quot.sound]",
+    "'Minima85.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Peel85.adjacent13' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Peel85.exception14' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Peel85.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Rect85.compulsory' depends on axioms: [propext]",
+    "'Rect85.compulsoryJ' depends on axioms: [propext]",
+    "'Rect85.branch' depends on axioms: [propext, Quot.sound]",
+    "'Rect85.saturated' depends on axioms: [propext, Quot.sound]",
+    "'Rect85.exposed' depends on axioms: [propext, Quot.sound]"
+  ],
+  "peak_kib": 2479860
+}

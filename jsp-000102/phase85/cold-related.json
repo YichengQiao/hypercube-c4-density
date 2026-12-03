@@ -1,0 +1,30 @@
+[
+  {
+    "group": "repeat",
+    "command": [
+      "phase85/q5/related.py",
+      "51"
+    ],
+    "script_sha256": "6dfd4eaed564815fb7abe39e60832a385826571329f5cc6cb29fb08741594665",
+    "exit_code": 0,
+    "wall_s": 126.054,
+    "cpu_s": 123.353,
+    "cumulative_peak_child_kib": 524156,
+    "stdout": "chambers 230 prior Counter({1: 22032, 2: 7840}) eligible Counter({1: 15536, 2: 5928})\nlinks 20100\n1.306134476 defaultdict(<class 'collections.Counter'>, {2: Counter({43: 94452, 41: 81339, 42: 66488, 44: 50826, 45: 35485, 40: 23945, 39: 22871, 46: 10452, 47: 4030, 38: 2568, 37: 1911, 48: 592, 49: 142, 36: 49, 35: 8, 50: 6}), 1: Counter({43: 279062, 42: 239056, 44: 206690, 41: 164904, 45: 112809, 40: 62952, 46: 42932, 39: 24632, 47: 13001, 48: 2906, 38: 2857, 49: 406, 37: 309, 50: 12, 36: 8})}) 160 0\nper-far feasible ranges 3483 18173 union 20075\nclosed 2093 steps 489715233 max 33961709\nleft 74 749880 19159",
+    "stderr": "0 161676\n1 1577474\n2 9429644\ncalls 489715233"
+  },
+  {
+    "group": "repeat",
+    "command": [
+      "phase85/q5/related.py",
+      "52"
+    ],
+    "script_sha256": "6dfd4eaed564815fb7abe39e60832a385826571329f5cc6cb29fb08741594665",
+    "exit_code": 0,
+    "wall_s": 100.32,
+    "cpu_s": 96.932,
+    "cumulative_peak_child_kib": 893868,
+    "stdout": "chambers 230 prior Counter({1: 22032, 2: 7840}) eligible Counter({1: 15536, 2: 5928})\nlinks 20100\n1.388644249 defaultdict(<class 'collections.Counter'>, {2: Counter({43: 94452, 41: 81339, 42: 66488, 44: 50826, 45: 35485, 40: 23945, 39: 22871, 46: 10452, 47: 4030, 38: 2568, 37: 1911, 48: 592, 49: 142, 36: 49, 35: 8, 50: 6}), 1: Counter({43: 279062, 42: 239056, 44: 206690, 41: 164904, 45: 112809, 40: 62952, 46: 42932, 39: 24632, 47: 13001, 48: 2906, 38: 2857, 49: 406, 37: 309, 50: 12, 36: 8})}) 160 0\nper-far feasible ranges 3483 18173 union 20075\nclosed 2216 steps 447393565 max 11224006\nleft 73 747664 19154",
+    "stderr": "0 141315\n1 2003470\n2 17350099\ncalls 447393565"
+  }
+]

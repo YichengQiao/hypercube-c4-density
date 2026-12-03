@@ -1,0 +1,95 @@
+\documentclass[12pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Excluded opposite facets and square parity in the eight-cube}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{3em}
+\linespread{1.11}
+\title{Excluded opposite facets in profile $(88,85^7)$ and repair constraints at 57 even squares in $Q_8$}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Consider a square-free 683-edge graph of the eight-cube. For profile $(88,85^7)$ with facet counts $(38,40,41,41,43,43,51)$ we exclude four of 77 possible opposite facets. For arbitrary profiles, if 57 squares have even occupancy, every direction meets at least five of them. A shortest repair to all-odd occupancy then has 15 or 17 edits. With 17 edits the least directional incidence is 5 or 7. We prove a nested-set inequality in Lean and use it to show that whenever a 15-edit repair exists, at least five edits each meet four or more even squares. The finite exclusions use computations outside Lean. The full profile and the exact maximum remain unresolved.
+\end{abstract}
+\section{Problem and scope}
+A vertex of $Q_8$ is an eight-bit string. A simple cycle of length four flips each bit an even number of times. Consecutive flips cannot repeat, so two distinct bits alternate. Thus all four-cycles are coordinate squares. The decision variables specify $8\cdot128=1,024$ edges, subject to one upper bound of three for each of $\binom82 2^6=1,792$ squares. Deleting edges preserves feasibility. We may therefore seek exactly 683.
+
+The published bounds are 682 and 683 [1]. A candidate with at least 85 edges per direction has three units of excess over $8\cdot85$. Sorting gives just $(88,85^7)$, $(87,86,85^6)$ or $(86^3,85^5)$ by \id{Q8Directions.counterexample\_profile}. Here powers denote repetition. We study the first profile, A, and also obtain restrictions independent of these profiles.
+
+Write $D$ for the number of even squares, $v_i$ for the number using direction $i$, $v=\min_i v_i$, and $\tau$ for the fewest edge toggles making all squares odd. The previous computer-assisted results give $D\ge57$ and $\tau\ge15$ [2]. Both are odd. The $v_i$ are odd, with sum $2D$. These counts refer to squares and must be distinguished from the eight edge counts.
+
+\newpage
+\section{Two layers and compulsory sites}
+Cut A along an 85-edge direction. The two seven-cubes have 598 edges in total. Given both layers, a set of crossing sites is legal exactly when it is independent in the intersection of their two edge sets. Each edge of the intersection forbids its two endpoints from being joined simultaneously. The graph is bipartite, so the maximum independent-set size is 128 minus its matching number by K\H{o}nig's theorem. \id{Layers85.split} formalizes the square condition. \id{Layers85.fortyThree} gives the bound 43 and forced joins at equality. \id{Layers85.transfer} finds a newly blocked common edge when a change of a layer destroys feasibility.
+
+\begin{theorem}[\id{Rect85.exposed}, \id{Rect85.saturated}, \id{Rect85.branch}]
+Given disjoint matched pairs and the remaining sites, an independent selection attaining the matching bound must contain all unmatched sites. This conclusion also holds when an aggregate quota reaches the sum of the bounds. In any forbidden rectangle of sites at least one site that is not compulsory must be omitted.
+\end{theorem}
+The counting proof charges one omission per disjoint pair. Changing the maximum matching by reversing an alternating path can expose additional compulsory sites.
+
+\paragraph{A finite test.}
+Fix the near facet counts $(38,40,41,41,43,43,51)$, with distinguished axis last, and split at the columns 38 and 40. Each of the four chambers has $h=2,3,4$ distinguished omissions and at most $36+2h$ ordinary edges by [2]. Since the four bounds sum to 170 and there are 168 ordinary edges, the shortfalls are $2,0,0,0$ or $1,1,0,0$ up to ordering. Generate the three banks by assigning a multiplicity and then a sheet to each horizontal slot. Allow every relative signed permutation preserving the distinguished axis. Fixing one far facet uses the \emph{same} frame on both layers.
+
+There are 77 far facets up to isometry [2]. Each has 301 edges. The shared matching tests leave 756,279 combinations of a far facet and an ordered chamber quota array. For a fixed placement the unknowns are eight subsets of 32 sites. Four specify the 85 outer joins. Two pairs specify the 38 and 40 near joins. Recompute matching bounds after banning sites, branching on every eligible omission in an outstanding forbidden rectangle. A cap leaves a live case.
+\begin{theorem}[\id{Rect85.compulsory}, \id{Rect85.compulsoryJ}]
+For the two pairs of 64-bit markings in the source, conflict on the first marking and validity on the second force the near parallel edge and both joins at the exceptional site.
+\end{theorem}
+The exceptional joins are 20 and 84 for class 70 and 22 and 23 for classes 51 and 52. The native search excludes indices 69, 70, 51 and 52 (zero-based). The full ordered quotas, physical markings, controls and per-branch costs are in \id{q5/}. The other 73 classes remain open. They form 19 connected components under single-edge exchanges, computed over all 512 quota-preserving motions.
+
+\newpage
+\section{The geometry of a shortest repair}
+Write $W$ for a set of toggled edges. Its pattern is the set of squares with odd intersection with $W$. In a repair this is the set of even squares of the graph $G$. Write $\ell_W(e)$ for the number of even-intersection squares through the edit $e$, and $C(W)=\sum_f\lfloor |W\cap f|/2\rfloor$.
+
+\begin{theorem}[\id{Exchange85.replace}, \id{Exchange85.intersection}]
+Split a shortest repair into disjoint parts $P,R$. A word $P'$ with the same pattern as $P$ and no more edges has the same size, avoids $R$ and gives another shortest repair. If no zero-loss edit is isolated in any shortest repair, a zero-loss edit isolated within $R$ must touch every such $P'$ in a square.
+\end{theorem}
+Indeed $P'\triangle R$ preserves the pattern. A smaller replacement or any overlap would strictly reduce the distance. This allows intersection of position lists in a common frame, even when the corresponding edit sets are inequivalent.
+
+For $D=57$ and $\tau=15$, the computation in \id{zero/} excludes both isolated and touching zero-loss edits. The latter branch starts at 21,087,620 positions. Intersection leaves 976,047. An independent scan of the 1,024 physical edges checks the position lists. The arithmetic used to shorten the enumeration is in \id{Peel85.adjacent13}, \id{Peel85.exception14} and \id{Peel85.schedule}.
+
+\begin{theorem}[\id{Subset85.unionBound}, \id{Subset85.core}]
+For $U\subseteq W$,
+\[
+\sum_{e\in U}\max\{\ell_U(e),\ell_W(e)\}\le C(U)+C(W).
+\]
+If $W$ repairs $G$, $|W|=15$, $D\ge57$ and $U$ consists of eleven edits of loss at least four in $W$, then $C(U)\ge20$.
+\end{theorem}
+On a square with $k$ sides in $U$ and $t$ in $W$, charge all $k$ if either count is even. This costs at most $\lfloor k/2\rfloor+\lfloor t/2\rfloor$. Sum over squares and use $2C(W)=105-D$.
+
+\paragraph{Finite consequence.}
+Peeling minimum losses gives 31 possible cores. The inequality and explicit shortening cuts leave one with $C(U)=20$. Hence $D=57$. Positive loss forces equality in the total loss bound 48. Four core edges are each short by one, and each needs a different outside edit. All 2,712 extensions fail the native role test. Thus every eleven edits contain one meeting at least four even graph squares, equivalently at least five of the fifteen do so. The implication with the finite rejection as a premise is \id{Subset85.noEleven}.
+
+\newpage
+\section{A partial decision at 57 even squares}
+\begin{theorem}[\id{Cases85.fiveSeven}, conditional]
+Assume the radius and rejection inputs in \id{Cases85.Inputs} and \id{Cases85.closed} for $(17,9)$ for a square-free 683-edge graph with $D=57$. Then all directions meet at least five even squares. At $\tau=15$ the minimum $v$ is at most 13. At $\tau=17$ it is 5 or 7.
+\end{theorem}
+Choose a minimizing direction and, among shortest repairs, minimize vertical toggles. The vertical count is at most $\max(0,v-2)$. When it vanishes the two horizontal words differ in $v$ edges. The lists below are covers. Equal full patterns in isometric frames may share one test, since each size-$\tau$ representative of that pattern gives a nearest repair of every target in the frame.
+\begin{center}
+\begin{tabular}{@{}rrlr@{}}
+\toprule
+$\tau$ & $v$ & Covered branch & Entries tested\\
+\midrule
+$\ge19$ & all & radius, distinct patterns & 1,370\\
+15 & 1 & no vertical edit & 33,887\\
+15 & 3 & no vertical edit & 3,116,837\\
+15, 17 & 3 & one vertical edit & 1,572 and 95\\
+17 & 1 & no vertical edit & 2,070\\
+17 & 3 & no vertical edit & 65,695\\
+17 & 9 & full cover & 75,973\\
+17 & 11, 13 & full cover & 19,684\\
+\bottomrule
+\end{tabular}
+\end{center}
+The radius test needs a separate two-layer degree calculation for its last pattern. Of the distance-17 cases, 196 single-crossing roles and 26 three-crossing roles use independently checked DRAT proofs. For $v=9$, successive degree tests leave 110 patterns. All 216,632 deletion masks fail. A second score calculation also rejects all 110 without testing masks. \id{Clip85.upper} justifies clipping partial upper bounds on an abstract expression tree. At distance 15 a further exclusion rules out three different axes with 13 crossings and a one-edit facet each. Given this exclusion, \id{Minima85.pivot} finds a minimizing axis without a one-edit facet if $v=13$.
+
+\paragraph{Verification boundary.}
+The Lean 4.19.0 core uses only standard axioms. Native generation, pricing, DRAT translation, earlier ceilings and several distance bounds remain external. The full-profile SAT controls and both new A pilots returned UNKNOWN. The unrestricted construction walk reached 682. No 683-edge graph or full-profile refutation is supplied. The two open distance-17 covers have 246,924 and 243,285 entries. The four A exclusions took 754 CPU seconds to repeat. Building 328 Lean modules took 1,272 CPU seconds.
+
+\small
+\noindent [1] \href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2}, and the \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{682-edge certificate}.\\{}
+[2] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-defect57-v1/jsp-000102/phase84}{phase 84 and earlier dependency record}.
+\end{document}

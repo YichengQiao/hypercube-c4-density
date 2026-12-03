@@ -1,0 +1,148 @@
+[
+ {
+  "group": "test",
+  "command": [
+   "phase66/native.py"
+  ],
+  "script_sha256": "e3b4f5139a03f66afbe271f3ac569dcc8e8d1cec4dc56aadb858ebc16996217e",
+  "exit_code": 0,
+  "wall_s": 12.047,
+  "cpu_s": 11.287,
+  "cumulative_peak_child_kib": 109184,
+  "stdout": "phase53 ledger 2.9183\noriginal 682 0.0369\nnegative controls 0.1036\nA model and all Q3 cases 0.1553\nall character masks and control 0.1357\n448 physical prices 6.0824\nindependent 448 including all eight exceptional axes 1.7752",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase75/witness75.py"
+  ],
+  "script_sha256": "047ee36be9086731ffda99680b411f7542253e754b003baa962e6362961178ca",
+  "exit_code": 0,
+  "wall_s": 0.085,
+  "cpu_s": 0.039,
+  "cumulative_peak_child_kib": 109184,
+  "stdout": "682 original edges, gauge word 0xb03b3e56c1a95e45e61a5454abc4c4ad99b6a15ea1c0b69b2be3a9ca4a565eb6",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/whole.py"
+  ],
+  "script_sha256": "1abc843650b8b05fbfd0d914b34e7280d2d7393c703431d807c96a514e4dd955",
+  "exit_code": 0,
+  "wall_s": 1.17,
+  "cpu_s": 0.352,
+  "cumulative_peak_child_kib": 109184,
+  "stdout": "{'variables': 15670, 'clauses': 55506, 'bytes': 1149884, 'sha256': '9861172a65d628c669606beb7f47d29e437f2c18b01a47c94d17a17a1cd74b1e', 'parent': 'ecbeb0211d8b04ef770885dd832bc74c6c45c8b23a975bba771c2c88403ce9f4', 'Q3_free_profiles': 91, 'control_moves': 7}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase84/decision84.py"
+  ],
+  "script_sha256": "7932b42a0fefea640d5a055adec5b41da5c44586b2773729de6b7765fafabd86",
+  "exit_code": 0,
+  "wall_s": 1.74,
+  "cpu_s": 0.964,
+  "cumulative_peak_child_kib": 119156,
+  "stdout": "172 feasible cube-of-dimension-3 pairs, all CNF hashes checked",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase85/decision85.py"
+  ],
+  "script_sha256": "10f094ccd740f3ecd57d20dba70e425a3cb5162195dfec1e5c64ca958c72f4ee",
+  "exit_code": 0,
+  "wall_s": 2.776,
+  "cpu_s": 1.878,
+  "cumulative_peak_child_kib": 211028,
+  "stdout": "1626 feasible cube-of-dimension-3 triples, all CNF hashes checked",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase85/zero/replay.py",
+   "--summary"
+  ],
+  "script_sha256": "fb882581c8a8c4831c05eaeb7ae88a1797c9aa918ecb3be933d2853068d318e4",
+  "exit_code": 0,
+  "wall_s": 0.179,
+  "cpu_s": 0.057,
+  "cumulative_peak_child_kib": 211028,
+  "stdout": "isolated 685854 6412363 10832113 15 49466\ntouching 706402 18752948 36893144",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase85/one/tails.py"
+  ],
+  "script_sha256": "2a3f6fe1665feab0d94cc1c147a2c7e0327e765a6ac155cd77de146fb088b01d",
+  "exit_code": 0,
+  "wall_s": 20.199,
+  "cpu_s": 19.61,
+  "cumulative_peak_child_kib": 211028,
+  "stdout": "196 verified 19.536522335",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase85/triple17/replay.py",
+   "--last"
+  ],
+  "script_sha256": "0505a977a1ccb3f7552543d8853b2a07a2de4f05368395880bc861d3d86452f3",
+  "exit_code": 0,
+  "wall_s": 24.544,
+  "cpu_s": 21.178,
+  "cumulative_peak_child_kib": 211028,
+  "stdout": "[7, 22, 7, 2, 222595, 25694, 3900] 3900 7.079156892\n[7, 24, 10, 15983, 80913, 40609, 30212] 34112 9.303136825\n[7, 26, 10, 873, 19661, 18163, 12570] 46682 9.55526637\n[7, 28, 10, 60, 1746, 1726, 945] 47627 9.625419694\n[7, 30, 10, 10, 29, 29, 11] 47638 9.659539091\n[8, 24, 8, 7, 65733, 61487, 7619] 55257 10.019690759\n[8, 26, 9, 6412, 104295, 19885, 9702] 64959 11.579385594\n[8, 28, 9, 345, 140413, 33930, 15726] 80685 11.921874742\n[8, 30, 9, 25, 95536, 67673, 21463] 102148 12.191354641\n65695 5.07343273\n26 verified 3.5382872020000002\norbits 65695 5943 862 101 5 checked proofs 26",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase85/loss/count.py"
+  ],
+  "script_sha256": "acbcf042dcfc4aaab20e3967743b00e4e4bebfc99bb85d2b1b93fd75e062d08e",
+  "exit_code": 0,
+  "wall_s": 7.703,
+  "cpu_s": 5.706,
+  "cumulative_peak_child_kib": 211028,
+  "stdout": "2712\n0 2000 104000 0\n2000 712 37024 0\n3.6706344390000005 4.7430558210471645",
+  "stderr": "2 1 2\n3 2 4\n4 3 53\n5 5 62\n6 7 529\n7 9 839\n8 11 1642\n9 14 461\n10 17 88\n11 20 31"
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase84/spectrum/verify.py",
+   "--far"
+  ],
+  "script_sha256": "9810d538a538d0586cdeb7c52179c4abcfab16ae109e250fd460db4b6fbe7e1c",
+  "exit_code": 0,
+  "wall_s": 73.031,
+  "cpu_s": 64.197,
+  "cumulative_peak_child_kib": 416956,
+  "stdout": "[258120, 69414] [12687114240, 160637, 229013504, 3300, 10253, 5609, 774, 0] 18.89313082\n[146484, 58005] [7199981568, 114151, 152866816, 2462, 7403, 4144, 404, 0] 11.803990017\n[404, 354] [38473728, 558, 1309696, 20, 56, 28, 4, 0] 0.11481007299999998\n[9696, 6062] [923369472, 35711, 34160128, 2254, 18285, 3233, 286, 0] 1.641679042\n[[8, 99, 8911011840, 184477, 258120, 69414, 5609, 774, 0], [8, 100, 7238031360, 113680, 146484, 58005, 4144, 404, 0], [9, 99, 352911360, 404, 404, 354, 28, 4, 0], [9, 100, 730199040, 9312, 9696, 6062, 3233, 286, 0]]",
+  "stderr": "In file included from <stdin>:2:\n../../phase73/odd58/emit.cpp: In function \u2018int previous(int, char**)\u2019:\n../../phase73/odd58/emit.cpp:127:1: warning: control reaches end of non-void function [-Wreturn-type]\n  127 | }\n      | ^"
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase84/walk/walk.py"
+  ],
+  "script_sha256": "03d411af0ecac330f13924aa920e846a001ae4b6718cd098fc2c1628fc29c9bb",
+  "exit_code": 0,
+  "wall_s": 30.601,
+  "cpu_s": 30.485,
+  "cumulative_peak_child_kib": 416956,
+  "stdout": "{'results': {'trials': 24000, 'seeds': 1836, 'histogram': [(660, 1), (661, 8), (662, 12), (663, 4), (664, 19), (665, 31), (666, 41), (667, 97), (668, 211), (669, 458), (670, 1048), (671, 1606), (672, 1865), (673, 1607), (674, 1453), (675, 1096), (676, 706), (677, 323), (678, 195), (679, 36), (680, 29), (681, 3), (682, 1)], 'max_changed': 162, 'tested598': 791, 'profileA': 165, 'best_joins_in_A': 84, 'digest': '0e8e55dd8d731f33f2a2f804de785f627509c5724ff026bd8242fa37c2a7a33f'}, 'cpu_s': 30.385400063}",
+  "stderr": ""
+ }
+]

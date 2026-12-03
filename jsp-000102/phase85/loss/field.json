@@ -1,0 +1,33 @@
+{
+ "rows": [
+  {
+   "start": 0,
+   "words": 2000,
+   "masks": 104000,
+   "active": 2000,
+   "nodes": 227024,
+   "hashes": [
+    "69105a9513f1c60ff002529d4eb9e4e8c22800e4918d3eab67c794df8e622ce7",
+    "95381d08bdd2159bbb353a73a9f26eef296e28d9d97f648008740d0dc0e032e5",
+    "23afcb16d2d8033ee79c4dec510687d1a8f1851e3c9ebca5c20806092ab67d51"
+   ],
+   "tail": []
+  },
+  {
+   "start": 2000,
+   "words": 712,
+   "masks": 37024,
+   "active": 712,
+   "nodes": 79384,
+   "hashes": [
+    "5cc1223efd37e3b7c6363e21d3a58b4f900dd918047aa217d26c60e1011c16a2",
+    "845ae29588c1e3a96d1375770057668596b77e66ba938c9d4640f1e8cbb0606d",
+    "412fa6cbdab34013038752688a2e3eb072ccc2fae2a974cc7623826744d22b47"
+   ],
+   "tail": []
+  }
+ ],
+ "cpu_s": 2.7920580720000006,
+ "wall_s": 4.121676625043619,
+ "peak_kib": 162064
+}

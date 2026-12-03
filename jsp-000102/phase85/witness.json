@@ -1,0 +1,94 @@
+{
+  "checked": {
+    "positive": {
+      "accepted": true,
+      "errors": [],
+      "dimension": 8,
+      "ambient_vertices": 256,
+      "vertices_incident": 256,
+      "ambient_edges": 1024,
+      "distinct_unit_edges": 682,
+      "direction_counts_lsb_first": [
+        82,
+        86,
+        82,
+        86,
+        88,
+        84,
+        86,
+        88
+      ],
+      "degree_histogram": {
+        "4": 2,
+        "5": 168,
+        "6": 86
+      },
+      "coordinate_faces_checked": 1792,
+      "face_histogram_0_through_4": [
+        0,
+        301,
+        0,
+        1491,
+        0
+      ],
+      "four_cycles_via_common_neighbors": 0,
+      "first_four_cycle": null
+    },
+    "negative": {
+      "Q2": {
+        "graphs_checked": 16,
+        "maximum": 3,
+        "number_attaining_maximum": 4
+      },
+      "Q3": {
+        "graphs_checked": 4096,
+        "maximum": 9,
+        "number_attaining_maximum": 8
+      },
+      "malformed_input_rejections": 8,
+      "old_witness_plus_0_8": {
+        "accepted": false,
+        "errors": [
+          "found 5 four-cycles"
+        ],
+        "dimension": 8,
+        "ambient_vertices": 256,
+        "vertices_incident": 256,
+        "ambient_edges": 1024,
+        "distinct_unit_edges": 683,
+        "direction_counts_lsb_first": [
+          82,
+          86,
+          82,
+          87,
+          88,
+          84,
+          86,
+          88
+        ],
+        "degree_histogram": {
+          "4": 2,
+          "5": 167,
+          "6": 86,
+          "7": 1
+        },
+        "coordinate_faces_checked": 1792,
+        "face_histogram_0_through_4": [
+          0,
+          299,
+          2,
+          1486,
+          5
+        ],
+        "four_cycles_via_common_neighbors": 5,
+        "first_four_cycle": [
+          0,
+          1,
+          9,
+          8
+        ]
+      }
+    }
+  },
+  "cpu": 0.09375
+}

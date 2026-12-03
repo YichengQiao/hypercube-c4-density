@@ -3,6 +3,8 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
+**Four opposite facets excluded in profile A.** With facet counts (38,40,41,41,43,43,51), 73 of 77 opposite classes remain open. For any profile with 57 even squares, the least repair distance is 15 or 17. At 17 the least directional square incidence is 5 or 7. The finite exclusions rely on native computations. The paper distinguishes the Lean graph lemmas from those external inputs. [Paper](jsp-000102/phase85/paper.pdf) · [Reproduction](jsp-000102/phase85/)
+
 **At least 57 even squares.** Computer-assisted exclusions close every remaining 55-square case for a hypothetical 683-edge graph in the eight-cube. In profile (88,85⁷), a 38-edge column in the 51+246 facet splits 13 heavy omissions as 5+8 or 6+7. The Lean implications are conditional on external finite computations. The exact extremal value is still open. [Paper](jsp-000102/phase84/paper.pdf) · [Code and evidence](jsp-000102/phase84/)
 
 **One profile-A facet spectrum excluded.** At a facet with 51 heavy edges and 246 ordinary edges, rule out (38,40,40,40,44,44). Separately, at 55 even squares the minimum directional incidence must be 7 or 9 in any hypothetical 683-edge graph. The finite checks are external to the Lean implications. Full A and existence remain open. [Paper](jsp-000102/phase83/paper.pdf) · [Checks and replay](jsp-000102/phase83/)

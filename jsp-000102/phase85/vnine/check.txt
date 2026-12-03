@@ -1,0 +1,4 @@
+75973 assessed 49764 closed by direct price, 26208 length-17 rows remaining
+verified radius row 1357
+verified 190 with standard worker
+CPU seconds 4.791 elapsed seconds 7.2 peak child KiB 272700

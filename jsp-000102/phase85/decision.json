@@ -1,0 +1,41 @@
+{
+ "Q3": 1626,
+ "runs": [
+  {
+   "model": {
+    "name": "57-15",
+    "variables": 59370,
+    "clauses": 451430,
+    "bytes": 12519998,
+    "sha256": "e6fdc5b871a005875cb30f554edb06b925dc4e8bf804ed2a83805f77b7fc5974"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 9.613583644999999,
+   "stats": {
+    "restarts": 7491,
+    "conflicts": 120002,
+    "decisions": 1390380,
+    "propagations": 25778330
+   }
+  },
+  {
+   "model": {
+    "name": "57-17",
+    "variables": 48108,
+    "clauses": 366532,
+    "bytes": 10139208,
+    "sha256": "144052c1539eba3f6b8506640ba8e884b27f3434e88ea9204c54bfd01136751b"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 10.622655863,
+   "stats": {
+    "restarts": 15505,
+    "conflicts": 120001,
+    "decisions": 1826476,
+    "propagations": 32017252
+   }
+  }
+ ],
+ "cpu_s": 21.984933971,
+ "peak_kib": 283676
+}
