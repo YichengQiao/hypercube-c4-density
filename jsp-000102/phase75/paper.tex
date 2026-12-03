@@ -1,0 +1,121 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={A sharp eight-cube parity bound and a facet exclusion for profile A}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{4em}
+\linespread{1.075}
+\title{A sharp parity bound for two seven-cubes\\
+and a facet exclusion in profile $(88,85^7)$}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Fix any coordinate cut of the eight-cube. Consider square-free graphs for which the two shores can be made odd on every square by deleting at most one edge in total and adding arbitrarily many. Their maximum size is 682. The joining edges are unrestricted. We prove the bound by comparing degrees and square types under an edge flip determined by the cut. Lean checks this result and the attaining graph without external enumeration premises. Separately, we exclude the facet counts $(51,248,38)$ in direction profile $(88,85^7)$ by a computation whose coverage remains external to Lean. The unrestricted maximum is still 682 or 683.
+\end{abstract}
+
+\section{The class with a sharp bound}
+A simple four-cycle flips two bits alternately. Indeed each bit flips an even number of times, and consecutive equal flips repeat a vertex. Hence the coordinate squares are precisely the four-cycles. There are 1,024 edges and 1,792 squares in $Q_8$. Deleting edges preserves square-freeness, so an example with at least 683 edges would yield one with exactly 683.
+
+Fix any coordinate $k$. Call a square horizontal if it avoids $k$, and vertical otherwise. The horizontal edges lie on two copies of $Q_7$, called shores. An odd square has one or three selected edges. A \emph{repair} changes horizontal edges so that every horizontal square is odd. The resulting graph may have full vertical squares.
+
+\begin{theorem}[\id{Deletion75.sharp}]
+For each choice of $k$ the maximum is 682 among square-free graphs admitting a repair with at most one deletion on the two shores combined. The number of additions is unrestricted.
+\end{theorem}
+Thus one may choose arbitrary odd graphs on both shores, take any subsets of their edges, insert at most one additional horizontal edge, and use any joining edges consistent with square-freeness. The upper bound applies even when many vertical squares have even occupancy. The 682-edge construction in [1] attains the bound on every cut.
+
+\newpage
+\section{Comparing a graph with its image}
+For a graph $G$ write $m=|E(G)|$ and define a nonnegative quantity
+\[
+ q(d)=\tfrac12(d-5)(d-6),\qquad Q(G)=\sum_v q(d_G(v)).
+\]
+Let $Z,O,Y,F$ count empty squares, pairs of opposite edges, pairs of adjacent edges and full squares, respectively. A subscript $h$ or $v$ restricts the count to horizontal or vertical squares. Let $T$ count vertical squares on which just the two joining edges are present. Write $P=Z+F$.
+
+At each vertex record the status of its $k$-edge. Invert the status of a horizontal edge exactly when its endpoint records agree. Keep the $k$-edges fixed and denote the result by $G'$. This operation is an involution. A horizontal square changes parity zero times modulo two, since around any closed walk the number of changes in endpoint records is even. The number of agreements along a four-cycle is therefore even as well.
+
+\begin{theorem}[\id{Balance75.identity}]
+For any graph and any cut, using primes for counts in $G'$,
+\[
+ 24m+7Q+Q'+7O_h+O'_h+12T
+   =16384+7P_h+P'_h+12F_v .
+\]
+\end{theorem}
+
+\begin{proof}
+Count ordered pairs of incident directions with the same edge status, including equal directions. At a vertex the count is
+\[
+ d^2+(8-d)^2=6d+4+4q(d).
+\]
+The diagonal contributes $8\cdot256$. Every square contributes twice its number of equal-status corners, which is four on a square counted by $P$, zero on one counted by $O$, and two otherwise. Equating the counts gives
+\[
+ Q=2048-3m+P-O.
+\]
+On a vertical square the two horizontal edges either both flip or both remain unchanged. Set $U=O_v-T$. Empty squares become opposite pairs of horizontal edges and conversely. Full squares exchange with joining pairs. All other squares retain their occupancy class among odd squares and adjacent pairs. Since each horizontal edge has just one vertical square,
+\[
+ m'-m=2(Z_v+T-U-F_v).
+\]
+Take seven copies of the charge identity for $G$ and one for $G'$. Substituting these changes gives the claimed formula.
+\end{proof}
+
+The Lean proof sums over four corners and two direction orders per square. In particular, \id{horFaces} and \id{verFaces} count each physical square eight times. The displayed identity is the Lean equality divided by eight.
+\newpage
+\section{Limits on repairs}
+Let $G$ be square-free and let $K$ be the graph after a repair with $a$ additions and $r$ deletions. Write $K'$ for its image under the flip. Every full vertical square of $K$ needs a newly added horizontal edge. No two such squares can use the same added edge. The horizontal squares of $K$ and $K'$ are all odd. Theorem 2 applied to $K$ gives the following estimate.
+
+\begin{theorem}[\id{Repair75.cost}, \id{Deletion75.twoDeletions}]
+For any repair,
+\[
+ 24m+12a+7Q(K)+Q(K')+12T(K)\le16384+24r .
+\]
+If $m\ge683$, then $a<2r$ and $r\ge2$.
+\end{theorem}
+
+\begin{proof}
+The estimate follows by putting $|E(K)|=m+a-r$ and $F_v(K)\le a$ in Theorem 2. Since $24(683)=16392$, we obtain $a<2r$. It remains to exclude $r=1$, for which $a\le1$ and
+\[
+ 12a+7Q(K)+12T(K)\le16 .
+\]
+Take the deleted edge $uv$ in direction $j$. For $i\ne j$, if both $i$-edges at $u,v$ are selected in $K$ and $i\ne k$, oddness forces the opposite $j$-edge to be selected. At least one of those three edges was added, since $uv$ was selected in the square-free graph $G$. The same argument works for $i=k$ unless that square consists of the two joining edges. Let $I$ be the indicator of this exception.
+
+Across the seven directions, the charges for additions can be paid from the $2a$ endpoint incidences of added edges. For the two side edges use their incidences at $u,v$ in direction $i$. For an opposite edge use its incidence in direction $j$ at $u\oplus 2^i$. All those incidences are distinct. Thus
+\[
+ 10-Q(K)\le d_K(u)+d_K(v)\le 7+2a+I,
+\]
+where the first inequality follows from $d+q(d)\ge5$. If $a=1$, the budget forces $Q(K)=T(K)=0$. If $a=0$, it forces $Q(K)+I\le2$, since $I\le T(K)$. Both alternatives contradict the degree bounds.
+\end{proof}
+
+To attain Theorem 1, recover a Boolean label $b$ at each vertex of [1] by traversing the tree that clears the least set bit. The status of edge $(x,x\oplus2^i)$ is the parity of the bits of $x$ below $i$ plus the two endpoint labels, modulo two. On a square the labels cancel and precisely one lower-bit parity changes. The verifier matches every edge to [1], and Lean computes the size in the same edge model (\id{Gauge75.good}, \id{Witness75.size}). This proves Theorem 1.
+
+A separate \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-two-shores-v1/jsp-000102/phase75/plus}{mathematical supplement} treats repairs with two deletions. It includes an independent check of the last geometric configuration. The extension has yet to be formalized in Lean.
+
+\newpage
+\section{Consequences for the unrestricted search}
+\begin{theorem}[\id{Exact75.exactCut}, \id{Exact75.allAxes}]
+For a square-free graph let $L_k=Q(G')+2O'_h+Y'_h$, using the flip for axis $k$. Then
+\begin{align*}
+ 24m+7Q+L_k+6O_h+12T &= 16384+8Z_h+Y_h,\\
+ 48m+8Q+\sum_k L_k &= 32768+6Y .
+\end{align*}
+\end{theorem}
+The first equation uses preservation of the even horizontal squares. In summing over cuts, each square is horizontal six times, and each opposite pair contributes once to $T$. Substitute $Z-O=Q+3m-2048$ to obtain the second equation. In particular, at 683 edges one needs $3Y\ge4(Q+2)$ and $8Z_h+Y_h\ge8$ for every cut.
+
+\subsection*{Profile A and a conditional facet bound}
+If all eight columns of a 683-edge graph have size at least 85, their sorted excesses over 85 partition three (\id{Q8Directions.counterexample\_profile}). Let $A=(88,85^7)$ denote one column of 88 edges and seven columns of 85.
+
+\begin{theorem}[\id{Facet75.top39}]
+Assume \id{Quarter69.UpperInputs}, \id{Terminal73.top} and \id{Facet75.top}. In a square-free graph of type $A$, cut normally to an 85-edge axis. If one side has 51 edges of the heavy direction and 248 edges of the six remaining directions, each of those six columns contains at least 39 edges.
+\end{theorem}
+The prior lower bound is 38. At 38, the two prisms cut by a minimum column have ordinary sizes $103+107$ or $104+106$. Exhaustion gives 613 near classes. Two implementations exclude completions for 802 balanced and 507 mixed far quota splits. These scans and the supporting atlases are external premises. The 246 and 247 cases at 38 remain outside Theorem 5.
+
+\subsection*{Verification and sources}
+Theorems 1--4 use only the standard Lean axioms \id{propext}, \id{Classical.choice} and \id{Quot.sound}. Theorem 5 uses \id{Lean.ofReduceBool} and the stated finite premises. No proof of the unrestricted upper bound 683 is imported. The author used AI assistance for research, programming and exposition.
+
+[1] M. Minamoto, \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{682-edge construction}, revision 918025d.
+
+[2] Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li, \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}. Public bounds for the unrestricted problem.
+
+[3] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-two-shores-v1/jsp-000102/phase75}{code and evidence}. Earlier facet results are in phases 73 and 74.
+\end{document}

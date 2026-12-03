@@ -1,0 +1,112 @@
+{
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "modules": {
+  "Core75": {
+   "sha": "f20592ea8c886093dab42e406af90cac5f287c5b058015ce5bdf076db3df2c40",
+   "cpu_s": 1.031,
+   "wall_s": 0.975,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 282304
+  },
+  "Fold75": {
+   "sha": "228745c85b1efa2c8bc29e0577aae8fddcb65c253482e5fe9d7d77cd6e3315d4",
+   "cpu_s": 0.984,
+   "wall_s": 0.978,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 283844
+  },
+  "Degree75": {
+   "sha": "7efecfc3de95f557b09123db045806f345a7b05764e3c4b3a5c21f01d8fbf299",
+   "cpu_s": 0.656,
+   "wall_s": 0.724,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 278912
+  },
+  "Balance75": {
+   "sha": "911488211dadf7783537d0410bdf8f349f382874a01e0a30e058475385428137",
+   "cpu_s": 1.641,
+   "wall_s": 1.618,
+   "exit_code": 0,
+   "axioms": [
+    "'Balance75.identity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 362360
+  },
+  "Bound75": {
+   "sha": "bfc544ce647c84fd858831ffddd49462305714c6e1a1aa6980903b545d86c542",
+   "cpu_s": 1.344,
+   "wall_s": 1.336,
+   "exit_code": 0,
+   "axioms": [
+    "'Bound75.bound' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Bound75.twoOdd' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 312084
+  },
+  "Gauge75": {
+   "sha": "520778e6e239d6d9d8d22419d9e52a3728453e945bb6ce3d4b54c5567b7e1dbf",
+   "cpu_s": 0.922,
+   "wall_s": 0.926,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 283712
+  },
+  "Witness75": {
+   "sha": "5c20c2e082c3fb7aa3b2c71e634f182522e1e38611dc50246cbdd66dba2709c2",
+   "cpu_s": 1.625,
+   "wall_s": 1.663,
+   "exit_code": 0,
+   "axioms": [
+    "'Witness75.size' depends on axioms: [propext, Quot.sound]",
+    "'Witness75.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 419548
+  },
+  "Repair75": {
+   "sha": "c06ab686c1419fed55a43ebf7d2a14e41842ac2ef35b927a7dbe116971fd14d5",
+   "cpu_s": 1.219,
+   "wall_s": 1.226,
+   "exit_code": 0,
+   "axioms": [
+    "'Repair75.cost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Repair75.sparseRepair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Repair75.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 313768
+  },
+  "Exact75": {
+   "sha": "72336fe501eb5e0f25895c7f3a311b0f691d997edf5609c039830f7672575856",
+   "cpu_s": 1.312,
+   "wall_s": 1.337,
+   "exit_code": 0,
+   "axioms": [
+    "'Exact75.exactCut' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Exact75.allAxes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 327208
+  },
+  "Sites75": {
+   "sha": "5433420d931cd7e2774d2d70c07bd433b7170e3c8b5e318abbb7bbe54cc4dfd9",
+   "cpu_s": 0.906,
+   "wall_s": 0.947,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 286216
+  },
+  "Deletion75": {
+   "sha": "fe14c73bd1365b14b64c10d7643cff926bbe00b83c65df3f71deeb2a0c01dfd9",
+   "cpu_s": 1.234,
+   "wall_s": 1.281,
+   "exit_code": 0,
+   "axioms": [
+    "'Deletion75.twoDeletions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Deletion75.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 296088
+  }
+ },
+ "cpu_s": 12.874
+}

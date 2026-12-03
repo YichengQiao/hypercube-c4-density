@@ -1,0 +1,33 @@
+{
+  "checked": [
+    {
+      "n": 1920,
+      "m": 69748,
+      "additions": 182,
+      "cnf": "03425110a766b84d7d14eefaa7bedfd66eff5efaf7dd8c9a466c618cef3d6f07",
+      "proof": "a8404a69819092c8f8327941b449210e3f5421593b61e8a6b1169865d3ff9b0d"
+    },
+    {
+      "n": 1920,
+      "m": 69748,
+      "additions": 267,
+      "cnf": "7ed38261d9284dd593789f1aca36943318a088898fcee0081d7366e7d9f7c169",
+      "proof": "9f20617fba0e6667df075c716f87b697e106e3b8213d4417b7f76402a5f4a72f"
+    },
+    {
+      "n": 1920,
+      "m": 69748,
+      "additions": 90,
+      "cnf": "17dc125269d1b1c6ab0ac61413526cd16fbb1ad8cd49b70a5610879de0bc9e12",
+      "proof": "18430a2e056b1ecd4fc1e1a61862e5d77c3e0c868f8f508b72ee2232466b39c3"
+    },
+    {
+      "n": 1920,
+      "m": 69748,
+      "additions": 93,
+      "cnf": "302c8a6dbefb46812eacf3222b6f9cede30753ef3d09f9ea42f1368bb3dba9e3",
+      "proof": "54194c65067b65afb77dd67218ae6d0aacaa72f359c36ce172da21b37596c4b8"
+    }
+  ],
+  "cpu_s": 0.9375
+}

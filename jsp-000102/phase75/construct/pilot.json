@@ -1,0 +1,26 @@
+[
+  {
+    "t": 0,
+    "conf_budget": 5000,
+    "result": false,
+    "stats": {
+      "restarts": 1,
+      "conflicts": 316,
+      "decisions": 499,
+      "propagations": 13457
+    },
+    "cpu_s": 0.0625
+  },
+  {
+    "t": 1,
+    "conf_budget": 5000,
+    "result": false,
+    "stats": {
+      "restarts": 1,
+      "conflicts": 306,
+      "decisions": 490,
+      "propagations": 14280
+    },
+    "cpu_s": 0.046875
+  }
+]

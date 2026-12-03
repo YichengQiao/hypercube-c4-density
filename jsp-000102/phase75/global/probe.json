@@ -1,0 +1,1 @@
+{"formula": {"variables": 19936, "clauses": 150815, "bytes": 2907952, "sha256": "7891b2bb27651162c3f0bda1510b785cb7e22455278dcd48e1106fdbafabff57"}, "budget": 10000, "status": "None", "stats": {"restarts": 66, "conflicts": 10119, "decisions": 427737, "propagations": 3094945}, "cpu_seconds": 0.333426019}

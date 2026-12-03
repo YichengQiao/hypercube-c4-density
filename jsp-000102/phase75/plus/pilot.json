@@ -1,0 +1,50 @@
+[
+  {
+    "t": 0,
+    "conf_budget": 3000,
+    "result": false,
+    "stats": {
+      "restarts": 1,
+      "conflicts": 182,
+      "decisions": 347,
+      "propagations": 10519
+    },
+    "cpu_s": 0.046875
+  },
+  {
+    "t": 1,
+    "conf_budget": 3000,
+    "result": false,
+    "stats": {
+      "restarts": 1,
+      "conflicts": 267,
+      "decisions": 454,
+      "propagations": 10761
+    },
+    "cpu_s": 0.03125
+  },
+  {
+    "t": 2,
+    "conf_budget": 3000,
+    "result": false,
+    "stats": {
+      "restarts": 1,
+      "conflicts": 90,
+      "decisions": 203,
+      "propagations": 3523
+    },
+    "cpu_s": 0.03125
+  },
+  {
+    "t": 3,
+    "conf_budget": 3000,
+    "result": false,
+    "stats": {
+      "restarts": 1,
+      "conflicts": 93,
+      "decisions": 210,
+      "propagations": 2620
+    },
+    "cpu_s": 0.046875
+  }
+]

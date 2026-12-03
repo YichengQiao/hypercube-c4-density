@@ -1,0 +1,31 @@
+{
+  "checked": [
+    {
+      "full_four_site": 656,
+      "two_site": 22,
+      "minimum": 11,
+      "maximum": 2,
+      "dp": [
+        3,
+        4,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "full_four_site": 656,
+      "two_site": 22,
+      "minimum": 16,
+      "maximum": 3,
+      "dp": [
+        22,
+        66,
+        34,
+        5,
+        0
+      ]
+    }
+  ],
+  "cpu_s": 0.0
+}

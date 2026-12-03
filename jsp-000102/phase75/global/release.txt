@@ -1,0 +1,11 @@
+check.py
+checked.json
+counter.edges
+counter.py
+forest.json
+forest.py
+lean.json
+probe.json
+README.md
+Strict75.lean
+release.txt

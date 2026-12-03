@@ -1,0 +1,46 @@
+{
+ "cases": [
+  {
+   "formula": {
+    "twelve_axes": 0,
+    "variables": 42980,
+    "clauses": 332955,
+    "bytes": 7803498,
+    "sha256": "668133d73b05b61a4fc4e58c10ae3a9fece8727dbdbce552e27397ef1ad17200",
+    "parent_sha256": "7891b2bb27651162c3f0bda1510b785cb7e22455278dcd48e1106fdbafabff57",
+    "conditions": 84,
+    "gate_tests": 1024
+   },
+   "runs": [
+    {
+     "solver": "cadical195",
+     "requested_conflicts": 80000,
+     "answer": "UNKNOWN",
+     "cpu_s": 5.086,
+     "stats": {
+      "restarts": 5946,
+      "conflicts": 80000,
+      "decisions": 1947614,
+      "propagations": 34809781
+     }
+    },
+    {
+     "solver": "glucose4",
+     "requested_conflicts": 80000,
+     "answer": "UNKNOWN",
+     "cpu_s": 1.269,
+     "stats": {
+      "restarts": 497,
+      "conflicts": 80137,
+      "decisions": 851489,
+      "propagations": 13872803
+     }
+    }
+   ]
+  }
+ ],
+ "threshold_tests": 65,
+ "cpu_s": 6.709,
+ "wall_s": 6.709,
+ "peak_kib": 187948
+}

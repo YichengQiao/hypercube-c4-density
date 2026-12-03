@@ -1,0 +1,22 @@
+{
+  "checked": {
+    "formula": {
+      "variables": 19936,
+      "clauses": 150815,
+      "bytes": 2907952,
+      "sha256": "7891b2bb27651162c3f0bda1510b785cb7e22455278dcd48e1106fdbafabff57"
+    },
+    "controls": {
+      "accepted3x4": 1009,
+      "profiles4": [
+        20,
+        50
+      ],
+      "physical682": [
+        "7143b7305c43a211bd5849005411e86657007f06db1a34bc04362df5c5b8922d",
+        "9d9219cdcd50dc21a30ec7d900f6e02fc2940acbdba5ac11766cd9ee4ca9e84e"
+      ]
+    }
+  },
+  "cpu_seconds": 0.601519162
+}

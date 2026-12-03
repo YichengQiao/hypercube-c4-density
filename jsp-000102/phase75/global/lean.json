@@ -1,0 +1,8 @@
+{
+  "cpu_seconds": 2.828125,
+  "compiler": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "axioms": "'Strict75.representative' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Strict75.existsIff' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Strict75.strongIff' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+  "wall_seconds": 2.748741,
+  "sha256": "bd612c0979645e42f2380de31252251e666cc743eec6eea19d18be98646b529f",
+  "imports": "phase74 compiled imports"
+}

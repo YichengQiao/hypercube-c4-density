@@ -1,0 +1,17 @@
+phase75/construct/Arm75.lean
+phase75/construct/arms.json
+phase75/construct/arms.py
+phase75/construct/cells.py
+phase75/construct/check_proofs.py
+phase75/construct/p0.gz
+phase75/construct/p1.gz
+phase75/construct/parallel.py
+phase75/construct/pilot.json
+phase75/construct/proofs.json
+phase75/construct/README.md
+phase75/construct/SMALL-REPAIRS.md
+phase75/construct/verify.json
+phase75/construct/verify.py
+phase75/construct/release.txt
+../verification/q8_odd_square_682.json
+phase64/layers/control.edges

@@ -1,0 +1,19 @@
+{
+  "checked": [
+    {
+      "n": 1920,
+      "m": 69748,
+      "additions": 316,
+      "cnf": "be4fbe1ad5fed0e1b0dbf4336e5a87a2094ec3838649dc31ec9b534333332505",
+      "proof": "2037b3443c7144a65580c9f1dc236efdb112db51c1c840ffb1570e92acf1861c"
+    },
+    {
+      "n": 1920,
+      "m": 69748,
+      "additions": 306,
+      "cnf": "af394e8f51cdb2cf3a8289cb14d816ca0724302a7e0f27c1977dac12eb0dc42e",
+      "proof": "53e97f6e6b5bb128b5fc6072acd14e023b91d4dfedc40416aa3dc5dd5d582e56"
+    }
+  ],
+  "cpu_s": 0.515625
+}

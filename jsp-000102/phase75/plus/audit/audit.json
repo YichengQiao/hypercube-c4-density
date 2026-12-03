@@ -1,0 +1,26 @@
+{
+  "result": {
+    "geometry": {
+      "oriented_second_edges": 882,
+      "counts": {
+        "canonical_nonparallel": 30,
+        "parallel_forced_full": 30
+      }
+    },
+    "arm_multisets_by_v": [
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        6
+      ]
+    ]
+  },
+  "cpu_s": 0.109375
+}
