@@ -1,0 +1,10 @@
+{
+  "src_sha256": "ca3efc85531eee6a2fd2b7f99e50cabe51255b543e926b2823db635e626dfa10",
+  "status": 0,
+  "peak_bytes_sampled": 312180736,
+  "output": "'Spread77.square' depends on axioms: [propext]\n'Spread77.vertex' does not depend on any axioms\n'Spread77.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "cpu_s": 1.28125,
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "path": "Spread77.lean",
+  "wall_s": 1.2913066
+}

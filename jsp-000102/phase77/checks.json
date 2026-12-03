@@ -1,0 +1,188 @@
+[
+ {
+  "group": "test",
+  "command": [
+   "phase66/native.py"
+  ],
+  "script_sha256": "e3b4f5139a03f66afbe271f3ac569dcc8e8d1cec4dc56aadb858ebc16996217e",
+  "exit_code": 0,
+  "wall_s": 10.304,
+  "cpu_s": 9.124,
+  "cumulative_peak_child_kib": 109104,
+  "stdout": "phase53 ledger 2.3639\noriginal 682 0.0308\nnegative controls 0.0943\nA model and all Q3 cases 0.1257\nall character masks and control 0.0916\n448 physical prices 4.9269\nindependent 448 including all eight exceptional axes 1.4274",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase75/witness75.py"
+  ],
+  "script_sha256": "047ee36be9086731ffda99680b411f7542253e754b003baa962e6362961178ca",
+  "exit_code": 0,
+  "wall_s": 0.096,
+  "cpu_s": 0.024,
+  "cumulative_peak_child_kib": 109104,
+  "stdout": "682 original edges, gauge word 0xb03b3e56c1a95e45e61a5454abc4c4ad99b6a15ea1c0b69b2be3a9ca4a565eb6",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/decision77.py"
+  ],
+  "script_sha256": "d11458cb6b1a2e0c0b60f521f421e0787d51aa483029ad32494e9c3417489358",
+  "exit_code": 0,
+  "wall_s": 1.582,
+  "cpu_s": 0.649,
+  "cumulative_peak_child_kib": 109104,
+  "stdout": "{'twelve_axes': 0, 'variables': 35264, 'clauses': 221032, 'bytes': 5528464, 'sha256': '05540157deb515e3f28c9e8b39f2bf949ed850f0741f30790561bd37e797d5fc', 'parent_sha256': 'ecbeb0211d8b04ef770885dd832bc74c6c45c8b23a975bba771c2c88403ce9f4', 'score_floor': 1366, 'gate_tests': 576}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/demo.py"
+  ],
+  "script_sha256": "7331ffe9c1dff334ec19b1dbff919e2e4f66a6081214acb1501fdb4cf90ec6e2",
+  "exit_code": 0,
+  "wall_s": 0.134,
+  "cpu_s": 0.029,
+  "cumulative_peak_child_kib": 109104,
+  "stdout": "1366 239 675",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/mark.py",
+   "1367",
+   "0"
+  ],
+  "script_sha256": "e2cfea5d6f6c246e74ca11e9d79d9240e1af905779aa4a4e81f394919903ee1c",
+  "exit_code": 0,
+  "wall_s": 0.236,
+  "cpu_s": 0.096,
+  "cumulative_peak_child_kib": 109104,
+  "stdout": "1367 0 993 4.0625",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/mark.py",
+   "1366",
+   "683"
+  ],
+  "script_sha256": "e2cfea5d6f6c246e74ca11e9d79d9240e1af905779aa4a4e81f394919903ee1c",
+  "exit_code": 0,
+  "wall_s": 1.709,
+  "cpu_s": 1.555,
+  "cumulative_peak_child_kib": 197676,
+  "stdout": "1366 683 21907 106.625",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/polycheck.py"
+  ],
+  "script_sha256": "4887286e92fbe2d363062c5c2485b778eb849d00c30cb3f1f44c944fd6f9dc2c",
+  "exit_code": 0,
+  "wall_s": 1.935,
+  "cpu_s": 1.784,
+  "cumulative_peak_child_kib": 198564,
+  "stdout": "1367 0 993\n1366 683 21907",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/extend/audit.py"
+  ],
+  "script_sha256": "5cb5c92d7eac4352efde5b5f0c2d8230759508e849ea301cb823180a83503077",
+  "exit_code": 0,
+  "wall_s": 0.221,
+  "cpu_s": 0.07,
+  "cumulative_peak_child_kib": 198564,
+  "stdout": "{\n  \"shore_sha256\": \"6f292c5d57d6eb91273eb28df9ce90b0e8c6c516a86002aa452f51bd2218dfdc\",\n  \"weighted_score\": 1366,\n  \"checked\": [\n    [\n      -1,\n      9,\n      50,\n      \"6bb364fe6328e2644b62ae70331a0bcfda5ee855d0ffe40e5a61fe53daa7b097\"\n    ],\n    [\n      0,\n      11,\n      2,\n      \"4ba4df71fe504397cc5901bcae010c8d4ff9006c468ad73b547173f222408e2e\"\n    ],\n    [\n      1,\n      11,\n      36,\n      \"56320eb9c325837e192e77ba2750ea966f69d3197d9d9fbe87f50f8f15cf64af\"\n    ],\n    [\n      2,\n      11,\n      7,\n      \"8a83eb17a094e7df7bf1cfd268c9d2c3f656efce7cd921a7fd089796d386f79b\"\n    ],\n    [\n      3,\n      11,\n      16,\n      \"6ba6a88c28db86bf08324e2102437e7d7c990b11d0a1e73cf0e49c83d6f1b502\"\n    ],\n    [\n      4,\n      11,\n      6,\n      \"f64d0df587b9ad314bc1614a7a4c8ea1ad7d0b95e2a9f65fc1a075da07f1ef9b\"\n    ],\n    [\n      5,\n      11,\n      7,\n      \"007634cb6803ce60fd0144def54fce4ca480171bcc3e631e73703b372aaf04b0\"\n    ],\n    [\n      6,\n      11,\n      16,\n      \"f5e313f0cf02e28a6e27f9d10b6f950768d05f6932c1584c71e9aae9210305f5\"\n    ],\n    [\n      7,\n      12,\n      3,\n      \"fe7188f98ff94ec4d5e55f3ec051b78b552a60501eee5639da347783945920e8\"\n    ]\n  ],\n  \"cpu_seconds\": 0.04600787\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/extend/branch.py"
+  ],
+  "script_sha256": "f56cbd2e0cb4df00f9dbbabe2a8b9ba60844951888a627d811ed58e09220f8ca",
+  "exit_code": 0,
+  "wall_s": 0.549,
+  "cpu_s": 0.38,
+  "cumulative_peak_child_kib": 198564,
+  "stdout": "{\n  \"verified\": [\n    {\n      \"k\": -1,\n      \"leaves\": 50,\n      \"lower\": 9000563,\n      \"distance\": 10\n    },\n    {\n      \"k\": 0,\n      \"leaves\": 2,\n      \"lower\": 11244219,\n      \"distance\": 13\n    },\n    {\n      \"k\": 1,\n      \"leaves\": 36,\n      \"lower\": 11003102,\n      \"distance\": 13\n    },\n    {\n      \"k\": 2,\n      \"leaves\": 7,\n      \"lower\": 11014697,\n      \"distance\": 13\n    },\n    {\n      \"k\": 3,\n      \"leaves\": 16,\n      \"lower\": 11018858,\n      \"distance\": 13\n    },\n    {\n      \"k\": 4,\n      \"leaves\": 6,\n      \"lower\": 11021250,\n      \"distance\": 13\n    },\n    {\n      \"k\": 5,\n      \"leaves\": 7,\n      \"lower\": 11023357,\n      \"distance\": 13\n    },\n    {\n      \"k\": 6,\n      \"leaves\": 16,\n      \"lower\": 11023807,\n      \"distance\": 13\n    },\n    {\n      \"k\": 7,\n      \"leaves\": 3,\n      \"lower\": 12031359,\n      \"distance\": 14\n    }\n  ],\n  \"cpu_seconds\": 0.353431388\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/extend/verify.py"
+  ],
+  "script_sha256": "6998b3a23cde90c92f98444e50df72818ec539784399b3801a474d34a25e1bae",
+  "exit_code": 0,
+  "wall_s": 0.099,
+  "cpu_s": 0.025,
+  "cumulative_peak_child_kib": 198564,
+  "stdout": "{\n  \"edges\": 678,\n  \"squares\": [\n    0,\n    286,\n    58,\n    1448,\n    0\n  ],\n  \"opposite\": 297,\n  \"crossing\": 83,\n  \"crossing_edits\": 39,\n  \"matching\": 45,\n  \"columns\": [\n    82,\n    89,\n    87,\n    85,\n    87,\n    83,\n    82,\n    83\n  ]\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/five/third.py"
+  ],
+  "script_sha256": "f6afbb99c43e1eca24fc388807a81c9b9a0500b67bcf9ffb39d6841f89c92170",
+  "exit_code": 0,
+  "wall_s": 0.145,
+  "cpu_s": 0.083,
+  "cumulative_peak_child_kib": 198564,
+  "stdout": "{\"script_sha256\": \"9b97fc1781787dba97838c6cd8cdac1de63c6a9fcc06cac2e95413d06155b7c1\", \"cases\": [[8, 0, 0, true, 6, []], [8, 0, 0, false, 0, []], [8, 0, 1, true, 5, []], [8, 0, 1, false, 1, []], [8, 1, 0, true, 5, []], [8, 1, 0, false, 1, []], [8, 1, 1, true, 3, []], [8, 1, 1, false, 2, []], [16, 0, 0, true, 6, []], [16, 0, 0, false, 0, []], [16, 0, 1, true, 6, []], [16, 0, 1, false, 3, []], [16, 1, 0, true, 6, []], [16, 1, 0, false, 3, []], [16, 1, 1, true, 4, []], [16, 1, 1, false, 6, []]], \"cpu_s\": 0.05843921199999999}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/improve/check.py"
+  ],
+  "script_sha256": "a05790d8bd7a5935bf49aa702524bf27e951b4f8122609aa1ce69ad9d2644046",
+  "exit_code": 0,
+  "wall_s": 0.074,
+  "cpu_s": 0.034,
+  "cumulative_peak_child_kib": 198564,
+  "stdout": "{\n  \"masks\": 4096,\n  \"square_free\": 2902,\n  \"comparisons\": 17412,\n  \"tight\": 348,\n  \"cell_family_mixed\": [\n    14,\n    16,\n    16\n  ],\n  \"light_masks\": {\n    \"[0]\": 125,\n    \"[0, 1]\": 125,\n    \"[0, 1, 2, 3]\": 125,\n    \"[]\": 54\n  },\n  \"cpu_seconds\": 0.015607144\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/improve/compress.py"
+  ],
+  "script_sha256": "dc3436de5ff8413383e395f02eb04357aada06404f8c476c70da3426536119cb",
+  "exit_code": 0,
+  "wall_s": 0.12,
+  "cpu_s": 0.086,
+  "cumulative_peak_child_kib": 198564,
+  "stdout": "{\n  \"bounds\": {\n    \"20\": {\n      \"count\": 2045,\n      \"min\": 140,\n      \"F\": [\n        3,\n        3,\n        3,\n        1,\n        1,\n        1\n      ],\n      \"witness\": \"0x10001017f\"\n    },\n    \"18\": {\n      \"count\": 3512,\n      \"min\": 132,\n      \"F\": [\n        3,\n        3,\n        3,\n        3,\n        3,\n        0\n      ],\n      \"witness\": \"0x111053f\"\n    },\n    \"16\": {\n      \"count\": 5913,\n      \"min\": 134,\n      \"F\": [\n        5,\n        5,\n        5,\n        4,\n        0,\n        0\n      ],\n      \"witness\": \"0x17ff\"\n    },\n    \"14\": {\n      \"count\": 9415,\n      \"min\": 138,\n      \"F\": [\n        6,\n        6,\n        5,\n        5,\n        0,\n        0\n      ],\n      \"witness\": \"0x1fff\"\n    },\n    \"12\": {\n      \"count\": 14345,\n      \"min\": 148,\n      \"F\": [\n        5,\n        5,\n        5,\n        5,\n        2,\n        0\n      ],\n      \"witness\": \"0x10117ff\"\n    }\n  },\n  \"minimum\": 132,\n  \"cpu_seconds\": 0.06943458999999999\n}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase77/facet/ledger.py"
+  ],
+  "script_sha256": "00dbc608e19ea39c95096c68945955e915aeabf783e8cd3de59df279413fb75d",
+  "exit_code": 0,
+  "wall_s": 0.247,
+  "cpu_s": 0.032,
+  "cumulative_peak_child_kib": 198564,
+  "stdout": "CPU and max recorded child RSS by sector [['twins', 14.223744788000001, 9.462140240000002, 343788], ['forty', 24.662866223, 4.7164768530000005, 398848], ['upper', 8.406374014999999, 7.205369471, 541216], ['split39', 63.063260904, 6.838142603, 398996], ['odd39', 281.23104225200007, 325.862080815, 474196]]\nAggregate CPU 745.6714981640001\n{'bank': '0c32645e8c544b4045ab7e7a0bbcf9ea627ec58b1196fbce42e3a00683de499e', 'chamber': 16, 'rows': [['twins', 4, 1737684096, 8603, 5504, 11361], ['forty', 5, 2760210816, 4327, 96, 718], ['upper', 3, 754992768, 1685, 42, 413], ['split39', 4, 11123693696, 23442, 462, 2962], ['odd39', 2, 51032170240, 374925, 204036, 409267]], 'totals': [4224975542400, 92056854, 89689319, 336437719040, 156531038, 91636572, 2522706487, 236501019, 3987508, 0], 'pending': [[40, 40, 41, 43, 45], [40, 40, 42, 42, 45], [40, 40, 42, 43, 44], [40, 40, 43, 43, 43], [40, 41, 41, 42, 45], [40, 41, 41, 43, 44], [40, 41, 42, 42, 44], [40, 41, 42, 43, 43], [40, 42, 42, 42, 43], [41, 41, 41, 41, 45], [41, 41, 41, 42, 44], [41, 41, 41, 43, 43], [41, 41, 42, 42, 43], [41, 42, 42, 42, 42]]}",
+  "stderr": ""
+ }
+]

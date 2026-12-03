@@ -1,0 +1,19 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+99 {'k': -1, 'leaves': 50, 'lower': 9000563, 'distance': 10} 2.984375
+1 {'k': 0, 'leaves': 1, 'lower': 10861864, 'distance': 11} 0.359375
+3 {'k': 1, 'leaves': 2, 'lower': 9263305, 'distance': 11} 0.390625
+1 {'k': 2, 'leaves': 1, 'lower': 9692651, 'distance': 11} 0.3125
+1 {'k': 3, 'leaves': 1, 'lower': 9130595, 'distance': 11} 0.28125
+1 {'k': 4, 'leaves': 1, 'lower': 10151089, 'distance': 11} 0.3125
+1 {'k': 5, 'leaves': 1, 'lower': 9437778, 'distance': 11} 0.296875
+3 {'k': 6, 'leaves': 2, 'lower': 9517135, 'distance': 11} 0.328125
+1 {'k': 7, 'leaves': 1, 'lower': 11007308, 'distance': 12} 0.390625
+3 {'k': 0, 'leaves': 2, 'lower': 11244219, 'distance': 13} 0.40625
+71 {'k': 1, 'leaves': 36, 'lower': 11003102, 'distance': 13} 2.328125
+13 {'k': 2, 'leaves': 7, 'lower': 11014697, 'distance': 13} 0.625
+31 {'k': 3, 'leaves': 16, 'lower': 11018858, 'distance': 13} 1.1875
+11 {'k': 4, 'leaves': 6, 'lower': 11021250, 'distance': 13} 0.59375
+13 {'k': 5, 'leaves': 7, 'lower': 11023357, 'distance': 13} 0.578125
+31 {'k': 6, 'leaves': 16, 'lower': 11023807, 'distance': 13} 1.15625
+5 {'k': 7, 'leaves': 3, 'lower': 12031359, 'distance': 14} 0.4375

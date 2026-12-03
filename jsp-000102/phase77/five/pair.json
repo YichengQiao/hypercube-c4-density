@@ -1,0 +1,10 @@
+{
+  "status": 0,
+  "src_sha256": "655d6ca5cbaa90abcd8e02ff4a6d6fb5f415c5271f3fb65043f07c94d9477f22",
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "wall_s": 1.4691043,
+  "cpu_s": 1.703125,
+  "output": "'PairEdit77.numeric' depends on axioms: [propext, Quot.sound]\n'PairEdit77.sameParity' depends on axioms: [propext, Quot.sound]\n'PairEdit77.lightA' depends on axioms: [propext, Quot.sound]\n'PairEdit77.equality' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "path": "PairEdit77.lean",
+  "peak_bytes_sampled": 325120000
+}

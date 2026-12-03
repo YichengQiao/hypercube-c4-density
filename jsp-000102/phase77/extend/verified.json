@@ -1,0 +1,59 @@
+{
+  "verified": [
+    {
+      "k": -1,
+      "leaves": 50,
+      "lower": 9000563,
+      "distance": 10
+    },
+    {
+      "k": 0,
+      "leaves": 2,
+      "lower": 11244219,
+      "distance": 13
+    },
+    {
+      "k": 1,
+      "leaves": 36,
+      "lower": 11003102,
+      "distance": 13
+    },
+    {
+      "k": 2,
+      "leaves": 7,
+      "lower": 11014697,
+      "distance": 13
+    },
+    {
+      "k": 3,
+      "leaves": 16,
+      "lower": 11018858,
+      "distance": 13
+    },
+    {
+      "k": 4,
+      "leaves": 6,
+      "lower": 11021250,
+      "distance": 13
+    },
+    {
+      "k": 5,
+      "leaves": 7,
+      "lower": 11023357,
+      "distance": 13
+    },
+    {
+      "k": 6,
+      "leaves": 16,
+      "lower": 11023807,
+      "distance": 13
+    },
+    {
+      "k": 7,
+      "leaves": 3,
+      "lower": 12031359,
+      "distance": 14
+    }
+  ],
+  "cpu_seconds": 0.421875
+}

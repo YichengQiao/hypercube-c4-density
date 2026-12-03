@@ -1,0 +1,8 @@
+phase77/improve/Pair77.lean
+phase77/improve/check.py
+phase77/improve/check.json
+phase77/improve/lean.json
+phase77/improve/compress.py
+phase77/improve/compress.json
+phase77/improve/README.md
+phase77/improve/release.txt

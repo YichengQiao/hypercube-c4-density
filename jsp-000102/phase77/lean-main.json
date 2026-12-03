@@ -1,0 +1,16 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "c091115ac9f43178ce77dfdbe64f1415efccc145c17e556f70130b5064694790",
+  "cpu_s": 61.438,
+  "wall_s": 59.197,
+  "exit_code": 0,
+  "axioms": [
+    "'Reflect77.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Half77.Instance.rate' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Half77.Instance.short' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OneSide77.peak' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Five77.fourAdditions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Five77.positive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "peak_kib": 1350632
+}

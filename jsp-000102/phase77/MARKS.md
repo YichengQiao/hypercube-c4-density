@@ -1,0 +1,54 @@
+# A single 298-edge face and every set of crossing positions
+
+In the last row of [both.txt](both.txt) the hexadecimal string consists of 128 bytes in vertex order. Bit 7 is the crossing mark. Bits 0 through 6 record horizontal edge incidence. [price.py](price.py) checks every incidence in both directions and tests all 672 horizontal squares. [demo.json](demo.json) gives a full edge table for the extension of size 675 with the original marks. [demo.py](demo.py) rederives the Lean data from this table and LP prices. The independent formal interfaces are Example77.reaches (free graph and marked score 1366) and Example77.optimum (upper and lower bounds on the fixed board).
+
+The certificates below allow arbitrary new markings. For this face, it is impossible to reach a score of 1367. At score 1366 it is impossible to have a square-free extension of size 683 or larger. This leaves open lower-scoring extensions when the opposite face has high score. No graph classification is required. Isometries preserve the conclusions. At any fixed marking each horizontal edge adds at least two units to the score. Hence proper subsets of this face are also unusable as the high-scoring face.
+
+## Sparse quadratic identity
+
+Fix a square-free horizontal graph of size $m$. Its signed bipartite matrix $A$ from one parity $X$ to the other $Y$ has signs $+1$ on selected edges, $-1$ on absent edges and zeros elsewhere. Put $t_v\in\{0,1\}$ for the marks, $d_v$ for horizontal degree, $q(d)=(d-5)(d-6)/2$ and $z=A^\top t_X$. Thus the score is
+
+$$F=4m+2\sum t_v-\sum_{y\in Y} t_y z_y.$$
+
+For every even square record its diagonal $(x,x')$ on $X$ and the common sign product $\epsilon$ along the two paths via $Y$. Let $P$ count empty squares minus squares with exactly two opposite edges. Then
+
+$$3F+4\sum_X q(d_x+t_x)+3\sum_Y q(d_y+t_y)+\sum_Y q(7-d_y+z_y+3t_y)
+=4096+4P-\sum_{\rm even}\epsilon[t_x\ne t_{x'}].$$
+
+Expand the left side. All $t_y$ terms vanish by $t_y^2=t_y$. The remaining quadratic uses $AA^\top$, whose diagonal is seven. At distance two its entry is zero on odd squares and $2\epsilon$ on even squares. Since $2d_Y=7{\bf1}+A^\top{\bf1}$ and $A{\bf1}=2d_X-7{\bf1}$, the coefficient of each $t_x$ after absorbing its diagonal square is minus the sum of the incident diagonal signs. The off-diagonal coefficient is $2\epsilon$. These terms jointly count the negative of the signed discrepancies. The constant is $16m+4\sum_v q(d_v)-896$. Counting two-step walks with equal statuses gives $\sum_v[d_v^2+(7-d_v)^2]=3584+4P$. Consequently $\sum_v q(d_v)=1248-4m+P$, giving the stated constant.
+
+## Relaxation and integer replay
+
+Run the identity in both orientations. The discrepancy variables admit their exact XOR values. The auxiliary charge in the last sum is $k(k-1)/2$ for $k=2-d_y+z_y+3t_y$. It is nonnegative and at least $ak-a(a+1)/2$ for every integer $a$. The rows in [charge.py](charge.py) use six slopes and the valid upper bound 15. The independent [polycheck.py](polycheck.py) checks all local ranges and all coefficients of the Boolean polynomials for the specific input. It also reconstructs the opposite-face inequalities below. Both auditors read the same graph and baseline row generator.
+
+For an extension of size at least $g$, the opposite face may be missing at most $448+m+\sum t_v-g$ edges. Give its squares nonnegative integer prices $w$ and its edge positions belonging to the fixed horizontal graph prices $v_{ij}$. A square must lose one edge. At position $ij$ the opposite missing bit must be at least $t_i+t_j-1$. Summing prices and subtracting load excess over 120 at each position yields the necessary inequality
+
+$$\sum w+\sum v_{ij}(t_i+t_j-1)-\sum_e (\mathrm{load}_e-120)_+
+\ \le\ 120(448+m+\sum t_v-g).$$
+
+The load includes both kinds of price. Divide the row by the gcd of its coefficients and floor the right side since marks are integral. These rows are valid at every marking. The second tree uses 56 projected rows. Neither certificate assumes that the enumerated sample of marks is complete.
+
+Internal nodes store a mark index and its zero and one subtrees. Each leaf stores nonnegative integer row multipliers. The sum of the left sides, minimized on the variable box with path bits fixed, exceeds the sum of the right sides. The two auditors recompute the contradiction with opposite signs. Use ordinary Python with assertions enabled and without the optimizer flag.
+
+~~~sh
+python3 -B demo.py
+python3 -B mark.py 1367 0
+python3 -B mark.py 1366 683
+python3 -B polycheck.py
+~~~
+
+These are native integer proofs. The score trees and their translation are outside Lean. The two gzipped trees contain 993 and 21,907 nodes and occupy 153,579 and 2,491,390 bytes respectively. Successful tree generation used 4.06 and 106.63 CPU seconds. Three preliminary variants stopped at about 55, 65 and 120 CPU seconds and supplied no certificates.
+
+## Discovery only
+
+The frozen [starting pool](start77.gz) contains 2,461 distinct marked records generated by pilot.py from the local research edge tables. Each record is 128 bytes. The first search optimizes only marks. The second changes the face by adding a missing edge and removing one selected edge from every conflicting square. The third collects 49 high-scoring markings of the same face. These are search heuristics. Exact checking does not require the pool.
+
+~~~sh
+gzip -dc start77.gz > /tmp/starts
+for n in shore both pool; do g++ -O3 -march=native -std=c++20 $n.cpp -o /tmp/$n; done
+/tmp/shore /tmp/starts 12000
+/tmp/both /tmp/starts 5500
+/tmp/pool /tmp/starts 16000
+~~~
+
+The three runs took about 3.67, 7.72 and 23.09 CPU seconds. Search used GCC and HiGHS 1.16.0. To rediscover LP certificates, work in a scratch copy with highspy 1.16.0 and run project.py followed by the mark.py commands with a CPU limit in seconds as the last argument. Results may differ with the solver and branching heuristic. [Complementary search](extend/) treats low-scoring markings within certified distances and gives a square-free 678-edge extension after changing marks.

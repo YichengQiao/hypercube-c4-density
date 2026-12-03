@@ -1,0 +1,127 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Weighted seven-cubes and partial exclusions for profile (88,85,85,85,85,85,85,85)}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{4em}
+\linespread{1.08}
+\title{Weighted seven-cubes and partial exclusions\\ for direction profile $(88,85^7)$}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A square-free 683-edge eight-cube would have a seven-dimensional face of weight at least 1366 at every coordinate cut. All eight such faces can simultaneously be placed on the zero side. We prove a one-face weight identity and rule out repairs by three deletions and five additions on two faces. Combining an earlier distance bound with a gluing argument shows that at most one cut admits three deletions. In profile $(88,85^7)$ we exclude every $(51,247,38)$ facet with a further count below 40 or two further counts above 43, subject to external enumeration. A 298-edge face attains weight 1366 but none of its maximizing marking patterns extends to 683. The unrestricted extremal number remains 682 or 683.
+\end{abstract}
+
+\section{A normalization preserving every orbit}
+A simple four-cycle flips each bit an even number of times, with consecutive flips distinct. Two coordinates must therefore alternate. This gives 1,792 coordinate squares on 1,024 edges. We seek a graph $G$ selecting at most three edges on each square. Edge deletion allows us to restrict existence tests to size 683.
+
+Cut along any axis. At the 128 positions of the crossings mark those in the set $T$ of selected crossings. On either face let $H$ be the horizontal graph. Write $E(T)$ for all horizontal edge positions with both ends marked. Define
+\[
+ F(H,T)=4|H|+2|T|+|E(T)|-2|H\cap E(T)|.
+\]
+Here $|H|$ counts edges. This weight depends only on one face and the crossings.
+
+\begin{theorem}[\id{Merit77.cover}, \id{Reflect77.normalize}]
+The sum of the two face weights is at least $4|G|$. At size at least 683, some translation of $G$ has weight at least 1366 on the zero side of every axis, with the same directional counts.
+\end{theorem}
+\begin{proof}
+At every position in $E(T)$ at most one horizontal copy can be selected. Hence the two correction terms sum to a nonnegative number. Flipping one coordinate exchanges the weights on that axis and permutes the positions within each face of every other axis. Flip each axis whose zero side falls short.
+\end{proof}
+
+\newpage
+\section{The one-face weight identity}
+Let $q(d)=(d-5)(d-6)/2$. On a single face sum $q$ over the vertex degrees including the marked crossings and call the sum $Q$. Fold the face by toggling horizontal edges whose endpoint marks agree. Write $Q'$ for the charge in the fold. Let $B$ be the sum over vertices of $u^2+(7-u)^2$, using horizontal degrees $u$ alone. Use $B'$ for the fold.
+
+\begin{theorem}[\id{Weight77.weighted}, \id{Peak77.oddScore}]
+For every marked face,
+\[
+ 24F+28Q+4Q'=4096+7B+B'.
+\]
+If every internal square is odd, then $6F+7Q+Q'=8192$ and $F\le1365$.
+\end{theorem}
+\begin{proof}
+Let $C$ count incidences whose horizontal bit agrees with the incident mark. Expanding $q$ gives $4Q+12|H|+6|T|+384=B+2C$. For an edge with selection bits $e,e'$ before and after, let $c,c'$ count its agreeing endpoints. Let $p$ be its contribution to $F-2|T|$. Inspecting the two marks and $e$ gives
+$24p+14c+2c'=84e+12e'+16$. Sum over the 448 positions and eliminate both incidence counts.
+
+On an odd face each vertex starts exactly 28 two-step walks with equal edge statuses. Seven walks return to the vertex and exactly one walk qualifies for each unordered pair of different directions. Counting instead by middle vertices gives $B=3584$. Folding preserves square parity since the number of changes in the marks around a square is even, so $B'=3584$ as well.
+\end{proof}
+
+\begin{theorem}[\id{Half77.Instance.rate}, \id{Half77.Instance.short}, \id{OneSide77.peak}]
+Repair a single face of a square-free graph to have all squares odd. Let $r,a$ count removed and added edges, and $W$ count removed edges in $E(T)$ and added edges outside $E(T)$. Using the initial weight and repaired charges,
+\[
+ 6F+12a+12W+7Q+Q'=8192+24r .
+\]
+A face of weight at least 1366 needs at least two removals.
+\end{theorem}
+\begin{proof}
+Adding an edge contributes two or four units according to its marks. This gives the identity. If $r=1$, at the removed edge each pair of selected transverse arms forces the parallel edge by oddness. These three-edge paths are disjoint and each needs an addition, or $G$ contained the full square. Thus the endpoint degrees sum to at most $7+a+W$. Since $d+q(d)\ge5$, we have $Q+a+W\ge3$. The identity allows only 20 units for terms costing at least 21. The case $r=0$ follows directly.
+\end{proof}
+
+\newpage
+\section{A sharp test of the one-face approach}
+The tempting extension $F\le1365$ to all square-free faces fails. The files \id{Data77.lean} and \id{demo.json} specify a face $H_*$ with 298 edges and a marking $T_*$ with 86 positions. Of the 190 positions in $E(T_*)$, 94 are selected. Thus $F=1366$. The face has 38 even squares.
+
+\begin{theorem}[\id{Example77.reaches}, \id{Example77.optimum}]
+There is a square-free eight-cube with this marked face. With the face and markings fixed, the largest extension has exactly 675 edges.
+\end{theorem}
+The upper certificate weights 239 squares. Each weighted square must have a missing mutable edge. If the total weight is $s$, the edge loads are $l_e$ and the scale is $b=100000$, the number missing is at least
+$\lceil(s-\sum_e(l_e-b)_+)/b\rceil$. Lean checks the integer certificate and the attaining graph using compiled evaluation.
+
+\paragraph{Allowing every marking.}
+Two integer certificates, checked outside Lean, show that $H_*$ has maximum weight 1366 over all $2^{128}$ marking sets and that no maximizing set permits a 683-edge extension. The range $F\le1365$ remains open for extensions, since the other face might carry the high weight. For every proper subset of $H_*$ the maximum weight is at most 1364 by \id{Subset77.strictSubgraph}.
+
+Here is the reduction used in the certificates. Give a selected horizontal edge sign $+1$ and an absent one sign $-1$. On the two vertex parities $X,Y$, write $d_v$ for horizontal degree, $t_v$ for the mark and $z_y=\sum_{x\sim y}\sigma_{xy}t_x$. An even square has the same sign product $\epsilon$ on either two-step path between its endpoints $x,x'$ in $X$. Write $P$ for the number of empty squares minus opposite pairs in the square-free face. Then
+\[
+ 3F+4Q_X+3Q_Y+\sum_{y\in Y}q(7-d_y+z_y+3t_y)
+ =4096+4P-\sum_{\rm even}\epsilon[t_x\ne t_{x'}].
+\]
+Here $Q_X,Q_Y$ use degrees $d_v+t_v$. To see the cancellation, expand the quadratic. Products between different $X$ vertices cancel on odd squares. On even squares they combine with the two linear terms to give the discrepancy on the right. The constant follows from counting equal-status two-step walks. For the specific face the verifier checks every coefficient after reducing $t_v^2=t_v$, for both choices of $X$.
+
+Linear lower bounds on the quadratic and Boolean discrepancy constraints give a relaxation. Projecting opposite-face square covers yields 56 more inequalities for the extension question. Both binary trees branch only on marks. Integer sums of valid rows violate the variable bounds at all 497 and 10,954 leaves respectively. No floating-point solver verdict is used in replay.
+
+\newpage
+\section{Three deletions and two different cuts}
+Now repair both faces of a cut, keeping the crossings unchanged. Use $a,r,W,Q,Q'$ for the combined counts, and assume $|G|\ge683$. The earlier sharp bound [2] gives $r\ge3$.
+
+\begin{theorem}[\id{Five77.fourAdditions}, \id{Five77.positive}]
+If $r=3$, then $a\le4$ and $Q+W>0$.
+\end{theorem}
+The combined budget is $12a+7Q+Q'+12W\le64$. Each face contributes at least two to $Q+Q'$ [2]. Five additions would force $Q=W=0$ and folded charge two on each face. Every removal then needs at least three distinct paying additions on its transverse paths. Any two removals share a payer and lie in one face. An edge with neither end marked needs four parallel payers. Sharing two of them forces a full transverse square or requires two different paths of a nonparallel partner to have the same transverse direction.
+
+Thus each removed edge has one marked endpoint. At that endpoint all its paying paths lose their incident arms in the fold, so its folded degree is at most four. Three different marked endpoints already exceed the face budget. If two coincide their two absent removed edges give degree at most three, which alone costs three. The proof of positivity with fewer additions also uses a star toggle and the absence of a triangle in a cube. A separate written argument and short placement enumeration exclude $a=4$ as well. See \id{five/FOUR.md} for this additional step outside Lean.
+
+\begin{theorem}[\id{PairEdit77.numeric}, \id{PairEdit77.pair}, conditional]
+Assume the stitching counts in \id{PairEdit77.Stitch}. At size 683, let $d_i,d_j$ be minimum total repair edits for two different cuts and $\tau$ the minimum distance to a graph odd on all squares. Let $m$ be the smaller of the counts of odd and even directional sizes among the other six axes. Then
+\[
+ d_i+d_j\ge\min(27,\tau+\min(2,m)).
+\]
+\end{theorem}
+The geometric construction is in \id{five/PAIR.md}. The two repairs differ on the four common six-cubes by edge cuts. Toggling vertex stars aligns their assignments. For total distance at most 26 the edge isoperimetric bound controls the cost of alignment. The remaining pair of directions has uniform square parity, which the edge count forces to be odd.
+
+The prior distance bound $\tau\ge15$ [3] gives lower bounds 15, 16 and 17. Two cuts each admitting three deletions would have total distance at most 14 by Theorem 5. Hence at most one cut admits three deletions. Another argument (\id{Glue77.noPairDistance}) needs only the prior lower bound 13. Both deductions depend on earlier computations and the written geometry.
+
+\newpage
+\section{Profile A and remaining cases}
+At 683 edges, if every direction has size at least 85, subtracting 85 leaves eight nonnegative numbers summing to three. Their nonzero parts are $3$, $2+1$ or $1+1+1$ (\id{Q8Directions.counterexample\_profile}). We concentrate on the first case, profile A with heavy axis $h$.
+
+\begin{theorem}[\id{Facet77.frontier}, conditional]
+Assume the finite and geometric inputs of \id{Facet77.frontier}. Cut a graph of profile $(88,85^7)$ along an ordinary axis. In a face with 51 heavy edges and 247 other edges, suppose an ordinary axis has 38 edges. Each of the other five counts is at least 40, and at most one exceeds 43.
+\end{theorem}
+The 13 heavy holes split $6+7$ across the 38-edge axis [2]. Five-cube bounds first give at least 39 on each remaining axis. In the opposite face the two sheets normal to the heavy axis must have 131 and 132 edges. The enumeration places the near prisms, groups them by common edges and uses matchings of common graphs to bound the possible joins to the far sheets. It retains 412,982 near pairs and tests 424,721 grouped subsets. The remaining profiles on this branch number 14, down from 48. Catalogue completeness and the host and GPU sweeps are external to Lean.
+
+\paragraph{Heavy holes.}
+For direction $j$ write $b_j$ for half the symmetric difference of the heavy-hole set and its unit translate. For distinct ordinary axes $j,k$ at least 21 of the 32 three-cubes on $h,j,k$ must contain a heavy hole. The two ordinary directions contribute at most six per cell, and at most four when there is no hole. Counting occupied pairs within these cells gives $2b_j+b_k\ge44$ (\id{Pair77.profile}, with explicit aggregate inputs). At least six directions consequently change at least 32 hole positions each. A compression and equality argument in \id{improve/README.md} bounds the number of adjacent hole pairs by 73. This last result is on paper.
+
+\paragraph{Trust and availability.}
+Theorems 1--3 and 5 use only the standard Lean axioms. Theorems 4 and 7 also use \id{Lean.ofReduceBool}. Theorems 6 and 7 retain explicit premises. Both full A pilots returned UNKNOWN. No class A, B or C is excluded in full. The upper bound in [1] is external. AI assisted the author in research, coding and exposition.
+
+\small
+[1] Z. Zhou et al., \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}. M. Minamoto, \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{682-edge witness}.
+
+[2] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-three-deletions-v1/jsp-000102/phase76}{A sharp two-deletion bound in the eight-cube}, revision 10cc648.
+
+[3] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-weighted-faces-v1/jsp-000102/phase77}{source files, historical distance statements, certificates and scope}.
+\end{document}

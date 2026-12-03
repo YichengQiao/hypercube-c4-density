@@ -1,0 +1,10 @@
+{
+  "status": 0,
+  "peak_bytes_sampled": 322334720,
+  "src_sha256": "30f8fd4cb9bed2b16426321ad6cf9618f075bb4b16bcfaf1978d36156e42cb7c",
+  "cpu_s": 3.046875,
+  "path": "Glue77.lean",
+  "wall_s": 2.2317435,
+  "output": "'Glue77.noEven' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Glue77.noPair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Glue77.noPairDistance' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+}

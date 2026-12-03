@@ -1,0 +1,9 @@
+{
+  "version": "4.19.0",
+  "cpu_seconds": 0.953125,
+  "wall_seconds": 0.9432155,
+  "peak_sampled_bytes": 281559040,
+  "source_sha256": "ED19345E682F3767403A7057D9670554C5BA0DDA2C980898CA26276EDCF63730",
+  "exit_code": 0,
+  "log": "'Pair77.localPrice' depends on axioms: [propext, Quot.sound]\n'Pair77.profile' depends on axioms: [propext, Quot.sound]\n'Pair77.separated' depends on axioms: [propext, Quot.sound]\n"
+}

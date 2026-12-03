@@ -1,0 +1,18 @@
+{
+  "masks": 4096,
+  "square_free": 2902,
+  "comparisons": 17412,
+  "tight": 348,
+  "cell_family_mixed": [
+    14,
+    16,
+    16
+  ],
+  "light_masks": {
+    "[0]": 125,
+    "[0, 1]": 125,
+    "[0, 1, 2, 3]": 125,
+    "[]": 54
+  },
+  "cpu_seconds": 0.015625
+}

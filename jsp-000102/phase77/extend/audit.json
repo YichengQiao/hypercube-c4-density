@@ -1,0 +1,61 @@
+{
+  "shore_sha256": "6f292c5d57d6eb91273eb28df9ce90b0e8c6c516a86002aa452f51bd2218dfdc",
+  "weighted_score": 1366,
+  "checked": [
+    [
+      -1,
+      9,
+      50,
+      "6bb364fe6328e2644b62ae70331a0bcfda5ee855d0ffe40e5a61fe53daa7b097"
+    ],
+    [
+      0,
+      11,
+      2,
+      "4ba4df71fe504397cc5901bcae010c8d4ff9006c468ad73b547173f222408e2e"
+    ],
+    [
+      1,
+      11,
+      36,
+      "56320eb9c325837e192e77ba2750ea966f69d3197d9d9fbe87f50f8f15cf64af"
+    ],
+    [
+      2,
+      11,
+      7,
+      "8a83eb17a094e7df7bf1cfd268c9d2c3f656efce7cd921a7fd089796d386f79b"
+    ],
+    [
+      3,
+      11,
+      16,
+      "6ba6a88c28db86bf08324e2102437e7d7c990b11d0a1e73cf0e49c83d6f1b502"
+    ],
+    [
+      4,
+      11,
+      6,
+      "f64d0df587b9ad314bc1614a7a4c8ea1ad7d0b95e2a9f65fc1a075da07f1ef9b"
+    ],
+    [
+      5,
+      11,
+      7,
+      "007634cb6803ce60fd0144def54fce4ca480171bcc3e631e73703b372aaf04b0"
+    ],
+    [
+      6,
+      11,
+      16,
+      "f5e313f0cf02e28a6e27f9d10b6f950768d05f6932c1584c71e9aae9210305f5"
+    ],
+    [
+      7,
+      12,
+      3,
+      "fe7188f98ff94ec4d5e55f3ec051b78b552a60501eee5639da347783945920e8"
+    ]
+  ],
+  "cpu_seconds": 0.0625
+}

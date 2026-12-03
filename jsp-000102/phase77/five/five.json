@@ -1,0 +1,52 @@
+[
+  {
+    "peak_bytes_sampled": 395866112,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "wall_s": 1.6625295,
+    "path": "Payers77.lean",
+    "output": "",
+    "src_sha256": "145137a6722f152c78264af910d6bde521ee43be0fe5403177c10052f7e99608",
+    "status": 0,
+    "cpu_s": 2.90625
+  },
+  {
+    "peak_bytes_sampled": 306569216,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "wall_s": 0.9813856,
+    "path": "Flat77.lean",
+    "output": "'Payers77.Instance.crossOne' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "src_sha256": "2be6737b40ef157d092c622446413292be2c84fd76ee3dbb876455b8ec4df79e",
+    "status": 0,
+    "cpu_s": 1.21875
+  },
+  {
+    "peak_bytes_sampled": 312717312,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "wall_s": 1.1273731,
+    "path": "Five77.lean",
+    "output": "'Five77.fourAdditions' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "src_sha256": "ff6c87d9631cafa1dca3ff647691d37b9cfcd103481f98446f3ec57be0a8ea1a",
+    "status": 0,
+    "cpu_s": 1.390625
+  },
+  {
+    "peak_bytes_sampled": 320491520,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "wall_s": 1.1030223,
+    "path": "Pivot77.lean",
+    "output": "'Pivot77.spent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "src_sha256": "732f8b4c03ad0d51de2f630b4a3c30481f7a69016d0cfb107e5f7f7bc7024a5e",
+    "status": 0,
+    "cpu_s": 1.34375
+  },
+  {
+    "peak_bytes_sampled": 317894656,
+    "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "wall_s": 1.0635707,
+    "path": "Positive77.lean",
+    "output": "'Five77.positive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "src_sha256": "c629f9e96c6c357d9482cde60d9b0029422b2cd919e426c5743a04388546eea5",
+    "status": 0,
+    "cpu_s": 1.265625
+  }
+]

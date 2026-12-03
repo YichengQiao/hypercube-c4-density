@@ -1,0 +1,24 @@
+{
+  "edges": 678,
+  "squares": [
+    0,
+    286,
+    58,
+    1448,
+    0
+  ],
+  "opposite": 297,
+  "crossing": 83,
+  "crossing_edits": 39,
+  "matching": 45,
+  "columns": [
+    82,
+    89,
+    87,
+    85,
+    87,
+    83,
+    82,
+    83
+  ]
+}

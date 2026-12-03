@@ -1,0 +1,166 @@
+{
+ "checked": {
+  "parameter_rows": [
+   45,
+   42
+  ],
+  "physical_shore_boards": 388,
+  "base_inputs": [
+   [
+    "v5-a18-k5",
+    3845,
+    3845,
+    3451
+   ],
+   [
+    "v5-a18-k6",
+    1065,
+    1065,
+    589
+   ],
+   [
+    "v5-a20-k5",
+    1241,
+    1241,
+    1211
+   ],
+   [
+    "v5-a20-k6",
+    525,
+    525,
+    267
+   ],
+   [
+    "v5-a22-k5",
+    279,
+    279,
+    279
+   ],
+   [
+    "v5-a22-k6",
+    3980,
+    3980,
+    3722
+   ],
+   [
+    "v5-a22-k7",
+    886,
+    886,
+    489
+   ],
+   [
+    "v7-a16-k4",
+    3191,
+    3191,
+    2906
+   ],
+   [
+    "v7-a18-k4",
+    155,
+    155,
+    155
+   ],
+   [
+    "v7-a18-k5",
+    3173,
+    3173,
+    2830
+   ],
+   [
+    "v7-a18-k6",
+    1083,
+    1083,
+    539
+   ],
+   [
+    "seven",
+    3899,
+    3899,
+    3899
+   ],
+   [
+    "small-seven",
+    3899,
+    80,
+    80
+   ]
+  ],
+  "terminal_scopes": {
+   "v7-a16-k4": [
+    2906,
+    392,
+    1129,
+    0,
+    "88a8993dfea8792631c13c4ec43d80d4904b33006fcc2d7695c3526986d83a6e"
+   ],
+   "residual-seven": [
+    3858,
+    157,
+    463,
+    0,
+    "a22cbd05ff93deaf69ea22a7c90d28677e1ce12528491b1a287748e744791462"
+   ],
+   "last-seven": [
+    71,
+    9,
+    14,
+    0,
+    "0743919fad25bd86628e7740b41e7b12896a649c5de5b9402ee0a967bcedea18"
+   ],
+   "v7-a18-k4": [
+    155,
+    21,
+    99,
+    0,
+    "7441480e28e34da069221d34f58783ba81b372410afb9f0a679dfddf53e915c8",
+    "e5888add70d0d1f612aa688aa403db4f5981d293bf3d41b5b78410092dfd5756"
+   ],
+   "small-seven": [
+    80,
+    13,
+    29,
+    0,
+    "87469d79c96d09ec57057588441037b819fc016d37dcf7d21fa64517656b196c",
+    "dc5240153c22df2103f6cb21c47ee68f04efbc84e1d0bba8d0d1434e45912465"
+   ],
+   "v5-a22-k5": [
+    279,
+    61,
+    471,
+    0,
+    "c5fb87cce6f04ac1d63e5c3dc9620c62415d2a6beca61f2cc74abd404768017f",
+    "2c4b7c8a019e8ad9d84f85dfee7247c9666323e33e6e89d13641866ca27cf013"
+   ],
+   "five": [
+    8208,
+    461,
+    1358,
+    388,
+    "aceb9d23016c42f53765158238f48a9875f0dba492b510f4e386bc85e976b25f"
+   ]
+  },
+  "union_classes": [
+   8487,
+   7009
+  ],
+  "union_sha": [
+   "06c24f1253bb09f0b581683ff10b43226d07bedd98517f8740803f3cf098e229",
+   "b2087ecdab6a300b1b18a679b40eb861f8faf09a0869dc6a78cd3ad9e4c8f125"
+  ],
+  "intersection": 0,
+  "remaining_51_classes": 0,
+  "minimum_odd_defects_at_683": 53,
+  "five_last": {
+   "input_sha": "94ce0d9cb0b261c2ebeaf521ad9774532b614e6678e3503cca50121435f1bea9",
+   "word_sha": "40ec295e2352e65728cc6e2651e81de2d77cdd842207a2497a6b97a3851f2815",
+   "source_sha": "6be9e8317fc4787e9749621a870c62f65b59416bfa65a7404ce073f540f3ebba",
+   "output_sha": "fdeb2cbbb74df8ecd1db08a218f45a7ac621316369520fb2d8dd608e40a23be6",
+   "input_classes": 74,
+   "input_marks": 388,
+   "cases": 73062,
+   "nodes": 844242,
+   "rows": []
+  }
+ },
+ "cpu": 3.351
+}
