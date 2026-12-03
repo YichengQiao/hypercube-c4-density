@@ -1,0 +1,16 @@
+{
+  "k": 5,
+  "j": 76,
+  "conf_budget": 160000,
+  "vars": 27020,
+  "clauses": 202551,
+  "body_sha256": "2e2594423ccbc07b1de0b54156f69388b74b65e52680172cf53e4408862d119b",
+  "answer": "UNKNOWN",
+  "stats": {
+    "restarts": 8865,
+    "conflicts": 160000,
+    "decisions": 640966,
+    "propagations": 45873724
+  },
+  "cpu_s": 7.674828709
+}

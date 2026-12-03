@@ -1,0 +1,15 @@
+all-0.json
+all.json
+geo.py
+geo24.json
+geo25.json
+geo26.json
+geo34.json
+geo35.json
+geo36.json
+independent.json
+independent.py
+Nine84.lean
+README.md
+replay.py
+solve.py

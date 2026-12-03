@@ -1,0 +1,17 @@
+{
+  "checked": [
+    {
+      "v": 9,
+      "rows": 2526407,
+      "literal": 2526407,
+      "terminal": 1432673,
+      "classes": 1392581,
+      "roles": 115357262,
+      "deep": 0,
+      "assignment_sha": "9e5045e3ac1b709378627bc4d69b8568c6af2ce14d0d0f92747d771e2f06c54c"
+    }
+  ],
+  "cpu": 101.03059676599999,
+  "wall": 84.02419100602856,
+  "peak_kib": 1282480
+}

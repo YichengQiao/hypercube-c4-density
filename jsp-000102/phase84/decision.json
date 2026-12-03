@@ -1,0 +1,75 @@
+{
+ "Q3": 172,
+ "runs": [
+  {
+   "model": {
+    "name": "noFloor",
+    "variables": 34334,
+    "clauses": 218366,
+    "bytes": 5777142,
+    "sha256": "be4660ddf58ae445f8d3eb7ee5b8f007a481606b37883f34647257cf0f7f25b1"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 5.83642186,
+   "stats": {
+    "restarts": 12970,
+    "conflicts": 120001,
+    "decisions": 1386888,
+    "propagations": 21147187
+   }
+  },
+  {
+   "model": {
+    "name": "all57",
+    "variables": 34334,
+    "clauses": 218370,
+    "bytes": 5777306,
+    "sha256": "9d219baf0f0d7c225d7b5798081a1c7f1a7548438246df4cbed007f4b75ea9ae"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 7.608668047999999,
+   "stats": {
+    "restarts": 13341,
+    "conflicts": 120002,
+    "decisions": 1403731,
+    "propagations": 23037276
+   }
+  },
+  {
+   "model": {
+    "name": "57",
+    "variables": 34334,
+    "clauses": 218377,
+    "bytes": 5777411,
+    "sha256": "1f1e65e9460530feff61fc992831225dfcd39834950323bf1310972719f8b8d8"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 7.382458444000001,
+   "stats": {
+    "restarts": 13502,
+    "conflicts": 120002,
+    "decisions": 1419669,
+    "propagations": 23752021
+   }
+  },
+  {
+   "model": {
+    "name": "rest",
+    "variables": 34334,
+    "clauses": 218371,
+    "bytes": 5777344,
+    "sha256": "4ff8b4e649ab7e73b47128d0675f897e1e89ce9abeefa9977b5e4fa545ac9c12"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 8.07014492,
+   "stats": {
+    "restarts": 13341,
+    "conflicts": 120002,
+    "decisions": 1403731,
+    "propagations": 23037276
+   }
+  }
+ ],
+ "cpu_s": 29.949296849,
+ "peak_kib": 163296
+}

@@ -1,0 +1,17 @@
+CopyThree84.lean
+README.md
+accelerate.py
+cases.py
+checked.json.gz
+duals.inc
+early.inc
+earlyfield.inc
+force.inc
+quick.inc
+quickfield.py
+release.txt
+replay.py
+screen.cpp
+shell.cpp
+speed.py
+three.py

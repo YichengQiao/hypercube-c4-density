@@ -1,0 +1,100 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={At least 57 even squares and a local exclusion for profile A}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{3em}
+\linespread{1.04}
+\title{At least 57 even squares in a putative 683-edge subgraph of $Q_8$ and a forbidden facet split in profile $(88,85^7)$}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We present a computer-assisted exclusion of 55 even squares, the previous lowest possible count for a square-free 683-edge subgraph of the eight-cube. In conjunction with earlier results the count must be at least 57. In profile $(88,85^7)$, for a seven-face with 51 heavy and 246 ordinary edges, we exclude the $4+9$ split of missing heavy edges along a column of 38, including for the two remaining spectra $(38,41^3,42,43)$ and $(38,41^2,42^3)$. We enumerate the opposite 301-edge facets for seven spectra. We give the hypotheses of our formal implications and the extent of the independent checks. No full direction profile is excluded.
+\end{abstract}
+\section{The two remaining minimum counts}
+Every coordinate direction of a simple four-cycle occurs an even number of times. Consecutive directions differ, so two directions alternate. Freedom from four-cycles is equivalent to omitting at least one of four edges on every coordinate square. The published bounds for the maximum are 682 and 683 [1]. A larger example can be trimmed to 683 edges.
+
+Fix a hypothetical square-free graph $G$ of size 683. Let $D$ be the number of even-occupancy squares and $v_i$ the number of these using direction $i$. Their sum is $2D$. Each edge lies in seven squares, so $D$ is odd. Each $v_i$ is odd because the sum of occupancies on the 448 squares using $i$ is $683+6k_i$, where $k_i$ counts edges along $i$.
+
+\begin{theorem}[\id{Lower84.fiftySeven}, conditional]
+Under the preceding defect floor and the radius, vertical and horizontal exclusions specified below, $D\ge57$ for every such $G$.
+\end{theorem}
+The previously established computational inputs give $D\ge55$ and, at $D=55$, minimum incidence $v=\min_i v_i$ equal to seven or nine. The least number of flips to reach an edge set $H$ odd on every square is then fifteen [2]. The new tests apply to all graph profiles and exclude both minima. The last deduction uses oddness of $D$.
+
+The Lean result is an implication. Its four new inputs at $v=7,9$ are the elimination of positive vertical counts in preferred shortest repairs and a strict descent statement for zero vertical count. Those inputs are supported here by mathematical reductions and native computation. They have no aggregate proof certificate checked by Lean.
+
+\newpage
+\section{Choosing a cut and proving coverage}
+Take a minimizing axis $i$ and, among all shortest repairs $W=G\triangle H$, minimize the number $z$ of edges in this direction. Project their positions to a seven-cube as $S$ and call its edge boundary $R$. The two horizontal words $A,B$ have lengths $n,m$. The crossing defects project to
+\[
+ P=A\triangle B\triangle R,\qquad |P|=v,\qquad n+m+z=15.
+\]
+A repair $J$ of one shore can be copied to the opposite shore as $J\triangle P$ with zero vertical edits. The square parities on the opposite shore follow by summing the six parities on each three-cube. Hence $2|J|+v\ge15$, strictly if $z>0$. Earlier results give $z\le3$ at seven and $z\le4$ at nine. Every edit in every shortest repair is in some square with two or four edits [2]. This property also holds after any tied switch of a vertex cut.
+
+\subsection*{Positive vertical counts}
+At vertical sites each endpoint has horizontal edit degree at most two. Otherwise switching its star would shorten the word or tie and reduce $z$. For $L=B\triangle R$, the number of horizontal edits of $A$ outside $L$ is $(n+v-|L|)/2$. Fix a word and the vertical sites up to a common isometry, choose the required subset inside $L$ and add the remaining edits. The restrictions used for seven and nine are given in \id{Arms84.pack} and \id{Nine84.pack}.
+
+For a single vertical edit at nine, taking $n\le m$ requires at most three exterior edits. Their crossing squares contain odd numbers of edits. Thus each needs a horizontal square giving positive loss. For $s$ missing exterior edits requiring total horizontal cancellation gain $c$, let $h_e$ be the gain from inserting $e$ alone. Each square contributes at most twice its gain to the sum of final losses of the new edits. A pair of edits shares at most one square. Thus
+\[
+ s\le 2c,\qquad c\le \sum_e h_e+\binom{s}{2}.
+\]
+Try every first edit satisfying $s h_e+\binom{s}{2}\ge c$, as warranted by \id{One84.someFirst}. This test permits disconnected placements.
+
+At $z=4,v=9$ equality in the boundary bound forces a square of sites and eleven disjoint horizontal boundary arms. On either internal axis the incidence is $11-2f$ for its horizontal cancellation $f$, so $f\le1$. All other cancellations pair arms from the same site on the same shore, at most five pairs. This falls short of the required $(6\cdot11-46)/2=10$. The normalized local classification and arithmetic contradiction are \id{Nine84.classify} and \id{Nine84.square}. The normalization and counting argument are part of the written proof.
+
+\newpage
+\section{Zero vertical count}
+\begin{theorem}[\id{Lower84.bounds}, \id{Lower84.empty}]
+For a flat shortest repair with the stated parameters, orient the shorter shore first. Then $15\le2n+v$, $n\le7$, and $|A\cap B|=(15-v)/2$. If every possible flat row is either rejected or yields a flat row of smaller $n$, none exists.
+\end{theorem}
+\begin{proof}
+Use the copying bound and count the symmetric difference. Apply strong induction on the smaller shore length. The transfer can change the minimizing axis.
+\end{proof}
+
+At seven, $n=4,5,6,7$ and the overlap is four. At the two smallest sizes a degree cap of three on the shorter shore suffices. If a five-edge word is not shortest on its shore, copying a four-edge replacement gives exactly $4+11$. In the remaining sizes we allow degree four on both shores. A four-edge repair of either shore would give the already excluded row.
+
+At nine the overlap is three. If either shore admits a three-edge repair, copying it gives a pair $A,C$ of sizes $3,12$ with $A\subset C$. Write $C=B\triangle\partial U$ with $B$ a shortest opposite-shore word and $U$ the smaller side of a vertex cut. Such a cut exists since two words with identical square parities differ by a cut. With $l=|B|$, $s=|U|$ we have $l+s\ge12$, $l\le12$, and $|\partial U|\le24$. The cube edge-isoperimetric inequality gives $s\le4$. The size bounds in \id{CopyThree84.coverage} govern the separate census. Otherwise both shore minima are at least four, and both defect counts are at least sixteen by earlier short-word bounds.
+
+For the larger splits we generate the two shore catalogues by reversing minimum-loss deletions. Two least common edge addresses serve as anchors. Run all orientations of a rooted partner before transporting it to the other word. Compare full defect sets in frames obtained by cube isometries. Every length-fifteen word with a transported syndrome supplies an admissible minimum repair. A transfer to a different axis of smaller shore length is used only if that axis has zero vertical edits or copying is tight.
+
+\begin{center}\small
+\begin{tabular}{@{}clrr@{}}
+\toprule
+$v$ & Branch & Terminal entries & Deletion roles\\
+\midrule
+7 & $z>0$ &544,993&51,265,444\\
+7 & $z=0,\ n=4,5$ &1,333,255&126,355,883\\
+7 & $z=0,\ n=6,7$ &1,526,174&137,761,650\\
+9 & $z\ge2$ &129,613&12,473,440\\
+9 & $z=1$ &802,667&69,567,279\\
+9 & three-edge shore &1,098,509&74,725,730\\
+9 & remaining flat cases &1,432,673&115,357,262\\
+\bottomrule
+\end{tabular}
+\end{center}
+The totals count tested records with possible overlap. Every role is rejected, including the longer retries. The tests use the earlier empty-square, transversal and universal distance lower bounds and degree charges.
+
+\newpage
+\section{A local result in profile A}
+If all eight $k_i$ are at least 85, subtracting 85 leaves a partition of three. Profile A corresponds to putting all three units in one heavy direction. Cut in an ordinary direction $i$ and assume the near side contains 51 heavy and 246 ordinary edges.
+
+\begin{theorem}[\id{Split84.sides}, conditional]
+Given the facet, chamber and finite matching inputs, any near ordinary column of 38 splits the thirteen missing heavy edges into $5+8$ or $6+7$.
+\end{theorem}
+The earlier chamber result applies when a second column has 40 edges. For the last two spectra in the abstract, the earlier prism bounds leave $4+9$ as the exceptional possibility. The two prisms would contribute 99 and 109, or 100 and 108, ordinary edges. Enumerate all compatible prisms. Joining sites form an independent set in their intersection graph. The maximum matching gives the exact minimum number to omit by bipartiteness. Test mandatory near subsets against both alignments of the far sheets and the coupled outer omission bound of [2]. Of 414,704 partial boards, 1,468 pass the two simpler matching conditions. None passes the coupled test.
+
+\begin{theorem}[\id{Reverse84.three}, \id{Reverse84.two}, conditional]
+Under the universal distance floor of fifteen, a facet admitting a repair of cost at most three forces $v_i\ge9$ on its normal axis. At cost at most two it forces $v_i\ge11$.
+\end{theorem}
+Both statements follow directly by copying. Each far facet has size 301, with 37 heavy and 264 ordinary edges. The latter split into two extremal 132-edge sheets. For seven of the nine remaining spectra the census in \id{spectrum/} has 1,021 isometry classes of far facets. In 636 classes the second bound applies. All 77 classes for $(38,40,41,41,43,43)$ require $v_i\ge9$. The two all-even spectra are outside this census. No extension to the full cube is claimed.
+
+\section{Verification and limits}
+The core Lean proofs use only standard foundational axioms. The local split implication also imports native evaluation. The printed axioms omit explicit hypotheses. Finite coverage, propagation, matching tests and earlier bounds remain external. Independent checks of the outputs and quotient are broader than the samples rerunning certain upstream enumerations. The full-profile SAT pilots returned UNKNOWN. A 24,000-step column walk reached 682 edges. The existence of 683 edges, the three profiles and the conjecture of a direction of size at most 84 remain open here.
+
+\small
+\noindent [1] \href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2}, and the \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{682-edge certificate}.\\{}
+[2] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-min-seven-nine-v1/jsp-000102/phase83}{phase 83 and earlier dependency record}.
+\end{document}

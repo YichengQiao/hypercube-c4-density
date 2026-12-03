@@ -3,6 +3,8 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
+**At least 57 even squares.** Computer-assisted exclusions close every remaining 55-square case for a hypothetical 683-edge graph in the eight-cube. In profile (88,85⁷), a 38-edge column in the 51+246 facet splits 13 heavy omissions as 5+8 or 6+7. The Lean implications are conditional on external finite computations. The exact extremal value is still open. [Paper](jsp-000102/phase84/paper.pdf) · [Code and evidence](jsp-000102/phase84/)
+
 **One profile-A facet spectrum excluded.** At a facet with 51 heavy edges and 246 ordinary edges, rule out (38,40,40,40,44,44). Separately, at 55 even squares the minimum directional incidence must be 7 or 9 in any hypothetical 683-edge graph. The finite checks are external to the Lean implications. Full A and existence remain open. [Paper](jsp-000102/phase83/paper.pdf) · [Checks and replay](jsp-000102/phase83/)
 
 **New restrictions at 55 even squares.** A sharp Lean inequality counts separated groups of edits in a nearest odd-square labelling. With external finite checks, every hypothetical 683-edge graph at 55 even squares needs exactly 15 edits and has at least five even squares crossing each axis. A local matching test in profile (88,85⁷) leaves two chamber distributions. The full profile remains open. [Paper](jsp-000102/phase82/paper.pdf) · [Proofs and reproduction](jsp-000102/phase82/)

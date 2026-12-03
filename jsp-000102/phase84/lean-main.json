@@ -1,0 +1,22 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "6ec91ec66ecc1428b9516e276fbedacbfe16b151d1c00d0601779df60f986720",
+  "cpu_s": 198.016,
+  "wall_s": 193.828,
+  "exit_code": 0,
+  "axioms": [
+    "'Lower84.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Lower84.empty' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Lower84.nine' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Lower84.fiftySeven' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Arms84.pack' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Nine84.pack' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Nine84.classify' depends on axioms: [propext]",
+    "'Nine84.square' depends on axioms: [propext, Quot.sound]",
+    "'Reverse84.three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Reverse84.two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'CopyThree84.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'One84.someFirst' depends on axioms: [propext, Quot.sound]"
+  ],
+  "peak_kib": 2537304
+}
