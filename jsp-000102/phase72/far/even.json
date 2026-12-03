@@ -1,0 +1,14 @@
+{
+  "metrics": {
+    "cpu_s": 3.1719,
+    "wall_s": 3.2055,
+    "peak_KiB": 659172,
+    "output": "'Odd72.minAtMost40' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Odd72.excessNeedsEven' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Odd72.opposite' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+  },
+  "checked": {
+    "lock": "94117c723277bf93f24e29fc878994de6dc83aa33fc35fc9d102d2dd3c3b3cd4",
+    "source": "335ccb167f87f8dfebd8d9cd4bdc81de0a73af0d2021909856aed7605c0318b2",
+    "script": "31b4d3e733a8dc062d8aeff091c0269dd438531b77577dacedacba9991d40884",
+    "output": "'Odd72.minAtMost40' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Odd72.excessNeedsEven' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Odd72.opposite' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+  }
+}
