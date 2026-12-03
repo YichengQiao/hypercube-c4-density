@@ -1,0 +1,9 @@
+{
+ "checked": {
+  "triples": 60,
+  "reps": 23,
+  "checks": "106 tests 48351",
+  "sha": "8dc6b63c12059a0219ac06bfce12228a67ee712bc9b73a8c61f8f9c0af50d44d"
+ },
+ "cpu_s": 3.027
+}

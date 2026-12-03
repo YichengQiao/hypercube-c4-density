@@ -1,0 +1,1054 @@
+{
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "modules": {
+  "Atlas69": {
+   "sha": "e8ad96adfbccf08ee520704b7d6f1e091037ab8ce45114e26891dfdb299d8d56",
+   "cpu_s": 6.172,
+   "wall_s": 5.789,
+   "exit_code": 0,
+   "axioms": [
+    "'Atlas69.physical' depends on axioms: [propext]"
+   ],
+   "peak_kib": 618028
+  },
+  "Balance69": {
+   "sha": "a557f126c2b83cad3eaf5b295d0a06fe27c4d8e5cfb61a41faff86f0b8d1fbf8",
+   "cpu_s": 4.422,
+   "wall_s": 4.586,
+   "exit_code": 0,
+   "axioms": [
+    "'Balance69.balanced' depends on axioms: [propext, Quot.sound]",
+    "'Balance69.uniquePeriod' depends on axioms: [propext, Quot.sound]",
+    "'Balance69.sheets' depends on axioms: [propext, Quot.sound]",
+    "'Balance69.otherCuts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 637512
+  },
+  "Tables70": {
+   "sha": "eca62693799a9359e7a6f4080ffa08a0eb98aeda82cec1376c56edd29ddd94bd",
+   "cpu_s": 2.562,
+   "wall_s": 2.7,
+   "exit_code": 0,
+   "axioms": [
+    "'Tables70.witnesses' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Tables70.checked' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Tables70.mapped' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 275208
+  },
+  "Check68": {
+   "sha": "744db1b1888c7dcadb5b42c6d43f913efa9497f83b93e99451785aa4f86e3eff",
+   "cpu_s": 1.406,
+   "wall_s": 1.414,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 574468
+  },
+  "LocalCaps63": {
+   "sha": "40a6d28047bc8a88ff4493ce74d334de66fba29ff95760e22898dfba1e3fe53e",
+   "cpu_s": 1.203,
+   "wall_s": 1.206,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 295932
+  },
+  "Bridge68": {
+   "sha": "871cdc16bf9c06d1afd37da8778c49c638e50b9f1587c5950e9338dcfed8972f",
+   "cpu_s": 2.844,
+   "wall_s": 2.87,
+   "exit_code": 0,
+   "axioms": [
+    "'Holes68.Physical.graphToFormula' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 681132
+  },
+  "Tight69Batch0": {
+   "sha": "cf39b4740d81f1415ec2b98f3df99f6a0e89fd2c6df3b87e831093680a77d483",
+   "cpu_s": 3.328,
+   "wall_s": 4.071,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589048
+  },
+  "Tight69Batch1": {
+   "sha": "3a3f13953cf9946d97456d35c425925ba4c4a3036f587b5586bf01c8f3021cae",
+   "cpu_s": 3.047,
+   "wall_s": 4.117,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 588488
+  },
+  "Tight69Batch2": {
+   "sha": "625d69212382942af3f81543dac5080be130854d4e90f05c97a5edb534e4781c",
+   "cpu_s": 3.219,
+   "wall_s": 4.248,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589064
+  },
+  "Tight69Batch3": {
+   "sha": "14af2a28eb51e3796df422c1efb23f8eee8ddde2a36e869f6cc0ecb0104f6751",
+   "cpu_s": 3.094,
+   "wall_s": 4.134,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 585596
+  },
+  "Tight69Batch4": {
+   "sha": "5049353d800c18eb95a9df6277ba080c366143c439f0fd300602e2e5ac8bd007",
+   "cpu_s": 3.094,
+   "wall_s": 4.073,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 587636
+  },
+  "Tight69Batch5": {
+   "sha": "a51c1e10f96d650557537614bcd8180a2d8baf9a2c406eb11e8c9a2600813a58",
+   "cpu_s": 3.125,
+   "wall_s": 4.238,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 585700
+  },
+  "Tight69Batch6": {
+   "sha": "6c121be937acb23a336947d94b3b7a73e1c37398663a595675bb5bef256f6923",
+   "cpu_s": 3.188,
+   "wall_s": 4.272,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 587244
+  },
+  "Tight69Batch7": {
+   "sha": "c55cce360aeff5b7edbb0834f1b9cdb4624bf1012f56a2a5bffaba164f15b59a",
+   "cpu_s": 3.078,
+   "wall_s": 4.107,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 587684
+  },
+  "Tight69Batch8": {
+   "sha": "13ef2bd5792a59c00df67d6a739180bdcbd3f0d7d32b0e9c24f0676ea0d6d424",
+   "cpu_s": 3.234,
+   "wall_s": 4.313,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 588948
+  },
+  "Tight69Batch9": {
+   "sha": "00302c7b6ec051b8ab7282ef77a54aab53edff18a194e940d5cc1b9d490b2d34",
+   "cpu_s": 3.312,
+   "wall_s": 4.259,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 587560
+  },
+  "Tight69Batch10": {
+   "sha": "24d0ddf89ca6deda553a8ec0dcb0842b714d756e9e90ba39f61af9d9cf6f238f",
+   "cpu_s": 3.016,
+   "wall_s": 4.05,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 608872
+  },
+  "Tight69": {
+   "sha": "e02b788c287432ffc869e589996c6e9110444e7c39dabafe03a75628a36b6ab6",
+   "cpu_s": 2.516,
+   "wall_s": 2.559,
+   "exit_code": 0,
+   "axioms": [
+    "'Holes68.Tight69.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Holes68.Tight69.noPhysicalBoard' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 700984
+  },
+  "Near70Batch0": {
+   "sha": "aaf87cade120f3634b27a49124143647da2cf85468a00193d839c4406ed8b190",
+   "cpu_s": 3.734,
+   "wall_s": 4.942,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593060
+  },
+  "Near70Batch1": {
+   "sha": "6de180f09b571f1d247a694a69d699012be73cb87658b7a682685748d93c0846",
+   "cpu_s": 3.766,
+   "wall_s": 5.011,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593804
+  },
+  "Near70Batch2": {
+   "sha": "a21daecf9c1237508e04873e5cf89ecf75336a749369244efcc9373b4a3ba2b2",
+   "cpu_s": 4.266,
+   "wall_s": 5.023,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 588928
+  },
+  "Near70Batch3": {
+   "sha": "795deaae6d48933b07957b576473431b5f32714d927feb1247e29254de7c0ae8",
+   "cpu_s": 3.953,
+   "wall_s": 5.144,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593040
+  },
+  "Near70Batch4": {
+   "sha": "8dea7bb9ef468ea2b82afc7ffb93ffb18287f5abc975d5b07f46a8f71ebbeaae",
+   "cpu_s": 3.703,
+   "wall_s": 4.993,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590000
+  },
+  "Near70Batch5": {
+   "sha": "463bca0c1163a8452fd80665379929505419104dd36f0d99cc6734557f65d2da",
+   "cpu_s": 3.688,
+   "wall_s": 4.961,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 597844
+  },
+  "Near70Batch6": {
+   "sha": "75c73761f83c5d5a5386b3ece763662a385d043dc0424b77bc7d2da28bfc7793",
+   "cpu_s": 3.828,
+   "wall_s": 5.106,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 588724
+  },
+  "Near70Batch7": {
+   "sha": "2ba63dabbccf96f7e8b998453d307a5d20cab41e97d2529179dcad91e118a5c9",
+   "cpu_s": 3.828,
+   "wall_s": 4.97,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 603156
+  },
+  "Near70Batch8": {
+   "sha": "e7362b0696e225690bddb988e074a72e33e696a72aeed8ae4478d1a49d674d07",
+   "cpu_s": 3.922,
+   "wall_s": 5.181,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 595600
+  },
+  "Near70Batch9": {
+   "sha": "6d14a47acd3fabdc537a5f44ae757a0c0a42f545cf4f3b8f8dfc722896d88e79",
+   "cpu_s": 4.125,
+   "wall_s": 5.255,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591788
+  },
+  "Near70Batch10": {
+   "sha": "842354c9558da4f585bf8cce41ec9ff435d0b36c9cc6f9109036d711b968f273",
+   "cpu_s": 3.844,
+   "wall_s": 5.033,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 597664
+  },
+  "Near70Batch11": {
+   "sha": "37b38acd80abad222527da3a9c6605ddd44544b2602c9699765000c8e06dcf7a",
+   "cpu_s": 3.672,
+   "wall_s": 4.972,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 599952
+  },
+  "Near70Batch12": {
+   "sha": "8cbb869bb2abbff433de2b43970e348200ee9d43d35ec5a1398da719c5a82408",
+   "cpu_s": 3.812,
+   "wall_s": 4.957,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590788
+  },
+  "Near70Batch13": {
+   "sha": "ada5de43559c7150524374fb54a273fb40b316663389cbe097a9ecd46f74dfa0",
+   "cpu_s": 3.75,
+   "wall_s": 5.045,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590968
+  },
+  "Near70Batch14": {
+   "sha": "e54ca3351b34647d599c22b3b6d740a6113f0a58443ea8fd6d2e043123d11152",
+   "cpu_s": 4.109,
+   "wall_s": 5.026,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591420
+  },
+  "Near70Batch15": {
+   "sha": "7d6cde4009c86c603661b95e2a089c7c1ee869989e462679975b9084598013b2",
+   "cpu_s": 3.75,
+   "wall_s": 4.906,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590608
+  },
+  "Near70Batch16": {
+   "sha": "096698e84ca67a7c121035e78ab70b9ad364fb6ef95657bd3382e7b0628e4c41",
+   "cpu_s": 3.688,
+   "wall_s": 4.92,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 596900
+  },
+  "Near70Batch17": {
+   "sha": "e0a9327bc66166201c8f826724f4a91a080f1088243d6f980abdf8b84adb2aac",
+   "cpu_s": 3.781,
+   "wall_s": 4.993,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590588
+  },
+  "Near70Batch18": {
+   "sha": "edd4d3d555238017743060e83a0a9ba9b8e20d327e00c65d84e8af283cb06f97",
+   "cpu_s": 3.734,
+   "wall_s": 5.073,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591120
+  },
+  "Near70Batch19": {
+   "sha": "130d9b78b03d7763e16bcd34babdd52201c17bdfbc7371ccab985d83305a0e0e",
+   "cpu_s": 4.047,
+   "wall_s": 5.226,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589492
+  },
+  "Near70Batch20": {
+   "sha": "e9b2213fe479b8362ec73ad17a6dec3ae5b890119a52ed51d6c1ba8c84284713",
+   "cpu_s": 3.703,
+   "wall_s": 4.848,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589388
+  },
+  "Near70Batch21": {
+   "sha": "5ee29530818478ee7282a162cc7483c2e4801ecce7efe531e8501249aa8b4842",
+   "cpu_s": 3.688,
+   "wall_s": 4.913,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590900
+  },
+  "Near70Batch22": {
+   "sha": "502f59d4f1897b4b99f3acb7679e45b7153c79ca67f88a9a3847881a4d2c5525",
+   "cpu_s": 3.875,
+   "wall_s": 5.084,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 597496
+  },
+  "Near70Batch23": {
+   "sha": "8bc1fa60d11d398315b1b44670168fd21edb12135c60f8621d35eba300adcae4",
+   "cpu_s": 3.812,
+   "wall_s": 5.06,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590000
+  },
+  "Near70Batch24": {
+   "sha": "1a1c069526f66a05f3bfa04746fc01a1e620ef8ca1bed1a0569bef404e313eb7",
+   "cpu_s": 3.844,
+   "wall_s": 5.086,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590044
+  },
+  "Near70Batch25": {
+   "sha": "5fe8946c36f3094a166b24b637388e0d6e7b95185bcd073c2b761ff5e7b0dbb1",
+   "cpu_s": 2.375,
+   "wall_s": 3.025,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 582240
+  },
+  "Near70": {
+   "sha": "0e22586b7b520827a6452c307440ec5e47f76a3cef6a500faf85cca8710527b4",
+   "cpu_s": 1.875,
+   "wall_s": 1.973,
+   "exit_code": 0,
+   "axioms": [
+    "'Holes68.Near70.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Holes68.Near70.noPhysicalBoard' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 625048
+  },
+  "Balanced70Batch0": {
+   "sha": "226321737d2317fac37d4d12e0f8702be6a4fa5f030da0297043ee8c381d0e2f",
+   "cpu_s": 3.938,
+   "wall_s": 4.719,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 639868
+  },
+  "Balanced70": {
+   "sha": "0220bfff19082296e114a02bd495210e39ee650e9192340511756ac840466c29",
+   "cpu_s": 1.438,
+   "wall_s": 1.466,
+   "exit_code": 0,
+   "axioms": [
+    "'Holes68.Balanced70.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Holes68.Balanced70.noPhysicalBoard' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 600148
+  },
+  "Previous70Batch0": {
+   "sha": "f02800df434a8683656db3a8cc862f91e31b7c8265ea9f27e7d95bffab0c2ce8",
+   "cpu_s": 3.547,
+   "wall_s": 4.84,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590356
+  },
+  "Previous70Batch1": {
+   "sha": "b74f5ab5e8e683ad775f1078d9ca55ba23a1fc4bc2b73ba565e5d72e68abd313",
+   "cpu_s": 3.719,
+   "wall_s": 4.923,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591352
+  },
+  "Previous70Batch2": {
+   "sha": "382b79a6695e4befc0abfe63a4a7281ca0737ea7f0f8f8092141a9a01e696ead",
+   "cpu_s": 3.531,
+   "wall_s": 4.831,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589488
+  },
+  "Previous70Batch3": {
+   "sha": "1a18063acb8108988b32fd2045d33eba4c00225f4ee73ea669002b804c653fbf",
+   "cpu_s": 3.656,
+   "wall_s": 4.611,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 597248
+  },
+  "Previous70Batch4": {
+   "sha": "e8e90f179c7a01ed10f2c9f7bae3802913d02e4eb85b4fc414202362dc6378c9",
+   "cpu_s": 3.531,
+   "wall_s": 4.53,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591988
+  },
+  "Previous70Batch5": {
+   "sha": "d49ffa40679608fa1ba5b044f747f8432d61ee97b348ffcf350132dcfb0ba312",
+   "cpu_s": 3.406,
+   "wall_s": 4.839,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591744
+  },
+  "Previous70Batch6": {
+   "sha": "61bee439ef8d47cf509dca404975f3f740df0c3627af64733ba3b06dba597668",
+   "cpu_s": 3.891,
+   "wall_s": 5.166,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589420
+  },
+  "Previous70Batch7": {
+   "sha": "b737b0a5bd4aa928d612141192e658d1d1fe736864c9d2bde68c625e7f16f585",
+   "cpu_s": 4.062,
+   "wall_s": 5.319,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593284
+  },
+  "Previous70Batch8": {
+   "sha": "4a6b6ece1897841d59967d9faa2d1e01cd2992c1415371c91bf78fa3e21b4ceb",
+   "cpu_s": 3.922,
+   "wall_s": 5.563,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590972
+  },
+  "Previous70Batch9": {
+   "sha": "ca034fdd58eeb3ddcf8aec532c8650267744879957c721cc6f19eeeea1bc5ca6",
+   "cpu_s": 4.031,
+   "wall_s": 5.103,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590880
+  },
+  "Previous70Batch10": {
+   "sha": "f66d0cb6616822c6b6bb2ce4df4170721d33b33335d291d3c953ca310d41d095",
+   "cpu_s": 3.906,
+   "wall_s": 4.948,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591364
+  },
+  "Previous70Batch11": {
+   "sha": "296ffb2093ba53ef420471816018ff5764f235487bd967548720c4ba3af7717c",
+   "cpu_s": 4.266,
+   "wall_s": 5.206,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 592420
+  },
+  "Previous70Batch12": {
+   "sha": "a5512771fc10a79cfad32a12766b2113931de02e9f471efe50f392ae9381d1a5",
+   "cpu_s": 4.219,
+   "wall_s": 5.35,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 597372
+  },
+  "Previous70Batch13": {
+   "sha": "0585b625d075f701dd5c3c0ba5c4d72473c132136d352bb12a0a2ab8cc95bf41",
+   "cpu_s": 4.047,
+   "wall_s": 5.11,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 596076
+  },
+  "Previous70Batch14": {
+   "sha": "3b888498cb28b1b9d40aca68f29205b01751f78cb7f01311d45c3c5aa77fec17",
+   "cpu_s": 3.797,
+   "wall_s": 4.882,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591296
+  },
+  "Previous70Batch15": {
+   "sha": "430ab8fbfdbc5a1be3db5de209ca7fd83e5cc53e55750a0a7d6a8c2ebca81312",
+   "cpu_s": 3.594,
+   "wall_s": 4.702,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 587492
+  },
+  "Previous70Batch16": {
+   "sha": "8ffef80db95214b811a8a79ac6af7801de219ec60949e612bf9f461503d6ee2d",
+   "cpu_s": 3.859,
+   "wall_s": 4.716,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589340
+  },
+  "Previous70Batch17": {
+   "sha": "f9a0be014c1a2690bd29c02e31482c0d76acd94d6dd6150317e501e250f57a17",
+   "cpu_s": 3.859,
+   "wall_s": 4.882,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589028
+  },
+  "Previous70Batch18": {
+   "sha": "71b516c66ad36c660f39b0bcf2c45259c975fc3b5af7f398dfbf1716ead2d10a",
+   "cpu_s": 3.797,
+   "wall_s": 4.884,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590672
+  },
+  "Previous70Batch19": {
+   "sha": "c96f5fe2af17c7f2f1a912b11280d3c763c51b0b8a58e53e1d6aad2af189b8c9",
+   "cpu_s": 3.984,
+   "wall_s": 5.228,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 592520
+  },
+  "Previous70Batch20": {
+   "sha": "b8a2669216fedcb41c5d79709d0b4a42a312278049398c95186f5bd24ad15f58",
+   "cpu_s": 3.859,
+   "wall_s": 5.02,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593880
+  },
+  "Previous70Batch21": {
+   "sha": "a44d838c72214fe57a0e04e4741fd24b456d693459e1968e18cacf343a46fa7c",
+   "cpu_s": 3.672,
+   "wall_s": 4.937,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 590820
+  },
+  "Previous70Batch22": {
+   "sha": "b418d13ebfa439303d74899cd6cd5bcacd3c464142249b4e993a7680ac3e842f",
+   "cpu_s": 3.734,
+   "wall_s": 4.77,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589872
+  },
+  "Previous70Batch23": {
+   "sha": "c7b624bd087c111552aa3951437a490d5b1495b2c373aeb74e82a4f4b770407b",
+   "cpu_s": 4.078,
+   "wall_s": 4.856,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589404
+  },
+  "Previous70Batch24": {
+   "sha": "099dea9eaed3a0a606eac04c330e8e648707f9dcc81b19a9113666538a645025",
+   "cpu_s": 3.688,
+   "wall_s": 4.891,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 593424
+  },
+  "Previous70Batch25": {
+   "sha": "a5e7d55d27cd1d14ee4da6ba00ea87873a86efc1d46381df48610e4646ea8e3b",
+   "cpu_s": 4.188,
+   "wall_s": 5.356,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 595476
+  },
+  "Previous70Batch26": {
+   "sha": "b88e12465559b9019969cbb3838820090b3219cb3ecc6805a81e0f918ea30279",
+   "cpu_s": 4.391,
+   "wall_s": 5.541,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589468
+  },
+  "Previous70Batch27": {
+   "sha": "49633b8b015028a11184bc6d40f0bac0f99e2ca5f3534f1da9004be5f0cb0176",
+   "cpu_s": 4.172,
+   "wall_s": 5.174,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 592732
+  },
+  "Previous70Batch28": {
+   "sha": "83c89776808a1d04244411d8719502f3a9d221b92d7f9f1e12f7d89121c97e08",
+   "cpu_s": 3.953,
+   "wall_s": 5.035,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589184
+  },
+  "Previous70Batch29": {
+   "sha": "c4b2773047f14542afa9b7da52d42af99555dce2f89d5437ed853fbd5a9563be",
+   "cpu_s": 4.109,
+   "wall_s": 5.244,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 591340
+  },
+  "Previous70Batch30": {
+   "sha": "fe8023e7e9505dbbd2caee822c33fe26aa45815112d828ce9d0616a17fdb69ef",
+   "cpu_s": 4.172,
+   "wall_s": 5.381,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589256
+  },
+  "Previous70Batch31": {
+   "sha": "7ffb5f076822ff8f8efb3f89fd99b68b82663ac5e2262542cbb4df0662f4939a",
+   "cpu_s": 3.844,
+   "wall_s": 4.928,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 588972
+  },
+  "Previous70Batch32": {
+   "sha": "707c54f29eb665329653d5b3b46466d148ff23f8749d33210e7522360a63981d",
+   "cpu_s": 4.578,
+   "wall_s": 5.007,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 589180
+  },
+  "Previous70Batch33": {
+   "sha": "c1d92d69f1cc8af2a6d31e82f09b25ff3f87ede3c7832d85b3c9d6a8ade7fd50",
+   "cpu_s": 4.078,
+   "wall_s": 5.366,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 615208
+  },
+  "Previous70Batch34": {
+   "sha": "8cd6a3e5f9538bcaa50917b23cb95b2342ad7767978160eb1b276946e45faa60",
+   "cpu_s": 4.125,
+   "wall_s": 4.891,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 595872
+  },
+  "Previous70": {
+   "sha": "58503bb57b34f7287869e2930f964a0474a7cd55be6df0e2d878167f9662e9d7",
+   "cpu_s": 2.484,
+   "wall_s": 2.528,
+   "exit_code": 0,
+   "axioms": [
+    "'Holes68.Previous70.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Holes68.Previous70.noPhysicalBoard' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 634208
+  },
+  "Proof70": {
+   "sha": "a86d11bffe49c50cca1beccf74774cbf2a622a99cb3a0b5b9109b0228628f491",
+   "cpu_s": 10.281,
+   "wall_s": 10.389,
+   "exit_code": 0,
+   "axioms": [
+    "'Proof70.complete' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Proof70.classify' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Proof70.rawBalanced' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 1389832
+  },
+  "Charges70": {
+   "sha": "5e36bed2ceda4324ed26307d6f07f67d08d36963b2403e4d18223c5d74959b7c",
+   "cpu_s": 2.0,
+   "wall_s": 1.997,
+   "exit_code": 0,
+   "axioms": [
+    "'Charges70.toFormula' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 597396
+  },
+  "Arms70": {
+   "sha": "beb8697493bddf73ee2fd661f0700ccfdce51f92343b7b7d4c90363fc798dac6",
+   "cpu_s": 1.422,
+   "wall_s": 1.446,
+   "exit_code": 0,
+   "axioms": [
+    "'Arms70.lifts' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 571752
+  },
+  "Wire70": {
+   "sha": "6cb30bde639665a1b35a704a1bc61ca042e96edd1604196de0bae2af0761766c",
+   "cpu_s": 1.406,
+   "wall_s": 2.381,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 558504
+  },
+  "FourBatch00": {
+   "sha": "45fba150cd5edcff2eb46f60ca75f51b5c4a24d209d248ab3659aeb805755327",
+   "cpu_s": 1.625,
+   "wall_s": 2.066,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 575064
+  },
+  "FourBatch01": {
+   "sha": "7a48ac521073430186a26f10b2995f6db1080023d313a640c521ec20a8e238db",
+   "cpu_s": 1.734,
+   "wall_s": 2.161,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 569812
+  },
+  "FourBatch02": {
+   "sha": "e1560e5c754adedfe84a6bd4b52252df88609f9dd2618c0226384163b9496dcc",
+   "cpu_s": 1.562,
+   "wall_s": 2.11,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 575256
+  },
+  "FourBatch03": {
+   "sha": "2e388719edc79e628718660064af9ab1a3a20c7e9de4dcfcfac3d6ce3971cc9d",
+   "cpu_s": 1.516,
+   "wall_s": 1.967,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 570992
+  },
+  "FourBatch04": {
+   "sha": "bbbbd5329360fb5bc4157da6b56b2e4625cffaaee877837d5b7e87ecb3dfaa65",
+   "cpu_s": 1.375,
+   "wall_s": 1.782,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 567556
+  },
+  "Four70": {
+   "sha": "209c72b6ed27d6b252c58f4342a926c18f544e6c0ac995d506d62ab1179d2e82",
+   "cpu_s": 1.812,
+   "wall_s": 1.922,
+   "exit_code": 0,
+   "axioms": [
+    "'Four70.allFullUnsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 626284
+  },
+  "Wired70": {
+   "sha": "b7c62539e8d38de6d4b147ba336d5fef460921ae368f0ca8ed54eea278f2f5fe",
+   "cpu_s": 2.312,
+   "wall_s": 2.337,
+   "exit_code": 0,
+   "axioms": [
+    "'Wired70.noExtension' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 632868
+  },
+  "Slots70": {
+   "sha": "c708a4c0e30787a9bea89e38d6de1a5023a0569f805090aace978ec01ab7cfb3",
+   "cpu_s": 4.406,
+   "wall_s": 4.554,
+   "exit_code": 0,
+   "axioms": [],
+   "peak_kib": 608804
+  },
+  "Physical70": {
+   "sha": "556b45e4053f3b9951d5f9e77afa04ebf01d14475d328f190502de5a61bbac04",
+   "cpu_s": 2.656,
+   "wall_s": 2.713,
+   "exit_code": 0,
+   "axioms": [
+    "'Physical70.noCompletion' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 638620
+  },
+  "Quarter69": {
+   "sha": "c5fe902b60355810a8ed9719ac64f799c2bfcebec0940ed723571df10f599c23",
+   "cpu_s": 2.469,
+   "wall_s": 2.518,
+   "exit_code": 0,
+   "axioms": [
+    "'Quarter69.slotCap' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarter69.upper' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Quarter69.endpoints' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Quarter69.attains' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Quarter69.columns' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Quarter69.exact' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 333156
+  },
+  "Opposite70": {
+   "sha": "f6d61ab93bff09188bb89f7f984055c0fe07a14bdc640b61fe638319c50bffa4",
+   "cpu_s": 1.156,
+   "wall_s": 1.229,
+   "exit_code": 0,
+   "axioms": [
+    "'Opposite70.checked' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Opposite70.bound' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Opposite70.excludes' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 295724
+  },
+  "Transfer63": {
+   "sha": "e5935aeb89aa37be76f2b0b1d78d2a20ddde1eb682f11733248bf8847c4aa4be",
+   "cpu_s": 1.375,
+   "wall_s": 1.376,
+   "exit_code": 0,
+   "axioms": [
+    "'Transfer63.orbitPrice' depends on axioms: [propext, Quot.sound]",
+    "'Transfer63.physicalSplit' depends on axioms: [propext, Quot.sound]",
+    "'Transfer63.requiredCell' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 335036
+  },
+  "Geometry66": {
+   "sha": "32b8696bedfedc903cd1f01789db8010ef66e3d99b54b2b7c6b01b32406fb422",
+   "cpu_s": 9.922,
+   "wall_s": 10.119,
+   "exit_code": 0,
+   "axioms": [
+    "'Geometry66.starBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 297780
+  },
+  "Character66": {
+   "sha": "61a7343cd64fb235217abf4ad67ee8e2109c80ccd01c7dd70b79730f74f78aef",
+   "cpu_s": 2.109,
+   "wall_s": 2.158,
+   "exit_code": 0,
+   "axioms": [
+    "'Character66.characterHigh' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 299912
+  },
+  "Low66": {
+   "sha": "f79cd3e4fb0542defdfd7df747ce0ac228d513131c7d350a785ecc3be09b596a",
+   "cpu_s": 1.562,
+   "wall_s": 1.639,
+   "exit_code": 0,
+   "axioms": [
+    "'Low66.lowPair' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Low66.allCharacters' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 298856
+  },
+  "Full62": {
+   "sha": "14986dd247416cbf51505a02927ffc40bc67819a315e13aed2fe62503f926edb",
+   "cpu_s": 67.891,
+   "wall_s": 69.016,
+   "exit_code": 0,
+   "axioms": [
+    "'Full62.full_iff_degree_eight' depends on axioms: [propext, Quot.sound]",
+    "'Full62.disjointCharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.neighborBudget' depends on axioms: [propext, Quot.sound]",
+    "'Full62.one' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "peak_kib": 1570072
+  },
+  "Physical66": {
+   "sha": "420a20d8325f748ed242a2762d668dd00b9365f8003335e4aae6e244f4b054ad",
+   "cpu_s": 2.047,
+   "wall_s": 2.106,
+   "exit_code": 0,
+   "axioms": [
+    "'Physical66.physical' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Physical66.profileA' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Physical66.fullAffineSpan' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 410992
+  },
+  "Normalize66": {
+   "sha": "0576b8ca052ddcb5b8fcbd16c93d742bcceff413452b4d0311e534c41f0c524b",
+   "cpu_s": 1.047,
+   "wall_s": 1.062,
+   "exit_code": 0,
+   "axioms": [
+    "'Normalize66.edge' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Normalize66.squares' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Normalize66.counts' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Normalize66.arbitraryHeavy' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 293192
+  },
+  "Relabel67": {
+   "sha": "bbd1c2b3752d0636863f66004de4d1849ae00541ac84876e36776cea26cb4b12",
+   "cpu_s": 1.25,
+   "wall_s": 1.265,
+   "exit_code": 0,
+   "axioms": [
+    "'Relabel67.squares' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Relabel67.lights' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Relabel67.addressEdge' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Relabel67.addressesPerm' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Relabel67.holes' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 332252
+  },
+  "QuarterCuts69": {
+   "sha": "ee239bc68f3661e6e81cc69195c7fb885b1b26e512bd23b02349d89a3abdd1fb",
+   "cpu_s": 2.047,
+   "wall_s": 1.985,
+   "exit_code": 0,
+   "axioms": [
+    "'QuarterCuts69.marginalEq' depends on axioms: [propext, Quot.sound]",
+    "'QuarterCuts69.total' depends on axioms: [propext, Quot.sound]",
+    "'QuarterCuts69.twoTwelves' depends on axioms: [propext, Quot.sound]",
+    "'QuarterCuts69.uniqueTwelve' depends on axioms: [propext, Quot.sound]"
+   ],
+   "peak_kib": 380824
+  },
+  "Lift69": {
+   "sha": "3ca2b0f659e4432c0db22ce1cc19a3376ee8273885de7d2a3db4afd07dd32f83",
+   "cpu_s": 7.188,
+   "wall_s": 7.217,
+   "exit_code": 0,
+   "axioms": [
+    "'Lift69.free' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.holes' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.horizontal' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.twoTwelves' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Lift69.uniqueTwelve' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 297788
+  },
+  "Boundary69": {
+   "sha": "d398418ee78f2017826c3290a83a2fb9c2b5c59028573b2166df1e49a848fd58",
+   "cpu_s": 0.844,
+   "wall_s": 0.849,
+   "exit_code": 0,
+   "axioms": [
+    "'Boundary69.fourOrFive' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 276620
+  },
+  "Overlap69": {
+   "sha": "e1aa9273d35d3d4ce79696e90e3865d5304d8481acf6baaac43bdce8c303c7fa",
+   "cpu_s": 2.922,
+   "wall_s": 2.856,
+   "exit_code": 0,
+   "axioms": [
+    "'Overlap69.bound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 430916
+  },
+  "Marked69": {
+   "sha": "f6f7e0e4703b8c1231d488265a620319a90ea27dfaecad31027be11a6e823079",
+   "cpu_s": 1.25,
+   "wall_s": 1.314,
+   "exit_code": 0,
+   "axioms": [
+    "'Marked69.scanned' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Marked69.catalogueBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Marked69.sharp' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 273020
+  },
+  "Interface69": {
+   "sha": "31a6d44b6b2c07819b2fabaaeccb4ab7c465fc123aba33e0642a8d5b0e99c765",
+   "cpu_s": 13.719,
+   "wall_s": 13.842,
+   "exit_code": 0,
+   "axioms": [
+    "'Interface69.chartWeak' depends on axioms: [propext, Quot.sound]",
+    "'Interface69.chartVertical' depends on axioms: [propext, Quot.sound]",
+    "'Interface69.fromCover' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Interface69.clean' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Interface69.count' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Interface69.localBound' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 293768
+  },
+  "ShoreLower69": {
+   "sha": "6e9ecea49e1371f94589e327375ebc562477dd828a81a7f18bbe60e482ab5a6c",
+   "cpu_s": 1.203,
+   "wall_s": 1.232,
+   "exit_code": 0,
+   "axioms": [
+    "'ShoreLower69.shoreSum' depends on axioms: [propext, Quot.sound]",
+    "'ShoreLower69.floor' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 282884
+  },
+  "Paper69": {
+   "sha": "6d44488258cd3c002696f8b1a55c3454af44cffbbb7c08a0cba876a9d765dc09",
+   "cpu_s": 0.734,
+   "wall_s": 0.75,
+   "exit_code": 0,
+   "axioms": [
+    "'Paper69.twoTwelvesViaWeak' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Paper69.twoTwelves' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 266996
+  },
+  "Paper70": {
+   "sha": "100a36ba2e7018f19e4a0004f40b5ac0239c7fece4120a4b06931b6692a59f58",
+   "cpu_s": 1.891,
+   "wall_s": 1.932,
+   "exit_code": 0,
+   "axioms": [
+    "'Paper70.exactNear' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Paper70.atMostOne' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   "peak_kib": 641684
+  },
+  "Sharp70": {
+   "sha": "fec1d39f23f94c7a447c62f9d841ee660c527aa32f9dfe2e9883a84343a9190f",
+   "cpu_s": 0.781,
+   "wall_s": 0.883,
+   "exit_code": 0,
+   "axioms": [
+    "'Sharp70.unbalanced246' depends on axioms: [propext]"
+   ],
+   "peak_kib": 271240
+  }
+ },
+ "cpu_s": 458.671
+}

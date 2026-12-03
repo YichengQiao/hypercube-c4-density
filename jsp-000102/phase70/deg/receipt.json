@@ -1,0 +1,56 @@
+{
+  "checked": {
+    "summary": [
+      "131 263 111 468",
+      "132 263 110 1626",
+      "132 263 111 192",
+      "132 264 110 24",
+      "132 264 111 4",
+      "join 263 263 131 44928 384 384 368 368",
+      "join 263 263 132 184628 153692 93938 10468 0",
+      "join 263 264 132 3832 3208 1962 99 0",
+      "join 264 263 131 936 8 8 8 8",
+      "join 264 263 132 3832 3208 1962 99 0",
+      "join 264 264 132 80 67 41 1 0",
+      "17 21 21 21 21 count 62272",
+      "19 19 21 21 21 count 97903",
+      "19 20 20 21 21 count 392"
+    ],
+    "rest": {
+      "remain  40 41 42 42 43": 376
+    },
+    "second": {
+      "forbidden": {
+        "55": 216,
+        "0": 30,
+        "56": 236
+      },
+      "stages": [
+        80,
+        67,
+        41,
+        1
+      ]
+    },
+    "quota_rows": 355,
+    "sha256": {
+      "phase70/deg/make.py": "7d15e362762bfc6eeadd64e223f70b61b374fa80dee0d8ad4af839c6b525cf86",
+      "phase70/deg/extend.cpp": "8e69a52241e9f32101f3d2625559c7eace616fd90fed264c27422079e522a83d",
+      "phase70/deg/independent.py": "1c39de85330d7aa07f08b3ecf6f08a36959b611d216ba01bef81eced3c4d6cfc",
+      "phase70/deg/Opposite70.lean": "f6d61ab93bff09188bb89f7f984055c0fe07a14bdc640b61fe638319c50bffa4",
+      "phase70/deg/patterns.txt": "5352ed129716b3da9a4bd68a29d64b04797791c81fb1d81312f80347a52405ef",
+      "phase70/deg/replay.py": "5ac785ddafe7362903833fe9243f9ca5d660b4b20730344485bb38cef400f5ac",
+      "phase69/three246/scan.py": "038227de96d6d49ba3050b8af918557a11d57543d84ce1d8c2ddedb6d8ec6ca1",
+      "phase69/three246/align.py": "a53319dcb5f8bdbfb58fc00153c48e2bbe3e8f1a38bc721dd909f58729bf6e0e",
+      "phase69/three246/far.py": "bc059d4c608d775e7eb398455e1f00d159d772cc46442151ebcab2ea01b339d6",
+      "phase64/census/atlas131.json.gz": "257e068f0ad3c4f454a86d9a95d2b65473ece7c37d769e5a784a53ba3ed4d3f3",
+      "phase64/census/atlas132.json.gz": "3ec1060687e9bd307aa57e90a2643e0d8273c3da1b1a38e0f83514532d17be2c",
+      "phase69/middle/rows-39.json.gz": "0f3a98e3142137865a88f8772746384e74267cfba0656ddea2c1ae1ccb4f4301",
+      "phase69/middle/quota-39.json.gz": "f6dcbf9d74d16c3610ad963d068ed67d691938b80082ae307f52f794a2a36831"
+    }
+  },
+  "cpu_s": 7.476,
+  "wall_s": 9.872,
+  "child_kib": 281576,
+  "full": true
+}
