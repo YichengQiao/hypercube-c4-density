@@ -1,0 +1,66 @@
+"""Apply the computer-assisted defect floor to the whole A profile."""
+import sys,itertools,json,resource,time
+from pathlib import Path
+D=Path(__file__).resolve().parent
+sys.path.insert(0,str(D.parent/'phase80'))
+from whole import model,build,runner,Solver,low,control
+from decision77 import ge
+def count(n,profile):
+    N,cs,e,cols,f,p=build(n,profile)
+    c=model.Counter(N)
+    odd=[c.gate(tuple(row),False)for row in f]
+    # c.add supports signed input bits. Negative parity means an even square.
+    W=c.add([-v for v in odd])
+    return c.top,cs+c.clauses,W,e,f
+def check():
+    e,cols,f=model.cube(3)
+    ok=set()
+    for mask in range(1<<12):
+        k=lambda l:sum(mask>>(j-1)&1 for j in l)
+        if any(k(u)==4 for u in f):continue
+        ok.add((tuple(k(col)for col in cols),sum(k(u)%2==0 for u in f)))
+    for p in itertools.product(range(5),repeat=3):
+        N,cs,W,_,_=count(3,p)
+        with Solver(name='g4',bootstrap_with=cs) as s:
+            for d in range(7):
+                assert s.solve(assumptions=[v for v, in model.pins([W],[d])])==((p,d)in ok)
+    return len(ok)
+def main():
+    ctl=check()
+    N,cs,W,e,f=count(8,model.PROFILE)
+    record='--record'in sys.argv
+    rows=[]
+    for name,l,u in [('all',55,None),('55',55,55),('57',57,57),('rest',59,None)]:
+        c=model.Counter(N)
+        ge(c,W,l)
+        if u is not None:ge(c,[-v for v in W],(1<<len(W))-1-u)
+        a=cs+c.clauses;b=model.dimacs(N,a)
+        entry=dict(name=name,variables=N,clauses=len(a),bytes=len(b),sha256=runner.sha(b))
+        if '--emit'in sys.argv:(Path(sys.argv[sys.argv.index('--emit')+1])/(name+'.cnf')).write_bytes(b)
+        row=dict(model=entry)
+        if record:
+            start=time.process_time()
+            with Solver(name='cadical195',bootstrap_with=a,with_proof=True)as s:
+                s.conf_budget(120000)
+                z=s.solve_limited()
+                row.update(result={True:'SAT',None:'UNKNOWN',False:'UNSAT_UNVERIFIED'}[z],
+                           cpu_s=time.process_time()-start,stats=s.accum_stats())
+                if z is True:
+                    S=set(s.get_model())
+                    A=[xy for i,xy in enumerate(e,1)if i in S]
+                    (D/'683.edges').write_text(''.join('%d %d\n'%t for t in A))
+                    assert len(A)==683 and all(not set(q)<=S for q in f)
+                if z is False:(D/(name+'.drat')).write_text('\n'.join(s.get_proof())+'\n')
+            print(name,row['result'],flush=True)
+        rows.append(row)
+        if row.get('result')=='SAT':break
+    dest=D/'decision.json'
+    if record:dest.write_text(json.dumps(dict(Q3=ctl,runs=rows,cpu_s=time.process_time(),
+                        peak_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss),indent=1)+'\n')
+    else:
+        r=json.loads(dest.read_bytes())
+        assert r['Q3']==ctl and [v['model']for v in rows]==[v['model']for v in r['runs']]
+        print(ctl,'feasible cube-of-dimension-3 pairs, all CNF hashes checked')
+if __name__=='__main__':
+    if not __debug__:raise ValueError
+    main()

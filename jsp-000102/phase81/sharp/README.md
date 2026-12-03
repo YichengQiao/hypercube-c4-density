@@ -1,0 +1,9 @@
+# Sharpness of the column bound for general graphs
+
+This square-free graph has **449 edges**. It shows that the additive constant two in [Column81.optimal](../Column81.lean) is best possible for arbitrary graphs. It supplies no lower bound of interest for the 683-edge problem.
+
+An edge in axis $a$ is numbered $8x+a$, where $x$ is its endpoint with bit $a$ clear. Begin with an edge when the parity of bits strictly below $a$ is odd. Toggle the stars at vertices 0, 132 and 136. This gives a fully odd graph $H$ of 454 edges. Delete the set $W=\{0,1,7,1026,1027\}$ to obtain $G$.
+
+There are 23 even squares, three involving axis 7. Give the latter weight two and every other even square weight one. Every fully odd repair must change at least one edge on each even square. The sum of the incident weights at a single edge is at most five for horizontal edges and six for vertical edges. Thus, if a repair changes $d$ edges including $z$ vertical ones, $26\le5d+z\le6d$. This forces $d\ge5$ and $z\ge1$ when $d=5$. The given repair realizes both minima. In fact the Python control shows that only edge 7 has load six and the only other edges of load at least five are the remaining four members of $W$. Hence these form the unique nearest repair on the physical edge set.
+
+Run `python3 -B control.py` for an independent check of all 1,024 edges and 1,792 squares. To check [Sharp81.lean](Sharp81.lean), run `lean -j1 Sharp81.lean` with the compiled Column81 and its imports on LEAN_PATH. The source also works when appended to a copy of the phase's standalone Lean file after removing the import line. A module check took 2.02 CPU seconds with Lean 4.19.0 and prebuilt imports. The generic `Sharp81.pack` uses the usual three axioms. The preferred-repair conclusion `Sharp81.sharp` also depends on `Lean.ofReduceBool` for the explicit graph checks. Uniqueness is an additional consequence of the independent Python check and is not claimed by that theorem.

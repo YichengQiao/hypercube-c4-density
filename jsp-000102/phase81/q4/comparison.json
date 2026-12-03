@@ -1,0 +1,22 @@
+{
+ "legacy": {
+  "sha": "307504a366c4bd7d4fe98208d81390575388a0b106fde169dda6b03c04765589",
+  "cost": {
+   "cpu_s": 137.78,
+   "wall_s": 137.8,
+   "peak_kib": 129304
+  }
+ },
+ "cpu_sha": "053e2796282d4cc990e5eaba5ff82113074775adf9d16ba5c8d97851595c4c6f",
+ "cpu": {
+  "matcher_wall_s": 125.61147950199666,
+  "prefilter": [
+   2999831,
+   2230631
+  ],
+  "cpu_s": 127.424782,
+  "wall_s": 127.04501205100678,
+  "peak_kib": 29648,
+  "matcher": "simd"
+ }
+}

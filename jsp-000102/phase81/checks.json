@@ -1,0 +1,160 @@
+[
+ {
+  "group": "test",
+  "command": [
+   "phase66/native.py"
+  ],
+  "script_sha256": "e3b4f5139a03f66afbe271f3ac569dcc8e8d1cec4dc56aadb858ebc16996217e",
+  "exit_code": 0,
+  "wall_s": 9.992,
+  "cpu_s": 9.041,
+  "cumulative_peak_child_kib": 109100,
+  "stdout": "phase53 ledger 2.2697\noriginal 682 0.0287\nnegative controls 0.0947\nA model and all Q3 cases 0.1259\nall character masks and control 0.091\n448 physical prices 4.8984\nindependent 448 including all eight exceptional axes 1.4763",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase75/witness75.py"
+  ],
+  "script_sha256": "047ee36be9086731ffda99680b411f7542253e754b003baa962e6362961178ca",
+  "exit_code": 0,
+  "wall_s": 0.076,
+  "cpu_s": 0.028,
+  "cumulative_peak_child_kib": 109100,
+  "stdout": "682 original edges, gauge word 0xb03b3e56c1a95e45e61a5454abc4c4ad99b6a15ea1c0b69b2be3a9ca4a565eb6",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/whole.py"
+  ],
+  "script_sha256": "1abc843650b8b05fbfd0d914b34e7280d2d7393c703431d807c96a514e4dd955",
+  "exit_code": 0,
+  "wall_s": 1.162,
+  "cpu_s": 0.302,
+  "cumulative_peak_child_kib": 109100,
+  "stdout": "{'variables': 15670, 'clauses': 55506, 'bytes': 1149884, 'sha256': '9861172a65d628c669606beb7f47d29e437f2c18b01a47c94d17a17a1cd74b1e', 'parent': 'ecbeb0211d8b04ef770885dd832bc74c6c45c8b23a975bba771c2c88403ce9f4', 'Q3_free_profiles': 91, 'control_moves': 7}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase81/decision81.py"
+  ],
+  "script_sha256": "556e9f4cab3a6c95d557f8c2cb51d270416f0519caf754448c65f6f6b37d45dc",
+  "exit_code": 0,
+  "wall_s": 1.69,
+  "cpu_s": 0.489,
+  "cumulative_peak_child_kib": 109100,
+  "stdout": "172 feasible cube-of-dimension-3 pairs, all CNF hashes checked",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase81/eleven/replay.py"
+  ],
+  "script_sha256": "e84e418e87c286d75e82ebd7aa766d5d699ab656ae00cf0bfd98bf73e921f5a5",
+  "exit_code": 0,
+  "wall_s": 9.956,
+  "cpu_s": 8.083,
+  "cumulative_peak_child_kib": 125224,
+  "stdout": "eleven [5618, 890150, 834823, 5608, 2735354] 0",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase81/axis/replay.py"
+  ],
+  "script_sha256": "9daa6a8ec82a84b92100b9082a6709443868c3e01ce0fb7e1276a7be26a8c5d3",
+  "exit_code": 0,
+  "wall_s": 105.036,
+  "cpu_s": 100.21,
+  "cumulative_peak_child_kib": 171128,
+  "stdout": "0 4 11 357 62228 409800 0\n0 5 10 2777 449206 3326887 0\n0 6 9 10141 1618092 9322437 0\n0 7 8 11031 1884037 11906863 0\n1 4 10 406 68802 264744 0\n1 5 9 3077 516487 2253907 0\n1 6 8 4278 709630 2107406 0\n1 7 7 2599 451012 1343571 0\n2 4 9 0 0 0 0\n2 5 8 3620 596023 3565526 0\n2 6 7 6665 1145735 4702708 0\n2 7 6 0 0 0 0\nCPU_s 100.205 wall_s 104.804 peak_child_KiB 171128",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase81/five/replay.py",
+   "--geometry"
+  ],
+  "script_sha256": "d160d80135b2aac1194350aae8d17aa72079a0a6bf5c4632ef49f3e7af09ba26",
+  "exit_code": 0,
+  "wall_s": 48.841,
+  "cpu_s": 40.99,
+  "cumulative_peak_child_kib": 176920,
+  "stdout": "CPU_s 40.986 wall_s 48.639 peak_child_KiB 176920",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase81/peel/check.py"
+  ],
+  "script_sha256": "93ae86408d00543b6b392df43ec82811b8c0d9a28fd453f4795ad1ee2380f0c3",
+  "exit_code": 0,
+  "wall_s": 0.573,
+  "cpu_s": 0.434,
+  "cumulative_peak_child_kib": 176920,
+  "stdout": "Checked physical words, all transfer witnesses, terminal block input hashes. [65841, 8809841, 1963, 1, 0]\nAudit CPU seconds 0.399839652",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase81/seven/audit.py"
+  ],
+  "script_sha256": "2697d25279e19452b3a9bd6e1f508c5a0baebe0d16008cef29953632853bb2b5",
+  "exit_code": 0,
+  "wall_s": 0.759,
+  "cpu_s": 0.656,
+  "cumulative_peak_child_kib": 176920,
+  "stdout": "[69265, 12558879, 36287, 16, 0] 0.626925265",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase81/seven/spins.py"
+  ],
+  "script_sha256": "da90365e08f0a4fe0708ed36a37e0301da315b7bc06fededfc0f439026b04c84",
+  "exit_code": 0,
+  "wall_s": 3.022,
+  "cpu_s": 1.745,
+  "cumulative_peak_child_kib": 176920,
+  "stdout": "16 VERIFIED 1.6930128489999998",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase81/seven/spins.py",
+   "--flat"
+  ],
+  "script_sha256": "da90365e08f0a4fe0708ed36a37e0301da315b7bc06fededfc0f439026b04c84",
+  "exit_code": 0,
+  "wall_s": 1.829,
+  "cpu_s": 0.713,
+  "cumulative_peak_child_kib": 176920,
+  "stdout": "2 VERIFIED 0.6705659469999999",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase81/q4/replay.py"
+  ],
+  "script_sha256": "0908f1b73628c4fd0ee7f69a5c28f6b42f450f31dfa5af68ed84a85b6f74c936",
+  "exit_code": 0,
+  "wall_s": 0.987,
+  "cpu_s": 0.161,
+  "cumulative_peak_child_kib": 176920,
+  "stdout": "{\"closed\": [38, 39, 41, 42, 43, 43], \"counts\": [8594, 2238146778, 44594673, 68767301, 6056483, 1126683459584, 21305236, 27802800128, 2968139, 13864917, 5513645, 359454, 0], \"pending\": [[38, 40, 40, 40, 44, 44], [38, 40, 40, 41, 43, 44], [38, 40, 40, 42, 42, 44], [38, 40, 40, 42, 43, 43], [38, 40, 41, 41, 42, 44], [38, 40, 41, 41, 43, 43], [38, 40, 41, 42, 42, 43], [38, 40, 42, 42, 42, 42], [38, 41, 41, 41, 42, 43], [38, 41, 41, 42, 42, 42]]}\nRecorded sweep resources {'cpu_s': 1399.267, 'stage_wall_s': 1398.769, 'matcher_wall_s': 133.275, 'peak_kib': 129380}",
+  "stderr": ""
+ }
+]

@@ -1,0 +1,866 @@
+{
+  "ws": {
+    "words": 46,
+    "roles": 9772,
+    "nodes": 82385,
+    "deep": [],
+    "sha256": {
+      "ws": "ebca636c602b55677c061d7a7794c617df4b5911bf2d0ff85f1757dc5b791c38",
+      "ms": "22a2759a9550c7da6063b052df8be2ac10289d71641a723e9a8acfe2d691c30f",
+      "os": "a70b6dccee2362b184f5cbc7fd534ee7ab4052a00afc0040114621d86b5893f9"
+    }
+  },
+  "wt": {
+    "words": 8641,
+    "roles": 1566835,
+    "nodes": 9000460,
+    "deep": [],
+    "sha256": {
+      "wt": "be35c9675e692e454de117e110e5915712b81b106784aa5225591ed18d01becc",
+      "mt": "d1704c30da96cd61c4163a85ad4ed0d26210c0bbcc89118be48b29a1e0544bb3",
+      "ot": "33e067554c925c224790d42933aba71436cf6aab4ab788ed89ae01ac7d49da16"
+    }
+  },
+  "best2": {
+    "words": 141874,
+    "roles": 25380227,
+    "nodes": 126513534,
+    "deep": [
+      {
+        "row": 584,
+        "masks": [
+          10520,
+          10532
+        ],
+        "nodes": 23244,
+        "retained": []
+      },
+      {
+        "row": 587,
+        "masks": [
+          18580
+        ],
+        "nodes": 3934,
+        "retained": []
+      },
+      {
+        "row": 599,
+        "masks": [
+          6403
+        ],
+        "nodes": 346,
+        "retained": []
+      },
+      {
+        "row": 603,
+        "masks": [
+          10640,
+          10648
+        ],
+        "nodes": 1391,
+        "retained": []
+      },
+      {
+        "row": 604,
+        "masks": [
+          1636,
+          10505,
+          10625,
+          10632,
+          17992,
+          24841
+        ],
+        "nodes": 7122,
+        "retained": []
+      },
+      {
+        "row": 606,
+        "masks": [
+          10568
+        ],
+        "nodes": 1525,
+        "retained": []
+      },
+      {
+        "row": 5643,
+        "masks": [
+          19492
+        ],
+        "nodes": 830,
+        "retained": []
+      },
+      {
+        "row": 9878,
+        "masks": [
+          5441
+        ],
+        "nodes": 701,
+        "retained": []
+      },
+      {
+        "row": 9879,
+        "masks": [
+          3649,
+          5441
+        ],
+        "nodes": 292,
+        "retained": []
+      },
+      {
+        "row": 10003,
+        "masks": [
+          6440
+        ],
+        "nodes": 108,
+        "retained": []
+      },
+      {
+        "row": 10008,
+        "masks": [
+          3240,
+          4904
+        ],
+        "nodes": 784,
+        "retained": []
+      },
+      {
+        "row": 10211,
+        "masks": [
+          10626
+        ],
+        "nodes": 2286,
+        "retained": []
+      },
+      {
+        "row": 10214,
+        "masks": [
+          10625,
+          10626
+        ],
+        "nodes": 2046,
+        "retained": []
+      },
+      {
+        "row": 10577,
+        "masks": [
+          2217,
+          6536,
+          6560,
+          9320
+        ],
+        "nodes": 1276,
+        "retained": []
+      },
+      {
+        "row": 10578,
+        "masks": [
+          6312,
+          9320,
+          9731,
+          9794
+        ],
+        "nodes": 2866,
+        "retained": []
+      },
+      {
+        "row": 10824,
+        "masks": [
+          10324
+        ],
+        "nodes": 1504,
+        "retained": []
+      },
+      {
+        "row": 13355,
+        "masks": [
+          12456,
+          18728
+        ],
+        "nodes": 1222,
+        "retained": []
+      },
+      {
+        "row": 17775,
+        "masks": [
+          2753
+        ],
+        "nodes": 883,
+        "retained": []
+      },
+      {
+        "row": 17776,
+        "masks": [
+          1857
+        ],
+        "nodes": 226,
+        "retained": []
+      },
+      {
+        "row": 17858,
+        "masks": [
+          920
+        ],
+        "nodes": 309,
+        "retained": []
+      },
+      {
+        "row": 17864,
+        "masks": [
+          12824
+        ],
+        "nodes": 1029,
+        "retained": []
+      },
+      {
+        "row": 18098,
+        "masks": [
+          2472
+        ],
+        "nodes": 290,
+        "retained": []
+      },
+      {
+        "row": 18368,
+        "masks": [
+          9368
+        ],
+        "nodes": 1012,
+        "retained": []
+      },
+      {
+        "row": 18603,
+        "masks": [
+          10786,
+          20770
+        ],
+        "nodes": 844,
+        "retained": []
+      },
+      {
+        "row": 20785,
+        "masks": [
+          6472
+        ],
+        "nodes": 253,
+        "retained": []
+      },
+      {
+        "row": 20791,
+        "masks": [
+          4993,
+          6529
+        ],
+        "nodes": 615,
+        "retained": []
+      },
+      {
+        "row": 20792,
+        "masks": [
+          6529
+        ],
+        "nodes": 861,
+        "retained": []
+      },
+      {
+        "row": 20794,
+        "masks": [
+          3713,
+          5505,
+          6529,
+          6785
+        ],
+        "nodes": 878,
+        "retained": []
+      },
+      {
+        "row": 20865,
+        "masks": [
+          6529
+        ],
+        "nodes": 1926,
+        "retained": []
+      },
+      {
+        "row": 20907,
+        "masks": [
+          1377
+        ],
+        "nodes": 221,
+        "retained": []
+      },
+      {
+        "row": 43533,
+        "masks": [
+          6466
+        ],
+        "nodes": 353,
+        "retained": []
+      },
+      {
+        "row": 49946,
+        "masks": [
+          17953
+        ],
+        "nodes": 517,
+        "retained": []
+      },
+      {
+        "row": 58540,
+        "masks": [
+          18502
+        ],
+        "nodes": 628,
+        "retained": []
+      },
+      {
+        "row": 58923,
+        "masks": [
+          17457
+        ],
+        "nodes": 122,
+        "retained": []
+      },
+      {
+        "row": 69263,
+        "masks": [
+          4739
+        ],
+        "nodes": 241,
+        "retained": []
+      },
+      {
+        "row": 69628,
+        "masks": [
+          1729
+        ],
+        "nodes": 263,
+        "retained": []
+      },
+      {
+        "row": 78029,
+        "masks": [
+          6721,
+          12865
+        ],
+        "nodes": 1183,
+        "retained": []
+      },
+      {
+        "row": 78033,
+        "masks": [
+          6465,
+          18753
+        ],
+        "nodes": 1595,
+        "retained": []
+      },
+      {
+        "row": 78058,
+        "masks": [
+          6721
+        ],
+        "nodes": 213,
+        "retained": []
+      },
+      {
+        "row": 78063,
+        "masks": [
+          3393,
+          6465
+        ],
+        "nodes": 1747,
+        "retained": []
+      },
+      {
+        "row": 78247,
+        "masks": [
+          10755
+        ],
+        "nodes": 1039,
+        "retained": []
+      },
+      {
+        "row": 78295,
+        "masks": [
+          6913
+        ],
+        "nodes": 288,
+        "retained": []
+      },
+      {
+        "row": 78364,
+        "masks": [
+          11009,
+          18049
+        ],
+        "nodes": 458,
+        "retained": []
+      },
+      {
+        "row": 78510,
+        "masks": [
+          6405,
+          6409
+        ],
+        "nodes": 1327,
+        "retained": []
+      },
+      {
+        "row": 78528,
+        "masks": [
+          4873
+        ],
+        "nodes": 487,
+        "retained": []
+      },
+      {
+        "row": 79978,
+        "masks": [
+          6465,
+          6721,
+          12865,
+          18753
+        ],
+        "nodes": 6150,
+        "retained": []
+      },
+      {
+        "row": 79980,
+        "masks": [
+          24617
+        ],
+        "nodes": 743,
+        "retained": []
+      },
+      {
+        "row": 79981,
+        "masks": [
+          6465,
+          12865,
+          18753
+        ],
+        "nodes": 8217,
+        "retained": []
+      },
+      {
+        "row": 79996,
+        "masks": [
+          19969
+        ],
+        "nodes": 222,
+        "retained": []
+      },
+      {
+        "row": 87966,
+        "masks": [
+          6465
+        ],
+        "nodes": 2032,
+        "retained": []
+      },
+      {
+        "row": 90070,
+        "masks": [
+          6529,
+          6785,
+          12929,
+          18817
+        ],
+        "nodes": 3794,
+        "retained": []
+      },
+      {
+        "row": 90081,
+        "masks": [
+          9745,
+          18697,
+          18705
+        ],
+        "nodes": 1891,
+        "retained": []
+      },
+      {
+        "row": 90193,
+        "masks": [
+          6529,
+          6785,
+          12929,
+          18817
+        ],
+        "nodes": 9506,
+        "retained": []
+      },
+      {
+        "row": 90194,
+        "masks": [
+          10881,
+          17793,
+          24657
+        ],
+        "nodes": 1529,
+        "retained": []
+      },
+      {
+        "row": 90233,
+        "masks": [
+          6661
+        ],
+        "nodes": 437,
+        "retained": []
+      },
+      {
+        "row": 90321,
+        "masks": [
+          8852
+        ],
+        "nodes": 181,
+        "retained": []
+      },
+      {
+        "row": 90338,
+        "masks": [
+          3176
+        ],
+        "nodes": 289,
+        "retained": []
+      },
+      {
+        "row": 104715,
+        "masks": [
+          12452,
+          12580
+        ],
+        "nodes": 934,
+        "retained": []
+      },
+      {
+        "row": 108636,
+        "masks": [
+          4897,
+          4904
+        ],
+        "nodes": 3458,
+        "retained": []
+      },
+      {
+        "row": 115012,
+        "masks": [
+          5316,
+          21569
+        ],
+        "nodes": 1303,
+        "retained": []
+      },
+      {
+        "row": 116054,
+        "masks": [
+          8996,
+          9764,
+          9793
+        ],
+        "nodes": 2144,
+        "retained": []
+      },
+      {
+        "row": 116069,
+        "masks": [
+          17601
+        ],
+        "nodes": 2448,
+        "retained": []
+      },
+      {
+        "row": 116083,
+        "masks": [
+          11267,
+          20995
+        ],
+        "nodes": 456,
+        "retained": []
+      },
+      {
+        "row": 116166,
+        "masks": [
+          6529,
+          9793,
+          9794,
+          9800
+        ],
+        "nodes": 8540,
+        "retained": []
+      },
+      {
+        "row": 116419,
+        "masks": [
+          12422,
+          13441,
+          13444,
+          18694,
+          19201,
+          19204
+        ],
+        "nodes": 5542,
+        "retained": []
+      },
+      {
+        "row": 118457,
+        "masks": [
+          6220,
+          9356
+        ],
+        "nodes": 4008,
+        "retained": []
+      },
+      {
+        "row": 118536,
+        "masks": [
+          11536,
+          21136
+        ],
+        "nodes": 994,
+        "retained": []
+      },
+      {
+        "row": 118544,
+        "masks": [
+          2416
+        ],
+        "nodes": 560,
+        "retained": []
+      },
+      {
+        "row": 118547,
+        "masks": [
+          10513,
+          24849
+        ],
+        "nodes": 1135,
+        "retained": []
+      },
+      {
+        "row": 122441,
+        "masks": [
+          6465,
+          6721,
+          12865,
+          18753
+        ],
+        "nodes": 3614,
+        "retained": []
+      },
+      {
+        "row": 122451,
+        "masks": [
+          8996,
+          9764,
+          9793
+        ],
+        "nodes": 3616,
+        "retained": []
+      },
+      {
+        "row": 122461,
+        "masks": [
+          9368,
+          9409,
+          12824
+        ],
+        "nodes": 3009,
+        "retained": []
+      },
+      {
+        "row": 122670,
+        "masks": [
+          12834,
+          18722
+        ],
+        "nodes": 638,
+        "retained": []
+      },
+      {
+        "row": 130132,
+        "masks": [
+          4801
+        ],
+        "nodes": 265,
+        "retained": []
+      },
+      {
+        "row": 130261,
+        "masks": [
+          12936
+        ],
+        "nodes": 2105,
+        "retained": []
+      },
+      {
+        "row": 130531,
+        "masks": [
+          2753
+        ],
+        "nodes": 721,
+        "retained": []
+      },
+      {
+        "row": 130586,
+        "masks": [
+          19720
+        ],
+        "nodes": 1955,
+        "retained": []
+      },
+      {
+        "row": 130736,
+        "masks": [
+          13458
+        ],
+        "nodes": 963,
+        "retained": []
+      },
+      {
+        "row": 131323,
+        "masks": [
+          6424
+        ],
+        "nodes": 838,
+        "retained": []
+      },
+      {
+        "row": 131345,
+        "masks": [
+          2217,
+          3240,
+          6403,
+          6530,
+          6560,
+          9320
+        ],
+        "nodes": 4513,
+        "retained": []
+      },
+      {
+        "row": 131356,
+        "masks": [
+          21010
+        ],
+        "nodes": 419,
+        "retained": []
+      },
+      {
+        "row": 131360,
+        "masks": [
+          3368,
+          4776
+        ],
+        "nodes": 1076,
+        "retained": []
+      },
+      {
+        "row": 131361,
+        "masks": [
+          12584,
+          13058,
+          18600,
+          19586
+        ],
+        "nodes": 2256,
+        "retained": []
+      },
+      {
+        "row": 131661,
+        "masks": [
+          12624,
+          18640
+        ],
+        "nodes": 1216,
+        "retained": []
+      },
+      {
+        "row": 131664,
+        "masks": [
+          12944,
+          19728
+        ],
+        "nodes": 4842,
+        "retained": []
+      },
+      {
+        "row": 131677,
+        "masks": [
+          10576
+        ],
+        "nodes": 2581,
+        "retained": []
+      },
+      {
+        "row": 132125,
+        "masks": [
+          472
+        ],
+        "nodes": 203,
+        "retained": []
+      },
+      {
+        "row": 132357,
+        "masks": [
+          5704
+        ],
+        "nodes": 313,
+        "retained": []
+      },
+      {
+        "row": 132358,
+        "masks": [
+          1825
+        ],
+        "nodes": 382,
+        "retained": []
+      },
+      {
+        "row": 132359,
+        "masks": [
+          4720
+        ],
+        "nodes": 228,
+        "retained": []
+      },
+      {
+        "row": 135655,
+        "masks": [
+          5506
+        ],
+        "nodes": 190,
+        "retained": []
+      },
+      {
+        "row": 135656,
+        "masks": [
+          5506
+        ],
+        "nodes": 188,
+        "retained": []
+      },
+      {
+        "row": 140871,
+        "masks": [
+          2658
+        ],
+        "nodes": 632,
+        "retained": []
+      },
+      {
+        "row": 141856,
+        "masks": [
+          10310
+        ],
+        "nodes": 1137,
+        "retained": []
+      }
+    ],
+    "sha256": {
+      "best2": "7dc36fbf7ad9f4a001f320fcc0b848b2619dcf45b9a76f3629d88ba31d896c2b",
+      "bestm": "42bc08ba660e529ac547ad70d13631844eeb45b2052718b452102665ac6b1ee4",
+      "besto": "60fc8a9cf9932148cb01bbae81604115451c64359e036a69a41050d999498cc7"
+    }
+  }
+}

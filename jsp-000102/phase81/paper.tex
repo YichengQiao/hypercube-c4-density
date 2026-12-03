@@ -1,0 +1,102 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=23mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={At least 55 even squares and a local restriction for profile A}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{4em}
+\linespread{1.03}
+\title{At least 55 even squares in a hypothetical\\ 683-edge example in $Q_8$ and a local exclusion\\ for direction profile $(88,85^7)$}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Combining new finite exclusions with earlier bounds, we raise the required number of even squares in a square-free 683-edge graph of the eight-cube from 53 to 55. Our reduction proceeds via a nearest labelling of odd parity on every square. We prove in Lean a sharp bound on its cost along any one prescribed axis. Separately, in profile $(88,85^7)$, a seven-face with 51 heavy and 246 ordinary edges cannot have ordinary counts 38 and 39 together, or two counts of 38. The last excluded spectrum is $(38,39,41,42,43,43)$. The large searches and prior finite results are external inputs to the formal implications. The existence of 683 edges remains undecided.
+\end{abstract}
+
+\section{Graphs and the two kinds of direction count}
+Vertices are the integers from 0 to 255 viewed as eight bits. Every edge flips one bit. In a four-cycle each bit flips an even number of times, and consecutive flips must differ even across the closing vertex. Thus two bits alternate. This gives exactly $\binom82 2^6=1792$ possible cycles among $8\cdot128=1024$ edges. A graph is \emph{free} if it contains none. Since deleting edges preserves freeness, size 683 suffices to test existence above 682.
+
+Write $e_i$ for the number of graph edges along direction $i$. If there are 683 edges and every $e_i$ is at least 85, subtracting 85 leaves a partition of three. Up to permutation the profiles are $(88,85^7),(87,86,85^6),(86^3,85^5)$. Superscripts denote multiplicity. See \id{Q8Directions.counterexample\_profile}.
+
+A \emph{defect} is a square containing an even number of graph edges. In a free graph this number is zero or two. Let $D$ be the number of defects and $v_i$ the number using axis $i$.
+
+\begin{theorem}[\id{Parity81.physical}]
+For any graph $G$,
+$\sum_i v_i=2D$ and $v_i\equiv D\equiv |G|\pmod2$ for every $i$.
+\end{theorem}
+For square occupancy $k$, the even indicator is $1+2\lfloor k/2\rfloor-k$. In the 448 squares using $i$, summed occupancy is $|G|+6e_i$. On all squares it is $7|G|$. Lean sums over physical corners and accounts for the repetitions.
+\newpage
+\section{A sharp directional bound for closest repairs}
+An \emph{odd} labelling has one or three edges in every square. One exists by labelling each edge by the parity of the lower-indexed bits of either endpoint. Choose an odd $H$ minimizing $\tau=|G\triangle H|$, and, among ties, minimizing the number $z$ of edits along a prescribed direction $i$.
+\begin{theorem}[\id{Column81.optimal}, \id{Shore81.strict}]
+For such a choice, $z\le\max(0,v_i-2)$. If $z>0$ and $k$ edits suffice to make either one of the two perpendicular faces odd, then $\tau<2k+v_i$.
+\end{theorem}
+Keep the vertical edges of $G$ and the corrected horizontal edges of the chosen face. On the other face copy the corrected labels, inverting a label just when the two vertical edges at its ends agree. This makes every crossing square odd. The inversion preserves parity on horizontal squares because the four inversions on a square sum to zero modulo two. Relative to $G$, the edits on the new face are the symmetric difference of the first edits and the projected defects. The cost is at most $2k+v_i$. Equality with $\tau$ is impossible for $z>0$ by the tie rule. See \id{Copy81.odd}, \id{Shore81.cost} and \id{Star81.choose}.
+
+The odd graph has even size by the parity theorem. Hence $\tau$ and $v_i$ have the same parity. Apply the strict inequality to both restrictions of $H$, with sizes $x,y$. Each of $2x+v_i$ and $2y+v_i$ is at least $\tau+2$. Add and use $x+y=\tau-z$. This minimization is separate for each prescribed axis.
+
+\begin{theorem}[\id{Sharp81.sharp}]
+The constant two cannot be increased even for free graphs. There is a free example with $v_7=3$, $\tau=5$ and minimum $z=1$ on axis seven.
+\end{theorem}
+A 449-edge example deletes five edges from an odd graph. Of its 23 defects count the three crossing axis seven twice. Each edit addresses at most five units of this weight except for one vertical edge which addresses six. The total weight is 26. Five edits are necessary and a five-edit solution must include a vertical edge. The finite data use compiled Lean evaluation.
+
+\paragraph{The vertical boundary.} Let $S$ be the sites of the $z$ edited vertical edges in the seven-cube, with boundary $R$. Let $A,B$ be the two horizontal edit sets projected to the seven-cube. Define $u=|(A\cup B)\setminus R|+|A\cap B\cap R|$. The crossing defects are $A\triangle B\triangle R$. Counting pointwise gives
+\[
+v_i+\tau-z=|R|+2u.
+\]
+By cube edge isoperimetry, $|R|\ge p_7(z)$ with $p_7(z)=7z-2\sum_{m<z}\mathrm{popcount}(m)$. See \id{Budget81.balance} and \id{Projected81.boundary}.
+\newpage
+\section{The threshold of 55}
+\begin{theorem}[\id{Budget81.short}, \id{Anchor81.anchors}]
+If an odd repair uses at most 15 edits and $v_i\le13$, then $z\le4$. For a closest repair preferred on $i$, if $z\le1$ then $2|A\cap B|\ge \tau-v_i-2z$.
+\end{theorem}
+The first assertion follows by checking $p_7(z)+z\le28$ for $0\le z\le15$. At every vertically edited site, each horizontal degree in the edit set is at most two. Indeed switching the entire vertex star preserves oddness and would shorten the repair or tie while removing a vertical edit (\id{Star81.endpoint}). At most $4z$ horizontal edits hit the boundary. Thus $\tau-z\le |A\cap B|+u+4z$. For $z\le1$, $|R|=7z$ and the asserted bound follows.
+
+\begin{theorem}[\id{Threshold81.fiftyFive}, conditional]
+Let $G$ be free of size 683. Assume the earlier floor $D\ge53$ and, when $D=53$, distance 15 to the nearest odd graph, the prior exclusions of minima $1,3,11,13$ and the coverage and rejection inputs at minima $5,7,9$. Then $D\ge55$.
+\end{theorem}
+For $D=53$ the least $v_i$ is odd and at most $\lfloor106/8\rfloor=13$. The physical reduction \id{Threshold81.reduce} chooses a preferred repair and proves the endpoint, shore, overlap and cut inequalities. For each remaining $v$, \id{Threshold81.close} requires a family of physical words. Every surviving board must be represented by some family member, and every member must have been rejected. A representative need only have the same square syndrome after transporting it back to the physical coordinates. Toggling that 15-edge word gives another closest odd graph. Excluding $D=53$ then gives 55 by parity.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+New native search & Words & Role masks & Remaining\\\midrule
+$v=5,\ z=0,1$ &141,874&25,380,227&0\\
+$v=5,7,\ z=2,3$ &8,687&1,576,607&0\\
+$v=7,\ z=0$ &485,576&82,094,723&0\\
+$v=7,\ z=1$ &69,265&12,558,879&0\\
+$v=9$, remaining $18+26$ split &44,951&7,501,252&0\\\bottomrule
+\end{tabular}
+\end{center}
+The rows use different quotient conventions. Their counts are not numbers of distinct defect classes across the table. At $v=5,7$ the boundary inequality eliminates $z=4$. At $v=9$ no geometry with $z\ge3$ survives.
+\newpage
+\section{Coverage and the native terminal checks}
+Let $t$ count the links internal to $S$. Then $|R|=7z-2t$ and $u=(15+v_i)/2-4z+t$. Enumerating $S$ up to isometry leaves little exterior overlap when $z\ge3$. For $z=2$ fix a horizontal word $B$ and both sites. One decomposition per isometry class of $B\triangle R$ suffices. A star switch on the chosen layer at every site in $S$ shows that the syndrome only depends on $B,S$ through $B\triangle R$. All placements of $A$ must follow the same isometry.
+
+\paragraph{Small shores.} The copying bound gives independent lower bounds on the distance of each facet. Small seven-dimensional searches then bound the smaller defect count below by 18 at $v=5$ and by 16 at $v=7$. The horizontal portions of a nearest global word need not minimize the facet distances. For a layer word of length $m$ and $a$ horizontal defects, grow supports up to cancellation $3m-a/2$. Cancellation sums the floor of half the edit count on each square. Deleting a minimum-loss edge at size $m$ loses at most $2/m$ times the cancellation. This supplies necessary thresholds for the reversed growth.
+
+For $z=0$, the number of shared slots is exactly $(15-v_i)/2$. At $z=1$ it is at least one less. Rooting two shared edges aligns both labelled layers. In the alternative enumeration one fixes a subset in the projected word and grows the extra edges. Earlier connectivity and positive-loss tests justify this last step. The programs specify which method runs in each case.
+
+\paragraph{Density.} Separate the edits into additions and deletions from the odd source. The latter number is between five and seven by the earlier empty-square transversal bound and the strict gain over an odd graph. A deletion needs two private full union squares. Otherwise one can undo it and discard one addition, producing 683 free edges at smaller distance. The remaining propagation uses odd source parity, target freeness, switches and degree identities. A search limit always retains an undecided role. All retained roles here closed at deeper limits. Separate Boolean formulas and checked DRAT proofs cover 18 difficult roles at $v=7$.
+
+\paragraph{Earlier inputs.} We reran density tests for all 1,491 words at minimum one, 49,420 at three and 5,618 at eleven. The geometry of these lists, the earlier minimum-thirteen theorem and the lower defect floor remain cited inputs. An auxiliary sweep excludes minimum cancellation loss three across all tied repairs at $D=53$ (\id{Transfer81.smaller}, conditional). The proof by directional minima does not need this auxiliary sweep.
+\newpage
+\section{An independent exclusion in profile $(88,85^7)$}
+\begin{theorem}[\id{Q481.separate}, conditional]
+In profile $(88,85^7)$ suppose a facet perpendicular to an ordinary axis has 51 edges in the heavy direction and 246 edges in the other six directions. Under the stated matching and catalogue hypotheses, if one ordinary count is 38 then each other ordinary count is at least 40.
+\end{theorem}
+Earlier exclusions leave just $(38,39,41,42,43,43)$ to test when 38 and 39 both occur. The opposite facet has 37 heavy and 264 ordinary edges. Its two ordinary sheets attain the six-cube maximum 132. Their counts are $(22,23,23,22,21,21)$ and $(25,23,21,21,21,21)$ in either order. The banks contain 2,048 and 6,144 placements.
+
+A set of cross edges is legal exactly when the occupied sites are independent in the intersection of corresponding layers. A matching therefore lower bounds the number of required omissions. Cutting on the two smallest ordinary counts gives four chambers. The near enumeration visits all 8,594 possible deficient roots in 16 disjoint shards. It exports 68,767,301 mandatory subsets, with multiplicity. Of 5,513,645 pairs satisfying the ordinary matching budget, 359,454 satisfy the far heavy budget. None meet the joint bound. A separate CPU scan repeated the first shard. The two scans share geometry and exact matching code.
+
+Ten multisets containing 38 remain for this facet. The full profile-A model with the new defect floor returned UNKNOWN, as did the three disjoint cases $D=55$, $D=57$ and $D\ge59$. We found no 683-edge witness and have no full refutation for profiles A, B or C.
+
+\section{Verification and sources}
+The \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-defect55-v1/jsp-000102/phase81}{source release} contains Lean 4.19.0 code, receipts, hashes and reproduction commands. The main standalone declarations use at most \id{propext}, \id{Classical.choice} and \id{Quot.sound}. The concrete sharp example and the conditional facet theorem additionally use \id{Lean.ofReduceBool}. The native enumerations have not been verified by the Lean kernel.
+
+\href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2} report the interval $682\le\mathrm{ex}(Q_8,C_4)\le683$. See also the
+\href{https://github.com/lisresearchgroup/math-rsi/tree/v6/plugins/hypercube-extremal/archive/q8-683}{Q8 archive, v6}. The upper bound remains external to Lean. The
+\href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{682-edge witness} and a negative example are checked in \id{Q8Certificate.atLeast682} and \id{Q8Certificate.plus08\_hasCycle}. Our earlier computations are identified in the source inventory.
+\end{document}

@@ -1,0 +1,2 @@
+Diagonals checked 485576 3.472838277
+Complete terminal index 98 3.505504598

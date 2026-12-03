@@ -1,0 +1,135 @@
+{
+  "checked": [
+    {
+      "index": 24887,
+      "role": 9089,
+      "variables": 9737,
+      "clauses": 23969,
+      "cnf": "e0c9741bc4bde99b07a3ba84cf821e53ccc0eac7740f0deda010c8c46cc94ce7",
+      "drat": "84b12921e83b92ab88586f4c0bd15e60fa515293b84d0b43b7d311e776890be3"
+    },
+    {
+      "index": 24887,
+      "role": 12929,
+      "variables": 9946,
+      "clauses": 24469,
+      "cnf": "3cc40d5159f6a5fc82cc4ad1519e3d0a29ec508e1b7dabb2b8a73b2207f98849",
+      "drat": "1c45131c47a949511fe618d9e710556f9634c6638def4c98d51d1f7b7ac008e6"
+    },
+    {
+      "index": 27663,
+      "role": 850,
+      "variables": 9587,
+      "clauses": 23607,
+      "cnf": "9755958ae9607034b40f6385bdb4ec120c425e9b9bec9b136214bdbb097ea971",
+      "drat": "5cd96cf5b8af35d9a0376a7def6408f9bc980db3e648f252a768be5fcd5352d5"
+    },
+    {
+      "index": 37431,
+      "role": 4312,
+      "variables": 11625,
+      "clauses": 28193,
+      "cnf": "2614dafe8adc52dd7fab1e13a9b937d185dea4bfae3b2e82d0a59627721d61e1",
+      "drat": "ee3e218283e59b872ad268d4f9fe568991e9ad741ac8689e9aa333b82b190cdf"
+    },
+    {
+      "index": 37516,
+      "role": 6296,
+      "variables": 11633,
+      "clauses": 28215,
+      "cnf": "16a2943d2e25b943bc98a5ee9556a74e9d7226b7b47f717c644355b97ac29525",
+      "drat": "5ebfa1418e09e06fe0c6ade71fdf3c90ae9f6c6fa35b69ce562b80990d6727fd"
+    },
+    {
+      "index": 37516,
+      "role": 10328,
+      "variables": 11819,
+      "clauses": 28675,
+      "cnf": "b0f856d54936f4634c7b9bd5cebc0bc829d083f948e5083b5b9a4b1ad34e4560",
+      "drat": "bb6a18c8847e60c7aee57e641753a76409416c5b8e5da37b89f2ecb96bd95e80"
+    },
+    {
+      "index": 44042,
+      "role": 10640,
+      "variables": 9927,
+      "clauses": 24413,
+      "cnf": "c6efd47dd2ad3c7038a796b5a20ebba94231e92030e7b45a0f61129d48e77cef",
+      "drat": "9bf4fc839b3cbbb6d32c0c0d2b042e0fc0b4a5bc07c5110b8917afd9c0e3f759"
+    },
+    {
+      "index": 44536,
+      "role": 929,
+      "variables": 9424,
+      "clauses": 23169,
+      "cnf": "7ecce52cd22250eb513facbf43d5731dd5f8f0fe5bf6a596c5c02cfdf373b7a7",
+      "drat": "7d6f671f1f253078423dd0cf1654b6cd243404d214d0f4b4a01058060c59c0f4"
+    },
+    {
+      "index": 44536,
+      "role": 1825,
+      "variables": 9551,
+      "clauses": 23499,
+      "cnf": "5b65d15cfd4597b8f6d2bda84b48b064eab45db3010cbaf132124ccf2e8e9d2b",
+      "drat": "fe1a6b275e6ed447d1e69fcf70b56f7adbeb4dca9da65d769fbd1e20032af94b"
+    },
+    {
+      "index": 50474,
+      "role": 3716,
+      "variables": 9927,
+      "clauses": 24417,
+      "cnf": "95e5df8eadbf31791c7c5306ec9590cb3ce6dc6ce71b69afecc2bc8d1e9c517a",
+      "drat": "4f1fea4d6130b85fddbbc0c126c2045dd4a412f4ddcfc7ab121e0f2e1b4859b3"
+    },
+    {
+      "index": 50492,
+      "role": 1698,
+      "variables": 9758,
+      "clauses": 23993,
+      "cnf": "830c3b925b54f41e0939642d896935cccb79a78663177bbbfdd74e9924c63b3c",
+      "drat": "52ab4c16f2bbb6fd527a6c57ac1357f16fe9e3d791a3a277d578f73f84a3ddd6"
+    },
+    {
+      "index": 50772,
+      "role": 13378,
+      "variables": 9758,
+      "clauses": 23993,
+      "cnf": "797dd0ea1bb4745c462d6917d5bed13246a5505d0cfb9f5e4cb5612d0dd66bf9",
+      "drat": "66f999b5545158f744570d41ac25df9cef1d53acf3e5a921316a64b863040d61"
+    },
+    {
+      "index": 50773,
+      "role": 7234,
+      "variables": 9770,
+      "clauses": 24029,
+      "cnf": "4bbfddd2bddd81d659e5889bceecf96eeefe5c236b225e2f31e44d88ff409032",
+      "drat": "be4d1ca4a5430fa72655e0e6933a1e18ef04cd78cdfbbefcbadcc083db98f6af"
+    },
+    {
+      "index": 50996,
+      "role": 12422,
+      "variables": 9551,
+      "clauses": 23499,
+      "cnf": "4b878bd56a68a74765ba47fc82900be7d882535cc0a969f1a6f9d8e21b417997",
+      "drat": "8469de6e9602d1e2069592df5933c8512c8919fd8ddb99b08b7972d812033a90"
+    },
+    {
+      "index": 50999,
+      "role": 13321,
+      "variables": 9761,
+      "clauses": 24005,
+      "cnf": "3f9df4e8b0759a8d2ec43888871fac131acb7bc39e2f2fcc0a92dad41c512493",
+      "drat": "1ae0fb01a334d9e224347b4811f7c42fea87e07280aeb6488976cdd45340c43f"
+    },
+    {
+      "index": 50999,
+      "role": 21513,
+      "variables": 9760,
+      "clauses": 24001,
+      "cnf": "cee9b185adf0c2e0643444fd8fc65405939ee0e0155b5655a0be87b32e89e0a5",
+      "drat": "61514e6ab3634f9d71e2654f0d4b1446e1c3a64f5b0d2f682c5ec0c674bd458e"
+    }
+  ],
+  "checker": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "cpu": 2.303732237,
+  "wall": 2.999399830994662
+}

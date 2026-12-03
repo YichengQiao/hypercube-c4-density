@@ -1,0 +1,23 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "9a01f0ea9e858f9f286febad0f5e5859d6e9584dc1202d855dff4b7a8e06c7a9",
+  "cpu_s": 175.906,
+  "wall_s": 170.837,
+  "exit_code": 0,
+  "axioms": [
+    "'Projected81.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Budget81.price' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Budget81.short' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Star81.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Parity81.physical' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Anchor81.anchors' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Copy81.odd' depends on axioms: [propext, Quot.sound]",
+    "'Shore81.strict' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Column81.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Threshold81.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Threshold81.fiftyFive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Transfer81.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'OneSeven81.budget' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "peak_kib": 2286512
+}

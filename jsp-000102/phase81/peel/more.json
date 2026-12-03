@@ -1,0 +1,24 @@
+{
+  "checked": {
+    "pilot": "39c034c8abeeda3fe74287d45142b17a3c01c92276cfb49bf91e8094ef252ac1",
+    "mark": "ecf6aed27f9976245b5303ca691ea92ff4355498d0eb4a3447783340d4dca949",
+    "marks": 287778,
+    "local": "662bc02f6449777acfa97ef28d4dbf0158fa1b11bc027a91df16217b51b0b3c5",
+    "post_local": 1176,
+    "field": "1e6b2352936d675a561b116f8e705d7874182adef70d434b747806d66b14c275",
+    "post_field": 1,
+    "tail": [
+      "1305 1 6 14 134 142 262 270 533 645 653 769 770 772 780 784 787 12440"
+    ],
+    "deep": "8844b4579f32fd441de3d771f8cc1e4d5c9ce461cd9f4ccb11da108667cae6ae",
+    "post_deep": 0
+  },
+  "cpu": {
+    "pilot": 0.5994361460000008,
+    "mark": 0.18114902399999977,
+    "local": 1.968419170999999,
+    "field": 0.5010152059999999,
+    "deep": 0.004779585000001418
+  },
+  "total_cpu": 8.107862642
+}

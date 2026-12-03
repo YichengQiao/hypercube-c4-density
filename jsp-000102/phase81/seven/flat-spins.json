@@ -1,0 +1,23 @@
+{
+  "checked": [
+    {
+      "index": 300266,
+      "role": 3716,
+      "variables": 9927,
+      "clauses": 24417,
+      "cnf": "95e5df8eadbf31791c7c5306ec9590cb3ce6dc6ce71b69afecc2bc8d1e9c517a",
+      "drat": "4f1fea4d6130b85fddbbc0c126c2045dd4a412f4ddcfc7ab121e0f2e1b4859b3"
+    },
+    {
+      "index": 434786,
+      "role": 9350,
+      "variables": 9645,
+      "clauses": 23657,
+      "cnf": "b77d11698f42d1abac188b8dda1dbb4f7032f3a42b8a6ce1040f9ce68f4d8817",
+      "drat": "82fbfddb18685b39a88c7170774370c9412b461309ec3e0df5781f0829545ee7"
+    }
+  ],
+  "checker": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "cpu": 1.048947106,
+  "wall": 2.0845470759668387
+}

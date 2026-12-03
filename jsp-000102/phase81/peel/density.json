@@ -1,0 +1,15 @@
+{
+  "checked": {
+    "pilot": "39c034c8abeeda3fe74287d45142b17a3c01c92276cfb49bf91e8094ef252ac1",
+    "mark": "1a9e121d267c9d713bc8bb534a821811301e0d31ff5bb4a78318494b8bf4fe55",
+    "marks": 12369,
+    "local": "3afb45a8abc39300b7d51ef9daf4672834eb6b74893538217c1ce45e5c9595b6",
+    "post_local": 52
+  },
+  "cpu": {
+    "pilot": 0.6158002979999999,
+    "mark": 0.009063716,
+    "local": 0.08230005300000087
+  },
+  "total_cpu": 4.705043754
+}

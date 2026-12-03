@@ -1,0 +1,14 @@
+{
+ "data": {
+  "w1": [
+   1491,
+   "5455c38c19b2a6a53bde31c35a34c2defbb2dee2c8006061eea35489f77b0fb1",
+   "classes.json.gz"
+  ],
+  "w3": [
+   49420,
+   "0c0dd3834fe76ac8d670fe88bca62addb78d1ff3d38d15cd367d700997dbe88f",
+   "master.txt.gz"
+  ]
+ }
+}
