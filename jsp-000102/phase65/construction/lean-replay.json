@@ -1,0 +1,13 @@
+{
+  "command": "lean Matching65.lean",
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "3556303f0a351e353e4a7cce0b08e9c7c9c47a987cb23158c80188dec1961e9a",
+  "axioms": [
+    "'Matching65.cross_le' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Matching65.source_count' depends on axioms: [propext]",
+    "'Matching65.coloring_unique' depends on axioms: [propext, Quot.sound]"
+  ],
+  "cpu": 1.78125,
+  "wall": 1.602,
+  "peak_kib": 417264
+}

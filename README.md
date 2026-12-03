@@ -3,7 +3,7 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
-**Finite eight-cube result.** The interval remains 682–683. In profile (88,85,85,85,85,85,85,85), a 302-edge light facet in the regular tournament branch forces the entire heavy crossing mask to be aperiodic. All 20 facet classes and 39 final Lean refutations are available. In any 683-edge graph, three full vertices and a degree-four vertex on one parity side force two directions to sum to at most 169. The two-period heavy-mask frontier across profile A has 3,043 open classes. [Paper, exact scopes, code and clean replay](jsp-000102/phase64/README.md) · [Earlier results](jsp-000102/phase63/README.md)
+**Finite eight-cube result.** In a square-free 683-edge graph, three full vertices on one parity side at distances 4,6,6 force a direction with at most 83 edges. A regular graph of profile (88,85,85,85,85,85,85,85) can have at most one light-normal 302-edge facet. Eight fixed-facet cases force their opposite heavy holes to span all six dimensions. The unrestricted extremal interval remains 682–683. [Paper, Lean proofs, native certificates and scopes](jsp-000102/phase65/README.md) · [Preceding research](jsp-000102/phase64/README.md)
 
 How much of a hypercube can survive after deleting enough edges to break every four-cycle? For the maximum number of surviving edges in dimension $n$, write $e_n=\operatorname{ex}(Q_n,C_4)$. The results here give
 

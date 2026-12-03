@@ -1,0 +1,200 @@
+[
+  {
+    "promoted": [],
+    "demoted": [],
+    "matching": 44,
+    "pair_component_sizes": [
+      6,
+      208
+    ],
+    "pair_odd_cycle": false,
+    "colorings_modulo_shore_swap": [
+      {
+        "lower": 299,
+        "upper": 299,
+        "original": true
+      }
+    ]
+  },
+  {
+    "promoted": [
+      50
+    ],
+    "demoted": [
+      55
+    ],
+    "matching": 44,
+    "pair_component_sizes": [
+      2,
+      6,
+      208
+    ],
+    "pair_odd_cycle": false,
+    "colorings_modulo_shore_swap": []
+  },
+  {
+    "promoted": [
+      226
+    ],
+    "demoted": [
+      235
+    ],
+    "matching": 44,
+    "pair_component_sizes": [
+      2,
+      6,
+      208
+    ],
+    "pair_odd_cycle": false,
+    "colorings_modulo_shore_swap": []
+  },
+  {
+    "promoted": [
+      50,
+      226
+    ],
+    "demoted": [
+      55,
+      235
+    ],
+    "matching": 44,
+    "pair_component_sizes": [
+      2,
+      2,
+      6,
+      208
+    ],
+    "pair_odd_cycle": false,
+    "colorings_modulo_shore_swap": []
+  },
+  {
+    "promoted": [
+      50,
+      179,
+      226
+    ],
+    "demoted": [
+      183,
+      243,
+      34
+    ],
+    "matching": 44,
+    "pair_component_sizes": [
+      2,
+      4,
+      6,
+      208
+    ],
+    "pair_odd_cycle": false,
+    "colorings_modulo_shore_swap": []
+  },
+  {
+    "promoted": [
+      50,
+      179,
+      226
+    ],
+    "demoted": [
+      183,
+      243,
+      43
+    ],
+    "matching": 44,
+    "pair_component_sizes": [
+      2,
+      4,
+      6,
+      208
+    ],
+    "pair_odd_cycle": false,
+    "colorings_modulo_shore_swap": []
+  },
+  {
+    "promoted": [
+      50,
+      179,
+      226
+    ],
+    "demoted": [
+      183,
+      255,
+      34
+    ],
+    "matching": 44,
+    "pair_component_sizes": [
+      2,
+      4,
+      6,
+      208
+    ],
+    "pair_odd_cycle": false,
+    "colorings_modulo_shore_swap": []
+  },
+  {
+    "promoted": [
+      50,
+      179,
+      226
+    ],
+    "demoted": [
+      183,
+      255,
+      43
+    ],
+    "matching": 44,
+    "pair_component_sizes": [
+      2,
+      4,
+      6,
+      208
+    ],
+    "pair_odd_cycle": false,
+    "colorings_modulo_shore_swap": []
+  },
+  {
+    "promoted": [
+      50,
+      179,
+      226,
+      299
+    ],
+    "demoted": [
+      183,
+      319,
+      243,
+      43
+    ],
+    "matching": 44,
+    "pair_component_sizes": [
+      6,
+      8,
+      208
+    ],
+    "pair_odd_cycle": false,
+    "colorings_modulo_shore_swap": []
+  },
+  {
+    "promoted": [
+      50,
+      179,
+      226,
+      271,
+      299
+    ],
+    "demoted": [
+      183,
+      285,
+      319,
+      243,
+      43
+    ],
+    "matching": 44,
+    "pair_component_sizes": [
+      6,
+      10,
+      208
+    ],
+    "pair_odd_cycle": false,
+    "colorings_modulo_shore_swap": []
+  }
+]

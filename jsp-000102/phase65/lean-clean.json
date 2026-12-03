@@ -1,0 +1,216 @@
+{
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "cpu_s": 185.266,
+ "modules": [
+  {
+   "module": "WitnessData",
+   "sha256": "623b243740c155e59a93a7487c43b8c07c4e143f728ca06956a0239551c26194",
+   "cpu_s": 1.266,
+   "wall_s": 1.302,
+   "axioms": []
+  },
+  {
+   "module": "Certificate",
+   "sha256": "692a036a1dede5bb2ea30f24913345fc2ee46a691d7f75a369e05453f3bb9a6e",
+   "cpu_s": 36.422,
+   "wall_s": 36.681,
+   "axioms": [
+    "'Q8Certificate.atLeast682' depends on axioms: [propext, Quot.sound]",
+    "'Q8Certificate.plus08_hasCycle' depends on axioms: [propext]"
+   ]
+  },
+  {
+   "module": "DirectionProfile",
+   "sha256": "3c005f23ab893c81e58b5888a9fd99282c8e9ce0cd6cdcd270929c8c55ee6a3f",
+   "cpu_s": 2.156,
+   "wall_s": 2.189,
+   "axioms": [
+    "'Q8Directions.axis_spec' depends on axioms: [propext, Quot.sound]",
+    "'Q8Directions.classify_counts' depends on axioms: [propext, Quot.sound]",
+    "'Q8Directions.counterexample_profile' depends on axioms: [propext, Quot.sound]",
+    "'Q8Directions.small_iff_no_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "CubeGeometry",
+   "sha256": "fdfaa2c25c46a665d75ad38665da2b653b24b139e42bca535ca4f1f33d003379",
+   "cpu_s": 0.672,
+   "wall_s": 0.722,
+   "axioms": []
+  },
+  {
+   "module": "Thinning",
+   "sha256": "dd2f5e23869e1912d0ae2b9a051253435e8d47d7d9a8a0146c58233e6a9182fe",
+   "cpu_s": 0.797,
+   "wall_s": 0.805,
+   "axioms": [
+    "'Q8Certificate.question683_iff_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Full62",
+   "sha256": "14986dd247416cbf51505a02927ffc40bc67819a315e13aed2fe62503f926edb",
+   "cpu_s": 51.172,
+   "wall_s": 51.572,
+   "axioms": [
+    "'Full62.full_iff_degree_eight' depends on axioms: [propext, Quot.sound]",
+    "'Full62.disjointCharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.neighborBudget' depends on axioms: [propext, Quot.sound]",
+    "'Full62.one' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Lift62",
+   "sha256": "a23582840d0e90fe03ced2394e429609e6c0c27b26642bf9dd5167af50bab0f1",
+   "cpu_s": 14.016,
+   "wall_s": 14.095,
+   "axioms": [
+    "'Lift62.chargeIdentity' depends on axioms: [propext, Quot.sound]",
+    "'Lift62.budget_of_six' depends on axioms: [propext, Quot.sound]",
+    "'Lift62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Parity63",
+   "sha256": "82504bc8b142e1c9b2ea9bed5efd3b241d6979b952e63d239c83de4c327f62e8",
+   "cpu_s": 19.594,
+   "wall_s": 19.753,
+   "axioms": [
+    "'Parity63.sixPrice' depends on axioms: [propext, Quot.sound]",
+    "'Parity63.graphPrice' depends on axioms: [propext, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Triple63",
+   "sha256": "633a6a7a0c7e661e2301f8e4711872f60dbd1db621b1442a4ffb0cfae906c992",
+   "cpu_s": 4.328,
+   "wall_s": 4.386,
+   "axioms": [
+    "'Triple63.oddFormula' depends on axioms: [propext, Quot.sound]",
+    "'Triple63.threeGeometry' depends on axioms: [propext, Quot.sound]",
+    "'Triple63.separated' depends on axioms: [propext, Quot.sound]",
+    "'Triple63.physicalThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Triple63.threeFullCount' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Matching64",
+   "sha256": "7a162c01e3c3813532541937bdee0d417b8ef2a92ab61e7f7b6668898ce7c7ed",
+   "cpu_s": 15.5,
+   "wall_s": 15.606,
+   "axioms": [
+    "'Matching64.markedFaces' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Matching64.evaluate' depends on axioms: [propext, Quot.sound]",
+    "'Matching64.rare' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Matching64.lost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Matching64.rareFive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Transfer63",
+   "sha256": "e5935aeb89aa37be76f2b0b1d78d2a20ddde1eb682f11733248bf8847c4aa4be",
+   "cpu_s": 1.281,
+   "wall_s": 1.233,
+   "axioms": [
+    "'Transfer63.orbitPrice' depends on axioms: [propext, Quot.sound]",
+    "'Transfer63.physicalSplit' depends on axioms: [propext, Quot.sound]",
+    "'Transfer63.requiredCell' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Dense64",
+   "sha256": "9ed5e6080d7bd0e7b6214f3f86d572365e5ae99dbe4e76714b038eafd3ba1930",
+   "cpu_s": 1.562,
+   "wall_s": 1.661,
+   "axioms": [
+    "'Dense64.leastLayerWindow' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Dense64.projectionBound' depends on axioms: [propext, Quot.sound]",
+    "'Dense64.equalityAt302' depends on axioms: [propext, Quot.sound]",
+    "'Dense64.noSwappedPeriod' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+    "'Dense64.physical20' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'Dense64.survivingTranslations' depends on axioms: [propext, Lean.ofReduceBool]"
+   ]
+  },
+  {
+   "module": "Multiple65",
+   "sha256": "82f3fcfce853adf14b2060552c235b627bfa78ea4b59d444637433a012f28b17",
+   "cpu_s": 2.359,
+   "wall_s": 2.537,
+   "axioms": [
+    "'Multiple65.upright' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Multiple65.tabulatedSlices' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Multiple65.excludesPair' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Charge65",
+   "sha256": "32bd407a02ecd3d4f36c0b458f84ef73f6946f8a593cdf92d30f3e864ee7c81b",
+   "cpu_s": 15.109,
+   "wall_s": 15.283,
+   "axioms": [
+    "'Charge65.rows' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'Charge65.debit' depends on axioms: [propext, Quot.sound]",
+    "'Charge65.noThree' depends on axioms: [propext, Quot.sound]"
+   ]
+  },
+  {
+   "module": "RootCharge65",
+   "sha256": "b05389358b0f2fd10bd47c895215dc705fe0437fab7c5d67ae88feb957304d7f",
+   "cpu_s": 2.031,
+   "wall_s": 2.124,
+   "axioms": [
+    "'RootCharge65.exactScore' depends on axioms: [propext, Lean.ofReduceBool]",
+    "'RootCharge65.physicalDebit' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+    "'RootCharge65.noThreeOnShore' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Half65",
+   "sha256": "7de816473fc8238a1ecf4b70006ce5f7f69c6ee1fe1d97103b73000212cc58ae",
+   "cpu_s": 1.797,
+   "wall_s": 1.89,
+   "axioms": [
+    "'Half65.signedIdentity' depends on axioms: [propext, Quot.sound]",
+    "'Half65.light448' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Half65.sixLight' depends on axioms: [propext, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Axis65",
+   "sha256": "a9adb36fa241c42147658c70f8eeb796ae97ccfdd92eee666e8470922af32b70",
+   "cpu_s": 7.422,
+   "wall_s": 7.558,
+   "axioms": [
+    "'Axis65.directional' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Axis65.totalDebit' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Axis65.computeRoots' depends on axioms: [propext, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Profile65",
+   "sha256": "c3dad54422c073272cf762e7c79cd3d98375af73eec5466a8745f2b5b26c505a",
+   "cpu_s": 2.094,
+   "wall_s": 2.098,
+   "axioms": [
+    "'Profile65.fourDifferent' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Profile65.small466' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Profile65.noC448' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Profile65.pinnedC446' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "Transport65",
+   "sha256": "54841e45c7b14b50b7c082454dc012d4fbcc12d22ebb06c6bc025fe0f8a60475",
+   "cpu_s": 5.688,
+   "wall_s": 5.716,
+   "axioms": [
+    "'Transport65.unordered466_le83' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Transport65.unordered466' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Transport65.actualHistogram' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Transport65.oddAxis' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Transport65.noHigh466' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "cpu_s": 8.2553,
+ "steps": [
+  {
+   "name": "positive",
+   "stdout": "{\n  \"accepted\": true,\n  \"errors\": [],\n  \"dimension\": 8,\n  \"ambient_vertices\": 256,\n  \"vertices_incident\": 256,\n  \"ambient_edges\": 1024,\n  \"distinct_unit_edges\": 682,\n  \"direction_counts_lsb_first\": [\n    82,\n    86,\n    82,\n    86,\n    88,\n    84,\n    86,\n    88\n  ],\n  \"degree_histogram\": {\n    \"4\": 2,\n    \"5\": 168,\n    \"6\": 86\n  },\n  \"coordinate_faces_checked\": 1792,\n  \"face_histogram_0_through_4\": [\n    0,\n    301,\n    0,\n    1491,\n    0\n  ],\n  \"four_cycles_via_common_neighbors\": 0,\n  \"first_four_cycle\": null,\n  \"sha256\": \"edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d\"\n}",
+   "cpu_s": 0.0301,
+   "wall_s": 0.0304,
+   "child_maxrss_kib": 23096
+  },
+  {
+   "name": "controls",
+   "stdout": "{\n  \"Q2\": {\n    \"graphs_checked\": 16,\n    \"maximum\": 3,\n    \"number_attaining_maximum\": 4\n  },\n  \"Q3\": {\n    \"graphs_checked\": 4096,\n    \"maximum\": 9,\n    \"number_attaining_maximum\": 8\n  },\n  \"malformed_input_rejections\": 8,\n  \"old_witness_plus_0_8\": {\n    \"accepted\": false,\n    \"errors\": [\n      \"found 5 four-cycles\"\n    ],\n    \"dimension\": 8,\n    \"ambient_vertices\": 256,\n    \"vertices_incident\": 256,\n    \"ambient_edges\": 1024,\n    \"distinct_unit_edges\": 683,\n    \"direction_counts_lsb_first\": [\n      82,\n      86,\n      82,\n      87,\n      88,\n      84,\n      86,\n      88\n    ],\n    \"degree_histogram\": {\n      \"4\": 2,\n      \"5\": 167,\n      \"6\": 86,\n      \"7\": 1\n    },\n    \"coordinate_faces_checked\": 1792,\n    \"face_histogram_0_through_4\": [\n      0,\n      299,\n      2,\n      1486,\n      5\n    ],\n    \"four_cycles_via_common_neighbors\": 5,\n    \"first_four_cycle\": [\n      0,\n      1,\n      9,\n      8\n    ]\n  }\n}",
+   "cpu_s": 0.0848,
+   "wall_s": 0.0851,
+   "child_maxrss_kib": 23096
+  },
+  {
+   "name": "phase53",
+   "stdout": "new 1638 remaining distance >=2 3521 recorded CPU 84.966",
+   "cpu_s": 2.2695,
+   "wall_s": 2.2701,
+   "child_maxrss_kib": 32552
+  },
+  {
+   "name": "charges",
+   "stdout": "[(0, [108, 108]), (1, [126, 126]), (2, [126, 126]), (3, [126, 126]), (4, [126, 126]), (5, [144, 144]), (6, [144, 144]), (7, [144, 144]), (8, [144, 144]), (9, [108, 108]), (10, [144, 144]), (11, [144, 144]), (12, [144, 144]), (13, [144, 144]), (14, [144, 144]), (15, [144, 144]), (16, [144, 144]), (17, [144, 144]), (18, [144, 144]), (19, [144, 144])]",
+   "cpu_s": 0.0645,
+   "wall_s": 0.0648,
+   "child_maxrss_kib": 32552
+  },
+  {
+   "name": "replay",
+   "stdout": "{'candidates': 57600, 'filters': Counter({'same_shared_size_and_heavy': 18580, 'also_legal_diagonal_size': 15428}), 'survivors': [], 'chart_heavy_16_to_22': [1, 4, 61, 108, 61, 4, 1], 'hole_bounds': [[0, 1, 112, 0, 1], [1, 1, 116, 1, 1], [2, 5, 120, 129, 3], [3, 10, 124, 532481, 1], [4, 47, 128, 37781505, 1], [5, 131, 128, 533569, 7], [6, 472, 130, 1582145, 7], [7, 1326, 132, 18359361, 2], [8, 3779, 132, 1468545, 26], [9, 9013, 132, 1468801, 120]]} {'cpu_seconds': 2.795, 'wall_seconds': 3.7989, 'max_rss_kib': 159668}",
+   "cpu_s": 2.82,
+   "wall_s": 3.8241,
+   "child_maxrss_kib": 159668
+  },
+  {
+   "name": "halfcheck",
+   "stdout": "{'controls': 12, 'facets': 192, 'histogram': [91, 34, 3], 'digest': '35e98970cae544a38cff34361d37bc5b0bc20970f2686ab6e99a5aa2d142c5a8', 'meaning': 'Controls are real edge sets of the specified degrees; the algebraic identity also holds with signed losses on graphs containing squares.'}",
+   "cpu_s": 0.042,
+   "wall_s": 0.0423,
+   "child_maxrss_kib": 159668
+  },
+  {
+   "name": "direction_price",
+   "stdout": "[(0, 199297, 196297, 156169), (1, 177719, 174303, 113227), (2, 177719, 174303, 114121), (3, 177719, 174303, 106430), (4, 177719, 174303, 108958), (5, 143365, 140189, 75133), (6, 143365, 140189, 75291), (7, 143365, 140189, 74067), (8, 143365, 140189, 75133), (9, 199297, 196297, 159207), (10, 143365, 140189, 75133), (11, 143365, 140189, 74067), (12, 143365, 140189, 65566), (13, 143365, 140189, 65566), (14, 143365, 140189, 65566), (15, 143365, 140189, 65566), (16, 143365, 140189, 65566), (17, 143365, 140189, 65566), (18, 143365, 140189, 65566), (19, 143365, 140189, 65372)] {'cpu_seconds': 2.849, 'wall_seconds': 3.706, 'max_rss_kib': 154732}",
+   "cpu_s": 2.9444,
+   "wall_s": 3.837,
+   "child_maxrss_kib": 159668
+  }
+ ]
+}

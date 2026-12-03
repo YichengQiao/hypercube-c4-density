@@ -1,0 +1,22 @@
+{
+ "phase56/formal/WitnessData.lean": "623b243740c155e59a93a7487c43b8c07c4e143f728ca06956a0239551c26194",
+ "phase56/formal/Certificate.lean": "692a036a1dede5bb2ea30f24913345fc2ee46a691d7f75a369e05453f3bb9a6e",
+ "phase56/formal/DirectionProfile.lean": "3c005f23ab893c81e58b5888a9fd99282c8e9ce0cd6cdcd270929c8c55ee6a3f",
+ "phase56/formal/CubeGeometry.lean": "fdfaa2c25c46a665d75ad38665da2b653b24b139e42bca535ca4f1f33d003379",
+ "phase56/formal/Thinning.lean": "dd2f5e23869e1912d0ae2b9a051253435e8d47d7d9a8a0146c58233e6a9182fe",
+ "phase62/global/Full62.lean": "14986dd247416cbf51505a02927ffc40bc67819a315e13aed2fe62503f926edb",
+ "phase62/global/Lift62.lean": "a23582840d0e90fe03ced2394e429609e6c0c27b26642bf9dd5167af50bab0f1",
+ "phase63/global/Parity63.lean": "82504bc8b142e1c9b2ea9bed5efd3b241d6979b952e63d239c83de4c327f62e8",
+ "phase63/global/Triple63.lean": "633a6a7a0c7e661e2301f8e4711872f60dbd1db621b1442a4ffb0cfae906c992",
+ "phase64/global/Matching64.lean": "7a162c01e3c3813532541937bdee0d417b8ef2a92ab61e7f7b6668898ce7c7ed",
+ "phase63/transfer/Transfer63.lean": "e5935aeb89aa37be76f2b0b1d78d2a20ddde1eb682f11733248bf8847c4aa4be",
+ "phase64/census/Dense64.lean": "9ed5e6080d7bd0e7b6214f3f86d572365e5ae99dbe4e76714b038eafd3ba1930",
+ "phase65/facets/Multiple65.lean": "82f3fcfce853adf14b2060552c235b627bfa78ea4b59d444637433a012f28b17",
+ "phase65/facets/Charge65.lean": "32bd407a02ecd3d4f36c0b458f84ef73f6946f8a593cdf92d30f3e864ee7c81b",
+ "phase65/facets/RootCharge65.lean": "b05389358b0f2fd10bd47c895215dc705fe0437fab7c5d67ae88feb957304d7f",
+ "phase65/facets/Half65.lean": "7de816473fc8238a1ecf4b70006ce5f7f69c6ee1fe1d97103b73000212cc58ae",
+ "phase65/global/Axis65.lean": "a9adb36fa241c42147658c70f8eeb796ae97ccfdd92eee666e8470922af32b70",
+ "phase65/global/Profile65.lean": "c3dad54422c073272cf762e7c79cd3d98375af73eec5466a8745f2b5b26c505a",
+ "phase65/global/Transport65.lean": "54841e45c7b14b50b7c082454dc012d4fbcc12d22ebb06c6bc025fe0f8a60475",
+ "phase64/census/facet-words.txt": "79d7c1505c7afa9ff2e1e6f3c3adb7669e12b3ad999ead65f06a39c58461a305"
+}

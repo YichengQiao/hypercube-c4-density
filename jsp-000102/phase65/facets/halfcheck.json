@@ -1,0 +1,11 @@
+{
+ "controls": 12,
+ "facets": 192,
+ "histogram": [
+  91,
+  34,
+  3
+ ],
+ "digest": "35e98970cae544a38cff34361d37bc5b0bc20970f2686ab6e99a5aa2d142c5a8",
+ "meaning": "Controls are real edge sets of the specified degrees; the algebraic identity also holds with signed losses on graphs containing squares."
+}

@@ -1,0 +1,76 @@
+\documentclass[10pt]{article}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,hyperref,amsthm}
+\hypersetup{hidelinks}
+\newtheorem{theorem}{Theorem}
+\newcommand{\lean}[1]{\texttt{\small #1}}
+\title{A direction of size at most 83 at distances \(4,6,6\),\\
+and restrictions on \((88,85,85,85,85,85,85,85)\) in the eight-cube}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study square-free subgraphs of the finite eight-cube with 683 edges. If the three degree-eight vertices on one parity side have pairwise distances \(4,6,6\), some coordinate direction has at most 83 edges. This excludes \((88,85^7)\), \((87,86,85^6)\) and \((86^3,85^5)\) for this geometry. The proof projects the slack in a known six-face inequality onto a single direction. For \((88,85^7)\) in the regular tournament case, at most one light-normal facet has 302 edges, and that facet excludes three full vertices on either parity side. We report further restrictions on the opposite facet and a rigidity calculation for a specified pair of 299-edge layers. The unrestricted extremal number remains 682 or 683.
+\end{abstract}
+
+\section{The finite question}
+A vertex is an eight-bit word, with adjacency at Hamming distance one. Each coordinate has even multiplicity in a closed walk. Four steps of a simple cycle must alternate between two different coordinates, since consecutive flips of the same bit repeat a vertex. Thus the \(\binom82 2^6=1792\) coordinate squares are all the four-cycles on the 1024 edges. Deletion preserves square-freeness, so testing exactly 683 edges suffices.
+
+Write \(e_i\) for the number of selected edges in direction \(i\). If every \(e_i\ge85\), the eight numbers \(e_i-85\) sum to three, with descending positive parts \(3\), \(2,1\) or \(1,1,1\). This gives the distributions A, B and C in the abstract (\lean{Q8Directions.counterexample\_profile}). A coordinate permutation maps edges and squares bijectively to edges and squares. In the standalone formula for A this justifies fixing the unique direction of size 88, with all seven labelled light columns free. Minamoto's lower witness passes direct face enumeration and independent common-neighbour counting. Appending \((0,8)\) gives a 683-edge negative control. The upper bound of 683 is the published computer-assisted result of Zhou et al.~\cite{zhou}.
+
+\section{The slack on a single axis}
+On one parity side of a coordinate six-face \(F\) write \(S_F=\sum_x\binom{d_F(x)}3\), let \(c_F\) count locally full vertices and \(k_F\) count globally full vertices. The published inequality \(4S_F+2c_F\le632+5\ell_F\) uses the number \(\ell_F\) of vertices of local degree at most two. Formal statements using this inequality take it as an explicit physical hypothesis.
+
+\begin{theorem}
+If the full vertices on one parity side of a square-free 683-edge eight-cube are three vertices at pairwise distances \(4,6,6\), some \(e_i\le83\).
+\end{theorem}
+\begin{proof}
+The physical degree classification gives 91 vertices of degree five, 34 of degree six and the three full vertices (\lean{Transport65.actualHistogram}). Thus \(\ell_F=0\). Put
+\[
+ r_F=(316+2c_F-2S_F-3k_F-3(k_F\bmod2))/6.
+\]
+The degree contributions give \(S_F\equiv32+c_F\pmod3\), so the numerator is divisible by six. When \(c_F\) is odd, the congruence improves \(2S_F+c_F\le316\) to \(2S_F+c_F\le313\). Using \(k_F\le c_F\) gives \(r_F\ge0\) in both parity cases.
+
+Let \(O\) count the faces with \(k_F\) odd and \(R=\sum_Fr_F\). Each incident triple belongs to ten six-faces, each full vertex to 28, and each degree-six vertex is locally full once. Thus \(\sum S_F=17580\), \(\sum c_F=118\), \(\sum k_F=84\), and \(2R=72-O\). Classify each coordinate by the unique root with a differing bit, with a fourth class for a constant column. Two distinct nonconstant types give three odd quadrants; every other pair gives one. The three nonconstant types have sizes \(2,2,4\), hence \(O=68\) and \(R=2\).
+
+Fix \(i\). Let \(a_i\) count coordinates of a different nonconstant type, \(m_i\) count degree-six vertices missing \(i\), and \(L_i\) sum \(r_F\) over the 28 faces fixing \(i\). The sums of \(S_F,c_F,k_F,k_F\bmod2\) on those faces are respectively \(4(1577-6e_i+4m_i),\,21+m_i,\,21,\,7+2a_i\). For the first sum, remove axis \(i\) from every star. Each remaining triple survives four choices of the second omitted direction. Substituting gives
+\[
+ L_i=8e_i-635-5m_i-a_i,\qquad 0\le L_i\le2,\qquad \sum_iL_i=4.
+\]
+Therefore \(e_i\equiv2(a_i+L_i)\pmod5\). If every \(e_i\ge84\), the three choices of \(L_i\) give \(e_i+3L_i\ge87\) for \(a_i=6\), and \(e_i+3L_i\ge88\) for \(a_i=4\). Four axes fall in each class. The left side sums to \(683+12=695\) and its lower bound is 700. The Lean theorem \lean{Transport65.unordered466\_le83} accepts any parity side and an unordered list of the actual full vertices.
+\end{proof}
+
+\section{Incident 302-edge facets in A}
+In the regular alternative, each heavy-edge address lies in at most six dense six-faces fixing two light coordinates. The previous incidence theorem then gives one dense quadrant of size at least 129 for every pair of light axes. The four sizes sum to 513, with upper bounds 132 on the dense cell and 128 on each other cell, so every cell has at least 125 edges. Each light-normal seven-facet has at most 302 edges, with opposite sizes summing to 598. At 302, all five boundary bounds of 132 and nine bounds of 128 are tight. Two independent native enumerations give 20 such facet classes, each with 38 heavy edges. Lean checks their individual representatives. We use census coverage as a separately replayable finite input.
+
+\begin{theorem}
+In regular A at most one light-normal seven-facet contains 302 edges.
+\end{theorem}
+\begin{proof}
+In a six-cube with \(t\) heavy edges, project the two horizontal five-cubes onto 80 slots. A slot occupied in both layers touches a missing heavy edge, or its vertical square is full. Each missing position meets five slots. The six-face size \(w\) therefore satisfies \(w+4t\le240\) (\lean{Multiple65.upright}).
+
+Two 302-edge facets cannot be opposite. Let \(s\) be the number of heavy edges in their shared six-face. The opposite diagonal cell contains \(t=88-38-38+s=s+12\) heavy edges. Its size is at least 125, giving \(s\le16\). Among 240 labelled slices of the 20 representatives all have \(s\ge16\), and equality occurs once. Both parallel faces in that chart have size 128. Applying this observation independently to each marked facet yields three cells of size 128, leaving 129 edges in the diagonal cell with \(t=28\). This contradicts the six-cube bound. The table and contradiction are \lean{Multiple65.tabulatedSlices} and \lean{Multiple65.excludesPair}. Each facet has its own isometry fixing the heavy direction. Only the shared physical counts need agree.
+\end{proof}
+
+\begin{theorem}
+A regular A graph with a 302-edge light-normal facet has at most two full vertices on either parity side.
+\end{theorem}
+\begin{proof}
+The earlier bound gives at most three overall. All 20 representatives have maximum internal degree at most six, and hence contain no globally full vertex. For each shore the sum of \(316+4\ell_F+2c_F-2S_F\) over the fourteen signed six-faces in the marked facet is 108, 126 or 144. The global inequality has budget 1278, charges 354 per full vertex and charges \(3O\) for the odd-root faces. Exact summation permits charging the actual facet slack as well. Three full roots imply \(O\ge52\), but \(3\cdot354+3\cdot52+108=1326>1278\). The normalized physical implication is \lean{RootCharge65.noThreeOnShore}, using the finite census to reach the normalization. The slack identity is \lean{Charge65.debit}.
+\end{proof}
+
+\section{Additional finite calculations and their scope}
+In the ordinary three-root histogram, choose one seven-facet. On the given shore let \(n_4,n_5,m,k\) count vertices of internal degrees \(4,5,6,7\). Write \(f\) for its edge count, \(u\) for the sum of root parities on its fourteen six-faces and \(L\) for their total loss. The sum of the triple counts is \(4(4n_4+10n_5+20m+35k)\), and the sum of the locally full counts is \(m+7k\). Eliminating \(n_4,n_5\) gives \(16f+10m+2L+37k+u=4888\). In geometry \(4,4,8\) and distribution A, all axes have \(a_i=4\). The seven light-axis losses are one modulo five, and their sum including the heavy loss is 12. At least six light axes therefore have loss one. Each splits the graph into \(296+302\) or \(299+299\) edges, with only the second pair available in the regular case by the preceding theorem. The arithmetic after incidence counting is \lean{Half65.signedIdentity}, \lean{Half65.light448} and \lean{Half65.sixLight}.
+
+For each of the 20 regular 302-edge facets, the opposite layer has 296 edges and 14 missing heavy positions in a six-bit address space. Only three of the 63 nonzero linear functionals can be constant on those positions. In charts 12 to 19 the positions must affinely span all six dimensions. The coset enumeration covers 162,324 labelled surviving boards in these eight charts, reduced to 27,054 orbits. Propagation and finite branching close all cases. Independent C verification closes all 76 terminal formulas. Two additional LRAT replays in Lean check the entire signed formulas for chart 17. Geometric coverage is verified by native programs. The full extension formulas leave the opposite layer and 128 connectors free subject to the geometric and directional constraints. The 20 bounded root calls returned \textsc{unknown}.
+
+A separate calculation takes two specified 299-edge layers and their 448 horizontal slots. The original multiplicities zero, one and two have frequencies \(42,214,192\). Keep each single slot single on either layer. Allow each empty slot to become single and each double slot to become single. If both layers remain square-free with combined spectrum \((88,85^6)\), the pair is the original one up to swapping layers. Integer certificates and physical enumeration give ten candidate multiplicity tables. The exact two-colour checks leave the two original orderings. A 44-edge matching in the common graph bounds the number of connectors by \(128-44=84\), attained by the source. Lean checks the colour-table terminal and matching bound in \lean{Matching65.coloring\_unique} and \lean{Matching65.cross\_le}. The covering computation is native.
+
+The full A decision and the existence of a 683-edge square-free graph remain open. The public upper bound is cited; an end-to-end Lean derivation of that bound remains outstanding. The artifact records which implications are checked in the standard kernel, which use native reduction, and which depend on independently replayable finite enumerations.
+\begin{thebibliography}{2}
+\bibitem{zhou} Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li,
+\emph{The extremal number \(\mathrm{ex}(Q_7,C_4)\) and further bounds for \(C_4\)-free hypercube subgraphs}, arXiv:2611.27284v2 (2026). \url{https://arxiv.org/abs/2611.27284v2}.
+\bibitem{min} Minamoto, explicit 682-edge certificate for \(Q_8\), commit \texttt{918025df85b5}. \url{https://github.com/minamominamoto/c4free-hypercube}.
+\end{thebibliography}
+\end{document}

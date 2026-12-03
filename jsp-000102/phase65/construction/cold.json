@@ -1,0 +1,46 @@
+{
+  "checked": {
+    "files": {
+      "phase65/construction/replay.py": "dd817d64842cd4ca50dff4ad6147c7903f60144c64a32b9a42342f73e4b57b5d",
+      "phase65/construction/board.py": "3a8047a5fa2ea1ca5e3bb8d8d819afed8a5ee5e3462259abda20b9ef5928fe72",
+      "phase65/construction/block.cpp": "59df44c571ffa33261958bc9fab3b92fd28f7cebbc82ee43e0f9ea5e570a92f0",
+      "phase65/construction/branch_price.py": "ce24998bc131b105aba4d667723135b1c1f3d01f6b829caefc1df61940ec1e82",
+      "phase65/construction/prices.py": "7deaec44b32d519772b7392f95335e75875424d91860df87c08a3cf42c01cc19",
+      "phase65/construction/colors.py": "3ff1b521e21265921aeed328b54f0f794e423474a56be26ee4998bf74c3f3174",
+      "phase65/construction/local.py": "f6c6b7cb83bc0565c03563ec1562a9a9778a1144481529d78312438a5d8db213",
+      "phase65/construction/source.edges": "971ef59ed01404e435c44c0b47cf110f7ba0742dbcac94f9538b1c20615fa0b9",
+      "phase65/construction/one-square.edges": "00ba0454a85c3db7ecf4a76d76468ac9d2e4eb73c4fac189740272ff8cd4b6b4",
+      "phase65/construction/physical.json": "2e604bf9f38b3c8917c1e622b4f5d30139ff5b425f555145fb68f6f920bd8741",
+      "phase65/construction/census.txt": "8d3f33a753890b4ed9c39b45c636ef0eb4fb87194ab06ba3d50ae91da336629e",
+      "phase65/construction/occupancy.txt": "54a19d8e9228818e8732e4e9e7118330129a8d169cd28c813d11e644954af243",
+      "phase65/construction/colorings.json": "d06cef615cb7d5a488b2bbce9818aeb705ca4e9128bf4d196d19b0278825f6c7",
+      "phase65/construction/prices.json": "d7ab1b8c7055a350111dc5cffbb885b39d85545df47e87a8a94ed74d234adf06",
+      "phase65/construction/branch-price.json": "ac47eeffa92015bb370b9caf6cfef754c580586192f0caa4eedbe76867847216",
+      "phase65/construction/branch-old-6.json": "7ba31a9b6234094fed591dabb5ccc651f9c8f48d84ff36fd6b6c302b0dfccfaf",
+      "phase65/construction/lean_data.py": "b4c9f9dbf4fba22bb41830b5ac7453762b98faec321d029f49cc3df9269e7604",
+      "phase65/construction/lean_colors.py": "19cb973450eb17757566b186f7cc227d76166e69ea9d5d404006dc3a6c244c9e",
+      "phase65/construction/Matching65.lean": "3556303f0a351e353e4a7cce0b08e9c7c9c47a987cb23158c80188dec1961e9a",
+      "phase64/layers/physical.py": "042f1e34ae979d6b39ef91ec3fa5a16ef825554029652fa15ca347499553894e",
+      "phase64/layers/matching.hpp": "dd35a38d5e7ad6c7e3b37573648f26f20c4b93cefc3d671bdd7e2b36563336c1"
+    },
+    "commands": [
+      {
+        "file": "replay.py",
+        "stdout": "Complete rigidity: seven heavy axes; 974,982 promotion sets; ten occupancy maps; one unordered pair; matching 44 / 84 cross edges."
+      },
+      {
+        "file": "lean_data.py",
+        "stdout": ""
+      },
+      {
+        "file": "lean_colors.py",
+        "stdout": ""
+      }
+    ]
+  },
+  "cost": {
+    "cpu": 2.045,
+    "wall": 3.057,
+    "peak_kib": 113704
+  }
+}

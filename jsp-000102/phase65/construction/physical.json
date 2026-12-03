@@ -1,0 +1,100 @@
+{
+  "source": {
+    "edges": 682,
+    "directions": [
+      85,
+      88,
+      85,
+      85,
+      85,
+      85,
+      85,
+      84
+    ],
+    "squares": [
+      0,
+      295,
+      12,
+      1485,
+      0
+    ]
+  },
+  "shores": [
+    {
+      "edges": 299,
+      "directions": [
+        43,
+        45,
+        43,
+        41,
+        43,
+        41,
+        43
+      ],
+      "squares": [
+        0,
+        111,
+        0,
+        561,
+        0
+      ]
+    },
+    {
+      "edges": 299,
+      "directions": [
+        42,
+        43,
+        42,
+        44,
+        42,
+        44,
+        42
+      ],
+      "squares": [
+        0,
+        108,
+        6,
+        558,
+        0
+      ]
+    }
+  ],
+  "matched": 44,
+  "near": {
+    "edges": 683,
+    "directions": [
+      85,
+      88,
+      85,
+      85,
+      85,
+      85,
+      85,
+      85
+    ],
+    "squares": [
+      0,
+      295,
+      6,
+      1490,
+      1
+    ]
+  },
+  "extra_cross_vertices": [
+    39
+  ],
+  "critical_common_edges": [
+    [
+      37,
+      39
+    ]
+  ],
+  "blockers_per_empty": {
+    "1": 2,
+    "2": 14,
+    "3": 25,
+    "4": 1
+  },
+  "source_sha256": "971ef59ed01404e435c44c0b47cf110f7ba0742dbcac94f9538b1c20615fa0b9",
+  "near_sha256": "00ba0454a85c3db7ecf4a76d76468ac9d2e4eb73c4fac189740272ff8cd4b6b4"
+}

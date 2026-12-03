@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this research snapshot and its proof artifacts."
+title: "A direction of size at most 83 at distances 4,6,6 and restrictions on profile (88,85,85,85,85,85,85,85) in the eight-cube"
+authors:
+  - family-names: "qiao"
+    given-names: "yicheng"
+version: "q8-direction-83-v1"
+date-released: 2026-12-03
+repository-code: "https://github.com/YichengQiao/hypercube-c4-density"
+url: "https://github.com/YichengQiao/hypercube-c4-density/tree/q8-direction-83-v1/jsp-000102/phase65"

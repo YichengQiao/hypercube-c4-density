@@ -1,0 +1,44 @@
+{
+ "checked": {
+  "rows": [
+   [
+    261,
+    "0x881421442142480",
+    6,
+    "08015e94658bfa59c40170dcc9ac435376cd1a4ec11f125f242b362f5a455180",
+    57,
+    "39dd5b34388da231a63b63ccd3adc4e54fd76b9a664db3e7ae91bc8e7dddc654",
+    "685f31253fa5e174eb5f22f82e2d365b8f6643959a89bc5548f21a76dab2b41d",
+    "'Affine65.Root17Board261.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Affine65.Root17Board261.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ],
+   [
+    282,
+    "0x1804244224420281",
+    6,
+    "5e3b009b9420874f4dee82b9e567fa498b9eb6bb97e3d3cbbf27824cfeebf247",
+    62,
+    "9c31e7bacd215f74b9ec24b8302b75c7e77f08867b1f4d739f482e672688fae5",
+    "345d110097b7ec124b881abae1c1eeca8ab6240892e2b7574a4ae51d413f864c",
+    "'Affine65.Root17Board282.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Affine65.Root17Board282.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   ]
+  ],
+  "c_checker_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "lean_version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+ },
+ "cost": {
+  "cpu_s": 5.6114,
+  "peak_KiB": 598148,
+  "lean": [
+   {
+    "cpu_s": 1.65625,
+    "wall_s": 1.7369822000036947,
+    "peak_KiB": 598148
+   },
+   {
+    "cpu_s": 1.703125,
+    "wall_s": 1.75123460002942,
+    "peak_KiB": 596288
+   }
+  ]
+ }
+}
