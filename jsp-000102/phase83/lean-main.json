@@ -1,0 +1,22 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "fae72b997c83023066e3735c00f583b57369c4452da24cd10482e7e2b03ddd57",
+  "cpu_s": 186.766,
+  "wall_s": 182.751,
+  "exit_code": 0,
+  "axioms": [
+    "'Type83.distinguished' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Type83.uniquePair' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Type83.signs' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Type83.smallFlat' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Loss83.load' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Loss83.four' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Loss83.tied' depends on axioms: [propext, Quot.sound]",
+    "'Residual83.splitFive' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Residual83.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Arms83.pack' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Minima83.five' depends on axioms: [propext, Quot.sound]",
+    "'Alone83.isolated' depends on axioms: [propext, Quot.sound]"
+  ],
+  "peak_kib": 2510612
+}

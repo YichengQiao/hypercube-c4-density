@@ -1,0 +1,113 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={A forbidden facet spectrum in profile A and the remaining incidence counts at 55}}
+\newtheorem{theorem}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{3em}
+\linespread{1.04}
+\title{Excluding the facet spectrum $(38,40^3,44^2)$ in profile $(88,85^7)$ of $Q_8$ and narrowing the case of 55 even squares}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In a square-free eight-cube of profile $(88,85^7)$, consider a seven-dimensional facet with 51 edges of the largest direction and 246 in the other six. We rule out the six counts $(38,40,40,40,44,44)$. Independently, for any square-free 683-edge graph with exactly 55 even squares, the least number of such squares crossing one direction is either seven or nine. All edits in any shortest repair to an odd-square labelling must contribute to cancellation. We describe the reductions, finite checks, and the hypotheses of the Lean implications. The full profile and the value 682 versus 683 remain unresolved.
+\end{abstract}
+\section{Edges and incidence counts}
+A simple four-cycle changes each bit an even number of times. A change cannot repeat immediately, so two bits alternate. We test all 1,792 coordinate squares of the 1,024-edge graph. Deletion preserves freedom from full squares, so 683 edges suffice for an existence test. The public bounds are 682 and 683 [1]. If each of the eight edge counts $k_i$ is at least 85, subtracting 85 gives a partition of three. In decreasing order the possibilities are $(88,85^7)$, $(87,86,85^6)$ and $(86^3,85^5)$. Only the first profile, A, enters our facet exclusion.
+
+Write $D$ for the number of squares of even occupancy, $D_{ij}$ for the count on directions $i,j$ and $v_i=\sum_{j\ne i}D_{ij}$. The numbers $v_i$ and $k_i$ have different meanings. For 683 edges every $v_i$ is odd and $\sum v_i=2D$ [2].
+
+\begin{theorem}[\id{Type83.distinguished}, \id{Type83.uniquePair}]
+Suppose exactly one edge count, $k_h$, is even. Then $v_h\ge7$. In case of equality, each other direction forms exactly one even square with $h$.
+\end{theorem}
+\begin{proof}
+The 64 squares in a pair of directions partition the edges of those directions. Summing occupancies gives $D_{ij}\equiv k_i+k_j\pmod 2$. Each of seven odd entries at $h$ contributes at least one.
+\end{proof}
+
+This applies to the 88 column in A and the 86 column in B. To make every square odd, flip a set of edges $W$. The resulting columns have common parity. Thus the odd counts in $W$ occur on $\{h\}$ or its complement. If $v_i<7$ and $W$ has no edge along $i$, only $\{h\}$ is possible (\id{Type83.smallFlat}).
+
+\newpage
+\section{An excluded facet in profile A}
+\begin{theorem}[\id{Five83.noExtreme}, \id{Five83.sixSeven}, conditional]
+In profile A, fix a facet normal to an ordinary direction with 51 heavy edges and 246 ordinary edges, including a column of 38. Under the stated chamber, capacity and finite exclusion premises, its ordinary counts cannot be $(38,40,40,40,44,44)$. If all ordinary counts are even, cutting along the 38 column gives six and seven heavy-edge omissions.
+\end{theorem}
+
+The earlier spectrum bounds [2] allow three even lists, shown below. Splitting at 38 gives two six-dimensional prisms. They have 13 heavy omissions altogether and 208 ordinary edges. Each half has at most eight omissions by the bound of four per chamber from cutting again along a 40 column. Order the two prisms by omission count. The earlier prism capacities allow the following ordinary totals.
+\[
+\begin{array}{c|l}
+5+8&100+108,\ 101+107\\
+6+7&101+107,\ 102+106,\ 103+105,\ 104+104
+\end{array}
+\]
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+Six ordinary counts & $5+8$ & $6+7$\\
+\midrule
+$(38,40,40,40,44,44)$ & excluded & excluded\\
+$(38,40,40,42,42,44)$ & excluded & open\\
+$(38,40,42,42,42,42)$ & excluded & open\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For $6+7$ and $101+107$ the prism with 25 heavy edges is extremal at 132. Its ordinary counts are a permutation of $(21,21,21,21,23)$. The other prism has at most 22 in each ordinary column. Two sums of 44 are impossible. The remaining cases use earlier six-cube catalogues and new marked-prism enumerations. We normalize one prism and admit every compatible labelled image of its partner.
+
+Join sites must be independent in the intersection of the prism graphs. Maximum matching gives the exact independent set size by bipartiteness. Mandatory subsets from the near facet are tested against both ordered opposite sheets, each of size 132. Let $a,b$ be matching sizes between corresponding near and far sheets, $J$ the far intersection, and $T$ the near heavy sites exposed by both chosen matchings. The outer cut permits 43 omissions. Every far heavy join in $T$ requires an additional outer omission. Consequently
+\[
+ a+b\le43,\qquad 37\le 43-a-b+64-|T|-\nu(J-T).
+\]
+Of 1,869,223 pairs reaching the last test, none passed. The detailed domain proof and the independent counts of 78,771,648,512 relative placements are in \id{loose/}. The exclusion leaves nine spectra with a column of 38 under these facet conditions. It places no restriction on the value of $D$.
+
+\newpage
+\section{The residual problem at 55 even squares}
+\begin{theorem}[\id{Residual83.remaining}, conditional]
+Let $G$ be square-free with 683 edges and $D=55$. Under the radius and exclusion premises, $\min_i v_i$ is 7 or 9. There is a minimum repair of length 15 with at most three edits on a minimizing axis in the first case and at most four in the second.
+\end{theorem}
+The earlier computation [2] leaves distance 15 and minimum incidence in $\{5,7,9,11,13\}$. We give the three new exclusions below. In a nearest repair $W$ define the loss of an edit as the number of incident squares meeting $W$ in two or four edges. Deleting it reduces the cancellation $\sum_f\lfloor |f\cap W|/2\rfloor$ by this amount.
+
+\subsection*{Positive loss}
+All edits in every shortest repair must have positive loss, by a new finite exclusion. A zero-loss deletion from the odd source is impossible by the earlier private-square argument. Removing a zero-loss addition leaves a 14-edge word of cancellation 25. The word remains shortest for its syndrome, since any shorter replacement would shorten the original word. Grow these prefixes by reversing minimum-loss deletions. If the missing edit shares a square with another, enumerate it locally. Otherwise its incident squares contain no other edit.
+
+At an isolated addition, the other three positions on each incident square contain exactly one edge of the odd source. Thus the sum of the two source degrees is at most seven. Write $q(d)=(d-5)(d-6)/2$. The endpoints cost at least four units of $q$ in the source and at least one after insertion (\id{Alone83.isolated}). Reserving these charges leaves only two roles. All 1,723 possible placements fail. The nonisolated search eliminates 240,803 representatives.
+
+\begin{theorem}[\id{Loss83.four}, \id{Loss83.tied}, conditional]
+Assume positive loss for all shortest repairs. For $D=55$ and distance 15, at least four edits of any shortest repair have loss at most three. No edge on a cut whose switch ties the minimum can meet seven even squares.
+\end{theorem}
+\begin{proof}
+Each even square meets a repair. Each edit meets at most six even squares. If $m$ edits meet at least four, then $55\le3(15-m)+6m$, hence $m\ge4$. On any tied cut each edge belongs to one of the two shortest repairs. Its loss is positive there.
+\end{proof}
+
+\subsection*{Five crossings}
+Choose a shortest repair with fewest vertical edits $z$ along a minimizing axis. At $z>0$ the projected sites form one vertex, a link or a three-vertex path. The slot bound \id{Arms83.pack} and exhaustive placement give 109,428 terminal words. At $z=0$ the two shores share five edits. The cases are combined by \id{Residual83.splitFive}.
+
+\newpage
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+Five crossings & Terminal words & Deletion roles & Outstanding\\
+\midrule
+Positive vertical count &109,428&12,139,767&0\\
+Flat $5+10$ &1,009,079&99,048,646&0\\
+Flat $6+9$ &589,550&54,008,320&0\\
+Flat $7+8$ &319,475&30,789,171&0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Fix the larger shore for the first two flat cases. At $5+10$ take every five-subset. At $6+9$ a shorter small-shore word would copy to a $5+10$ repair. Otherwise add a sixth edge sharing a square with a common edge by positive loss. At $7+8$ tied switches on both layers can transfer a case to a smaller split. Both column parity classes are included. Transformed lists of actual even squares determine the final quotient. Any representative of length 15 with the same syndrome repairs the transported graph.
+
+\subsection*{Eleven and thirteen}
+At eleven the native computations on the two seven-faces exclude 476,453 classes when some minimizing cut has smaller horizontal defect count at least twelve. If every minimizing cut has split $10+34$, another 3,300 classes remain. All fail the density test, including one role requiring a deeper search.
+
+At thirteen, the odd counts sum to 110, forcing at least five axes with count thirteen (\id{Minima83.five}). Except for the split $6+36$, a geometric test gives 52 classes, all rejected. Thus each of five minimizing axes has a facet with a single-edge repair. Copy one such repair across its axis, adjusting for the thirteen crossing defects. This word must have length 15. On its intersection with another exceptional facet the two repairs agree, since their difference is a cut on a six-cube with at most two edges. The opposite half then agrees as well, unless the other repair is parallel to the copying axis. In that event the switched support on the opposite half contains a six-edge star, contradicting minimality. The five single edges are distinct since each is duplicated across its own copying axis. Removing them costs at most one unit of cancellation per edge. An exhaustive ten-edge extension check rules out the required remaining cancellation of at least 20. See \id{top/} for the full patch argument.
+
+\section{Trust boundary}
+Large enumerations, coverage of earlier catalogues and the public upper bound are external to Lean. The paper names the formal implications and their assumptions. The profile-A solver returned UNKNOWN in both residual $D=55$ cases at a requested 120,000 conflicts each. No 683-edge witness or complete refutation is supplied.
+
+\small
+\noindent [1] \href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2}.\\{}
+[2] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-components-v1/jsp-000102/phase82}{phase 82, paper and linked dependencies}.\\{}
+[3] \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{Original odd-square 682-edge certificate}, commit \id{918025d}.
+\end{document}

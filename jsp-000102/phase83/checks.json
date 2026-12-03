@@ -1,0 +1,108 @@
+[
+ {
+  "group": "test",
+  "command": [
+   "phase66/native.py"
+  ],
+  "script_sha256": "e3b4f5139a03f66afbe271f3ac569dcc8e8d1cec4dc56aadb858ebc16996217e",
+  "exit_code": 0,
+  "wall_s": 14.452,
+  "cpu_s": 13.635,
+  "cumulative_peak_child_kib": 109288,
+  "stdout": "phase53 ledger 3.3002\noriginal 682 0.0389\nnegative controls 0.1427\nA model and all Q3 cases 0.2105\nall character masks and control 0.143\n448 physical prices 7.4754\nindependent 448 including all eight exceptional axes 2.2354",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase75/witness75.py"
+  ],
+  "script_sha256": "047ee36be9086731ffda99680b411f7542253e754b003baa962e6362961178ca",
+  "exit_code": 0,
+  "wall_s": 0.086,
+  "cpu_s": 0.043,
+  "cumulative_peak_child_kib": 109288,
+  "stdout": "682 original edges, gauge word 0xb03b3e56c1a95e45e61a5454abc4c4ad99b6a15ea1c0b69b2be3a9ca4a565eb6",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase80/whole.py"
+  ],
+  "script_sha256": "1abc843650b8b05fbfd0d914b34e7280d2d7393c703431d807c96a514e4dd955",
+  "exit_code": 0,
+  "wall_s": 1.133,
+  "cpu_s": 0.414,
+  "cumulative_peak_child_kib": 109288,
+  "stdout": "{'variables': 15670, 'clauses': 55506, 'bytes': 1149884, 'sha256': '9861172a65d628c669606beb7f47d29e437f2c18b01a47c94d17a17a1cd74b1e', 'parent': 'ecbeb0211d8b04ef770885dd832bc74c6c45c8b23a975bba771c2c88403ce9f4', 'Q3_free_profiles': 91, 'control_moves': 7}",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase81/decision81.py"
+  ],
+  "script_sha256": "556e9f4cab3a6c95d557f8c2cb51d270416f0519caf754448c65f6f6b37d45dc",
+  "exit_code": 0,
+  "wall_s": 1.523,
+  "cpu_s": 0.788,
+  "cumulative_peak_child_kib": 109288,
+  "stdout": "172 feasible cube-of-dimension-3 pairs, all CNF hashes checked",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase83/decision83.py"
+  ],
+  "script_sha256": "bdbeb8dbff99c2fac5a087bec8b5e5e493cc74174633683bdb5da1d7a0b3f07b",
+  "exit_code": 0,
+  "wall_s": 2.411,
+  "cpu_s": 1.593,
+  "cumulative_peak_child_kib": 133568,
+  "stdout": "51 feasible cube-of-dimension-3 pairs, all CNF hashes checked",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase83/pair/replay.py",
+   "--summary"
+  ],
+  "script_sha256": "3104591cf8640fa546d6ba8d09f60e92200a59f8b4c8d026cc74f353be8714bb",
+  "exit_code": 0,
+  "wall_s": 0.283,
+  "cpu_s": 0.064,
+  "cumulative_peak_child_kib": 133568,
+  "stdout": "zero 240803 16262057 61748683\none 69457 6733008 22564458\nmany 250018 24056163 82632799",
+  "stderr": ""
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase83/loose/check.py",
+   "--sample"
+  ],
+  "script_sha256": "4ebb3892fc8e90d850edce3e4cca975750bad8c7960855b25af1afd412e3f407",
+  "exit_code": 0,
+  "wall_s": 44.409,
+  "cpu_s": 35.955,
+  "cumulative_peak_child_kib": 417040,
+  "stdout": "[[100, 0, 5775200640, 0, 0, 0, 0, 0, 0], [101, 0, 1958196224, 12, 12, 12, 0, 0, 0], [100, 2, 13650474240, 19471, 19471, 16452, 400699, 64762, 0], [101, 2, 13017365504, 17019, 17463, 14588, 1384859, 178503, 0], [100, 7, 6300218880, 8010, 8010, 6615, 1152321, 219451, 0], [101, 7, 7193994752, 75616, 81628, 51994, 2793897, 507929, 0], [102, 0, 2889720320, 285, 285, 223, 430, 128, 0], [103, 0, 11826123136, 7550, 8062, 5330, 2239352, 216188, 0], [104, 0, 16160354816, 45027, 54126, 31846, 3732016, 682262, 0]]\n[[103, '33221544c9d7a3ef5c7b429df41f6f9f25dd04ed711f6d012a5f4fe4e27ad5d8', [78282, 7426, 0]], [104, '17e0d26dc6dd3f78b7e22ec0f80524627e91c330e7052651e884682c9a30e88a', [15959, 3104, 0]]]",
+  "stderr": "In file included from <stdin>:2:\n../../phase73/odd58/emit.cpp: In function \u2018int previous(int, char**)\u2019:\n../../phase73/odd58/emit.cpp:127:1: warning: control reaches end of non-void function [-Wreturn-type]\n  127 | }\n      | ^"
+ },
+ {
+  "group": "test",
+  "command": [
+   "phase83/top/replay.py"
+  ],
+  "script_sha256": "512be4fcde905f9129c65f59be53d9b70a3663c3e59e47136fbfc8871da0fec9",
+  "exit_code": 0,
+  "wall_s": 96.584,
+  "cpu_s": 90.542,
+  "cumulative_peak_child_kib": 417040,
+  "stdout": "2 1 2\n3 2 4\n4 4 5\n5 6 40\n6 8 21\n7 10 36\n8 13 26\n9 16 57\n10 20 0\n\nneed 10 2\nneed 12 2\nneed 12 3\nneed 14 3\nneed 16 3\nneed 16 4\nneed 18 3\nneed 18 4\nneed 18 5\nneed 18 6\nneed 20 4\nneed 20 5\nneed 20 6\nneed 22 5\nneed 22 6\nneed 22 7\nneed 24 5\nneed 24 6\nneed 24 7\nneed 24 8\nneed 26 7\nneed 26 8\nneed 26 9\nneed 26 10\nneed 28 8\nneed 28 9\nneed 28 10\nneed 30 8\nneed 30 9\nneed 30 10\nneed 30 11\nneed 32 9\nneed 32 10\nneed 32 11\nneed 32 12\nneed 32 13\nneed 32 14\nneed 32 15\n(13, 10, 32, 2) ['total', 137723, 62, 0, 0, 62, 62]\n(13, 12, 30, 2) ['total', 7322, 0, 0, 0, 0, 0]\n(13, 12, 30, 3) ['total', 294455, 88, 0, 0, 88, 38]\n(13, 14, 28, 3) ['total', 202213, 0, 0, 0, 0, 0]\n(13, 16, 26, 3) ['total', 98831, 0, 0, 0, 0, 0]\n(13, 16, 26, 4) ['total', 963653, 96, 0, 0, 96, 56]\n(13, 18, 24, 3) ['total', 0, 0, 0, 0, 0, 0]\n(13, 18, 24, 4) ['total', 1026608, 0, 0, 0, 0, 0]\n(13, 18, 24, 5) ['total', 1103768, 118, 0, 0, 118, 94]\n(13, 18, 24, 6) ['total', 2638366, 38945, 38945, 0, 0, 0]\n(13, 20, 22, 4) ['total', 0, 0, 0, 0, 0, 0]\n(13, 20, 22, 5) ['total', 687672, 26, 0, 0, 26, 9]\n(13, 20, 22, 6) ['total', 2313328, 18051, 18051, 0, 0, 0]\nCounter({(13, 15): 259, (0, 19): 109})\nCounter({(13, 15): 52})\n19-word images Counter()\nverified 52 nodes 1905\nCPU_s 90.536 elapsed_s 96.094 peak_child_KiB 272780",
+  "stderr": ""
+ }
+]

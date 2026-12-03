@@ -1,0 +1,41 @@
+{
+ "Q3": 51,
+ "runs": [
+  {
+   "model": {
+    "name": "A55-min7",
+    "variables": 35062,
+    "clauses": 234857,
+    "bytes": 6275212,
+    "sha256": "9a74968ae89b67efccd1bf3670fdd11129bac50a8a63fe20b194f8d6565811e7"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 9.414086188,
+   "stats": {
+    "restarts": 14203,
+    "conflicts": 120003,
+    "decisions": 2288624,
+    "propagations": 63300385
+   }
+  },
+  {
+   "model": {
+    "name": "A55-min9",
+    "variables": 35062,
+    "clauses": 234857,
+    "bytes": 6275108,
+    "sha256": "72e76027a9fb7a00dabb4ae1a621e9ef44c27fa3e21f5ce4764f4160d8be00db"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 6.269282781000001,
+   "stats": {
+    "restarts": 10442,
+    "conflicts": 120000,
+    "decisions": 1840680,
+    "propagations": 29420711
+   }
+  }
+ ],
+ "cpu_s": 16.89159671,
+ "peak_kib": 181264
+}
