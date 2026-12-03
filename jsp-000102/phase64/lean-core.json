@@ -1,0 +1,27 @@
+{
+ "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "WitnessData": {
+  "wall_seconds": 1.427,
+  "output": ""
+ },
+ "Certificate": {
+  "wall_seconds": 42.845,
+  "output": "'Q8Certificate.atLeast682' depends on axioms: [propext, Quot.sound]\n'Q8Certificate.plus08_hasCycle' depends on axioms: [propext]"
+ },
+ "DirectionProfile": {
+  "wall_seconds": 2.578,
+  "output": "'Q8Directions.axis_spec' depends on axioms: [propext, Quot.sound]\n'Q8Directions.classify_counts' depends on axioms: [propext, Quot.sound]\n'Q8Directions.counterexample_profile' depends on axioms: [propext, Quot.sound]\n'Q8Directions.small_iff_no_profiles' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ "CubeGeometry": {
+  "wall_seconds": 0.768,
+  "output": ""
+ },
+ "Thinning": {
+  "wall_seconds": 0.871,
+  "output": "'Q8Certificate.question683_iff_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]"
+ },
+ "Dense64": {
+  "wall_seconds": 1.897,
+  "output": "'Dense64.leastLayerWindow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Dense64.projectionBound' depends on axioms: [propext, Quot.sound]\n'Dense64.equalityAt302' depends on axioms: [propext, Quot.sound]\n'Dense64.noSwappedPeriod' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Dense64.physical20' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'Dense64.survivingTranslations' depends on axioms: [propext, Lean.ofReduceBool]"
+ }
+}

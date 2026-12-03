@@ -1,0 +1,38 @@
+{
+ "public_commit": "54f53471b1b952c8817ef4636cdaee5a34d1b391",
+ "parent_blobs": {
+  "proof/q6_recheck/drat-trim.c": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "verification/q8_odd_square_682.json": "edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d",
+  "jsp-000102/phase56/decision-a/model.py": "f6acc7949c3593492561c4bedb90e1104fb4433a7c1292d2742a48b37e2c6e74",
+  "jsp-000102/phase56/decision-a/models.json": "455f7b75981588bc207cb5e32b889646a417b4c5c271e5e5c89d337fed550050",
+  "jsp-000102/phase57/spins/physical.py": "e2d7ba1a0d92bccd25ae4814fe2c8996d3dc4a0d872109c9794e53004fd19c62",
+  "jsp-000102/phase59/triads/decide.py": "8184263d0949c4cf9e1eb0340f55e6b54f928c02f7d6b5236f75a2c05a196e69",
+  "jsp-000102/phase59/triads/audit.py": "6f1a825ae384a15bb65439922f36f14bfb9ca47fb62a45f7befedf7c490569e9",
+  "jsp-000102/phase59/triads/independent-words.txt.gz": "bec2b6bc5e37af3fc298472f95c49d4668d6e9dbe2cfc4878f027c7517b91c2a",
+  "jsp-000102/phase61/shore/refute.py": "e1d4e5230157975932b4975bf4feb62b12a5efebd08a5e17dd6149fd9717716d",
+  "jsp-000102/phase61/shore/compact.py": "bf868cdeeb982b331ee70047f07bb9b6e205851cc49b56ba7712dbf6bf8d8591",
+  "jsp-000102/phase61/shore/ProofRow.lean": "9d4d3ba87069e496a9a283640720c7c399fdecee5459b4486a788837f8ea9e02",
+  "jsp-000102/phase62/envelope/Farkas62.lean": "62cb6d2275bbef86f525527322a7aa61ac4941bfedbc1e3eaf57a8ef92da046d",
+  "jsp-000102/phase63/localproof/maxima.cpp": "4bd80255bd5b2eda6df952f64262d0c8f78aa145d775e7a086c26d30729fca42",
+  "jsp-000102/phase63/nextfaces/high-five.json": "def1d2f039be2c4856d1c76175e4583e60a48e7311364971ddd0a87958250a78",
+  "jsp-000102/phase63/rank2/count.json": "6a6148a1317bd2cafca7c2ae122482c3cac7ed87e04f97dc0260c3c3de468e01",
+  "jsp-000102/phase63/rank2/dual-open.json.gz": "5c59689f6215a52ac58fb00e9f595d2e7545517f6724753cfbc42dac81e3ea8d",
+  "jsp-000102/phase63/transfer/caps.txt": "b6429abc60ae9e8d72cae126a2191ed8436fa2e4add2ce7015ccf70a4f0f888b",
+  "jsp-000102/phase63/nextfaces/remaining.json.gz": "659c7a97616e2fd19869df628661f71e4f082599110992a95ac30c84bbe78ce5",
+  "jsp-000102/phase63/nextfaces/union.json": "e792c55eeceac3c607a799b19f18fc12abd66d9932025f116d4447599191487c",
+  "jsp-000102/phase63/nextfaces/fullpilot/verify.py": "ccb420ad0566ff8f6093d10e988116cac8ccb33f2c4f68c09d50bdaccd8229a8",
+  "jsp-000102/phase63/nextfaces/fullpilot/probe.py": "63160a8abb19edcfabf305209c807a5b463d95874cae88b30c95329e27acad6d",
+  "jsp-000102/phase63/nextfaces/fullpilot/model.py": "b6039032a888e3fae31305f652eb26a5e81d868147691eace7ec146ae443d190",
+  "jsp-000102/phase63/shore/run.py": "b51a902fbc39da8352eb4b257e276e4eb48b75961330bbdb8788813b434b35f7",
+  "jsp-000102/phase63/shore/winlean.py": "be079a63f07e70cfcc64f4963a609a9f92df10ec6a6ddf999953d1625b2d5d4c"
+ },
+ "parent_bytes": 386983,
+ "verified_steps": [
+  "fixed/lean/export.py",
+  "fixed/lean/build.py"
+ ],
+ "wall_seconds": {
+  "fixed/lean/export.py": 2.414,
+  "fixed/lean/build.py": 13.6473
+ }
+}

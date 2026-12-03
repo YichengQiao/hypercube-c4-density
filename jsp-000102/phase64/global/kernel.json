@@ -1,0 +1,91 @@
+{
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "modules": [
+  {
+   "module": "Full62",
+   "sha256": "14986dd247416cbf51505a02927ffc40bc67819a315e13aed2fe62503f926edb",
+   "axioms": [
+    "'Full62.full_iff_degree_eight' depends on axioms: [propext, Quot.sound]",
+    "'Full62.disjointCharge' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Full62.neighborBudget' depends on axioms: [propext, Quot.sound]",
+    "'Full62.one' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "cpu": 51.109,
+   "wall": 51.516,
+   "rss_kib": null
+  },
+  {
+   "module": "Lift62",
+   "sha256": "a23582840d0e90fe03ced2394e429609e6c0c27b26642bf9dd5167af50bab0f1",
+   "axioms": [
+    "'Lift62.chargeIdentity' depends on axioms: [propext, Quot.sound]",
+    "'Lift62.budget_of_six' depends on axioms: [propext, Quot.sound]",
+    "'Lift62.atMostThree' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "cpu": 13.656,
+   "wall": 13.77,
+   "rss_kib": null
+  },
+  {
+   "module": "Parity63",
+   "sha256": "82504bc8b142e1c9b2ea9bed5efd3b241d6979b952e63d239c83de4c327f62e8",
+   "axioms": [
+    "'Parity63.sixPrice' depends on axioms: [propext, Quot.sound]",
+    "'Parity63.graphPrice' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 20.234,
+   "wall": 20.468,
+   "rss_kib": null
+  },
+  {
+   "module": "Triple63",
+   "sha256": "633a6a7a0c7e661e2301f8e4711872f60dbd1db621b1442a4ffb0cfae906c992",
+   "axioms": [
+    "'Triple63.oddFormula' depends on axioms: [propext, Quot.sound]",
+    "'Triple63.threeGeometry' depends on axioms: [propext, Quot.sound]",
+    "'Triple63.separated' depends on axioms: [propext, Quot.sound]",
+    "'Triple63.physicalThree' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Triple63.threeFullCount' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "cpu": 5.0,
+   "wall": 5.041,
+   "rss_kib": null
+  },
+  {
+   "module": "Matching64",
+   "sha256": "7a162c01e3c3813532541937bdee0d417b8ef2a92ab61e7f7b6668898ce7c7ed",
+   "axioms": [
+    "'Matching64.markedFaces' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Matching64.evaluate' depends on axioms: [propext, Quot.sound]",
+    "'Matching64.rare' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Matching64.lost' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Matching64.rareFive' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "cpu": 15.391,
+   "wall": 15.578,
+   "rss_kib": null
+  },
+  {
+   "module": "Median64",
+   "sha256": "d8dccb33e6dfda5c4b47b126ae11bde12f08115322a17a287abab9947fb45d44",
+   "axioms": [
+    "'Median64.center' depends on axioms: [propext, Quot.sound]",
+    "'Median64.exactFive' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.734,
+   "wall": 1.801,
+   "rss_kib": null
+  },
+  {
+   "module": "Center64",
+   "sha256": "8b3902eed2c591a84032c0af5c02270e2490645f7d7fad6561a942cf4b69b917",
+   "axioms": [
+    "'Center64.rare' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ],
+   "cpu": 1.188,
+   "wall": 1.237,
+   "rss_kib": null
+  }
+ ]
+}

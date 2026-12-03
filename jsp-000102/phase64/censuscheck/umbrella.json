@@ -1,0 +1,302 @@
+{
+ "checked": {
+  "module_count": 41,
+  "complete_formulas": 39,
+  "axioms": "'Facet302_64.aperiodic_of_coverage' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+  "lean_version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "umbrella_sha256": "aa8fbaa70a7f2268a5a68748690b6491f517cbbe795a217c0a1be42793812640"
+ },
+ "cost": {
+  "cpu_s": 69.5074,
+  "peak_KiB": 688116,
+  "modules": [
+   {
+    "name": "Case00",
+    "cpu_s": 1.3906,
+    "wall_s": 1.555,
+    "peak_KiB": 599856,
+    "axioms": "'Facet302_64.Case00.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case00.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case01",
+    "cpu_s": 1.3594,
+    "wall_s": 1.5568,
+    "peak_KiB": 600340,
+    "axioms": "'Facet302_64.Case01.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case01.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case02",
+    "cpu_s": 1.4531,
+    "wall_s": 1.5474,
+    "peak_KiB": 600000,
+    "axioms": "'Facet302_64.Case02.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case02.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case03",
+    "cpu_s": 1.5469,
+    "wall_s": 1.6646,
+    "peak_KiB": 600040,
+    "axioms": "'Facet302_64.Case03.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case03.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case04",
+    "cpu_s": 1.4062,
+    "wall_s": 1.5138,
+    "peak_KiB": 599628,
+    "axioms": "'Facet302_64.Case04.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case04.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case05",
+    "cpu_s": 1.5312,
+    "wall_s": 1.6739,
+    "peak_KiB": 600488,
+    "axioms": "'Facet302_64.Case05.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case05.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case06",
+    "cpu_s": 1.5625,
+    "wall_s": 1.6516,
+    "peak_KiB": 601760,
+    "axioms": "'Facet302_64.Case06.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case06.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case07",
+    "cpu_s": 1.5625,
+    "wall_s": 1.6753,
+    "peak_KiB": 600120,
+    "axioms": "'Facet302_64.Case07.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case07.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case08",
+    "cpu_s": 1.4375,
+    "wall_s": 1.5138,
+    "peak_KiB": 600352,
+    "axioms": "'Facet302_64.Case08.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case08.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case09",
+    "cpu_s": 1.5,
+    "wall_s": 1.6037,
+    "peak_KiB": 599940,
+    "axioms": "'Facet302_64.Case09.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case09.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case10",
+    "cpu_s": 1.4688,
+    "wall_s": 1.6218,
+    "peak_KiB": 600888,
+    "axioms": "'Facet302_64.Case10.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case10.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case11",
+    "cpu_s": 1.4688,
+    "wall_s": 1.5728,
+    "peak_KiB": 600304,
+    "axioms": "'Facet302_64.Case11.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case11.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case12",
+    "cpu_s": 1.5,
+    "wall_s": 1.6026,
+    "peak_KiB": 599656,
+    "axioms": "'Facet302_64.Case12.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case12.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case13",
+    "cpu_s": 1.5312,
+    "wall_s": 1.6653,
+    "peak_KiB": 599568,
+    "axioms": "'Facet302_64.Case13.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case13.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case14",
+    "cpu_s": 1.3906,
+    "wall_s": 1.5077,
+    "peak_KiB": 599464,
+    "axioms": "'Facet302_64.Case14.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case14.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case15",
+    "cpu_s": 1.5,
+    "wall_s": 1.6367,
+    "peak_KiB": 600400,
+    "axioms": "'Facet302_64.Case15.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case15.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case16",
+    "cpu_s": 1.3906,
+    "wall_s": 1.5397,
+    "peak_KiB": 599868,
+    "axioms": "'Facet302_64.Case16.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case16.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case17",
+    "cpu_s": 1.5312,
+    "wall_s": 1.6715,
+    "peak_KiB": 600464,
+    "axioms": "'Facet302_64.Case17.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case17.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case18",
+    "cpu_s": 1.3281,
+    "wall_s": 1.4723,
+    "peak_KiB": 601072,
+    "axioms": "'Facet302_64.Case18.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case18.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case19",
+    "cpu_s": 1.5938,
+    "wall_s": 1.7522,
+    "peak_KiB": 647296,
+    "axioms": "'Facet302_64.Case19.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case19.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case20",
+    "cpu_s": 1.8125,
+    "wall_s": 1.9979,
+    "peak_KiB": 688116,
+    "axioms": "'Facet302_64.Case20.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case20.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case21",
+    "cpu_s": 1.4375,
+    "wall_s": 1.5775,
+    "peak_KiB": 599988,
+    "axioms": "'Facet302_64.Case21.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case21.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case22",
+    "cpu_s": 1.5156,
+    "wall_s": 1.7322,
+    "peak_KiB": 600028,
+    "axioms": "'Facet302_64.Case22.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case22.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case23",
+    "cpu_s": 1.5938,
+    "wall_s": 1.7491,
+    "peak_KiB": 599452,
+    "axioms": "'Facet302_64.Case23.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case23.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case24",
+    "cpu_s": 1.5156,
+    "wall_s": 1.6392,
+    "peak_KiB": 600124,
+    "axioms": "'Facet302_64.Case24.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case24.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case25",
+    "cpu_s": 1.5469,
+    "wall_s": 1.6309,
+    "peak_KiB": 601860,
+    "axioms": "'Facet302_64.Case25.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case25.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case26",
+    "cpu_s": 1.5469,
+    "wall_s": 1.7219,
+    "peak_KiB": 601212,
+    "axioms": "'Facet302_64.Case26.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case26.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case27",
+    "cpu_s": 1.5312,
+    "wall_s": 1.6861,
+    "peak_KiB": 602240,
+    "axioms": "'Facet302_64.Case27.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case27.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case28",
+    "cpu_s": 1.4688,
+    "wall_s": 1.5618,
+    "peak_KiB": 601388,
+    "axioms": "'Facet302_64.Case28.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case28.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case29",
+    "cpu_s": 1.6406,
+    "wall_s": 1.7456,
+    "peak_KiB": 602272,
+    "axioms": "'Facet302_64.Case29.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case29.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case30",
+    "cpu_s": 1.3906,
+    "wall_s": 1.5883,
+    "peak_KiB": 602640,
+    "axioms": "'Facet302_64.Case30.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case30.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case31",
+    "cpu_s": 1.5312,
+    "wall_s": 1.6492,
+    "peak_KiB": 600276,
+    "axioms": "'Facet302_64.Case31.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case31.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case32",
+    "cpu_s": 1.375,
+    "wall_s": 1.5013,
+    "peak_KiB": 600904,
+    "axioms": "'Facet302_64.Case32.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case32.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case33",
+    "cpu_s": 1.6719,
+    "wall_s": 1.7383,
+    "peak_KiB": 599892,
+    "axioms": "'Facet302_64.Case33.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case33.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case34",
+    "cpu_s": 1.5156,
+    "wall_s": 1.6001,
+    "peak_KiB": 599768,
+    "axioms": "'Facet302_64.Case34.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case34.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case35",
+    "cpu_s": 1.5938,
+    "wall_s": 1.6851,
+    "peak_KiB": 600120,
+    "axioms": "'Facet302_64.Case35.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case35.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case36",
+    "cpu_s": 1.4844,
+    "wall_s": 1.6706,
+    "peak_KiB": 599692,
+    "axioms": "'Facet302_64.Case36.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case36.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case37",
+    "cpu_s": 1.4688,
+    "wall_s": 1.5995,
+    "peak_KiB": 599800,
+    "axioms": "'Facet302_64.Case37.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case37.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Case38",
+    "cpu_s": 1.4688,
+    "wall_s": 1.6399,
+    "peak_KiB": 599948,
+    "axioms": "'Facet302_64.Case38.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Facet302_64.Case38.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   },
+   {
+    "name": "Dense64",
+    "cpu_s": 1.7344,
+    "wall_s": 1.7907,
+    "peak_KiB": 300860,
+    "axioms": "'Dense64.leastLayerWindow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Dense64.projectionBound' depends on axioms: [propext, Quot.sound]\n'Dense64.equalityAt302' depends on axioms: [propext, Quot.sound]\n'Dense64.noSwappedPeriod' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Dense64.physical20' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'Dense64.survivingTranslations' depends on axioms: [propext, Lean.ofReduceBool]"
+   },
+   {
+    "name": "Aperiodic64",
+    "cpu_s": 1.4531,
+    "wall_s": 1.4855,
+    "peak_KiB": 621448,
+    "axioms": "'Facet302_64.aperiodic_of_coverage' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]"
+   }
+  ]
+ }
+}

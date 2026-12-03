@@ -1,0 +1,18 @@
+{
+ "rows": [
+  {
+   "id": 35,
+   "status": "UNKNOWN",
+   "conflicts": 182101,
+   "cnf_sha": "4acb0d6123cf24b86e3e1bbfabff1fd282b5892caea11c65e91001eacef95914",
+   "bytes": 7331382,
+   "variables": 27709,
+   "clauses": 456323,
+   "cpu_s": 15.4146
+  }
+ ],
+ "balanced": true,
+ "requested_conflicts": 180000,
+ "cpu_s": 17.0052,
+ "peak_KiB": 246756
+}

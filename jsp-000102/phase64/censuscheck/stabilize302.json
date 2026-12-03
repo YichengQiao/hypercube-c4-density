@@ -1,0 +1,18 @@
+{
+ "checked": {
+  "workers": 14,
+  "input": 324,
+  "classes": 39,
+  "spectrum": {
+   "3": 10,
+   "6": 13,
+   "9": 8,
+   "18": 8
+  },
+  "sorted_rows_sha256": "14c3a487280a2b1649b1c7fe3f81603634b4ac63c9defcfe6e4cf7167a1f8b93"
+ },
+ "cost": {
+  "cpu_s": 0.1432,
+  "peak_KiB": 18608
+ }
+}

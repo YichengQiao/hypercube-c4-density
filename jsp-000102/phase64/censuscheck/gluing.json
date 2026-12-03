@@ -1,0 +1,26 @@
+{
+ "checked": {
+  "131": {
+   "anchored_count": 50869,
+   "sorted_line_sha256": "cb5a76ee14145396eab62c83717c331bc3f31bded00845e3e04cb5c865f29f64"
+  },
+  "132": {
+   "anchored_count": 969,
+   "sorted_line_sha256": "f1b80e473a86bad95518ab6f0f23442305ecd20ded48ed18c89c4f2162a22105"
+  },
+  "candidate_board_counts": [
+   602633616,
+   25879904
+  ],
+  "independent_five_roots": {
+   "54": 103483,
+   "55": 1817,
+   "56": 42
+  },
+  "sorted_five_sha256": "3c1632ef1ed4eadf109e7a554806c7cb3f6d7f9a8b346f672aa0495ec4a1a782"
+ },
+ "cost": {
+  "cpu_s": 8.814,
+  "peak_KiB": 277520
+ }
+}

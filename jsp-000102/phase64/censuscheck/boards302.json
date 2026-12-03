@@ -1,0 +1,43 @@
+{
+ "checked": {
+  "labelled_six": 3375360,
+  "horizontal_compatible_boards": 18887424,
+  "three_catalogue_faces": 70,
+  "rooted_answers": 56,
+  "physical_facet_pairs": [
+   [
+    128,
+    128
+   ],
+   [
+    128,
+    128
+   ],
+   [
+    128,
+    128
+   ],
+   [
+    128,
+    132
+   ],
+   [
+    128,
+    132
+   ],
+   [
+    128,
+    132
+   ],
+   [
+    132,
+    132
+   ]
+  ],
+  "sorted_words_sha256": "c948f88cf1ea30fd2dfd5cd1ea2a64b9a6987ce497727c4f238daf356446d85b"
+ },
+ "cost": {
+  "cpu_s": 2.675,
+  "peak_KiB": 254736
+ }
+}

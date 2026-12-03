@@ -1,0 +1,185 @@
+{
+ "public_historical_inputs": {
+  "tools/seed-recipes.json": "a7173888bfc45a048285f14fb627b1eb0bf4d8703ff8e816160696680486c523",
+  "verification/q8_odd_square_682.json": "edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d",
+  "jsp-000102/phase60/tournament/representatives.txt.gz": "50e66f81e90e15a9150c1a493b9849a8f748229985dbff7720741ef417bfda9b",
+  "jsp-000102/phase57/layers/facet-0.json": "e2c9e8bcdb57bc64a4505a175a9d698b9139ef4c7b564797e9fcb7fd978e147d",
+  "jsp-000102/phase57/layers/facet-1.json": "240de8e00b64137a2370f772c1c388210ae4191d9e828d93e0a88c59ba6249aa"
+ },
+ "public_sources": [
+  "jsp-000102/phase57/layers/facet-0.json",
+  "jsp-000102/phase57/layers/facet-1.json",
+  "jsp-000102/phase60/tournament/representatives.txt.gz",
+  "jsp-000102/phase64/census/conditional-prices.json.gz",
+  "jsp-000102/phase64/census/conditions.py",
+  "jsp-000102/phase64/census/facet302.json",
+  "jsp-000102/phase64/extend302/best.edges",
+  "jsp-000102/phase64/extend302/best296.edges",
+  "jsp-000102/phase64/extend302/cells.cpp",
+  "jsp-000102/phase64/extend302/cells.json",
+  "jsp-000102/phase64/extend302/cells.py",
+  "jsp-000102/phase64/extend302/closure.json",
+  "jsp-000102/phase64/extend302/closure.py",
+  "jsp-000102/phase64/extend302/coherent.json",
+  "jsp-000102/phase64/extend302/coherent.py",
+  "jsp-000102/phase64/extend302/complete.cpp",
+  "jsp-000102/phase64/extend302/dual.json",
+  "jsp-000102/phase64/extend302/dual.py",
+  "jsp-000102/phase64/extend302/fixed302.edges",
+  "jsp-000102/phase64/extend302/joined.edges",
+  "jsp-000102/phase64/extend302/mothers.txt",
+  "jsp-000102/phase64/extend302/orbit.cpp",
+  "jsp-000102/phase64/extend302/pairs.json",
+  "jsp-000102/phase64/extend302/pairs.py",
+  "jsp-000102/phase64/extend302/partner296.edges",
+  "jsp-000102/phase64/extend302/pool.json",
+  "jsp-000102/phase64/extend302/pool.py",
+  "jsp-000102/phase64/extend302/price_transfer.py",
+  "jsp-000102/phase64/extend302/small.cpp",
+  "jsp-000102/phase64/extend302/small.json",
+  "jsp-000102/phase64/extend302/small.py",
+  "jsp-000102/phase64/extend302/spins.cpp",
+  "jsp-000102/phase64/extend302/transferred.json",
+  "jsp-000102/phase64/extend302/weights.cpp",
+  "jsp-000102/phase64/layers/control-7-298-2.edges",
+  "jsp-000102/phase64/layers/control-7-299-0.edges",
+  "jsp-000102/phase64/layers/control.edges",
+  "jsp-000102/phase64/layers/defect.cpp",
+  "jsp-000102/phase64/layers/gallery.json",
+  "jsp-000102/phase64/layers/gallery.py",
+  "jsp-000102/phase64/layers/gauge.cpp",
+  "jsp-000102/phase64/layers/matching.hpp",
+  "jsp-000102/phase64/layers/mixed-2-300-0.edges",
+  "jsp-000102/phase64/layers/mixed-extended-best.edges",
+  "jsp-000102/phase64/layers/mixed-extended.json",
+  "jsp-000102/phase64/layers/mixed.edges",
+  "jsp-000102/phase64/layers/mixed_extended.py",
+  "jsp-000102/phase64/layers/physical.py",
+  "jsp-000102/phase64/layers/relative.cpp",
+  "jsp-000102/phase64/layers/replay.py",
+  "jsp-000102/phase64/layers/results.json",
+  "jsp-000102/phase64/layers/robust.cpp",
+  "jsp-000102/phase64/layers/stage54-edits.json",
+  "jsp-000102/phase64/layers/tail.json",
+  "jsp-000102/phase64/layers/tail.py",
+  "jsp-000102/phase64/unrestricted302/cnf.json",
+  "jsp-000102/phase64/unrestricted302/controls.cpp",
+  "jsp-000102/phase64/unrestricted302/model.py",
+  "jsp-000102/phase64/unrestricted302/real.json",
+  "jsp-000102/phase64/unrestricted302/real.py",
+  "jsp-000102/phase64/unrestricted302/tables.py",
+  "tools/seed-recipes.json",
+  "verification/q8_odd_square_682.json"
+ ],
+ "content_sha256": "40706dcc1e6366b71e2651dbf021607fa14b533ca084e5da196e373892539f95",
+ "runs": [
+  {
+   "folder": "layers",
+   "command": "gallery.py",
+   "cpu_seconds": 0.848,
+   "wall_seconds": 0.849,
+   "status": "passed"
+  },
+  {
+   "folder": "extend302",
+   "command": "pool.py",
+   "cpu_seconds": 0.471,
+   "wall_seconds": 0.471,
+   "status": "passed"
+  },
+  {
+   "folder": "layers",
+   "command": "replay.py",
+   "cpu_seconds": 0.094,
+   "wall_seconds": 0.094,
+   "status": "passed"
+  },
+  {
+   "folder": "extend302",
+   "command": "pairs.py",
+   "cpu_seconds": 3.319,
+   "wall_seconds": 4.379,
+   "status": "passed"
+  },
+  {
+   "folder": "extend302",
+   "command": "closure.py --full",
+   "cpu_seconds": 3.834,
+   "wall_seconds": 5.66,
+   "status": "passed"
+  },
+  {
+   "folder": "extend302",
+   "command": "cells.py",
+   "cpu_seconds": 0.797,
+   "wall_seconds": 1.264,
+   "status": "passed"
+  },
+  {
+   "folder": "extend302",
+   "command": "coherent.py",
+   "cpu_seconds": 1.834,
+   "wall_seconds": 2.821,
+   "status": "passed"
+  },
+  {
+   "folder": "extend302",
+   "command": "small.py",
+   "cpu_seconds": 1.576,
+   "wall_seconds": 2.393,
+   "status": "passed"
+  },
+  {
+   "folder": "extend302",
+   "command": "dual.py",
+   "cpu_seconds": 1.208,
+   "wall_seconds": 2.094,
+   "status": "passed"
+  },
+  {
+   "folder": "extend302",
+   "command": "price_transfer.py",
+   "cpu_seconds": 1.701,
+   "wall_seconds": 2.739,
+   "status": "passed"
+  },
+  {
+   "folder": "unrestricted302",
+   "command": "real.py",
+   "cpu_seconds": 1.527,
+   "wall_seconds": 2.206,
+   "status": "passed"
+  },
+  {
+   "folder": "unrestricted302",
+   "command": "model.py",
+   "cpu_seconds": 3.742,
+   "wall_seconds": 3.743,
+   "status": "passed"
+  },
+  {
+   "folder": "layers",
+   "command": "replay.py --full",
+   "cpu_seconds": 35.68,
+   "wall_seconds": 38.426,
+   "status": "passed"
+  },
+  {
+   "folder": "layers",
+   "command": "mixed_extended.py",
+   "cpu_seconds": 22.034,
+   "wall_seconds": 23.835,
+   "status": "passed"
+  },
+  {
+   "folder": "layers",
+   "command": "tail.py",
+   "cpu_seconds": 12.335,
+   "wall_seconds": 14.266,
+   "status": "passed"
+  }
+ ],
+ "cpu_seconds": 91.058,
+ "wall_seconds": 106.48,
+ "peak_kib": 195120
+}

@@ -1,0 +1,128 @@
+{
+ "checked": {
+  "sources": {
+   "06.base": "91e02809b79d3390dc5f74fe6a082042eb80a9e3b14d32d4acd83a5d6c7513f3",
+   "06.c0": "1743f8a17290f8217c25019751cae9059693b0b5f8bc2c31498d9f30f78432d0",
+   "06.c1": "a628672434fbb9c195645dfbdb2a9f9e069c44251872916233c7c27abcd98f1c",
+   "06.f0": "8ec6fadec60f8884e6f4d41ae655cf35d067e721f09a494bae15b68cc10b37e9",
+   "06.f1": "4ec7361aaf558fa4180f877233dc0a1c0d1e8254c199c5705ea004c5e4318ff2",
+   "06.groups": "0b0dab40b7d51e2acd68ed743a17049f37666decb4b1f2d602c5fe2fd4b237b6",
+   "06.orbits": "62e85bbbfb4bd865099e80339afa4f9cf41b394727dea71689f0d2d219260ebe",
+   "06.t0": "9b7030bdc6c99fb2925a3fabedaf2cdb558d80f7e7562719c22772decf3e2fc8",
+   "06.t1": "4f859ebe939fc3d69ba3644cdc567a71e1592aa21386279d683d3a65c229dfe9",
+   "12.base": "ae89e112ab0766980622feaf3eaba7c44bf712e778dba9f770bb66f8e810bc5b",
+   "12.c0": "f1461a2e923f1393f5666aaaab168718c1bf6da71b3e6ea11e9fe9a728ef9f57",
+   "12.c1": "d18a811c41e238aac86aa2835c63197e81d3b52d84a68ef057d970f0af74ce7a",
+   "12.f0": "620dd28bfb60a36c504ed23a4a3002693dad6a8b58a40736cf564de9ec9a22fc",
+   "12.f1": "0787b38295982f75c6869d190a285592393679cd077f8f89562cf78633a0318c",
+   "12.groups": "e7518153631d5cf5c6788b20b286ab5f9500f427dcebe5b06931c79e42f921df",
+   "12.orbits": "62e85bbbfb4bd865099e80339afa4f9cf41b394727dea71689f0d2d219260ebe",
+   "12.t0": "29912948f751e1ad52d1a51b2b2c7c26abda7794aa13a9197121bc64be50466e",
+   "12.t1": "8997ef3c6e0f47016f8bb16732086ca20e5c459efaf2492adda8d3d0cf100d67",
+   "14.base": "7f212faadaf6daaf8641fbd0681f9cb77419da12d02dd9b285e27cdf91c01718",
+   "14.c0": "6d969899d8d59ff1ffbce3e0c3a91ef771ef84cf01a71de981cdc0c13719492f",
+   "14.c1": "33778e3b826d4053166ac61e6632df602e44d82e49019e3c19e6e10f655fa9bc",
+   "14.f0": "3ffaeae4f8ce7da3c52425d27acf9d70b6ba399021a86736e35d07e21d66d6b4",
+   "14.f1": "3d91589562a5512a12cfb3dfa25d7781f41a12a578d32d762a2cd76f81ab89a0",
+   "14.groups": "2b1cf3484c32884f3eb276cb7efa22e4cebdb5b68f03bad21f25a1d93f7f2d19",
+   "14.orbits": "62e85bbbfb4bd865099e80339afa4f9cf41b394727dea71689f0d2d219260ebe",
+   "14.t0": "9c60b7c0b81d7d84a59c5683986b035b6311158317725d6d7ee5c41a7b301959",
+   "14.t1": "b6e2cdf15aaa2233f0e963e045a672829f108ad9397e86df43b51513ea03a22f",
+   "20.base": "b21733d498b52b5b1ada0f7839a454ad2dab5f8bfc3e654fd87fcb9bf3f658ea",
+   "20.c0": "78502c5913e9317d34a2a78141e41ee7f4f4673798fdee1e011f95b04862e7ea",
+   "20.c1": "0b19bd47fdd7e92d6a24d9687902e3fb2fc66c5ed24b54f366c4f833b46176f4",
+   "20.f0": "3ffaeae4f8ce7da3c52425d27acf9d70b6ba399021a86736e35d07e21d66d6b4",
+   "20.f1": "3d91589562a5512a12cfb3dfa25d7781f41a12a578d32d762a2cd76f81ab89a0",
+   "20.groups": "34cd01f04a3212e339f4131a7be31703937378fcf82cc527b5235bfd5d01af94",
+   "20.orbits": "62e85bbbfb4bd865099e80339afa4f9cf41b394727dea71689f0d2d219260ebe",
+   "20.t0": "2c1078ac9877f8e975e4d859c12ea2d15380a9252ac289208109b1276b9e70a5",
+   "20.t1": "bc99617c5559e83caadc236d0d30421bf1bc64cb4db3c7ed3559f1d67c1c3748",
+   "24.base": "38ba5011cda7220dded371b037e0ce82cf9fa36dcc0dd423f7a143a8cd064ae1",
+   "24.c0": "0e773f26d45ea805e3daa20d9fae7b548fa4412862949ac3af8b16e474429ef3",
+   "24.c1": "c2d9241e627a9edac9513ef325db22c82103d04e321e2d3ea4cfe7e5b8c723c0",
+   "24.f0": "cc9e70e42b09781a07e68551dc627ed05eaf536558ee210fc1f801095781502e",
+   "24.f1": "7ce45a17c88ee615c69186d2f9996353bf4a03ab60e6619a1c2e50094f571e91",
+   "24.groups": "60790f28db382e8890f261c5b872cfab523870d419e38556ce585936745686d4",
+   "24.orbits": "62e85bbbfb4bd865099e80339afa4f9cf41b394727dea71689f0d2d219260ebe",
+   "24.t0": "d4a89a0dc7d046ecb7ccb71e57b791b35b33b50b7ae4f9ab9d1d67db4a79b65c",
+   "24.t1": "543876ca938e81a99989042e077600fd689b68d1383141a33141eda89f229610",
+   "35.base": "cec6a7d10ceb5776fdfb1926596f06afeccb019981bd9f9cba816bf6d51992da",
+   "35.c0": "bf0c04cfda8c6c1c16139a2b624789472e666ec54faf8c2c8851bb61a91a8ecd",
+   "35.c1": "5dfc04dcca327c28760a9aa6d1a8f5c1117fe0244f5dbf10ad8b6829fe56fdcf",
+   "35.f0": "1dfbfca23d749eac865bb752e4d27b4cbb4d65fb3c89dbeccb223470e20d6788",
+   "35.f1": "46de07311b2923669eb053abcf7e4fa43ddb50f57b58337d48f0007c0038100b",
+   "35.groups": "99334def603df861418cd7506c57deba7b41841c5219d3cdbbdfedc000eaffe9",
+   "35.orbits": "62e85bbbfb4bd865099e80339afa4f9cf41b394727dea71689f0d2d219260ebe",
+   "35.t0": "f185e4422f4858574b385ad75077555d12a8112eeac792a2be702dd9668e2cbe",
+   "35.t1": "dbcc3989493cced69ac9c8cbbdcca78fbe673bc98a64e9e87a7a121bb5a2d00b",
+   "Case06.lean": "cf3118b1984f13d0719aa0a18239c759a405f47a9b55523ec56335edde5a70cc",
+   "Case12.lean": "457cb1c3e5e32199119294c42098f176a2318055d9ac711e9533f204eaf158af",
+   "Case14.lean": "b955109b2e63594d979c53b5b845bc5d2304b3387f56a89092fcf1fa2b3f5dc9",
+   "Case20.lean": "38c5b76edfb3a20ac4a9c87a14ed9e85153d290f1d4e0986e327a6713060572d",
+   "Case24.lean": "bbe5bcb28ad90963b283384f9153a9ef5039d7bc882cd6e884821de1fdff7a18",
+   "Case35.lean": "f506ee4023db9a4f118e3197395691578c097fcf2ed345068dc851e9d58764cd",
+   "Farkas62.lean": "62cb6d2275bbef86f525527322a7aa61ac4941bfedbc1e3eaf57a8ef92da046d",
+   "Hull64.lean": "363e6bbfc8ce9afa5cd52cbb31ad407a98b6962f2e3acf271a06dbb6b1a402bd",
+   "PhysicalHull64.lean": "78ae1fe13b47bfbdb2b6247d024ff15e7a5215cbdd5927e51a798b362d9b3800"
+  },
+  "axioms": {
+   "Farkas62": "'Farkas62.refute' depends on axioms: [propext, Quot.sound]",
+   "Hull64": "'Hull64.exclude' depends on axioms: [propext, Quot.sound]",
+   "PhysicalHull64": "'PhysicalHull64.project' depends on axioms: [propext, Quot.sound]",
+   "Case35": "'Fixed64Hull.Mask35.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'Fixed64Hull.Mask35.physicalImpossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+   "Case06": "'Fixed64Hull.Mask06.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'Fixed64Hull.Mask06.physicalImpossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+   "Case12": "'Fixed64Hull.Mask12.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'Fixed64Hull.Mask12.physicalImpossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+   "Case14": "'Fixed64Hull.Mask14.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'Fixed64Hull.Mask14.physicalImpossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+   "Case20": "'Fixed64Hull.Mask20.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'Fixed64Hull.Mask20.physicalImpossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]",
+   "Case24": "'Fixed64Hull.Mask24.impossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]\n'Fixed64Hull.Mask24.physicalImpossible' depends on axioms: [propext, Lean.ofReduceBool, Quot.sound]"
+  }
+ },
+ "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+ "metrics": {
+  "Farkas62": {
+   "cpu_s": 1.0312,
+   "wall_s": 0.9827,
+   "peak_KiB": 288272
+  },
+  "Hull64": {
+   "cpu_s": 0.7969,
+   "wall_s": 0.8208,
+   "peak_KiB": 282208
+  },
+  "PhysicalHull64": {
+   "cpu_s": 0.75,
+   "wall_s": 0.7514,
+   "peak_KiB": 277832
+  },
+  "Case35": {
+   "cpu_s": 1.2656,
+   "wall_s": 1.2938,
+   "peak_KiB": 591732
+  },
+  "Case06": {
+   "cpu_s": 1.2344,
+   "wall_s": 1.2544,
+   "peak_KiB": 590592
+  },
+  "Case12": {
+   "cpu_s": 1.6719,
+   "wall_s": 1.5462,
+   "peak_KiB": 590640
+  },
+  "Case14": {
+   "cpu_s": 1.4062,
+   "wall_s": 1.4421,
+   "peak_KiB": 590536
+  },
+  "Case20": {
+   "cpu_s": 1.2969,
+   "wall_s": 1.3398,
+   "peak_KiB": 590564
+  },
+  "Case24": {
+   "cpu_s": 1.4375,
+   "wall_s": 1.4137,
+   "peak_KiB": 590536
+  }
+ }
+}

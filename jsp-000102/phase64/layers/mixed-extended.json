@@ -1,0 +1,1536 @@
+{
+ "checked": {
+  "seed": "fceeefc62e54105764a992d25bc3c3d3b0c4ec0f68624b2361cdaa2cc5c22fe4",
+  "charts": [
+   {
+    "axis": 0,
+    "counts": [
+     "U 300 299",
+     "M 300 300",
+     "V 299 1221 300 3",
+     "V 298 962 299 44",
+     "T 299 4620288",
+     "T 300 113664"
+    ],
+    "all_relative": [
+     299,
+     300
+    ],
+    "frontier": [
+     {
+      "left_edges": 299,
+      "changed_edges": 1,
+      "positions": 4620288,
+      "matching": 51,
+      "ties": 3,
+      "switches": [
+       [
+        82548679,
+        4,
+        448
+       ],
+       [
+        203028599,
+        4,
+        120
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 3,
+      "reversed": 0,
+      "physical": {
+       "edges": 675,
+       "directions": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        77
+       ],
+       "squares": [
+        2,
+        314,
+        17,
+        1459,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 300,
+      "changed_edges": 1,
+      "positions": 113664,
+      "matching": 53,
+      "ties": 8,
+      "switches": [
+       [
+        1044592,
+        3,
+        248
+       ],
+       [
+        644911,
+        3,
+        448
+       ]
+      ],
+      "pi": 581,
+      "translation": 104,
+      "heavy": 1,
+      "reversed": 1,
+      "physical": {
+       "edges": 673,
+       "directions": [
+        85,
+        88,
+        85,
+        85,
+        85,
+        85,
+        85,
+        75
+       ],
+       "squares": [
+        1,
+        322,
+        18,
+        1451,
+        0
+       ]
+      }
+     }
+    ],
+    "direct": [
+     {
+      "left_edges": 299,
+      "changed_edges": 1,
+      "positions": 1,
+      "matching": 51,
+      "ties": 1,
+      "switches": [
+       [
+        82548679,
+        4,
+        448
+       ],
+       [
+        203028599,
+        4,
+        120
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 3,
+      "reversed": 0,
+      "physical": {
+       "edges": 675,
+       "directions": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        77
+       ],
+       "squares": [
+        2,
+        314,
+        17,
+        1459,
+        0
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "axis": 1,
+    "counts": [
+     "U 300 299",
+     "M 301 299",
+     "V 299 779 300 4",
+     "V 298 2447 299 6"
+    ],
+    "all_relative": [],
+    "frontier": [],
+    "direct": []
+   },
+   {
+    "axis": 2,
+    "counts": [
+     "U 301 300",
+     "M 301 300",
+     "V 298 160216 299 43599 300 767 301 6",
+     "V 297 225767 298 3445 299 610 300 2",
+     "T 298 13891584",
+     "T 299 9823560192",
+     "T 300 303844352",
+     "T 301 316631040"
+    ],
+    "all_relative": [
+     298,
+     300,
+     301
+    ],
+    "frontier": [
+     {
+      "left_edges": 298,
+      "changed_edges": 0,
+      "positions": 13891584,
+      "matching": 48,
+      "ties": 6,
+      "switches": [
+       [
+        152,
+        2,
+        448
+       ],
+       [
+        38063130,
+        4,
+        448
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 3,
+      "reversed": 0,
+      "physical": {
+       "edges": 678,
+       "directions": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        80
+       ],
+       "squares": [
+        0,
+        309,
+        12,
+        1471,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 300,
+      "changed_edges": 0,
+      "positions": 61941248,
+      "matching": 46,
+      "ties": 1,
+      "switches": [
+       [
+        0,
+        0,
+        448
+       ],
+       [
+        266304,
+        4,
+        448
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 3,
+      "reversed": 1,
+      "physical": {
+       "edges": 680,
+       "directions": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        82
+       ],
+       "squares": [
+        0,
+        302,
+        12,
+        1478,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 300,
+      "changed_edges": 2,
+      "positions": 241903104,
+      "matching": 47,
+      "ties": 86,
+      "switches": [
+       [
+        404570,
+        3,
+        320
+       ],
+       [
+        1077489,
+        3,
+        241
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 5,
+      "reversed": 1,
+      "physical": {
+       "edges": 679,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        81
+       ],
+       "squares": [
+        1,
+        307,
+        6,
+        1478,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 301,
+      "changed_edges": 0,
+      "positions": 1228800,
+      "matching": 48,
+      "ties": 7,
+      "switches": [
+       [
+        33550,
+        3,
+        448
+       ],
+       [
+        16803,
+        3,
+        448
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 3,
+      "reversed": 1,
+      "physical": {
+       "edges": 678,
+       "directions": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        80
+       ],
+       "squares": [
+        0,
+        309,
+        12,
+        1471,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 301,
+      "changed_edges": 2,
+      "positions": 315402240,
+      "matching": 49,
+      "ties": 88,
+      "switches": [
+       [
+        51785082,
+        4,
+        320
+       ],
+       [
+        84579825,
+        4,
+        241
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 5,
+      "reversed": 1,
+      "physical": {
+       "edges": 677,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        79
+       ],
+       "squares": [
+        1,
+        314,
+        6,
+        1471,
+        0
+       ]
+      }
+     }
+    ],
+    "direct": [
+     {
+      "left_edges": 298,
+      "changed_edges": 0,
+      "positions": 56,
+      "matching": 48,
+      "ties": 6,
+      "switches": [
+       [
+        152,
+        2,
+        448
+       ],
+       [
+        38063130,
+        4,
+        448
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 3,
+      "reversed": 0,
+      "physical": {
+       "edges": 678,
+       "directions": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        80
+       ],
+       "squares": [
+        0,
+        309,
+        12,
+        1471,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 299,
+      "changed_edges": 0,
+      "positions": 6,
+      "matching": 48,
+      "ties": 1,
+      "switches": [
+       [
+        4160,
+        3,
+        448
+       ],
+       [
+        297370,
+        3,
+        448
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 3,
+      "reversed": 0,
+      "physical": {
+       "edges": 678,
+       "directions": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        80
+       ],
+       "squares": [
+        0,
+        309,
+        12,
+        1471,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 299,
+      "changed_edges": 2,
+      "positions": 44684,
+      "matching": 49,
+      "ties": 561,
+      "switches": [
+       [
+        31971313,
+        4,
+        241
+       ],
+       [
+        38063130,
+        4,
+        320
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 5,
+      "reversed": 0,
+      "physical": {
+       "edges": 677,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        79
+       ],
+       "squares": [
+        1,
+        314,
+        6,
+        1471,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 300,
+      "changed_edges": 0,
+      "positions": 581,
+      "matching": 46,
+      "ties": 1,
+      "switches": [
+       [
+        266304,
+        4,
+        448
+       ],
+       [
+        0,
+        0,
+        448
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 3,
+      "reversed": 0,
+      "physical": {
+       "edges": 680,
+       "directions": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        82
+       ],
+       "squares": [
+        0,
+        302,
+        12,
+        1478,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 300,
+      "changed_edges": 2,
+      "positions": 2191,
+      "matching": 47,
+      "ties": 86,
+      "switches": [
+       [
+        1077489,
+        3,
+        241
+       ],
+       [
+        404570,
+        3,
+        320
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 5,
+      "reversed": 0,
+      "physical": {
+       "edges": 679,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        81
+       ],
+       "squares": [
+        1,
+        307,
+        6,
+        1478,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 301,
+      "changed_edges": 0,
+      "positions": 26,
+      "matching": 48,
+      "ties": 7,
+      "switches": [
+       [
+        16803,
+        3,
+        448
+       ],
+       [
+        33550,
+        3,
+        448
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 3,
+      "reversed": 0,
+      "physical": {
+       "edges": 678,
+       "directions": [
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        80
+       ],
+       "squares": [
+        0,
+        309,
+        12,
+        1471,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 301,
+      "changed_edges": 2,
+      "positions": 1732,
+      "matching": 49,
+      "ties": 88,
+      "switches": [
+       [
+        84579825,
+        4,
+        241
+       ],
+       [
+        51785082,
+        4,
+        320
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 5,
+      "reversed": 0,
+      "physical": {
+       "edges": 677,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        79
+       ],
+       "squares": [
+        1,
+        314,
+        6,
+        1471,
+        0
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "axis": 3,
+    "counts": [
+     "U 298 300",
+     "M 299 300",
+     "V 298 17",
+     "V 300 1"
+    ],
+    "all_relative": [],
+    "frontier": [],
+    "direct": []
+   },
+   {
+    "axis": 4,
+    "counts": [
+     "U 300 300",
+     "M 300 299",
+     "V 298 90084 299 1198 300 3",
+     "V 298 1045 299 10 300 1",
+     "T 298 115494912",
+     "T 299 5425152",
+     "T 300 43008"
+    ],
+    "all_relative": [
+     298,
+     299,
+     300
+    ],
+    "frontier": [
+     {
+      "left_edges": 298,
+      "changed_edges": 2,
+      "positions": 115494912,
+      "matching": 51,
+      "ties": 180,
+      "switches": [
+       [
+        4326538,
+        4,
+        320
+       ],
+       [
+        55025471,
+        4,
+        177
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 5,
+      "reversed": 0,
+      "physical": {
+       "edges": 675,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        77
+       ],
+       "squares": [
+        0,
+        322,
+        7,
+        1463,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 299,
+      "changed_edges": 0,
+      "positions": 829440,
+      "matching": 51,
+      "ties": 1,
+      "switches": [
+       [
+        142144747,
+        4,
+        448
+       ],
+       [
+        55025471,
+        4,
+        448
+       ]
+      ],
+      "pi": 2873,
+      "translation": 125,
+      "heavy": 5,
+      "reversed": 0,
+      "physical": {
+       "edges": 675,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        77
+       ],
+       "squares": [
+        0,
+        322,
+        7,
+        1463,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 299,
+      "changed_edges": 2,
+      "positions": 4595712,
+      "matching": 53,
+      "ties": 88,
+      "switches": [
+       [
+        728684,
+        3,
+        2
+       ],
+       [
+        1618798,
+        3,
+        177
+       ]
+      ],
+      "pi": 3602,
+      "translation": 80,
+      "heavy": 0,
+      "reversed": 0,
+      "physical": {
+       "edges": 673,
+       "directions": [
+        88,
+        85,
+        85,
+        85,
+        85,
+        85,
+        85,
+        75
+       ],
+       "squares": [
+        2,
+        327,
+        5,
+        1458,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 300,
+      "changed_edges": 0,
+      "positions": 43008,
+      "matching": 54,
+      "ties": 2,
+      "switches": [
+       [
+        693806,
+        3,
+        448
+       ],
+       [
+        70182,
+        3,
+        448
+       ]
+      ],
+      "pi": 374,
+      "translation": 95,
+      "heavy": 2,
+      "reversed": 1,
+      "physical": {
+       "edges": 672,
+       "directions": [
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        85,
+        74
+       ],
+       "squares": [
+        0,
+        330,
+        12,
+        1450,
+        0
+       ]
+      }
+     }
+    ],
+    "direct": [
+     {
+      "left_edges": 298,
+      "changed_edges": 2,
+      "positions": 45,
+      "matching": 51,
+      "ties": 45,
+      "switches": [
+       [
+        4326538,
+        4,
+        320
+       ],
+       [
+        55025471,
+        4,
+        177
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 5,
+      "reversed": 0,
+      "physical": {
+       "edges": 675,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        77
+       ],
+       "squares": [
+        0,
+        322,
+        7,
+        1463,
+        0
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "axis": 5,
+    "counts": [
+     "U 299 301",
+     "M 299 302",
+     "V 297 6190 298 315 299 1",
+     "V 299 28968 300 420 301 7",
+     "T 297 5921024",
+     "T 298 1183232",
+     "T 299 966144"
+    ],
+    "all_relative": [
+     297,
+     298,
+     299
+    ],
+    "frontier": [
+     {
+      "left_edges": 297,
+      "changed_edges": 1,
+      "positions": 5921024,
+      "matching": 50,
+      "ties": 2,
+      "switches": [
+       [
+        29611823,
+        4,
+        448
+       ],
+       [
+        117258999,
+        4,
+        177
+       ]
+      ],
+      "pi": 171,
+      "translation": 66,
+      "heavy": 5,
+      "reversed": 0,
+      "physical": {
+       "edges": 676,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        78
+       ],
+       "squares": [
+        0,
+        316,
+        12,
+        1464,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 298,
+      "changed_edges": 1,
+      "positions": 1183232,
+      "matching": 53,
+      "ties": 16,
+      "switches": [
+       [
+        8260,
+        3,
+        448
+       ],
+       [
+        1486305,
+        3,
+        177
+       ]
+      ],
+      "pi": 8,
+      "translation": 24,
+      "heavy": 5,
+      "reversed": 0,
+      "physical": {
+       "edges": 673,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        75
+       ],
+       "squares": [
+        2,
+        327,
+        5,
+        1458,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 299,
+      "changed_edges": 1,
+      "positions": 966144,
+      "matching": 53,
+      "ties": 15,
+      "switches": [
+       [
+        36068539,
+        4,
+        448
+       ],
+       [
+        35159164,
+        4,
+        177
+       ]
+      ],
+      "pi": 191,
+      "translation": 42,
+      "heavy": 5,
+      "reversed": 0,
+      "physical": {
+       "edges": 673,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        75
+       ],
+       "squares": [
+        2,
+        327,
+        5,
+        1458,
+        0
+       ]
+      }
+     }
+    ],
+    "direct": [
+     {
+      "left_edges": 297,
+      "changed_edges": 1,
+      "positions": 1,
+      "matching": 51,
+      "ties": 1,
+      "switches": [
+       [
+        165246703,
+        4,
+        448
+       ],
+       [
+        211630839,
+        4,
+        177
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 4,
+      "reversed": 0,
+      "physical": {
+       "edges": 675,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        77
+       ],
+       "squares": [
+        0,
+        322,
+        7,
+        1463,
+        0
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "axis": 6,
+    "counts": [
+     "U 301 298",
+     "M 301 299",
+     "V 300 611 301 2",
+     "V 297 102 298 1",
+     "T 300 3072",
+     "T 301 141312"
+    ],
+    "all_relative": [
+     300,
+     301
+    ],
+    "frontier": [
+     {
+      "left_edges": 300,
+      "changed_edges": 1,
+      "positions": 3072,
+      "matching": 55,
+      "ties": 12,
+      "switches": [
+       [
+        1866099,
+        3,
+        177
+       ],
+       [
+        8288,
+        3,
+        448
+       ]
+      ],
+      "pi": 1614,
+      "translation": 11,
+      "heavy": 4,
+      "reversed": 1,
+      "physical": {
+       "edges": 671,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        73
+       ],
+       "squares": [
+        1,
+        335,
+        6,
+        1450,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 301,
+      "changed_edges": 1,
+      "positions": 141312,
+      "matching": 49,
+      "ties": 2,
+      "switches": [
+       [
+        93272307,
+        4,
+        177
+       ],
+       [
+        139518922,
+        4,
+        448
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 4,
+      "reversed": 1,
+      "physical": {
+       "edges": 677,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        79
+       ],
+       "squares": [
+        2,
+        313,
+        5,
+        1472,
+        0
+       ]
+      }
+     }
+    ],
+    "direct": [
+     {
+      "left_edges": 301,
+      "changed_edges": 1,
+      "positions": 2,
+      "matching": 49,
+      "ties": 2,
+      "switches": [
+       [
+        139518922,
+        4,
+        448
+       ],
+       [
+        93272307,
+        4,
+        177
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 4,
+      "reversed": 0,
+      "physical": {
+       "edges": 677,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        79
+       ],
+       "squares": [
+        2,
+        313,
+        5,
+        1472,
+        0
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "axis": 7,
+    "counts": [
+     "U 302 299",
+     "M 302 300",
+     "V 299 206313 300 43709 301 445 302 1",
+     "V 296 306319 297 120775 298 1920 299 12",
+     "T 299 508002816",
+     "T 300 5992181248",
+     "T 301 5747386368",
+     "T 302 39760896"
+    ],
+    "all_relative": [
+     299,
+     302
+    ],
+    "frontier": [
+     {
+      "left_edges": 299,
+      "changed_edges": 1,
+      "positions": 508002816,
+      "matching": 49,
+      "ties": 17,
+      "switches": [
+       [
+        578496,
+        4,
+        448
+       ],
+       [
+        82932455,
+        4,
+        177
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 4,
+      "reversed": 0,
+      "physical": {
+       "edges": 677,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        79
+       ],
+       "squares": [
+        0,
+        315,
+        7,
+        1470,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 302,
+      "changed_edges": 1,
+      "positions": 39760896,
+      "matching": 52,
+      "ties": 46,
+      "switches": [
+       [
+        343039,
+        3,
+        258
+       ],
+       [
+        68164,
+        3,
+        448
+       ]
+      ],
+      "pi": 69,
+      "translation": 126,
+      "heavy": 2,
+      "reversed": 1,
+      "physical": {
+       "edges": 674,
+       "directions": [
+        85,
+        85,
+        88,
+        85,
+        85,
+        85,
+        85,
+        76
+       ],
+       "squares": [
+        0,
+        318,
+        22,
+        1452,
+        0
+       ]
+      }
+     }
+    ],
+    "direct": [
+     {
+      "left_edges": 299,
+      "changed_edges": 1,
+      "positions": 865,
+      "matching": 49,
+      "ties": 13,
+      "switches": [
+       [
+        578496,
+        4,
+        448
+       ],
+       [
+        82932455,
+        4,
+        177
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 4,
+      "reversed": 0,
+      "physical": {
+       "edges": 677,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        79
+       ],
+       "squares": [
+        0,
+        315,
+        7,
+        1470,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 300,
+      "changed_edges": 1,
+      "positions": 10488,
+      "matching": 49,
+      "ties": 652,
+      "switches": [
+       [
+        57466303,
+        4,
+        129
+       ],
+       [
+        13174,
+        2,
+        448
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 4,
+      "reversed": 0,
+      "physical": {
+       "edges": 677,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        79
+       ],
+       "squares": [
+        0,
+        309,
+        19,
+        1464,
+        0
+       ]
+      }
+     },
+     {
+      "left_edges": 301,
+      "changed_edges": 1,
+      "positions": 10383,
+      "matching": 47,
+      "ties": 6,
+      "switches": [
+       [
+        4519,
+        2,
+        448
+       ],
+       [
+        74250483,
+        4,
+        177
+       ]
+      ],
+      "pi": 0,
+      "translation": 0,
+      "heavy": 4,
+      "reversed": 0,
+      "physical": {
+       "edges": 679,
+       "directions": [
+        85,
+        85,
+        85,
+        85,
+        88,
+        85,
+        85,
+        81
+       ],
+       "squares": [
+        2,
+        306,
+        5,
+        1479,
+        0
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "best_sha256": "fe2453763b230db4509c11bf20566f028c5c2a4c7112e808c5bf1c47c8c36be4"
+ },
+ "cost": {
+  "cpu_seconds": 21.848,
+  "wall_seconds": 24.09,
+  "peak_kib": 179380
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "checked": {
+  "ordered_relative": 2520,
+  "absolute_unordered": 107520,
+  "common_pairs": 28,
+  "common_pair_multiplicity": 90,
+  "sums": {
+   "170": 15120,
+   "173": 5040
+  }
+ },
+ "cpu_s": 0.031
+}

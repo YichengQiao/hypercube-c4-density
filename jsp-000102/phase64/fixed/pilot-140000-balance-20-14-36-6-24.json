@@ -1,0 +1,68 @@
+{
+ "rows": [
+  {
+   "id": 20,
+   "status": "UNSAT",
+   "conflicts": 127694,
+   "cnf_sha": "eb7bfccac27ef4c47d8a697e20e7f7271e66144477dc078b7cb60c0edec827b2",
+   "bytes": 794571,
+   "variables": 17321,
+   "clauses": 48971,
+   "proof_sha": "fabeaef45817f8597a06deb0bcfd045e3ba85898d66fa552b8ac6cd3bb416ecb",
+   "compressed": 1487345,
+   "cpu_s": 6.123
+  },
+  {
+   "id": 14,
+   "status": "UNSAT",
+   "conflicts": 8456,
+   "cnf_sha": "1ee124a86ae47e2c634067ad86ed9bd5a78ccdc5c1ed668c5c4f3ca4ee286c6d",
+   "bytes": 658816,
+   "variables": 16035,
+   "clauses": 40651,
+   "proof_sha": "67d77673dd376482f704af09a3b53f55aa2ec79edea7bdede4357bce6e0ccaa8",
+   "compressed": 81684,
+   "cpu_s": 0.2588
+  },
+  {
+   "id": 36,
+   "status": "UNSAT",
+   "conflicts": 54931,
+   "cnf_sha": "b93f2ce13093a2c4f37d19aa3413ac1a5059bfa540943837842a5aca6e9b8162",
+   "bytes": 668376,
+   "variables": 16036,
+   "clauses": 41268,
+   "proof_sha": "b71db5d560fa53bc895614a20645d6fbc079148daf5e13c52d220c7a900c1065",
+   "compressed": 768998,
+   "cpu_s": 2.6388
+  },
+  {
+   "id": 6,
+   "status": "UNSAT",
+   "conflicts": 106935,
+   "cnf_sha": "1e9b603e1a1df40a9a386ee538c4a9b670da64072f50bbb878fe2f3606775227",
+   "bytes": 1155457,
+   "variables": 17995,
+   "clauses": 72193,
+   "proof_sha": "0895bd82b53d8b5e4ac59b4f6fe09c102c0f159528e5b8004b1b33f32f0ba497",
+   "compressed": 2167862,
+   "cpu_s": 7.8874
+  },
+  {
+   "id": 24,
+   "status": "UNSAT",
+   "conflicts": 18267,
+   "cnf_sha": "0eb4f16aecdd9331083cc2fb77cdafac9dfe4eff60c755a3a2ea45683c63e69c",
+   "bytes": 1421450,
+   "variables": 18594,
+   "clauses": 86752,
+   "proof_sha": "da017aac5fa5d856f80bb6f9ca2a48a558ce6fc89845c7d93b769a7cdfe4c733",
+   "compressed": 183540,
+   "cpu_s": 0.5446
+  }
+ ],
+ "balanced": true,
+ "requested_conflicts": 140000,
+ "cpu_s": 18.9319,
+ "peak_KiB": 164792
+}

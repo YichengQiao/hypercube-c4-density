@@ -1,0 +1,14 @@
+{
+ "checked": {
+  "bottom_Q4_classes": 83,
+  "conditional_capacities": 21248,
+  "saturated_pairs": 942,
+  "physical_words": 304989,
+  "max_words": 20002,
+  "sorted_atoms_sha256": "543adbf0f5fee6dd8c1e34916df1fa43dea60e61867d48093ade34c170c6d258"
+ },
+ "cost": {
+  "cpu_s": 1.608,
+  "peak_KiB": 209452
+ }
+}

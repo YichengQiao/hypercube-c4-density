@@ -1,0 +1,294 @@
+{
+ "checked": {
+  "6": {
+   "global_id": 2917,
+   "quotient": "0x10a3549",
+   "label_count_70_spaces": 161280,
+   "control": {
+    "count": 428,
+    "directions": [
+     85,
+     85,
+     0,
+     0,
+     85,
+     85,
+     0,
+     88
+    ],
+    "horizontal_hex": "0xd187b41aaff5d76b6dd67bb5f01f77be00000000000000000000000000000000fb6d9ef642bcbde75ef7fbaf956aebbd0000000000000000effb1ffd7c3eead7ebb7e44edfebb63d000000000000000000000000000000005ff6e14bbd43ff7efa6f47d1eb5695db"
+   },
+   "integer_price_gap": 876,
+   "physical_clauses": 1552,
+   "sat": {
+    "cnf_sha": "1e9b603e1a1df40a9a386ee538c4a9b670da64072f50bbb878fe2f3606775227",
+    "drat_sha": "0895bd82b53d8b5e4ac59b4f6fe09c102c0f159528e5b8004b1b33f32f0ba497",
+    "gzip_sha": "0509b715caedc80c713b9ee33f84770deda01ff011d3101370706854b5380ead",
+    "lrat_sha": "d1f6b12d2c2bb73bb6894def7148a3e08c20a3617fbe9595378d90f967bb519f",
+    "gzip_bytes": 2167862,
+    "lean": {
+     "output": "'Fixed64.Mask06.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Fixed64.Mask06.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+     "cpu_s": 3.40625,
+     "wall_s": 3.5361465999740176,
+     "peak_KiB": 931376
+    }
+   }
+  },
+  "12": {
+   "global_id": 2923,
+   "quotient": "0x10cb189",
+   "label_count_70_spaces": 161280,
+   "control": {
+    "count": 428,
+    "directions": [
+     85,
+     85,
+     0,
+     85,
+     85,
+     0,
+     0,
+     88
+    ],
+    "horizontal_hex": "0xee72320ef939ddbbdebd3dfe85be7ee70000000000000000f95ecdd307d7bde75ff95bb59d61db7e000000000000000000000000000000007dbbbdf7b6cbbe7d477ef643fb7dbd810000000000000000a7f9f36e79ebe75afa9fa6cbe39ebddb"
+   },
+   "integer_price_gap": 72,
+   "physical_clauses": 1556,
+   "sat": {
+    "cnf_sha": "063eb01557aed4297658dba7db179ff853eed408c6d424af4debd330a5731c42",
+    "drat_sha": "9420a3f46c42cb5e87187a3c8aaaf13dc71dc9435300d5fd4a2591630d309fd3",
+    "gzip_sha": "6d3ce4305cf30771abe09b4aecb45da1f68a11c2199c324f1283356c078fd50b",
+    "lrat_sha": "d6e67a156884d2304e6fdf746227d0983fbfe7fd3216022ba458f658e2582872",
+    "gzip_bytes": 283580,
+    "lean": {
+     "output": "'Fixed64.Mask12.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Fixed64.Mask12.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+     "cpu_s": 1.71875,
+     "wall_s": 1.8392546999966726,
+     "peak_KiB": 639572
+    }
+   }
+  },
+  "14": {
+   "global_id": 2925,
+   "quotient": "0x1188d13",
+   "label_count_70_spaces": 80640,
+   "control": {
+    "count": 428,
+    "directions": [
+     0,
+     85,
+     0,
+     85,
+     85,
+     85,
+     0,
+     88
+    ],
+    "horizontal_hex": "0xe17efe97bd9ed36f17e9e47ffa9969f7eefd8e6ae11c3edf00000000000000005fa7f95e0ff7f9b400000000000000000000000000000000fe87336c73edfc9bcc7b7fa69d7fef96f73e71d79ee3fd7b00000000000000007afd9fe3f16e1ead0000000000000000"
+   },
+   "integer_price_gap": 4,
+   "physical_clauses": 1560,
+   "sat": {
+    "cnf_sha": "1ee124a86ae47e2c634067ad86ed9bd5a78ccdc5c1ed668c5c4f3ca4ee286c6d",
+    "drat_sha": "67d77673dd376482f704af09a3b53f55aa2ec79edea7bdede4357bce6e0ccaa8",
+    "gzip_sha": "3cdfe3df124f8f7c27760f66a325761177a4ce1ec2e9d3fdf4902562bcd99498",
+    "lrat_sha": "106783038f136b10ae357dd02e91680799ad696cc7128574068ea7c16db4964b",
+    "gzip_bytes": 81684,
+    "lean": {
+     "output": "'Fixed64.Mask14.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Fixed64.Mask14.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+     "cpu_s": 1.875,
+     "wall_s": 1.8971274999785237,
+     "peak_KiB": 602012
+    }
+   }
+  },
+  "19": {
+   "global_id": 2930,
+   "quotient": "0x11a28e1",
+   "label_count_70_spaces": 161280,
+   "control": {
+    "count": 428,
+    "directions": [
+     85,
+     85,
+     85,
+     85,
+     0,
+     0,
+     0,
+     88
+    ],
+    "horizontal_hex": "0xdb1da5679b5afce77e23664b87ff33db3ce75a76b93c7be7e75effebeb661e3c000000000000000000000000000000000000000000000000bdd6dbdae5e73f7e7e797ef6f9db9edbe7bdbdcbc7e7d6bdbde7e795957e87db"
+   },
+   "physical_clauses": 1540,
+   "sat": {
+    "cnf_sha": "6828c28ff518eb887c3efe40d1158236a804e8d4492a794fc905591c2ad7a9a3",
+    "drat_sha": "4c2a189874c0a4033bf38363c131443efd6c656f69f8d1af6023528dd6d4c0cb",
+    "gzip_sha": "cdf33f7e7f6cf15cf66898de4a5b022e3e9f3496e551ba06f0458a1eb9ab4d83",
+    "lrat_sha": "e6ec876b80f141bcc0d54927d2dd3b7133a45a967dcc8c70ad4973086c6dfeb3",
+    "gzip_bytes": 437242,
+    "lean": {
+     "output": "'Fixed64.Mask19.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Fixed64.Mask19.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+     "cpu_s": 2.03125,
+     "wall_s": 2.111923799966462,
+     "peak_KiB": 659692
+    }
+   }
+  },
+  "20": {
+   "global_id": 2931,
+   "quotient": "0x11c4853",
+   "label_count_70_spaces": 161280,
+   "control": {
+    "count": 428,
+    "directions": [
+     0,
+     85,
+     0,
+     85,
+     85,
+     85,
+     0,
+     88
+    ],
+    "horizontal_hex": "0x973679a7da49b2dfe58376ed7a34ed5fef76395e9f6db2ff00000000000000004ffbff968ffef669000000000000000000000000000000003ce3e7deb7feff67dbfffd3c3ddfcab9f72cdee3e1bc57db0000000000000000f29ddb2bf1e62f170000000000000000"
+   },
+   "integer_price_gap": 324,
+   "physical_clauses": 1552,
+   "sat": {
+    "cnf_sha": "eb7bfccac27ef4c47d8a697e20e7f7271e66144477dc078b7cb60c0edec827b2",
+    "drat_sha": "fabeaef45817f8597a06deb0bcfd045e3ba85898d66fa552b8ac6cd3bb416ecb",
+    "gzip_sha": "fafcf71b2292397ebc0181bec68e22db534b4f758595d2c6184c7840e79bf9cf",
+    "lrat_sha": "2814e4aa36d4acaded698b2fac907d1034e302a3ff3fc914a4dd24cd81835759",
+    "gzip_bytes": 1487345,
+    "lean": {
+     "output": "'Fixed64.Mask20.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Fixed64.Mask20.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+     "cpu_s": 2.40625,
+     "wall_s": 2.5006811000057496,
+     "peak_KiB": 805460
+    }
+   }
+  },
+  "24": {
+   "global_id": 2935,
+   "quotient": "0x11d6085",
+   "label_count_70_spaces": 161280,
+   "control": {
+    "count": 428,
+    "directions": [
+     0,
+     85,
+     85,
+     0,
+     85,
+     85,
+     0,
+     88
+    ],
+    "horizontal_hex": "0xd3264f9fe7fb9f9c761b353df87d7fe70000000000000000fe9b6df6a126ceb937fdfbce32efa4df000000000000000000000000000000005a9ff9f29e65f9fbc33ebeec3f9fa7fc00000000000000007ffdf64bdf6453ffec3e9f73ccf767390000000000000000"
+   },
+   "integer_price_gap": 376,
+   "physical_clauses": 1552,
+   "sat": {
+    "cnf_sha": "0eb4f16aecdd9331083cc2fb77cdafac9dfe4eff60c755a3a2ea45683c63e69c",
+    "drat_sha": "da017aac5fa5d856f80bb6f9ca2a48a558ce6fc89845c7d93b769a7cdfe4c733",
+    "gzip_sha": "835df2d8d71b07e0f15f847f8d8867f6180f078b067d5681dca21fce8da0a059",
+    "lrat_sha": "22236531e8f3aef4775ebb93ccbf65ae172f06592e4e681a95fd53c350ab8cb3",
+    "gzip_bytes": 183540,
+    "lean": {
+     "output": "'Fixed64.Mask24.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Fixed64.Mask24.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+     "cpu_s": 1.734375,
+     "wall_s": 1.7918522000545636,
+     "peak_KiB": 625984
+    }
+   }
+  },
+  "35": {
+   "global_id": 2946,
+   "quotient": "0x3149489",
+   "label_count_70_spaces": 161280,
+   "control": {
+    "count": 428,
+    "directions": [
+     85,
+     0,
+     85,
+     0,
+     85,
+     0,
+     85,
+     88
+    ],
+    "horizontal_hex": "0xb25dd7d9adf5d7af00000000000000002686fc3b7cdf799e000000000000000057e638fff2bffda50000000000000000fb7f12489de63dffafe5165a6fbef9db0000000000000000bd5fd7e7eb36be7d0000000000000000ea7f95c34fe5bf5a0000000000000000dfbccb36e37fbcdb"
+   },
+   "integer_price_gap": 6660
+  },
+  "36": {
+   "global_id": 2947,
+   "quotient": "0x41143d1",
+   "label_count_70_spaces": 80640,
+   "control": {
+    "count": 428,
+    "directions": [
+     0,
+     0,
+     85,
+     85,
+     85,
+     85,
+     0,
+     88
+    ],
+    "horizontal_hex": "0x43e6ed1bfee7c3db8f69de2bbb5d7996add6f7fd24bdcb5a7ffbf83e09f6e7ff000000000000000000000000000000000000000000000000ff9bc36de35ebfe5b6d775feecb74ffbf56b6e1aff5bb5fefadf07d9d209feb500000000000000000000000000000000"
+   },
+   "physical_clauses": 1560,
+   "sat": {
+    "cnf_sha": "b93f2ce13093a2c4f37d19aa3413ac1a5059bfa540943837842a5aca6e9b8162",
+    "drat_sha": "b71db5d560fa53bc895614a20645d6fbc079148daf5e13c52d220c7a900c1065",
+    "gzip_sha": "a5ca4c44056bc7d8836254c5b1bba41a7daaebbaae93d268f1e3aa9e6ae57c2d",
+    "lrat_sha": "efa914d285201e8b9a00e65949f33c8f0dacddb319d1a9bfec458e51656525f5",
+    "gzip_bytes": 768998,
+    "lean": {
+     "output": "'Fixed64.Mask36.core_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]\n'Fixed64.Mask36.full_unsat' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]",
+     "cpu_s": 2.046875,
+     "wall_s": 2.1240089000202715,
+     "peak_KiB": 676036
+    }
+   }
+  }
+ },
+ "stage56_controls": {
+  "positive682": {
+   "counts": [
+    82,
+    86,
+    82,
+    86,
+    88,
+    84,
+    86,
+    88
+   ],
+   "full_squares": 0,
+   "accepted": true
+  },
+  "negative683": {
+   "counts": [
+    82,
+    86,
+    82,
+    87,
+    88,
+    84,
+    86,
+    88
+   ],
+   "full_squares": 5,
+   "accepted": false
+  },
+  "original_A_hash": "ecbeb0211d8b04ef770885dd832bc74c6c45c8b23a975bba771c2c88403ce9f4"
+ },
+ "c_source_sha": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+ "cpu_s": 36.549,
+ "peak_KiB": 931376
+}

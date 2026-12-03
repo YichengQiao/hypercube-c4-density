@@ -1,0 +1,94 @@
+{
+ "run.py --target 132": {
+  "wall_seconds": 4.663,
+  "output": "anchored 103483 546 11\ncase 54 56 22 14147904 368 368 0.280354\ncase 55 55 22 9502336 126 126 0.19366\ncase 55 56 21 2139904 137 139 0.046596\ncase 56 56 20 89760 336 336 0.004302\n{'cpu_s': 4.064, 'wall_s': 4.633, 'peak_kib': 243024}"
+ },
+ "run.py --target 131": {
+  "wall_seconds": 17.77,
+  "output": "anchored 103483 546 11\ncase 54 56 21 263113856 11154 20902 5.61484\ncase 55 55 21 335177536 10930 14434 7.83206\ncase 55 56 20 4252464 4843 8211 0.143543\ncase 56 56 19 89760 452 7322 0.011608\n{'cpu_s': 17.078, 'wall_s': 17.742, 'peak_kib': 242640}"
+ },
+ "atlas.py": {
+  "wall_seconds": 15.906,
+  "output": "132 classes 122 labelled 3375360 spectra [((20, 20, 20, 24, 24, 24), 19), ((20, 20, 22, 22, 24, 24), 13), ((20, 22, 22, 22, 22, 24), 10), ((21, 21, 21, 21, 23, 25), 4), ((21, 21, 21, 23, 23, 23), 39), ((21, 21, 22, 22, 23, 23), 4), ((22, 22, 22, 22, 22, 22), 33)] hole shapes 258 [(7, 2), (8, 11), (9, 30), (10, 93), (11, 76), (12, 46)]\n131 classes 12114 labelled 543928320 spectra [((19, 20, 20, 24, 24, 24), 197), ((19, 20, 22, 22, 24, 24), 444), ((19, 22, 22, 22, 22, 24), 207), ((20, 20, 20, 23, 24, 24), 261), ((20, 20, 21, 22, 24, 24), 517), ((20, 20, 21, 23, 23, 24), 70), ((20, 20, 22, 22, 23, 24), 573), ((20, 20, 22, 23, 23, 23), 50), ((20, 21, 21, 21, 23, 25), 369), ((20, 21, 21, 21, 24, 24), 26), ((20, 21, 21, 22, 22, 25), 12), ((20, 21, 21, 22, 23, 24), 163), ((20, 21, 21, 23, 23, 23), 2260), ((20, 21, 22, 22, 22, 24), 880), ((20, 21, 22, 22, 23, 23), 298), ((20, 22, 22, 22, 22, 23), 250), ((21, 21, 21, 21, 22, 25), 101), ((21, 21, 21, 21, 23, 24), 117), ((21, 21, 21, 22, 22, 24), 3), ((21, 21, 21, 22, 23, 23), 2716), ((21, 21, 22, 22, 22, 23), 548), ((21, 22, 22, 22, 22, 22), 2052)] hole shapes 3805 [(7, 2), (8, 28), (9, 119), (10, 521), (11, 1211), (12, 1341), (13, 583)]\ncpu 14.662 wall 15.738 peak_kib 1360304"
+ },
+ "facet.py": {
+  "wall_seconds": 10.499,
+  "output": "10 5317632 12 12 1.77293\n20 6319872 27 25 1.94276\n30 6971136 32 27 2.06456\n40 8634624 38 31 2.77716\n50 9510144 39 31 2.94076\n60 11433984 40 32 3.44533\n70 14601984 48 40 4.92315\n80 15038976 51 42 5.03579\n90 15886848 64 52 5.2306\n100 16508160 65 53 5.38138\n110 17576448 70 56 5.6478\n120 18633984 70 56 5.79414\ntotal 0 122 18887424 70 56 56\nclasses 20 labelled 430080\ncpu 8.789 wall 10.47 rss 243960"
+ },
+ "transfer.py": {
+  "wall_seconds": 0.092,
+  "output": "{'start': 3258, 'reduced_shapes': 2345, 'hist': [(424, 28), (426, 187), (428, 2936), (430, 39), (432, 68)], 'removed': 28, 'labelled': 2741760}"
+ },
+ "verify_duals.py": {
+  "wall_seconds": 0.263,
+  "output": "{'v2': 3258, 'scalar_removed': 28, 'coherent_removed_after_scalar': 179, 'fixed_new_after_census': 8, 'remaining': 3043, 'labelled': 447413120, 'groups': [[0, 166, 24877440], [1, 66, 10200960], [2, 1459, 224931840], [3, 127, 15906240], [4, 365, 52106880], [5, 176, 22317120], [6, 22, 2542400], [7, 662, 94530240]]} cpu 0.23"
+ },
+ "period302.py": {
+  "wall_seconds": 1.489,
+  "output": "candidates 3365856 remaining 49536\ncpu 0.674 wall 1.455 rss_kib 169164"
+ },
+ "joint302.py": {
+  "wall_seconds": 1.512,
+  "output": "/tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/joint302.cpp: In function \u2018int main()\u2019:\n/tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/joint302.cpp:30:18: warning: ignoring return value of \u2018int scanf(const char*, ...)\u2019 declared with attribute \u2018warn_unused_result\u2019 [-Wunused-result]\n   30 |  unsigned n;scanf(\"%u\",&n);std::vector<W> other(n);for(auto& z:other){unsigned long long v;scanf(\"%llx\",&v);z=v;}\n      |             ~~~~~^~~~~~~~~\n/tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/joint302.cpp:30:97: warning: ignoring return value of \u2018int scanf(const char*, ...)\u2019 declared with attribute \u2018warn_unused_result\u2019 [-Wunused-result]\n   30 |  unsigned n;scanf(\"%u\",&n);std::vector<W> other(n);for(auto& z:other){unsigned long long v;scanf(\"%llx\",&v);z=v;}\n      |                                                                                            ~~~~~^~~~~~~~~~~\nrow 0 open 30159\nrow 1 open 38529\n\ncpu 0.713 wall 1.473 rss_kib 171276"
+ },
+ "conditions.py": {
+  "wall_seconds": 3.983,
+  "output": "fixed Q4 types 83\nIn file included from /tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/conditioned.cpp:2:\n/tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/../../phase63/localproof/maxima.cpp: In function \u2018int stage63_maximal_main(int, char**)\u2019:\n/tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/../../phase63/localproof/maxima.cpp:123:1: warning: control reaches end of non-void function [-Wreturn-type]\n  123 | }\n      | ^\ncpu 3.257 wall 3.958 rss 143244"
+ },
+ "filter302.py": {
+  "wall_seconds": 1.451,
+  "output": "5 1026 0\n6 990 0\n7 945 0\n8 918 0\n10 918 0\n11 990 0\n12 342 0\n13 372 0\n14 342 0\n15 360 0\n16 219 0\n17 219 0\n18 258 0\n19 255 0\n\ncpu 0.668 wall 1.29 rss 157232"
+ },
+ "opts302.py": {
+  "wall_seconds": 5.177,
+  "output": "boards 8154 tight 40308 queries 942\nIn file included from /tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/conditioned.cpp:2,\n                 from /tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/optimal.cpp:2:\n/tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/../../phase63/localproof/maxima.cpp: In function \u2018int stage63_maximal_main(int, char**)\u2019:\n/tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/../../phase63/localproof/maxima.cpp:123:1: warning: control reaches end of non-void function [-Wreturn-type]\n  123 | }\n      | ^\n{'tests': 8154, 'queries': 942, 'input': [(5, 1026), (6, 990), (7, 945), (8, 918), (10, 918), (11, 990), (12, 342), (13, 372), (14, 342), (15, 360), (16, 219), (17, 219), (18, 258), (19, 255)], 'open': [[5, 720], [6, 720], [7, 576], [8, 576], [10, 576], [11, 720], [12, 90], [13, 87], [14, 156], [15, 150], [16, 60], [17, 60], [18, 60], [19, 57]]}\ncpu 4.272 wall 5.133 rss 149132"
+ },
+ "slot_tables.py": {
+  "wall_seconds": 2.418,
+  "output": "In file included from /tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/conditioned.cpp:2,\n                 from /tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/optimal.cpp:2:\n/tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/../../phase63/localproof/maxima.cpp: In function \u2018int stage63_maximal_main(int, char**)\u2019:\n/tmp/q8-dense64-jj1o_nvq/jsp-000102/phase64/census/../../phase63/localproof/maxima.cpp:123:1: warning: control reaches end of non-void function [-Wreturn-type]\n  123 | }\n      | ^\ntables 942 max 20002 total 304989 cpu 1.734 wall 2.386"
+ },
+ "consistency.py": {
+  "wall_seconds": 1.895,
+  "output": "resolved/unresolved [2265, 1980, 363]\nper class [0, 0, 0, 0, 0, 36, 36, 36, 36, 0, 36, 36, 24, 21, 42, 36, 6, 6, 6, 6] cpu 1.859"
+ },
+ "sharpen.py": {
+  "wall_seconds": 2.793,
+  "output": "dispositions {'open': 324, 'sum': 27, 'square': 12} cpu 2.751"
+ },
+ "independent_gluing.py": {
+  "wall_seconds": 10.803,
+  "output": "{131: {'anchored_count': 50869, 'sorted_line_sha256': 'cb5a76ee14145396eab62c83717c331bc3f31bded00845e3e04cb5c865f29f64'}, 132: {'anchored_count': 969, 'sorted_line_sha256': 'f1b80e473a86bad95518ab6f0f23442305ecd20ded48ed18c89c4f2162a22105'}, 'candidate_board_counts': [602633616, 25879904], 'independent_five_roots': {54: 103483, 55: 1817, 56: 42}, 'sorted_five_sha256': '3c1632ef1ed4eadf109e7a554806c7cb3f6d7f9a8b346f672aa0495ec4a1a782'} {'cpu_s': 8.899, 'peak_KiB': 277536}"
+ },
+ "independent_orbits.py": {
+  "wall_seconds": 4.516,
+  "output": "{131: {'classes': 12114, 'labelled': 543928320, 'spectra': 22, 'crossing_mask_classes': 3805, 'marked_classes': 197, 'marked_labelled': 398592, 'maximal_labelled': 98933760, 'maximal_orbits': 2211, 'extension_spectrum': {0: 98933760, 1: 444441600, 2: 552960}, 'anchored_rows': 50869}, 132: {'classes': 122, 'labelled': 3375360, 'spectra': 7, 'crossing_mask_classes': 258, 'marked_classes': 19, 'marked_labelled': 6336, 'maximal_labelled': 3375360, 'maximal_orbits': 122, 'extension_spectrum': {0: 3375360}, 'anchored_rows': 969}, 'delete_add_incidence_mass': 445547520, 'per_class_incidence_identities': 12114} {'cpu_s': 3.898, 'peak_KiB': 122216}"
+ },
+ "independent_facet.py": {
+  "wall_seconds": 3.615,
+  "output": "{'labelled_six': 3375360, 'horizontal_compatible_boards': 18887424, 'three_catalogue_faces': 70, 'rooted_answers': 56, 'physical_facet_pairs': [[128, 128], [128, 128], [128, 128], [128, 132], [128, 132], [128, 132], [132, 132]], 'sorted_words_sha256': 'c948f88cf1ea30fd2dfd5cd1ea2a64b9a6987ce497727c4f238daf356446d85b'} 2.689"
+ },
+ "independent_group302.py": {
+  "wall_seconds": 1.802,
+  "output": "20 430080 0.8551"
+ },
+ "independent_conditional.py": {
+  "wall_seconds": 2.66,
+  "output": "{'bottom_Q4_classes': 83, 'conditional_capacities': 21248, 'saturated_pairs': 942, 'physical_words': 304989, 'max_words': 20002, 'sorted_atoms_sha256': '543adbf0f5fee6dd8c1e34916df1fa43dea60e61867d48093ade34c170c6d258'} {'cpu_s': 1.743, 'peak_KiB': 209152}"
+ },
+ "independent_period_front.py": {
+  "wall_seconds": 1.52,
+  "output": "{'translation_periods': [[], [], [], [], [], [56], [56], [56], [56], [], [56], [56], [56], [56], [56], [56], [56], [56], [56], [56]], 'initial': 3365856, 'ordinary_partitions': 56, 'unconditioned': 49536, 'conditional_board_tests': 693504, 'final': 8154, 'by_fixed_graph': {5: 1026, 6: 990, 7: 945, 8: 918, 10: 918, 11: 990, 12: 342, 13: 372, 14: 342, 15: 360, 16: 219, 17: 219, 18: 258, 19: 255}, 'sorted_masks_sha256': '179c911ade5d103132a2f019270d2feb6523b80019e948de5b39d93f14e6ef70', 'sorted_triples_sha256': '91391b08b43b734575239c9b3b810bce2f582ab9eabb344254036a2691ae5af5', 'stage63_caps_sha256': 'b6429abc60ae9e8d72cae126a2191ed8436fa2e4add2ce7015ccf70a4f0f888b'} {'cpu_s': 0.616, 'peak_KiB': 72364}"
+ },
+ "independent_layout302.py": {
+  "wall_seconds": 1.482,
+  "output": "{'inputs': 8154, 'partitions_per_board': {1: 78, 2: 687, 3: 1305, 4: 1107, 5: 2037, 6: 1308, 7: 1002, 8: 387, 9: 135, 10: 63, 11: 30, 12: 6, 13: 3, 14: 6}, 'tight_partitions': 40308, 'saturated_queries': 942, 'direction_pass': 4608} {'cpu_s': 1.4311, 'peak_KiB': 83692}"
+ },
+ "independent_propagate302.py": {
+  "wall_seconds": 3.71,
+  "output": "{'input': 4608, 'initial': 2265, 'other_local': 1980, 'consistent': 363, 'sharp': 324, 'exact_fixed_bits_compared': 351744} {'cpu_s': 3.666, 'peak_KiB': 73888}"
+ },
+ "independent_stabilize302.py": {
+  "wall_seconds": 0.142,
+  "output": "{'workers': 14, 'input': 324, 'classes': 39, 'spectrum': {3: 10, 6: 13, 9: 8, 18: 8}, 'sorted_rows_sha256': '14c3a487280a2b1649b1c7fe3f81603634b4ac63c9defcfe6e4cf7167a1f8b93'} {'cpu_s': 0.1142, 'peak_KiB': 19316}"
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "checked": {
+  "classes": 20,
+  "labels_fixed_axis38": 430080,
+  "classes_and_roots": {
+   "0": {
+    "orbit_size": 46080,
+    "rooted": [
+     29,
+     30,
+     45,
+     46,
+     47
+    ]
+   },
+   "1": {
+    "orbit_size": 46080,
+    "rooted": [
+     53
+    ]
+   },
+   "2": {
+    "orbit_size": 46080,
+    "rooted": [
+     27,
+     28,
+     40
+    ]
+   },
+   "3": {
+    "orbit_size": 46080,
+    "rooted": [
+     31
+    ]
+   },
+   "4": {
+    "orbit_size": 46080,
+    "rooted": [
+     52,
+     54,
+     55
+    ]
+   },
+   "5": {
+    "orbit_size": 5120,
+    "rooted": [
+     8,
+     9,
+     15
+    ]
+   },
+   "6": {
+    "orbit_size": 5120,
+    "rooted": [
+     6,
+     7,
+     14
+    ]
+   },
+   "7": {
+    "orbit_size": 5120,
+    "rooted": [
+     13
+    ]
+   },
+   "8": {
+    "orbit_size": 5120,
+    "rooted": [
+     12
+    ]
+   },
+   "9": {
+    "orbit_size": 46080,
+    "rooted": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   },
+   "10": {
+    "orbit_size": 5120,
+    "rooted": [
+     10,
+     11,
+     26
+    ]
+   },
+   "11": {
+    "orbit_size": 5120,
+    "rooted": [
+     25
+    ]
+   },
+   "12": {
+    "orbit_size": 15360,
+    "rooted": [
+     32,
+     33,
+     42
+    ]
+   },
+   "13": {
+    "orbit_size": 15360,
+    "rooted": [
+     41
+    ]
+   },
+   "14": {
+    "orbit_size": 15360,
+    "rooted": [
+     34,
+     35,
+     44
+    ]
+   },
+   "15": {
+    "orbit_size": 15360,
+    "rooted": [
+     43
+    ]
+   },
+   "16": {
+    "orbit_size": 15360,
+    "rooted": [
+     36,
+     37,
+     50
+    ]
+   },
+   "17": {
+    "orbit_size": 15360,
+    "rooted": [
+     38,
+     39,
+     51
+    ]
+   },
+   "18": {
+    "orbit_size": 15360,
+    "rooted": [
+     48
+    ]
+   },
+   "19": {
+    "orbit_size": 15360,
+    "rooted": [
+     49
+    ]
+   }
+  }
+ },
+ "cost": {
+  "cpu_s": 0.8907,
+  "peak_KiB": 139536
+ }
+}

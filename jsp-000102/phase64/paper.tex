@@ -1,0 +1,92 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm,booktabs,geometry,microtype}
+\usepackage[colorlinks=true,linkcolor=black,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Heavy-mask aperiodicity at a 302-edge facet of the eight-cube},pdfauthor={yicheng qiao}}
+\geometry{margin=0.86in}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Q}{Q}
+\newcommand{\code}[1]{{\small\texttt{\detokenize{#1}}}}
+\title{\vspace{-1.1cm}Heavy-mask aperiodicity at a 302-edge facet in the regular branch of eight-cube profile $(88,85,85,85,85,85,85,85)$}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Suppose a square-free 683-edge subgraph of the eight-cube has one direction of size 88 and seven of size 85. In the regular tournament alternative, if a light-normal seven-facet has 302 edges, the 40 missing heavy-edge positions, indexed by $\mathbb F_2^7$, have no nonzero translation period in that address space. We give a complete physical census of the 20 possible facets and a finite exclusion of their periodic extensions. Separately, if one parity side of any 683-edge graph contains three full vertices and a vertex of degree four, two coordinate directions together have at most 169 edges. The global extremal number remains 682 or 683.
+\end{abstract}
+
+\section{The direction question}
+The vertices of $\Q_8$ are binary words of length eight. A four-cycle flips each coordinate an even number of times. A single coordinate cannot form a simple cycle; the four flips must alternate in a pair of distinct coordinates, since consecutive equal flips repeat a vertex. Thus the $\binom82 2^6=1,792$ coordinate squares are all the four-cycles. There are $8\cdot128=1,024$ edges. Deleting edges preserves square-freeness, so an existence test at 683 suffices. We replayed the published 682-edge graph and a 683-edge control containing one square.
+
+\begin{theorem}
+If all eight directions of a 683-edge graph have size at least 85, their descending counts are $(88,85^7)$, $(87,86,85^6)$, or $(86^3,85^5)$.
+\end{theorem}
+\emph{Proof.} Subtract 85 in each direction. The remainders partition three as $3$, $2+1$, or $1+1+1$. The graph-level Lean declaration is \code{Q8Directions.counterexample_profile}.
+
+\paragraph{A direction bound independent of the profile.}
+Suppose three vertices of degree eight and a vertex of degree four lie on one parity side. The side price from the preceding release implies that there are three full vertices, 35 of degree six, 89 of degree five and one of degree four. The three root distances are all four. A flip and a permutation place the roots at $0,15,51$. Exactly two coordinates, now 6 and 7, are constant on all three roots. Let $m$ be their total number of selected edges. An integer certificate gives
+\[
+                         2603m\le441705,\qquad m\le169.
+\]
+Thus at least one of these two actual directions has at most 84 edges. The certificate prices 147 inequalities on 135 physical faces and checks 15,250 allowable vertex stars. Its strict gap at 170 equals 805. The normalized physical declarations are \code{FacePrice64.rare169} and \code{FacePrice64.weakDirection}. Their hypotheses include the signed six-face inequality from Zhou et al., the displayed degree histogram, and the three canonical roots. Permuting coordinates and translating the roots account for all placements. The proof uses no symmetry of the graph.
+
+\newpage
+\section{The six-cube catalogue and the 302-edge facet}
+For a square-free $\Q_6$ with $e=131$ or $132$, choose a least-used direction of size $s$ and order the two $\Q_5$ layers with sizes $a\le b$. Then $6s\le e$, $a+b+s=e$, and $b\le56$. The four pairs $(a,b)$ are $(54,56),(55,55),(55,56),(56,56)$. This reduction is checked by \code{Dense64.leastLayerWindow}. Fix a representative of the first layer; the other runs over every labelled layer. The crossing set is any independent set of size $s$ in the graph of their common edges. Ties between least directions give repeated descriptions. All descriptions map to actual cube graphs, and quotienting by coordinate permutations and translations removes precisely repeats up to ambient isometry.
+
+\begin{center}
+\begin{tabular}{rrrrr}\toprule
+Edges & Isometry classes & Labelled graphs & Direction spectra & Crossing-hole shapes\\\midrule
+131 & 12,114 & 543,928,320 & 22 & 3,805\\
+132 & 122 & 3,375,360 & 7 & 258\\\bottomrule
+\end{tabular}
+\end{center}
+The second enumeration reconstructs the five-dimensional inputs from the maximal four-cube graphs. One six-cube search chooses vertices of an independent set; the other branches on a vertex cover. Their 50,869 and 969 anchored edge words agree individually at the two sizes. An independent isometry routine checks all stabilizers. Deleting one edge from every labelled 132-edge graph gives $445,547,520$ incidences. Adding an edge back to the 131-edge graphs gives the same count on each individual orbit. On 131 edges the labelled counts with zero, one, and two possible additions are $98,933,760$, $444,441,600$, and $552,960$.
+
+In profile A call the axis of size 88 heavy. A six-face fixing two light coordinates is dense when it contains at least 129 edges. In the regular alternative, every geometric heavy edge (selected or absent) lies on at most six such dense faces. By \code{Unique59.physicalDichotomy}, each of the 21 light pairs then has exactly one dense quadrant, and after coordinate flips the marks encode a regular tournament. A light-normal facet can have only three dense six-faces with another light normal, and two more large faces with heavy normal. Their upper bounds are five copies of 132 and nine of 128. Each facet edge occurs in six of its fourteen six-faces. Equality at 302 forces all those bounds to be tight (\code{Dense64.equalityAt302}). Its heavy direction has 38 edges and its six other directions have counts $42,42,42,46,46,46$. The opposite facet has size 296 and counts $50,43,43,43,39,39,39$ in the same order.
+
+Fix the 302-edge facet's first heavy-normal 132-edge layer up to isometry, then try all labelled second layers whose light counts have the required sums. This gives 18,887,424 ordered boards. For each of the three axes of sum 42 one of its two sides must be a 132-edge cube. Looking up both physical five-layers in the complete six-cube catalogue gives every possible set of crossing positions on that side. Seventy boards admit all three lookups. Glue the three chosen half-sets where they agree and test all $2^8$ assignments at the eight uncovered vertices. Check the remaining square constraints and all counts. This gives 56 anchored graphs, exactly 20 isometry classes, and 430,080 labelled graphs with the 38-edge direction fixed. Every member is a physical seven-cube. \code{Dense64.physical20} checks all 20 witnesses. Two native calculations certify exhaustiveness and orbit sizes.
+
+\newpage
+\section{Excluding a period when a 302-edge facet occurs}
+\begin{theorem}
+In the regular alternative of profile A, a 302-edge light-normal facet forces the heavy-edge address set in $\mathbb F_2^7$ to be aperiodic.
+\end{theorem}
+Write the heavy mask on the two sides of the chosen light cut. Its two halves have 38 and 50 selected positions out of 64. A translation interchanging them cannot preserve the mask (\code{Dense64.noSwappedPeriod}). Testing their six-dimensional translations, six of the 20 known halves have trivial stabilizer. The other fourteen have just one nonidentity translation, $t=56$ in catalogue coordinates, flipping the three directions of size 46. This is \code{Dense64.survivingTranslations}. Consequently a periodic extension must choose seven of the 32 pairs $\{x,x\oplus56\}$ as its fourteen missing positions in the opposite half. All $\binom{32}{7}=3,365,856$ choices enter the screen.
+
+Consider a set of three of the six light axes in the known facet. Together with the heavy axis these cut the known facet into eight actual four-cubes. In each, the lower graph $L$ and the opposite heavy mask are fixed. A prospective opposite graph can be extended to a maximal square-free four-cube $P$. Remove the extra heavy edges of $P$ to recover the fixed pattern. For the remaining upper horizontal edges $U$, the maximum number of free crossing positions is $16-\nu(L\cap U')$, where $U'$ also includes the prescribed upper heavy edges. Adding a horizontal edge increases the matching by at most one. Thus a maximum of $|U|+16-\nu(L\cap U')$ is attained among the tested maximal extensions. An independent search splits the four-cube along the heavy axis and optimizes the two three-cubes. It reproduces all 21,248 prices.
+
+Write $u_j$ for the opposite facet's count on light axis $j$. A triple $S$ requires $85+\sum_{j\in S}u_j$ edges across its eight cells. A partition attaining the sum of its eight individual upper bounds forces all eight to be optimal. Take a maximal extension containing the actual upper layer. At an unresolved common edge branch on an endpoint's missing crossing or the omission of its free upper horizontal copy. A real solution follows a branch at every step. Once no conflict remains, any further deletion in its description could be restored to improve the score, contradicting optimality. An independent subset computation agrees on all 304,989 local words in 942 tables.
+
+\begin{center}
+\begin{tabular}{lr}\toprule
+Restriction & Remaining\\\midrule
+Opposite heavy masks after parallel partitions (same list for 14 roles) & 49,536\\
+Known facet and opposite mask after conditional prices & 8,154\\
+After exact directional sums in saturated partitions & 4,608\\
+After agreement on physical edge values & 363\\
+After square and directional propagation & 324\\
+Modulo the corresponding known facet's actual automorphisms & 39\\
+After complete fixed-board formula refutations & 0\\\bottomrule
+\end{tabular}
+\end{center}
+Each terminal formula substitutes the propagated bits in the physical squares and exact counts. For each retained table (at most 96 available words) an actual completion selects its own word. Omitting larger tables preserves that assignment. The Lean declaration \code{Facet302_64.aperiodic_of_coverage} combines all 39 refutations. With heavy total 88, its two coverage premises identify the oriented near half among the 20 rows and send a putative period 56 on both halves to a satisfying assignment of a terminal formula. The enumerations above discharge those premises outside Lean. The graph itself may break every period of the mask.
+
+\newpage
+\section{Independent directions of evidence}
+\paragraph{Two-period masks across all of profile A.}
+For a five-light-axis cell with $h$ heavy holes, the six-cube contains $32-h$ heavy edges. If that hole shape is absent at both 131 and 132, the two horizontal layers contribute at most $98+h$ edges. The 131-only bound is $99+h$. The complete six-cube maximum is 132. The implication for the horizontal count is \code{Dense64.projectionBound}. Each of the 21 partitions with two light normals requires 425 horizontal edges. Of the previous 3,258 rank-two orbits, the new scalar bounds exclude 28; positive integer combinations of overlapping restrictions exclude 179 more. Each dual is verified against the physical coefficient matrix using integer arithmetic. For eight further, disjoint mask orbits, exact optimal four-cell tables give seven complete formula refutations and six integer-price contradictions, with overlap. These changes leave 3,043 two-period orbits (447,413,120 labelled heavy masks with the heavy axis fixed).
+
+\paragraph{Free crossing search.}
+A fixed pair of seven-cubes with a total of 598 horizontal edges admits at most $128-\nu$ crossing positions, where $\nu$ is the maximum matching in the common-edge graph. Starting from two 682-edge graphs, at most four vertex-star toggles and then at most one edge edit per layer, followed by independent isometries, produced 26,231,287,040 counted spectrum-compatible placements. Their respective maxima were 682 and 680. Separately, all 20 new 302-edge layers were tested with out-of-library opposite layers obtained by directional deletion from 316 specified parents. The maximum over 13,033,543,680 deletion and placement combinations was 677. For every 302-edge class at least one physical 296-edge layer has an aperiodic hole half and satisfies all twenty conditional scalar tests. These finite positive controls identify constraints that the open aperiodic extension problem still requires.
+
+\paragraph{Formal and computational evidence.}
+We use Lean 4.19.0 with its bundled Std library. Kernel proofs for the direction classification and the local arithmetic, and finite checks of the physical 20 graphs, are distinguished above. The seven additional two-period CNFs have declarations \code{Fixed64.MaskXX.full_unsat} for XX equal to 06, 12, 14, 19, 20, 24, 36. The six integer certificates have \code{Fixed64Hull.MaskXX.physicalImpossible} for XX equal to 06, 12, 14, 20, 24, 35, with the physical row bounds and local catalogue membership as premises. The complete enumerations and the reductions from an arbitrary cube graph to the local catalogues use native replay plus the coverage arguments. The repository gives full theorem names, axiom logs, proof inputs, and clean replay commands.
+
+\paragraph{Scope and priority.}
+Minamoto's 682-edge witness and the odd-square maximum of 682 are prior work. The general upper bound of 683 comes from Zhou et al., version 2 of 29 November 2026; its complete graph-to-bound proof is external to this Lean development. We located no subsequent exact determination in the reviewed public sources as of 3 December 2026. A uniform exclusion of A would still leave B and C for the small-direction conjecture. Proving that conjecture would still leave graphs having a direction of size at most 84 for the extremal-number question.
+
+\paragraph{References and reproduction.}
+M.~Minamoto, \emph{$C_4$-free subgraphs of the hypercubes $Q_6,Q_7$ and $Q_8$}, \href{https://arxiv.org/abs/2603.29127v5}{arXiv:2603.29127v5}, with the \href{https://github.com/minamominamoto/c4free-hypercube}{witness archive}. Z.~Zhou et al., \emph{The extremal number $\mathrm{ex}(Q_7,C_4)$ and further bounds for $C_4$-free hypercube subgraphs}, \href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2}. H.~Harborth and H.~Nienborg, \emph{Maximum number of edges in a six-cube without four-cycles} (1994). The complete \href{https://github.com/YichengQiao/hypercube-c4-density/tree/main/jsp-000102/phase64}{supplement} includes both physical enumerators, the SAT and integer certificates, and the positive and negative controls.
+\end{document}

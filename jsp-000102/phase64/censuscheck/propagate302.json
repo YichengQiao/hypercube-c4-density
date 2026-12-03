@@ -1,0 +1,14 @@
+{
+ "checked": {
+  "input": 4608,
+  "initial": 2265,
+  "other_local": 1980,
+  "consistent": 363,
+  "sharp": 324,
+  "exact_fixed_bits_compared": 351744
+ },
+ "cost": {
+  "cpu_s": 3.646,
+  "peak_KiB": 73932
+ }
+}

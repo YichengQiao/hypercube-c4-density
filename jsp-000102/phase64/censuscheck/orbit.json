@@ -1,0 +1,40 @@
+{
+ "checked": {
+  "131": {
+   "classes": 12114,
+   "labelled": 543928320,
+   "spectra": 22,
+   "crossing_mask_classes": 3805,
+   "marked_classes": 197,
+   "marked_labelled": 398592,
+   "maximal_labelled": 98933760,
+   "maximal_orbits": 2211,
+   "extension_spectrum": {
+    "0": 98933760,
+    "1": 444441600,
+    "2": 552960
+   },
+   "anchored_rows": 50869
+  },
+  "132": {
+   "classes": 122,
+   "labelled": 3375360,
+   "spectra": 7,
+   "crossing_mask_classes": 258,
+   "marked_classes": 19,
+   "marked_labelled": 6336,
+   "maximal_labelled": 3375360,
+   "maximal_orbits": 122,
+   "extension_spectrum": {
+    "0": 3375360
+   },
+   "anchored_rows": 969
+  },
+  "delete_add_incidence_mass": 445547520,
+  "per_class_incidence_identities": 12114
+ },
+ "cost": {
+  "cpu_s": 3.955,
+  "peak_KiB": 122492
+ }
+}

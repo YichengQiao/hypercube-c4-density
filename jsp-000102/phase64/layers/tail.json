@@ -1,0 +1,36 @@
+{
+ "checked": [
+  {
+   "axis": 2,
+   "left_edges": 299,
+   "threshold": 46,
+   "positions": 9823560192,
+   "groups": 17582592,
+   "exact_fallback": 0,
+   "below": 0
+  },
+  {
+   "axis": 7,
+   "left_edges": 300,
+   "threshold": 46,
+   "positions": 5992181248,
+   "groups": 160546816,
+   "exact_fallback": 0,
+   "below": 0
+  },
+  {
+   "axis": 7,
+   "left_edges": 301,
+   "threshold": 46,
+   "positions": 5747386368,
+   "groups": 285253632,
+   "exact_fallback": 0,
+   "below": 0
+  }
+ ],
+ "cost": {
+  "cpu_seconds": 12.109,
+  "wall_seconds": 13.723,
+  "peak_kib": 178692
+ }
+}

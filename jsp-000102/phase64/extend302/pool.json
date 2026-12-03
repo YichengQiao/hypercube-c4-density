@@ -1,0 +1,25 @@
+{
+ "checked": {
+  "input_sha256": {
+   "jsp-000102/phase60/tournament/representatives.txt.gz": "50e66f81e90e15a9150c1a493b9849a8f748229985dbff7720741ef417bfda9b",
+   "jsp-000102/phase64/layers/stage54-edits.json": "370174589fd76719d78dcaad55ea7d927fcd912ae6b08243ff4adbf03f90f779",
+   "jsp-000102/phase57/layers/facet-0.json": "e2c9e8bcdb57bc64a4505a175a9d698b9139ef4c7b564797e9fcb7fd978e147d",
+   "jsp-000102/phase57/layers/facet-1.json": "240de8e00b64137a2370f772c1c388210ae4191d9e828d93e0a88c59ba6249aa",
+   "tools/seed-recipes.json": "a7173888bfc45a048285f14fb627b1eb0bf4d8703ff8e816160696680486c523",
+   "verification/q8_odd_square_682.json": "edb710f7fb007d703cf6154966ffd2b615907097433945ebfa8701fa1239e70d"
+  },
+  "physical_input_entries": 14147,
+  "maximum_direction": {
+   "44": 3855,
+   "45": 5522,
+   "46": 3150,
+   "43": 494,
+   "47": 905,
+   "48": 198,
+   "49": 21,
+   "50": 2
+  },
+  "dominates": 0
+ },
+ "cpu_seconds": 0.471
+}

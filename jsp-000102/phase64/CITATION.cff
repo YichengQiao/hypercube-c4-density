@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this version for the finite eight-cube results and proof artifacts."
+title: "Heavy-mask aperiodicity at a 302-edge facet in the regular branch of eight-cube profile (88,85,85,85,85,85,85,85)"
+authors:
+  - family-names: "qiao"
+    given-names: "yicheng"
+version: "q8-regular-302-v1"
+date-released: 2026-12-03
+repository-code: "https://github.com/YichengQiao/hypercube-c4-density"
+url: "https://github.com/YichengQiao/hypercube-c4-density/tree/q8-regular-302-v1/jsp-000102/phase64"

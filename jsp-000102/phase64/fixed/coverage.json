@@ -1,0 +1,20 @@
+{
+ "source_sha256": "659c7a97616e2fd19869df628661f71e4f082599110992a95ac30c84bbe78ce5",
+ "removed_ids": [
+  6,
+  12,
+  14,
+  19,
+  20,
+  24,
+  35,
+  36
+ ],
+ "removed_labels": 1128960,
+ "prior_orbits": 3258,
+ "prior_period446": 30,
+ "remaining_period446": 22,
+ "remaining_orbits": 3250,
+ "remaining_fixed_heavy_labels": 475274240,
+ "raw_sha256": "d14d5ef0a5194f7cd3209dd5f9f39c3af7009bdff79dc817b740e44016e855d5"
+}
