@@ -1,0 +1,93 @@
+{
+  "stages": [
+    {
+      "stage": "geometry",
+      "command": "python3 -B replay.py --geometry",
+      "segments": 0,
+      "cpu": 82.03,
+      "elapsed": 85.61,
+      "rss_kib": 340780
+    },
+    {
+      "stage": "tight",
+      "command": "python3 -B survey.py /tmp/od37 --kernel /tmp/od37/path.ptx --record --cap 1260",
+      "segments": 16,
+      "cpu": 542.39,
+      "elapsed": 542.12,
+      "rss_kib": 265356
+    },
+    {
+      "stage": "forest",
+      "command": "python3 -B survey.py /tmp/od37 --use all --input bins-rows --stem wood --chunk 30000 --batch 112 --kernel /tmp/od37/path.ptx --record --cap 360",
+      "segments": 4,
+      "cpu": 53.61,
+      "elapsed": 54.2,
+      "rss_kib": 265340
+    },
+    {
+      "stage": "other",
+      "command": "python3 -B survey.py /tmp/od37 --kernel /tmp/od37/check.ptx --exe other --cap 685",
+      "segments": 16,
+      "cpu": 474.29,
+      "elapsed": 476.06,
+      "rss_kib": 310664
+    },
+    {
+      "stage": "second",
+      "command": "python3 -B survey.py /tmp/od37 --kernel /tmp/od37/check.ptx --exe other --input bins-rows --use all --chunk 30000 --stem wood --batch 112 --cap 73",
+      "segments": 4,
+      "cpu": 34.99,
+      "elapsed": 35.76,
+      "rss_kib": 310564
+    }
+  ],
+  "sources": {
+    "Odd58.lean": "641358c703d4ecfe3b18c9430bd99baba828cb2c7cbcbbabac7c392aaa58d844",
+    "alternate.py": "ca2c08e6d66bd5400af2d0a590cc8c10a5f8a36f09a88b58c51d3296e2933ccc",
+    "bins.json.gz": "8463405956fa6ca1c73e25eb79338b2e753bf197534155545794210b0329932b",
+    "bucket.py": "c9a6464683e672d144e24515083b8d983a7669f41e451684d9d94c0db5f08d21",
+    "check.cu": "b715a74712b1fccb88109cb8a0a4bc294bab3ce3c88da2162253bd4d0a211b24",
+    "emit.cpp": "871a6a5d311db18fcfe1ce5acdd8ed2403a1c42afb46b80110b7d3d84524a06a",
+    "emit.py": "4ea260a540cc8971efafd6d9c95ecfc598882cc0cae33a692e53e22a292dd0c2",
+    "emit1.json": "678ca500de9a893c370ca5c4ea4b7da31f81f8ce09303369e22ec74086d887f7",
+    "feed.cpp": "21ecce1f0c2d27b8aa90a5aa9885028c439ee8113552d753c136d3cd2393196d",
+    "feed.json": "eb797faaa38df71128e254e7c8b5fd1113f0b1642dd88298fd5e60a18ecf5c2d",
+    "feed.py": "e604ed95857f20d807e61fb8567fd030502e4324c20559e1bbc0e57722b1d765",
+    "forest.cpp": "ec53202721ba4e6b495235c29edda580796e16ac94bc0e81242757cc594f09ed",
+    "guard.cpp": "e0bcb5f75037942cdb98071f42bc8ca946df0666e0b7f36fb4cd06a54e37b3b2",
+    "guard.json.gz": "bc1bb2e9032d6b48de67148b33816ae4cf2df059d950643582fadb79804db182",
+    "positive.json": "12b9c286075d1acff873381c9256946fe17005a43c5127670ed1896a1e40f1ec",
+    "positive.py": "148febe2f65f4276daeaf6212faf71e8d0c5aa64117124c0a920104b0f86ea71",
+    "prune.cu": "9f1dc957c18d58439cec5a887532c87eb34071a56d690265ac05e8499ba3bcdf",
+    "quotas.py": "fdaf6b7ef7a01bd1f57289bface5a4ac55d012555d2dfe8cbed8975945033ad7",
+    "release.txt": "36ba7f4110a38834b049355cf61a0483daf34d089ec57cfb6ee176f11d8d1407",
+    "replay.py": "297f99a59844bcd9c9002e5dbd22053bc9532ad1d7e624cad6f7dab55a3a795a",
+    "run.py": "0efb7531ab63e0b3b6b9f95e7a67fcbcc7cbcdf689d63317d6274631f07c24df",
+    "slack.py": "c7cce851a7a9b16001f64ecef67fe8ee87a4b7f0b11238e3c5fc4c7e820e1de3",
+    "survey.py": "9b75e265a60b086dd8dcde692e4a38aef2bdb3b75f0272f7b9e3f38e11cf8800",
+    "tight01.json": "bddbddade820cfa125134a4041d330bb1f7912e1b0f5b4721c7ae4ae74313b31",
+    "tight02.json": "f22cb29050166e666658852a905fc0de73152f8513b90b6fc53a7b16f5ade634",
+    "tight03.json": "fea3c4c55d663e88fef062cdc2185856e81caa1c82d7c14f4214998571da9d14",
+    "tight04.json": "0935174459dd9c99b9acfe325799b99052537709e48ffe5f8fe48fb4fe837b52",
+    "tight05.json": "21fcc50bad98991444d3e29d7435f1ba529f220ef57754e95478386787e37679",
+    "tight06.json": "8b7128c9007dd5f2bb44c50fae014b1e9ccb875ec686d6a225acffa693cfb3a5",
+    "tight07.json": "2006641201b67f65272be0b3ce6021ade05594ce5dda254e7d3e3e902092c05c",
+    "tight08.json": "bf1b5e7997f328dbe4dd54720c6da29b2aadbbd6869435277217bfa2bd459cc5",
+    "tight09.json": "d6fa0eab1105f22a05781fbd129ee66451fb778eae8641b2219198ba9174c4aa",
+    "tight10.json": "7a93c46849e305a678b8d84b381a2bd661ad1388ae8e5781dca7cb6e726161c0",
+    "tight11.json": "878caea4decec66d4c6d38806f4df9df20666fc56020ad92a3d7b3200c08c0a9",
+    "tight12.json": "9bb99733a34bcb6489402272392c72b36e8cd9b4e4d773151a9b48ae41a447c3",
+    "tight13.json": "67d9b5442c6dc30db4dd7b4332e7be59cafc2c78dc6060c957ec510955f9ea67",
+    "tight14.json": "5955e208db60c35eaa8feeee459547bff1377d6705001702b84ebf241f5ac4d0",
+    "tight15.json": "a3c530105d0ffb88aea5e13c01804963ce510d0bb49209167319cf873dcad422",
+    "tight16.json": "10b6716f3fdc8d7d53395a4da763794fdcaa560d26c8684036cd6fa6d27d7082",
+    "wood01.json": "3f69920087e1d053753fc9d1e480e9c666382ce7235e4a7e8819464b2e60c496",
+    "wood02.json": "0e1a623125962dfbd1d0525c0dae6c45dfb6a0cbf121c35fdf693804167dd47e",
+    "wood03.json": "954923c529893dea9c85d1c092c21e5849b75438d7a5ae5f2a3cdd2158645da3",
+    "wood04.json": "876e4808afae66d6f655b59e18fd9f4c17d96574231b53c0cfca17aa91708605"
+  },
+  "ptx": {
+    "path.ptx": "21d9ed378b30f1eb73f88db37c3002596a7825242da1c28e6a2632a8656f9bac",
+    "check.ptx": "bbc34e0b64251007de2e661a4b15a7e1f329c3ee6535eacaf27d713d3ad02a70"
+  }
+}

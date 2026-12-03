@@ -1,0 +1,14 @@
+{
+  "checked": {
+    "kernel_sha": "dfc41500f7697b0a93b730aa368c43fad90891da9f7f7f9e4acc18ce2205b5ac",
+    "exhaustive": 4096,
+    "seeded": 200000,
+    "seed": 4121078,
+    "total_rejections": 450169,
+    "augmentation_only": 267343,
+    "false_rejections": 0
+  },
+  "wall_s": 4.550761374994181,
+  "cpu_s": 3.786110931,
+  "peak_kib": 268724
+}

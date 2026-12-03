@@ -1,0 +1,18 @@
+{
+  "checked": {
+    "rows": 160000,
+    "first": 0,
+    "last": 160857,
+    "input": "7df455570a96968d026300f2e97e47b350c72dda6b0bf005d84782c55cb2188d",
+    "comparison": "59917eaa9520ca9b62aeb0c9674e46fb0e0655d0b8c7f7b225e444ae1d7c4547",
+    "sums": [
+      15195688,
+      92926,
+      0
+    ],
+    "miss": []
+  },
+  "cpu_s": 32.749749126,
+  "wall": 32.683166024973616,
+  "ptx": "21d9ed378b30f1eb73f88db37c3002596a7825242da1c28e6a2632a8656f9bac"
+}

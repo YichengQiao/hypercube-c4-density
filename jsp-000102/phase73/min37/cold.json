@@ -1,0 +1,94 @@
+{
+  "input_sha": {
+    "phase64/census/atlas131.json.gz": "257e068f0ad3c4f454a86d9a95d2b65473ece7c37d769e5a784a53ba3ed4d3f3",
+    "phase64/census/atlas132.json.gz": "3ec1060687e9bd307aa57e90a2643e0d8273c3da1b1a38e0f83514532d17be2c",
+    "phase73/near247/spectra.py": "df2249b682362cac2d0e13296d8e847e390bf4e7da4f04eb0e966f530331804a",
+    "phase73/min37/independent.cpp": "24c7ef6670e797aef32cf6341be986cd5f1a0ff2cfa6f28669b8981e8c9c5169",
+    "phase73/min37/independent.py": "4ea8e5fc2b08b3449ec50622efe18436dfb480a71823b480740d775132a4eb96",
+    "phase73/min37/independent.json": "9fc69a14f422a216eeffe96cf361ebc962e8212fab4cdb5720f2a6e659b30ecd",
+    "phase73/min37/extra.hpp": "b02f3d96f950d81d55aae0a24f058f4875130e88f4c12ebff4b2c9dabd26fd5d",
+    "phase73/min37/min36.py": "b9985c49f3d2c2c84f58f12fb093b7f70f392b4822d536b73e3e4903f79af37b",
+    "phase73/min37/min36.json": "86116603d2e4beb3e97f0d1a957e7e5afc16e7f1bbb3f4f04b46abfddb03fb8f",
+    "phase73/min37/prisms.json.gz": "7e50e346975d75d19057527b8fe5326d78485875f0fcfa3b5a9a43eb6c874555",
+    "phase73/min37/export.py": "acf75d4036fa1b79efe6822a3133aa98abc8cdc71b5b7112e5911a070a02ce28",
+    "phase73/min37/export.json.gz": "301de5a045af97d55b114581ec1162b7922c53915e30839d885f38598d10ed32",
+    "phase73/min37/index.cpp": "71ee80f2f499d1a713de5856259d474aea4dd7c4e9b57e766bddacdb310f7e63",
+    "phase73/min37/index.py": "72ceb0d6f15a10fcfa01234ff58305b3dd3c7f13d9e60d41df9670d63a3491b7",
+    "phase73/min37/index.json.gz": "305949bab1f582e8a444f1748165af1b0450561b83ab5303778963b1d4649f23",
+    "phase73/min37/low.py": "300226a399cd9883c802058f9165f90440bd427b8c83bc9ede0043062c843b6f",
+    "phase73/min37/low.json.gz": "eb906f26a62dcbda042ad58770ec027f0c25e22d98221a52ce03e1e86da11430",
+    "phase73/near247/36.json.gz": "09fa1cce1313eecec692b3e5910791c57ad407cb9f207d69832ab1e11ee27d7b",
+    "phase73/near247/survey.py": "14a087451581d716d6794b4cbfd98118b8031bc5303a4ad48638a115353c38cf",
+    "phase73/near247/six.py": "59698f018a50365c9e7f594d4dfd3bcb15c23c9c14a6761a168d83158ac8744b",
+    "phase73/near247/pair.cpp": "d3894979174f4019032c912ed97b41899f4272e3a13b6a6a78b17bbc7064f62c",
+    "phase73/near247/export.py": "0484fb2726a2adb6b40df5f842ca5d9d9350bbefb9c33edea0f1223da8ae5f2d",
+    "phase73/near247/export.hpp": "c75d8e7829729b58aee958424b7900e5aaa2e9b71b7ab7a7db6dcb5c6dddd538",
+    "phase73/near247/six.json.gz": "9bb6caf398060f44d7a90b302c110f570dc25b22541a0547de855af72980c02f",
+    "phase73/near247/cover.json": "62c159c30d55db8b3033482197299939fe4fc72c120b1eefa021716464f2b434",
+    "phase71/column/scan.py": "b6059a277dfab311a5f257b2ec439232ebf99349536c3a3bffefe2fb9d3601ec",
+    "phase72/repeat/engine.hpp": "12ad88453ccbee4002ba1ae4fe2ef8914e00fd7a547cad80b5f3b03b445afbd6",
+    "../proof/q6_recheck/drat-trim.c": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+    "phase73/near248/near37.json.gz": "b7fe7e61452c63ffe3805e8d2fc0f202f45d3954ff877d7d25ecb41d1f77b08b",
+    "phase73/sixwide/18.json": "bbabcf4910f9c9b2315dd6991ae4a4f78c6c0cad4875cedc7bfc4cf87d63b158",
+    "phase73/sixwide/19.json": "1f784315967a41a5e28ac3d081f49f33c8ba8fa430f170c18b4b5282fef9db6d",
+    "phase73/sixwide/20.json": "473c6b8fd2550e8df7397543c29fdb70d52eed451b2328c754180d8601ba1eb9",
+    "phase73/six21/merge.json": "3d9ff412c17f145ea63d8afea8aaf27215f079d536ac75f4eab94e466908ff4c"
+  },
+  "jobs": [
+    {
+      "command": [
+        "low.py"
+      ],
+      "cpu_s": 1.5406778749999996,
+      "log": "7 2425\n18358284 504\n19153409 788\n35930121 1968\n35934210 564\n37769240 164\n38014988 352\n54542376 736\n5076 1.481082013"
+    },
+    {
+      "command": [
+        "export.py",
+        "--out",
+        "all37"
+      ],
+      "cpu_s": 3.7499030199999996,
+      "log": "6589152 48164 51276 Counter({(41, 41, 43, 43, 43): 42620, (41, 41, 41, 43, 45): 8480, (41, 42, 42, 43, 43): 176}) 3.693230271\n43611e7508a3d31cc19dc333c68b8df23803d9e4dec4b164696b5894c1f9f877 8684708"
+    },
+    {
+      "command": [
+        "index.py",
+        "all37"
+      ],
+      "cpu_s": 3.515846788,
+      "log": "[51276, 19867, 36463, 38558, 36529, 38558] 3.455187553"
+    },
+    {
+      "command": [
+        "../near247/export.py",
+        "all36"
+      ],
+      "cpu_s": 5.172206431000001,
+      "log": "1 39756692 6f74b1abf68cc226ed6e044d456a9a2f12cb7692c4fd2d8e790f5c11ce2a642e 5.117906811"
+    },
+    {
+      "command": [
+        "independent.py",
+        "--sources",
+        "external",
+        "--cover",
+        "all37"
+      ],
+      "cpu_s": 4.946725001999999,
+      "log": "421 3079680 30720 12933120 19685 20975 19867 51276\n{'checked': {'counts': [421, 3079680, 30720, 12933120, 19685, 20975, 19867], 'sha256': 'ddba860e551d72c835feedcfe80ce89f9f4fb19e6c5940baf78d286c72b1ba4a', 'input': '756678fd90510be044b520be752ed18bd2c098e040df681edd089b4256a318b3'}, 'checked_cover_rows': 51276, 'checked_sources': True, 'cpu_s': 4.913376571, 'wall_s': 5.579185111972038, 'peak_child_kib': 318732}"
+    },
+    {
+      "command": [
+        "min36.py",
+        "--cover",
+        "all36"
+      ],
+      "cpu_s": 6.839718853000001,
+      "log": "88576 16292 421 3079680 30720 12933120 28059 110057 863857 105023 234684\n{'checked': {'counts': [88576, 16292, 421, 3079680, 30720, 12933120, 28059, 110057, 863857, 105023], 'sha256': '3511b07f31e3b84265f3587cea168aeefb279978f7243cd3b000d12647318438', 'input': '756678fd90510be044b520be752ed18bd2c098e040df681edd089b4256a318b3'}, 'checked_cover_rows': 234684, 'cpu_s': 6.801121898000001, 'wall_s': 7.458657466981094, 'peak_child_kib': 329984}"
+    }
+  ],
+  "cpu_s": 25.827125983000002,
+  "wall_s": 30.70094882103149,
+  "peak_child_kib": 398400
+}

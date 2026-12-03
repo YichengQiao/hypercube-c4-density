@@ -1,0 +1,43 @@
+{
+  "checked": {
+    "parent": "5a9c1b0310bc61518ad5b8150046a77de0446aa28483713a5f348fbd99ef4a52",
+    "variables": 136712,
+    "clauses": 743728,
+    "bytes": 17816033,
+    "sha256": "3161f014f6b80dba607ea474ce7fb2c0d6f494708c2c014400fce9f6fba81134",
+    "Q3": [
+      4096,
+      2902,
+      50
+    ]
+  },
+  "runs": [
+    {
+      "solver": "cadical195",
+      "conf_budget": 80000,
+      "result": "UNKNOWN",
+      "stats": {
+        "restarts": 172,
+        "conflicts": 80000,
+        "decisions": 220936,
+        "propagations": 80549403
+      },
+      "cpu_s": 24.994
+    },
+    {
+      "solver": "glucose4",
+      "conf_budget": 80000,
+      "result": "UNKNOWN",
+      "stats": {
+        "restarts": 246,
+        "conflicts": 82838,
+        "decisions": 1217350,
+        "propagations": 240269910
+      },
+      "cpu_s": 33.904
+    }
+  ],
+  "cpu_s": 61.484,
+  "wall_s": 61.555,
+  "peak_kib": 384380
+}

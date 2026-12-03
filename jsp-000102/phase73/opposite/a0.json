@@ -1,0 +1,24 @@
+{
+ "checked": {
+  "first": 0,
+  "length": 88,
+  "sha": "4114da6c9933564bb5cc2bac26ae597f8216be92426aafc59ca4d28f89c07406",
+  "totals": [
+   9165043712,
+   45695,
+   43460,
+   382025216,
+   27508,
+   24511,
+   877441,
+   545333,
+   6592,
+   0
+  ]
+ },
+ "timing": [
+  "bank 248 52074112",
+  "88 0.703902 0.705181",
+  "4.13user 1.76system 0:06.26elapsed 94%CPU (0avgtext+0avgdata 2570364maxresident)k"
+ ]
+}

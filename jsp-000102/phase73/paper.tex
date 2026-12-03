@@ -1,0 +1,136 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Small facet columns excluded in eight-cube profile (88,85,85,85,85,85,85,85)}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\newtheorem{theorem}{Theorem}
+\linespread{1.09}
+\setlength{\emergencystretch}{4em}
+\title{Small facet columns excluded in eight-cube profile $(88,85^7)$}
+\author{yicheng qiao}
+\date{3 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Consider a four-cycle-free eight-cube with direction counts $(88,85^7)$. Fix an ordinary coordinate on a side containing 51 of the 88 edges in the heavy direction. We exclude counts below 37 in any of the six other columns on this side. At 248 ordinary edges the exclusion extends to 37. At 37 the missing heavy positions split six to seven and only five numerical cases remain. We describe the matching tests, a complete native census of square-free six-cubes of size 130, and a vertex exchange rule. Lean verifies the deductions under explicit finite coverage hypotheses and replays 661 local certificates. The large placement enumerations are external to Lean. Neither profile $(88,85^7)$ as a whole nor the existence of 683 edges is settled.
+\end{abstract}
+
+\section{The facet restriction}
+The question is whether one can select 683 of the 1,024 edges of $Q_8$ without a four-cycle. Every bit flips an even number of times around a closed walk. On a simple four-cycle consecutive flips are distinct, so two bits alternate. This accounts for all $\binom82 2^6=1,792$ coordinate squares. Deleting edges preserves the property.
+
+If all column counts are at least 85, their excesses over 85 partition three. The three sorted alternatives are $(88,85^7)$, $(87,86,85^6)$ and $(86^3,85^5)$, where powers denote repetition. See \id{Q8Directions.counterexample\_profile}. Our facet exclusions concern only the first. Call the axis of size 88 heavy, denoted $h$. Fix one sign of an ordinary axis $i$ and call this the near facet. Write $p$ for its ordinary total, excluding $i$, and $q_j$ for its count on ordinary axis $j\ne i$.
+
+\begin{theorem}[{\id{Columns73.lower37}, \id{Terminal73.top38}}]
+Given the small-cube bounds and finite coverage inputs in the stated Lean declarations, if the near heavy count is 51, then $q_j\ge37$ for every $j$. If $p=248$ then $q_j\ge38$ for every $j$.
+\end{theorem}
+
+In the previous release \id{NoTwelve72.limits} gave heavy counts 37 through 51 in either facet. It does not force a 51. The new bounds apply only when this endpoint occurs. The ordinary total then lies in $[246,248]$ by the opposite six-cube bound and the previously checked seven-cube bound.
+
+The extremum remains between 682 and 683. Lean verifies the supplied lower witness in \id{Q8Certificate.atLeast682} and detects a cycle after one added edge in \id{Q8Certificate.plus08\_hasCycle}. The original 682-edge witness is due to \href{https://github.com/minamominamoto/c4free-hypercube}{minamominamoto}. The upper bound is cited from Zhou et al.
+
+\newpage
+\section{Cutting a second time}
+The 51 selected heavy bonds leave 13 missing positions among 64. Cut along $j$ and orient the smaller number $k$ of missing positions first. Write $u,v$ for the totals in the five remaining ordinary directions on each of the two pieces. Then $u+v=p-q_j$. The five-column capacity $C(a)$ in a prism with $a$ missing positions comes from \id{Quarter69.UpperInputs}. For $a=0,\ldots,13$ the list is
+\[
+  80,\ 85,\ 90,\ 95,\ 100,\ 101,\ 104,\ 107,\ 108,\ 109,\ 110,\ 111,\ 112,\ 112 .
+\]
+Thus $u+v\le C(k)+C(13-k)\le211$. Equality requires $k=6$ and $(u,v)=(104,107)$, giving prisms of size $130,132$ including their heavy bonds. The physical statements are \id{Prism73.upper211} and \id{Prism73.equality}.
+
+\begin{theorem}[{\id{Final73.five}}]
+Under the coverage assumptions of this declaration, if $q_j\le37$ then $q_j=37$ and the tuple $(p,k,u,v)$ belongs to the following list. In particular, the 13 missing positions split as six and seven.
+\end{theorem}
+\begin{center}
+\begin{tabular}{rrll}
+\toprule
+$p$ & $k$ & $(u,v)$ & Missing positions by side\\
+\midrule
+
+246 &6 &$(102,107),(103,106),(104,105)$& $6+7$\\
+247 &6 &$(103,107),(104,106)$& $6+7$\\
+\bottomrule
+\end{tabular}
+\end{center}
+These are necessary conditions only. To obtain the list, use $p\ge246$ and $u+v\ge209$. The small table permits $k=4,5,6$. The exclusion of 4 uses \id{Small73.fourForces38}. The two steps at 5 use \id{Mixed73.oddIf37} and \id{Odd58.fiveForces38}. \id{Cases73.seven} still admits $(248,6,104,107)$ and $(246,5,101,108)$. \id{Terminal73.six} removes the former.
+
+\subsection*{How the last five-hole case closes}
+At $k=5$ the two prism totals force $(u,v)=(101,108)$. Group relative placements by common edges. Any matching on a common subgraph still counts on a larger graph. Where 37 joining sites must attain the independence bound, keep all sites exposed in any maximum matching. Otherwise the bound is 38 or 39. Use disjoint alternating trees, each with a matching exposing any one of its even-depth sites. Merge trees into groups. A missing even-depth site costs one unit beyond the matching on that tree. Hence at most one or two groups can omit any such site, respectively (\id{Buckets73.local37}). Enumerate all choices of the exempt groups.
+
+\subsection*{Coverage under isometries}
+A permutation of the eight coordinates carries each edge, square and direction count along with it. We may move $h,i,j$ into fixed positions, reflect $i,j$ to orient facets and apply one common isometry on the free coordinates. We normalize one piece and enumerate all placements of its partner. Where a sheet swap represents a heavy bit flip, every piece and joining site undergoes the same swap. Endpoint assignments are retained in both orders whenever the far sizes differ. No test assumes odd occupancy of every square.
+
+\newpage
+\section{Disjoint charges from matchings}
+Separate the near and far facets along the heavy bit, writing the ordinary sheets as $N_0,N_1$ and $F_0,F_1$. All four use the same 64 sites. The near heavy sites $H$ are fixed. Let $X_0,X_1$ be the sites of $i$-edges and $Y$ the far heavy sites. We need $|X_0|+|X_1|=85$ and $|Y|=37$.
+
+At each site the four possible connecting edges form the following square. Each node represents that site in the indicated sheet.
+\[
+\begin{array}{ccc}
+ N_0 & \overset{\quad H\quad}{\longleftrightarrow} & N_1\\[-2pt]
+ X_0\,\updownarrow && \updownarrow\, X_1\\[-2pt]
+ F_0 & \overset{\quad Y\quad}{\longleftrightarrow} & F_1
+\end{array}
+\]
+The mixed squares imply independence of $X_b$ in $N_b\cap F_b$ and of $Y$ in $F_0\cap F_1$. Also $H\cap X_0\cap X_1\cap Y=\varnothing$. These rules together with within-sheet and near-heavy square tests cover all square orientations. Each matching edge forces at least one absent endpoint in the corresponding row. Separate bounds are $m_0+m_1\le43$ and $m_Y\le27$.
+
+\begin{theorem}[{\id{Packing73.pack}, \id{Joint73.impossible}}]
+Take matchings of sizes $m_b$ in $N_b\cap F_b$ and let $W\subseteq H$ be unmatched in both. Take any matching of size $r$ in $(F_0\cap F_1)-W$. A necessary inequality is
+\[
+ m_0+m_1+|W|+r\le70.
+\]
+\end{theorem}
+Indeed the variables charged are disjoint. At each $w\in W$ charge an absent site in one of the three rows. The right side is $43+27$. At equality in the first separate bound, each $X_b$ contains every site exposed by any maximum matching of its graph. This permits taking the union of exposed sets separately within each sheet before intersecting them. The Lean refutation rule also permits branching on which row is absent at a site. \id{Joint73.physical} takes the three rows directly from a square-free eight-cube.
+
+\subsection*{The small-column calculations}
+For $p=246$ the far sheets both have size 132. At $q_j=35$ their $j$ counts are both 25. In 61,440 relative placements the far matching size is at least 28. At minimum 36 the projection gives 1,210 ordered quotas on 661 masks. The physical LRAT checks rule out 645 masks and cover the other 16 with 714 words of slot multiplicities. Color their single edges in either sheet, keeping 5,992 physical rows. Only 233 far pairs meet the first bound and none meets the second.
+
+For $p=247$ and minimum 36 the equality prisms suffice. Use maximal independent sets of size 36 or 37 joining the two prisms. Adding one such internal bond costs at most one $i$-edge, by \id{Packing73.undo}. The 234,684 rows include both targets 85 and 84 as appropriate. Of 1,028 pairs passing the separate bounds, none passes the joint test.
+
+\newpage
+\section{Census and the 248-edge calculation}
+The previously available six-cube data covered 131 and 132 edges. To obtain all size-130 graphs, cut on a minimum axis of size $m$. Averaging and the five-cube bound 56 give $18\le m\le21$. The two layers have at least 53 edges each. Normalize a layer using the existing rooted five-cube generators, include all relative placements and enumerate the independent joining sets of size $m$. For ties, retain every eligible minimum axis when checking presentation counts. The census reports the following native counts.
+\begin{center}
+\begin{tabular}{rrrr}
+\toprule
+$m$ & Unordered layer sizes & Isometry classes & Labelled graphs\\
+\midrule
+18 & $56+56$ & 13,846 & 614,330,880\\
+19 & $55+56$ & 202,362 & 9,304,619,520\\
+20 & $54+56,\ 55+55$ & 713,400 & 32,731,750,656\\
+21 & $53+56,\ 54+55$ & 382,221 & 17,526,150,144\\
+\midrule
+ & Total & 1,311,829 & 60,176,851,200\\
+\bottomrule
+\end{tabular}
+\end{center}
+An independent checker compares orbit sizes, presentations and square tests. Counting all possible single-edge additions with orbit weights gives $71,254,609,920=131\cdot543,928,320$, the labelled deletion count at 131. The 402,166 maximal classes have zero weight in this addition test. Its agreement alone could not establish completeness.
+
+For $p=248$ and minimum 37, the equality prisms can be constructed using 421 size-130 representatives with a 26-edge marked column, and four size-132 representatives with a 25-edge marked column. All 12,933,120 relative placements give 19,867 classes after including every eligible set of 37 joining sites. A different method using 51,276 physical witnesses reproduces the same classes setwise.
+
+The far ordinary total is 262. The size-131 pair is checked in both sheet orientations. At least one matching has size at most 21. For each quota split run this test first, then search the partner up to 43 minus the attained minimum. Of 969,022,163 pairs passing the first bound, 15,633,836 pass the second. None passes the joint test.
+
+For sizes 132 and 130, try both orders. First scan size 132 up to 22. If no match is found, 23 is a lower bound. Screen size 130 up to 43 minus this bound or the smaller observed minimum, then recover size-132 matches above 22 using the minimum on the partner. Every pair with sum at most 43 is reached. Three groups of 88, 3,575 and 16,204 near classes require respectively 79, 63 and 105 ordered quota splits. Of 1,774,420,588 pairs meeting the first bound, 72,432,164 pass the second. None passes the joint test.
+
+\paragraph{Cost.} The expanded mixed windows used 2,683 host CPU seconds and the full second implementation 3,842. Additional interrupted probes of two quotas used 140 and 1,350 seconds of wall time. Both quotas were subsequently covered. The recorded host times include waiting on a local GPU. Windows ran concurrently.
+
+\newpage
+\section{Verification and remaining scope}
+The three groups of mixed placements are reported by individual spectrum in \id{opposite/record.py}. The programs use either expanded placements or permutations with translated queries. Both check orbit multiplicities. Greedy GPU matchings supply only lower bounds. The host computes augmenting paths and charges. The balanced scan was repeated in full. The mixed scan was repeated in full with a second implementation for 223 of the 247 quota splits. On the remaining 24, the cross-check used 64 near inputs each. All 476 retries in the complete mixed scan closed with individual matching pairs.
+
+At the $4+9$ split we anchored the 209 low prism representatives and considered all eligible labelled high prisms. For the largest spectrum the two engines initially left 116 and 138 coarse rows. Refining their union of 154 rows into 116,400 exact rows closed both scans. At $5+8$, the first screen reduced 21,661 low prisms to the family with counts $(19,19,21,21,21)$. Grouping 13,314,058 eligible placements gave 2,427,020 tight cases and 12,586 with slack. The latter yielded 114,716 choices of exempt groups. Both groups had zero survivors.
+
+\subsection*{An exchange condition independent of profile}
+\begin{theorem}[{\id{Stars73.singleRule}, \id{Stars73.subsetRule}}]
+Assume the global upper bound 683 and a graph attaining it. The gain from a square-free improvement to an interior vertex star cannot exceed the number of selected edges leaving the face at that vertex. For multiple roots separated along interior axes, the total gain of a jointly square-free replacement cannot exceed the number of distinct selected exterior edges incident to the roots.
+\end{theorem}
+Delete the incident exterior edges before the replacement. Every new mixed square would need one such edge. The resulting graph still has at most 683 edges. This argument uses Zhou et al.'s upper bound as an explicit hypothesis, independent of the facet computation.
+
+\subsection*{Trust boundary}
+\id{Facet73\_0\_661.covered} checks physical charts by LRAT using Lean's native reduction. The deductions use explicit parameters for smaller cube bounds and the native enumerations. For \id{Final73.five} the inputs are \id{Quarter69.UpperInputs}, \id{Columns73.Inputs}, \id{Terminal73.top} and the three \id{packingInput} propositions in \id{Small73}, \id{Mixed73} and \id{Odd58}. The axiom list is \id{propext}, \id{Classical.choice}, \id{Lean.ofReduceBool}, \id{Quot.sound}. These explicit inputs do not appear in \id{\#print axioms}. The archive contains no global UNSAT certificate. The full profile-A SAT pilots, with and without the exchange rule, all returned UNKNOWN. The global interval remains $682\le\mathrm{ex}(Q_8,C_4)\le683$.
+
+\smallskip
+\noindent\textbf{Sources and reproducibility.}
+Z. Zhou, H. Ma, R. Yang, T. Ren, K. Yang and S. Li,
+\href{https://arxiv.org/abs/2611.27284v2}{arXiv:2611.27284v2} (29 November 2026).
+The \href{https://github.com/YichengQiao/hypercube-c4-density}{project repository}
+contains source locks, the verified 682-edge control, the previous facet bounds and this release in \id{jsp-000102/phase73}. The author used AI assistance for research, software and exposition.
+\end{document}

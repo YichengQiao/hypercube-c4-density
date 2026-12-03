@@ -1,0 +1,77 @@
+{'tested': 26624, 'no_transfer': 8806, 'need_pins': 822}
+In file included from /mnt/c/Users/admin/Documents/ChatGPT/lean research 2/projects/cube8-c4/jsp-000102/phase73/near246/signatures.cpp:2:
+/mnt/c/Users/admin/Documents/ChatGPT/lean research 2/projects/cube8-c4/jsp-000102/phase73/near246/../../phase72/bulk/alternative.cpp: In function ‘int old_main(int, char**)’:
+/mnt/c/Users/admin/Documents/ChatGPT/lean research 2/projects/cube8-c4/jsp-000102/phase73/near246/../../phase72/bulk/alternative.cpp:147:1: warning: control reaches end of non-void function [-Wreturn-type]
+  147 | }
+      | ^
+160 Counter({(39, '+'): 55, (38, '+'): 42, (37, '+'): 22, (40, '+'): 22, (36, '+'): 5, (41, '+'): 5, (40, '-'): 3, (39, '-'): 3, (37, '-'): 1, (35, '-'): 1, (41, '-'): 1}) 7335854 5.8168931530000005
+9 146 60 309760 4.036421309
+35 1.2455630250000005 557222 prune 0 0 0
+4 0 0 0 0
+prune 0 0 0
+5 0 0 0 0
+prune 17602 17602 13992
+6 7920 11 800 8800
+0 10 8800 5534 5515
+
+35 2625 1.5298182179999995
+36 1.2735310639999993 234436 prune 0 0 0
+4 0 0 0 0
+prune 0 0 0
+5 0 0 0 0
+prune 45285 45285 5880
+6 71440 45 800 36000
+0 51 36000 33115 33024
+
+36 1210 1.5877061979999993
+cpu seconds 7.010988984
+groups 1508 in 3835 largest 17 cpu 1.513659085
+250 Counter({'-': 244, '+': 4, '?': 2}) 5.784106194999999
+500 Counter({'-': 482, '+': 10, '?': 8}) 10.663832819
+m36 661 Counter({'-': 624, '?': 24, '+': 13}) 16.124518648000002
+m36b 24 Counter({'-': 21, '+': 3}) 7.865277906
+169 True Counter({246: 8}) 0.6584731519999999
+174 True Counter({246: 57}) 0.779016692
+433 True Counter({246: 24}) 0.927629988
+438 True Counter({246: 4}) 1.038130759
+743 True Counter({246: 48}) 1.145075259
+809 True Counter({246: 23}) 1.2889143510000003
+875 True Counter({246: 10}) 1.707043767
+997 True Counter({246: 92}) 1.7901370280000002
+998 True Counter({246: 68}) 1.9582488439999999
+1089 True Counter({246: 24}) 2.3068385989999998
+1183 True Counter({246: 5}) 2.545883655
+1203 True Counter({246: 3}) 2.6788535579999997
+1345 True Counter({246: 2}) 2.8309810849999995
+1434 True Counter({246: 336}) 3.1872343799999996
+1468 True Counter({246: 6}) 3.62834055
+1507 True Counter({246: 4}) 5.112726694
+714 19 Counter({(36, 42, 42, 42, 42, 42): 469, (36, 40, 42, 42, 42, 44): 245})
+5992 128 2.1520253359999995
+6024 8.20896 8.23034
+6024 10.7751 10.8764
+{'cases': 5992, 'control': 32, 'frame': 'f1677d4ef06fa5853ce9546686177ac876dfca313c7316af854af7c977bbbeff', 'terminal': 'db3c369af34c66957a55641549532253609f67a98a3ed919908d92b29d0ff213', 'sums': [233, 0, 0]} 29.471
+seconds CPU 77.506049745
+	Command being timed: "python3 -B replay.py"
+	User time (seconds): 74.28
+	System time (seconds): 3.26
+	Percent of CPU this job got: 80%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:36.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 398236
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8
+	Minor (reclaiming a frame) page faults: 1463627
+	Voluntary context switches: 39131
+	Involuntary context switches: 5226
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

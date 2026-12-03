@@ -1,0 +1,22 @@
+{
+ "checked": {
+  "minimum": 18,
+  "anchored": 121881,
+  "representatives": 13846,
+  "labelled": 614330880,
+  "input_hash": "16b5cee79e9a4e49d1e82882f19f567c98c0f496300febce6022467a1d7bbf05",
+  "output_hash": "ed66713fda2223566c1df1cbbe9dfc52b535862d121c07dfa97010ebd450c2cc",
+  "spectra": {
+   "18-20-22-22-24-24": 7348,
+   "18-22-22-22-22-24": 3694,
+   "18-20-20-24-24-24": 2629,
+   "18-18-22-24-24-24": 175
+  }
+ },
+ "cpu_s": 5.329,
+ "log": [
+  "anchored 0 546 11",
+  "case 56 56 18 110560 21847 121881 0.356467"
+ ],
+ "peak_kib": 242060
+}

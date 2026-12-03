@@ -1,0 +1,26 @@
+{
+  "checked": {
+    "atlas": "be39aa37eaf4f69b7e220b709e5896b671c72d325f89e1c9a370a5f645ca88b5",
+    "source": {
+      "other.cpp": "388f142fe4e5d558e46549079f021c775c30d92acce8daf39c8b85cafea308e1",
+      "lower.cu": "0acfe6eba5d43b3d301c8e2081e4f086244e152221b83a12191596c4fe79c1dc",
+      "gpu.hpp": "4bbc19cc1c92880983a1c97b071d5c7087352ba15a2bde5364b5d1c84d2e0f8f"
+    },
+    "input": "6be172e5bef226ba9e68824d8777063440f9651a93ef91753f1cea5bbb35477f",
+    "bank": "bank 111 18320640",
+    "total": [
+      177214547,
+      2771745,
+      0
+    ],
+    "n": 3575,
+    "sha256": "ad21aecee64ada46c28098387c5d23f4ee54d389f5bf8f6f6d68cd504b82c113",
+    "open": []
+  },
+  "primary_sha": "c72e5a3b70c1b973fe7220031adde3119888178fdee90f94266f26f2fff9e815",
+  "cpu_s": 98.8508,
+  "scan_cpu_s": 96.398,
+  "scan_wall_s": 96.3604,
+  "high_water_kib": 2879404,
+  "ptx": "ec7477aae3c2be9ca8d4a745ee28834741f5653f573a7787a07f9691d4702584"
+}

@@ -1,0 +1,36 @@
+{
+  "restarted_after_wall_s": 780,
+  "aborted_cpu_s": 780.51,
+  "initial_prefix": 15408,
+  "checked": {
+    "atlas": "be39aa37eaf4f69b7e220b709e5896b671c72d325f89e1c9a370a5f645ca88b5",
+    "source": {
+      "other.cpp": "388f142fe4e5d558e46549079f021c775c30d92acce8daf39c8b85cafea308e1",
+      "lower.cu": "0acfe6eba5d43b3d301c8e2081e4f086244e152221b83a12191596c4fe79c1dc",
+      "gpu.hpp": "4bbc19cc1c92880983a1c97b071d5c7087352ba15a2bde5364b5d1c84d2e0f8f"
+    },
+    "input": "e7553b52103c3abb2d6c565d40e8f7353408eae291d5e3277eef7f91caa32fec",
+    "bank": "bank 239 46447488",
+    "total": [
+      791262283,
+      12855499,
+      1
+    ],
+    "n": 16204,
+    "sha256": "e8a39d1a3ffd84a996637d8634e2a65ef14211f87df7e2accc7730a2838c5458",
+    "open": [
+      [
+        2944,
+        43032,
+        2507,
+        1
+      ]
+    ]
+  },
+  "primary_sha": "fc7185ede623f8d97011999174585d05afabc06e82dc8f9a62585306c50c9c7e",
+  "cpu_s": 64.1442,
+  "scan_cpu_s": 54.4226,
+  "scan_wall_s": 54.3937,
+  "high_water_kib": 2418996,
+  "ptx": "ec7477aae3c2be9ca8d4a745ee28834741f5653f573a7787a07f9691d4702584"
+}

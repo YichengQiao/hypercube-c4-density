@@ -1,0 +1,25 @@
+{
+  "checked": {
+    "rows": 234684,
+    "totals": [
+      168308354048,
+      11493804,
+      9844170,
+      20762651136,
+      12661678,
+      1016704,
+      25835224,
+      2986384,
+      1028,
+      0
+    ],
+    "exceptions": {},
+    "input": "6f74b1abf68cc226ed6e044d456a9a2f12cb7692c4fd2d8e790f5c11ce2a642e",
+    "output": "00df7d9af85c4385bf3850b9463da2b3dc9cd7f50685e7ac654b1336d93bc30b",
+    "source": "11cf2b5d8badb40f780c7de9b5813ecbb942af76f4acee23818d5a971f0d1b53"
+  },
+  "scan_cpu_s": 14.124,
+  "scan_wall_s": 14.1204,
+  "cpu_s": 19.035285903,
+  "peak_kib": 332544
+}

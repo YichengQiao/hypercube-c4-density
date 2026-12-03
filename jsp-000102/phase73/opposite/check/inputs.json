@@ -1,0 +1,29 @@
+{
+  "checked": {
+    "hash": {
+      "132": "ef06dd43edd96a1315835ad1889f4137f382aca982d79c5af5998c20d1fb890d",
+      "130b": "1f74c988dbf0bc583bcff90a62cbd9da5839856200d4d541d31b3850f4e3c0c7",
+      "0": "f3c279940376766e9a0e41145bf1b659fa3002a0ececd60b4a6b318fd5b47062",
+      "1": "6be172e5bef226ba9e68824d8777063440f9651a93ef91753f1cea5bbb35477f",
+      "2": "e7553b52103c3abb2d6c565d40e8f7353408eae291d5e3277eef7f91caa32fec",
+      "s0": "e8e1bfa1ff8d8e142efedd11adba7db4d4133f74908999948853e6195e099bf0",
+      "s1": "7782f7bf3d36f6e62ed9fda342dde028fbb7fdd3bda9c100d1f7e87088ec3f10",
+      "s2": "acfa5b0bfc00a4a012dd154c43455e2d970b33ce1bad3cb2105008cb31afe308"
+    },
+    "cases": [
+      [
+        88,
+        79
+      ],
+      [
+        3575,
+        63
+      ],
+      [
+        16204,
+        105
+      ]
+    ]
+  },
+  "cpu_s": 3.9906148320000003
+}

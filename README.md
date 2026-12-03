@@ -3,7 +3,9 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
-**Finite eight-cube result.** In profile (88,85⁷), every side of every ordinary cut contains 37–51 edges of the 88-edge direction. At 51, adding any missing edge of that direction completes a square locally. The previous twelve-hole branch is excluded. Two independent scans support the explicit enumeration inputs of the Lean theorem. The eight-cube maximum remains 682 or 683. [New paper (PDF)](jsp-000102/phase72/paper.pdf) · [Proofs and replay instructions](jsp-000102/phase72/README.md) · [Sharp seven-cube results](jsp-000102/phase71/README.md)
+**New facet bound for the finite eight-cube.** In profile (88,85⁷), when an ordinary cut leaves 51 heavy edges on one side, each other ordinary count on that side is at least 37. If the ordinary total is 248 the bound is 38. At equality 37 the heavy gaps split 6+7 and only five numerical cases remain. The Lean theorem takes explicit enumeration inputs. The release includes 661 local LRAT certificates, a complete native six-cube census at 130 edges and the limits of independent replay. [Paper (PDF)](jsp-000102/phase73/paper.pdf) · [Code, evidence and assumptions](jsp-000102/phase73/README.md)
+
+**Finite eight-cube result.** In profile (88,85⁷), every side of every ordinary cut contains 37–51 edges of the 88-edge direction. At 51, adding any missing edge of that direction completes a square locally. The previous twelve-hole branch is excluded. Two independent scans support the explicit enumeration inputs of the Lean theorem. The eight-cube maximum remains 682 or 683. [Previous paper (PDF)](jsp-000102/phase72/paper.pdf) · [Proofs and replay instructions](jsp-000102/phase72/README.md) · [Sharp seven-cube results](jsp-000102/phase71/README.md)
 
 How much of a hypercube can survive after deleting enough edges to break every four-cycle? For the maximum number of surviving edges in dimension $n$, write $e_n=\operatorname{ex}(Q_n,C_4)$. The results here give
 

@@ -1,0 +1,35 @@
+Check68 1.345
+LocalCaps63 2.538
+Bridge68 5.34
+ColumnGroup71 8.095
+Trit72 9.866
+generate 0 empty 12 DRAT bytes 0
+0 0 11065
+Facet73_0_661Batch0 21.193
+generate 100 empty 364 DRAT bytes 0
+100 0 21675
+Facet73_0_661Batch1 32.085
+Facet73_0_661Batch2 41.267
+generate 200 empty 595 DRAT bytes 0
+200 0 19916
+Facet73_0_661Batch3 50.448
+Facet73_0_661Batch4 57.816
+generate 300 empty 751 DRAT bytes 0
+300 0 69596
+Facet73_0_661Batch5 68.095
+Facet73_0_661Batch6 75.716
+generate 400 empty 904 DRAT bytes 0
+400 0 127344
+Facet73_0_661Batch7 85.946
+Facet73_0_661Batch8 95.756
+generate 500 empty 1126 DRAT bytes 0
+500 0 55223
+Facet73_0_661Batch9 106.667
+Facet73_0_661Batch10 120.963
+generate 600 empty 1357 DRAT bytes 0
+600 0 7174
+Facet73_0_661Batch11 133.554
+Facet73_0_661Batch12 145.869
+Facet73_0_661Batch13 147.648
+Facet73_0_661 149.215
+661 149.234 163.88 727752 'Facet73_0_661.covered' depends on axioms: [propext, Classical.choice, Lean.ofReduceBool, Quot.sound]

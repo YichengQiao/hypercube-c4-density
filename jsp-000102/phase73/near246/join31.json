@@ -1,0 +1,22 @@
+{
+  "checked": {
+    "cases": 194,
+    "input": "728e3e600e48ba3a54bcc0bab8469488ffcdd06fa2261096e6ee44c6ef436ab4",
+    "result": "9d6fc0cc97117ba9a8fdfe32ee2baa40c44e44bb2f1dc0ea69506aa7fad474a6",
+    "sums": [
+      34370304,
+      182,
+      161,
+      805248,
+      11,
+      8,
+      8,
+      8,
+      0,
+      0
+    ],
+    "residual": []
+  },
+  "cpu_s": 5.456663774,
+  "peak_kib": 325972
+}

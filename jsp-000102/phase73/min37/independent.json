@@ -1,0 +1,20 @@
+{
+  "checked": {
+    "counts": [
+      421,
+      3079680,
+      30720,
+      12933120,
+      19685,
+      20975,
+      19867
+    ],
+    "sha256": "ddba860e551d72c835feedcfe80ce89f9f4fb19e6c5940baf78d286c72b1ba4a",
+    "input": "756678fd90510be044b520be752ed18bd2c098e040df681edd089b4256a318b3"
+  },
+  "checked_cover_rows": 51276,
+  "checked_sources": true,
+  "cpu_s": 4.864604842,
+  "wall_s": 5.690763337013777,
+  "peak_child_kib": 318492
+}

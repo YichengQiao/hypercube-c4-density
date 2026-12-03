@@ -1,0 +1,19 @@
+{
+  "checked": {
+    "insha": "0f101ab99f0f656b4828be01a301e89d880855eabf2a19c9c7da6712a71978a3",
+    "tested": 44823,
+    "outsha": "59a955ab1d103e4a152ee190d38be6c408baf40ec40c569eb2e05c8bdd914930",
+    "totals": [
+      217472,
+      1967,
+      0
+    ],
+    "missing": []
+  },
+  "ptx": {
+    "pass.ptx": "c9726d44bd9a631638672534aea78c31ab3045e371d115258b92788893461fed",
+    "other.ptx": "87f3c0e2b9529ca1b0fb06ebb06a1ff5231cd7cd153fa786f24dff0f85dd6d4e"
+  },
+  "cumulative_cpu": 10.203989003,
+  "cumulative_wall": 23.167310943012126
+}

@@ -1,0 +1,12 @@
+{
+  "checked": {
+    "input": "6f74b1abf68cc226ed6e044d456a9a2f12cb7692c4fd2d8e790f5c11ce2a642e",
+    "output": "de58df5f5ce98afc9dae4138945f5089f1af5954616e851c51dda2c94df646d7",
+    "source": "5431b7e84bc3393b692399cc79fcd5dba64d016a92939d8ecfb33ec47b8fc1a0",
+    "bad": []
+  },
+  "scan_cpu_s": 11.4447,
+  "scan_wall_s": 11.4606,
+  "cpu_s": 15.938,
+  "peak_kib": 329320
+}

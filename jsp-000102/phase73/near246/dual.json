@@ -1,0 +1,30 @@
+{
+  "checked": {
+    "cases": 5992,
+    "control": 32,
+    "frame": "f1677d4ef06fa5853ce9546686177ac876dfca313c7316af854af7c977bbbeff",
+    "terminal": "db3c369af34c66957a55641549532253609f67a98a3ed919908d92b29d0ff213",
+    "sums": [
+      233,
+      0,
+      0
+    ]
+  },
+  "ptx": {
+    "pass.ptx": "c9726d44bd9a631638672534aea78c31ab3045e371d115258b92788893461fed",
+    "other.ptx": "87f3c0e2b9529ca1b0fb06ebb06a1ff5231cd7cd153fa786f24dff0f85dd6d4e"
+  },
+  "stats": [
+    {
+      "sha": "f6955b8c095e154f29342a9b916d083793f09c5012b30e547bb7115c2b16a9cd",
+      "cpu": 3.5936084939999997
+    },
+    {
+      "sha": "696ef729c4ac4f60ec5806c90758b6d318de28516d164591c95da2aa43acf6e9",
+      "cpu": 6.8254844850000005
+    }
+  ],
+  "cpu": 6.8272141920000005,
+  "elapsed": 18.77056229300797,
+  "peak_kib": 331668
+}

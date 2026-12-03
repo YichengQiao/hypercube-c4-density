@@ -1,0 +1,54 @@
+0x88111 1 Counter({(19, 19, 21, 21, 21): 1})
+0x188101 10 Counter({(19, 19, 21, 21, 21): 6, (19, 20, 20, 21, 21): 4})
+0x18a001 10 Counter({(19, 19, 21, 21, 21): 6, (19, 20, 20, 21, 21): 4})
+0x82441 6 Counter({(19, 19, 21, 21, 21): 6})
+0x1188001 27 Counter({(19, 19, 21, 21, 21): 15, (19, 20, 20, 21, 21): 12})
+0x182401 90 Counter({(19, 20, 20, 21, 21): 40, (19, 19, 21, 21, 21): 36, (20, 20, 20, 20, 21): 14})
+0x186001 58 Counter({(19, 19, 21, 21, 21): 28, (19, 20, 20, 21, 21): 24, (20, 20, 20, 20, 21): 6})
+cpu 1.0189157320000002
+{'total': 202, 'hash': '5180ec659d7d90eaf44ed8d92688333c0e82b6690e30edf948fe1757b3379572', 'count': [201376, 131, 1083]} 3.9243254630000006
+202 80880 4456 2.827906395
+21661 166295040 Counter({(19, 19, 21, 21, 21): 13625, (19, 20, 20, 21, 21): 6815, (20, 20, 20, 20, 21): 1221}) 3.256271138
+In file included from /mnt/c/Users/admin/Documents/ChatGPT/lean research 2/projects/cube8-c4/jsp-000102/phase73/split58/tree.cpp:2:
+/mnt/c/Users/admin/Documents/ChatGPT/lean research 2/projects/cube8-c4/jsp-000102/phase73/split58/../z37/core.cpp: In function ‘int original(int, char**)’:
+/mnt/c/Users/admin/Documents/ChatGPT/lean research 2/projects/cube8-c4/jsp-000102/phase73/split58/../z37/core.cpp:60:1: warning: control reaches end of non-void function [-Wreturn-type]
+   60 | }
+      | ^
+23 94452
+4 188542
+1582 9746350
+302 12033660
+363 13548890
+1222 25563346
+429 26812408
+2156 36402190
+733 42858478
+1 42952558
+6815 [641155200, 331816, 8514, 331816] 16.84003314 17.924693519016728
+331816 5.34984 5.35317
+331816 6.29543 6.29418
+{'terminal': [331816, 966771, 112, '996a7df94ed91820bbf613d13e38b00da395beaf1cfe8a82e5630a4d8e2bb7a5'], 'input': '58bb941312918218d2b7a05f7d534aca6ee378f68c1b0588c373e86a6d9ece3e'} 25.166464252
+cpu 53.838602675
+	Command being timed: "python3 -B replay.py --full --ptx /tmp/bulk72 --seconds 10"
+	User time (seconds): 48.34
+	System time (seconds): 5.64
+	Percent of CPU this job got: 69%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:17.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 336444
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 827592
+	Voluntary context switches: 43325
+	Involuntary context switches: 157
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,86 @@
+{
+  "checked": {
+    "src": {
+      "phase72/mixed/audit.cpp": "8e4c6a9fe1167bf7a20b95abd24901b0c2e8783200f5ca70518945b5ec14b113",
+      "phase63/nextfaces/high-five.json": "def1d2f039be2c4856d1c76175e4583e60a48e7311364971ddd0a87958250a78",
+      "phase72/mixed/audit.json": "3bc85a42f7a01d02f243efc114b2a9d16409cc3a8c60c7db6d47e577355812fb"
+    },
+    "raw_sha": "16b5cee79e9a4e49d1e82882f19f567c98c0f496300febce6022467a1d7bbf05",
+    "packed_sha": "ed66713fda2223566c1df1cbbe9dfc52b535862d121c07dfa97010ebd450c2cc",
+    "raw_bytes": 7773625,
+    "k": 18,
+    "classes": 13846,
+    "rooted": 121881,
+    "labelled": 614330880,
+    "anchor_mass": 129988,
+    "distinct_lower": 11,
+    "stabilizers": [
+      [
+        1,
+        12872
+      ],
+      [
+        2,
+        862
+      ],
+      [
+        3,
+        48
+      ],
+      [
+        4,
+        33
+      ],
+      [
+        6,
+        24
+      ],
+      [
+        12,
+        7
+      ]
+    ],
+    "old_overlap": 13846,
+    "spectra": [
+      [
+        18,
+        18,
+        22,
+        24,
+        24,
+        24,
+        175
+      ],
+      [
+        18,
+        20,
+        20,
+        24,
+        24,
+        24,
+        2629
+      ],
+      [
+        18,
+        20,
+        22,
+        22,
+        24,
+        24,
+        7348
+      ],
+      [
+        18,
+        22,
+        22,
+        22,
+        22,
+        24,
+        3694
+      ]
+    ]
+  },
+  "cpu_s": 0.2987317220000003,
+  "wall_s": 0.32892764202551916,
+  "child_peak_kib": 313476
+}
