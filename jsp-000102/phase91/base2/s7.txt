@@ -1,0 +1,9 @@
+chambers 230 prior Counter({1: 15120, 2: 4764}) eligible Counter({1: 9536, 2: 3216})
+chambers 230 prior Counter({1: 15120, 2: 4764}) eligible Counter({1: 9536, 2: 3216})
+461 open 0 [] cpu 9.508516768
+462 [9.24259, 1.38497] status Counter({0: 343}) 343 of 343 nodes 256555283 cpu 10.688579612000002 rss 475976
+462 [13.6275, 2.21242] status Counter({0: 358}) 358 of 358 nodes 542488185 cpu 15.915275175999998 rss 1030004
+462 [15.5777, 1.5872] status Counter({0: 303}) 303 of 303 nodes 182768875 cpu 17.247884194999997 rss 1030004
+462 [5.00515, 0.92985] status Counter({0: 316}) 316 of 316 nodes 176101897 cpu 5.9738060090000005 rss 1030004
+462 open 0 [] cpu 59.356015117
+open among attempted [] cpu 59.356084637

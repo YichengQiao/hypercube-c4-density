@@ -1,0 +1,3 @@
+chambers 230 prior Counter({1: 15120, 2: 4764}) eligible Counter({1: 9536, 2: 3216})
+0 [3.66174, 3.17737] status Counter({0: 5317}) 5317 of 5317 nodes 196719626 cpu 6.920630697 rss 364224
+0

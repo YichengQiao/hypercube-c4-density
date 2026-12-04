@@ -1,0 +1,52 @@
+{
+  "checked": {
+    "code": 6,
+    "word": "0x3e56afc5acebe17eb6af9f3ddbed2e79bfd269bfd1bedbd579eb9fb6ee7e27d6cd7de7ece1db7deafb4e747fd7bdbed99de7ded97ddbe77f",
+    "pending": [],
+    "arrays": 12814,
+    "stats": {
+      "batch-000.gz": {
+        "size": 10843,
+        "steps": 1018838828,
+        "capped": 0,
+        "sha256": "1a690e54431843e7f82322726f9f77adc485fb8658a55b3e46d35830f22dc3b9",
+        "cpu": 17.805712995999997,
+        "peak_kib": 659020
+      },
+      "batch-001.gz": {
+        "size": 507,
+        "steps": 80474612,
+        "capped": 0,
+        "sha256": "c2f48440951a9f2a38b55ad583bde26e785b15fe86443659d5f2436e17e1c8af",
+        "cpu": 5.814188187999999,
+        "peak_kib": 659020
+      },
+      "batch-002.gz": {
+        "size": 536,
+        "steps": 740496104,
+        "capped": 0,
+        "sha256": "abf1900345a2e5337d65daf7575b0f88ea0fc577712781a00f7afd089aaa9ead",
+        "cpu": 17.533869959,
+        "peak_kib": 721492
+      },
+      "batch-003.gz": {
+        "size": 543,
+        "steps": 64238259,
+        "capped": 0,
+        "sha256": "a164ea22f3e8c5ce97967d70a83d3b41533168ae205203ed7d0e97b45700a256",
+        "cpu": 6.144407926000007,
+        "peak_kib": 721492
+      },
+      "batch-004.gz": {
+        "size": 385,
+        "steps": 537738902,
+        "capped": 0,
+        "sha256": "a778de054e670be91a120e701fb5273b56bf4400eae7bcd7614616d157a2d168",
+        "cpu": 15.609259348999991,
+        "peak_kib": 721492
+      }
+    }
+  },
+  "cpu": 68.32125273500002,
+  "failures": []
+}

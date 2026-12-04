@@ -1,0 +1,16 @@
+{
+  "sources": 65,
+  "labels": 215,
+  "modes": 11564,
+  "prior": 527042,
+  "screened": 248178,
+  "plans": 160,
+  "batches": 160,
+  "closed": 187725,
+  "capped": 0,
+  "steps": 913845821,
+  "max_steps": 16671939,
+  "worker_cpu": 236.5090564180001,
+  "peak_kib": 1147292,
+  "pre_cpu": 107.09330854
+}

@@ -1,0 +1,7 @@
+chambers 230 prior Counter({1: 15120, 2: 4764}) eligible Counter({1: 9536, 2: 3216})
+160 groups 160 active plans 187725 arrays
+119 [2.25865, 0.004064] status Counter({0: 268}) 268 of 268 nodes 64035 cpu 2.2768222180000004 rss 460692
+74 [2.03731, 0.056781] status Counter({0: 722}) 722 of 722 nodes 3110674 cpu 2.1103443750000004 rss 460692
+20 [2.69964, 0.113565] status Counter({0: 1780}) 1780 of 1780 nodes 5172896 cpu 2.8433050389999988 rss 460692
+{'sources': 65, 'labels': 215, 'modes': 11564, 'prior': 527042, 'screened': 248178, 'plans': 160, 'batches': 160, 'closed': 187725, 'capped': 0, 'steps': 913845821, 'max_steps': 16671939, 'worker_cpu': 236.5090564180001, 'peak_kib': 1147292, 'pre_cpu': 107.09330854}
+audit CPU 15.432808461999999

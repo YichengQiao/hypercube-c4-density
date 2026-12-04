@@ -1,0 +1,24 @@
+[
+  {
+    "index": 0,
+    "base": "0xeb72bd4e186ff69de7cfe952eb2d5d7e47bdb6dfee7ea7d2b8bd6ff9deb1e76db77edbf61debbd9d7ee7ed6adb7d7eabebbd743f7ddbe7fd",
+    "initial": 8909,
+    "active": 6373,
+    "closed": 6373,
+    "steps": 465681297,
+    "maximum": 24412206,
+    "peak": 364224,
+    "cpu": 20.682656751
+  },
+  {
+    "index": 4,
+    "base": "0xe49d765bd95eb56757dbe79595e7db56b6def96fdbe76aa9ec7b9ff66aa9e7dbb69a6ff9ed7bdbe77ff9a96adeb7e7dbe5affc3f77ee7e7e",
+    "initial": 8938,
+    "active": 7071,
+    "closed": 7071,
+    "steps": 572933173,
+    "maximum": 24280292,
+    "peak": 468672,
+    "cpu": 21.910518494
+  }
+]

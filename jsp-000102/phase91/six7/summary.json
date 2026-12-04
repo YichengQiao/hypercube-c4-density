@@ -1,0 +1,16 @@
+{
+  "first": 2094409,
+  "second": 1055037,
+  "arrays": 527322,
+  "closed": 527322,
+  "capped": 0,
+  "labels": 384,
+  "groups": 147,
+  "remaining": {},
+  "batches": 147,
+  "sha256": "8ec1b7ae4a6f6a51f153ff06c08c3970995a390dd0b817bdf3df62882675246b",
+  "steps": 3720908401,
+  "cpu": 542.8527340580001,
+  "pre_cpu": 162.536819801,
+  "peak_kib": 1037828
+}

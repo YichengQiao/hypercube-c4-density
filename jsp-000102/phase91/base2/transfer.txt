@@ -1,0 +1,4 @@
+relation 2 56297 204 1.6214549679999997
+additional at each radius [(0, 182), (2, 6), (4, 4)] CPU 1.6450934719999997
+relation 7 39112 149 2.630608844
+additional at each radius [(0, 137), (2, 3), (4, 6)] CPU 2.650772043

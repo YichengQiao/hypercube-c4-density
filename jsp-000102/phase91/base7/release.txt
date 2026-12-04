@@ -1,0 +1,17 @@
+README.md
+input.gz
+plans.json
+prices.py
+release.txt
+replay.py
+solve.py
+summary.json
+t10-0000.json.gz
+t12-0000.json.gz
+t12-0001.json.gz
+t12-0002.json.gz
+t12-0003.json.gz
+t12-0004.json.gz
+t2-0000.json.gz
+t27-0000.json.gz
+t8-0000.json.gz

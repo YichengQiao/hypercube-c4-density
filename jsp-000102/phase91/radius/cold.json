@@ -1,0 +1,10 @@
+{
+  "cpu": {
+    "geometry": 425.077022027,
+    "prices": 167.28781840299996,
+    "scalar": 33.714863582000135,
+    "scalar_rows": 187
+  },
+  "geometry_sha": "556e2ebe6bab545154984b426078d70588fd0fbb6b672ab2d0d046b768ab3eca",
+  "plans_sha": "6d2ce46c4a340125ed8f58cbfd12f0cb8323ff7c40a84a8fc1ede4f6c35a4990"
+}

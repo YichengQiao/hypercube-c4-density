@@ -1,0 +1,5 @@
+chambers 230 prior Counter({1: 15120, 2: 4764}) eligible Counter({1: 9536, 2: 3216})
+chambers 230 prior Counter({1: 15120, 2: 4764}) eligible Counter({1: 9536, 2: 3216})
+57 [4.02044, 9.47604] status Counter({0: 2709}) 2709 of 2709 nodes 1072948228 cpu 13.606341708999999 rss 475976
+57 [14.642, 7.11304] status Counter({0: 591}) 591 of 591 nodes 1216809693 cpu 21.828173021999994 rss 638032
+CPU 44.387838449

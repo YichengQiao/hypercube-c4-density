@@ -1,0 +1,100 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Four horizontal edits do not suffice in the eight-cube}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{2em}
+\title{Four horizontal edits do not suffice for any direction distribution at 683 edges in the eight-cube}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Cut a square-free eight-cube graph along any coordinate. If it has at least 683 edges, making all squares odd within both seven-dimensional faces requires at least five edge changes. This excludes a repair condition in every direction distribution, including $(88,85^7)$, $(87,86,85^6)$ and $(86^3,85^5)$. No whole distribution is excluded. Lean proves the deletion-only result and reduces the mixed case to five numerical possibilities. We give a local geometric reduction and 64 independently checked Boolean refutations for that case. Separate computations restrict the case of 59 even squares and two face patterns in the first distribution. Whether 683 edges are possible remains open.
+\end{abstract}
+
+\section{What the bound measures}
+The vertices are eight-bit strings and edges flip one bit. A simple four-cycle flips each bit an even number of times and cannot immediately undo a step. Hence it alternates two directions. There are 1,792 coordinate squares and 1,024 edges. Edge deletion preserves square-freeness, so existence at the threshold reduces to exactly 683 edges. If all eight counts are at least 85 their excesses partition three, giving exactly the profiles above after sorting (\id{Q8Directions.counterexample\_profile}). Axis permutations preserve all squares.
+
+Fix a direction $k$ and denote its selected edges by a bit $T(x)$ at each seven-bit address $x$. Call the two seven-cubes the shores. A repair of $G$ keeps $T$ and changes the horizontal graph to $R$ having odd occupancy on all shore squares. Write $m=|G\setminus R|$, $a=|R\setminus G|$. The new lower bound on $m+a$ concerns the \emph{sum} for the two shores. There is no constraint on the crossing squares of $R$.
+
+\paragraph{Theorem 1 (\id{Pure91.four}, \id{Pure91.roles}).}
+If $G$ is square-free and $m\le4$, $a=0$, then $|G|\le682$. If $|G|\ge683$ and $m+a\le4$, then $(m,a)=(3,1)$.
+
+\paragraph{Theorem 2 (\id{Bridge91.classify}, \id{Bridge91.upper}).}
+Under the latter hypotheses $|G|=683$ and the parameters must occur in Table~1. Excluding those cases implies $|G|\le682$ whenever $m+a\le4$.
+
+Theorem 1 and the implication in Theorem 2 are kernel proofs. Section 3 establishes the remaining exclusion with external certificates. The formal implication accepts that exclusion as an explicit hypothesis.
+
+\newpage
+\section{Degree charges and deletions}
+Let $q(d)=(d-5)(d-6)/2$ and $Q_X=\sum_x q(d_X(x))$. Write $Q=Q_R$. Toggle each horizontal slot of $R$ whose endpoints have equal crossing bits to get the fold, with charge $Q'$. This preserves horizontal oddness. For each shore the original charge on one vertex parity plus folded charge on the other equals $1+3b$ for either choice of parity, with $b\ge0$. Thus $Q+Q'=4+6p$ where $p$ sums the two shore parameters (\id{Sectors76.identity}, \id{Sectors76.entire}).
+
+Call a slot joined when both its crossing bits are one. Write $Y$ for the number of joined deletions, $u$ for unjoined insertions and $W=Y+u$. Let $f,o$ count joined slots with both, respectively neither, horizontal copies present in $R$. The degree balance and square-freeness give
+\[
+ 24|R|+7Q+Q'+12o=16384+12f,\qquad f-o\le a-W.
+\]
+Indeed $f-o$ sums the two repaired bits minus one over joined slots. Before repair each such pair has at most one bit. Equality forces exactly one everywhere. Consequently $Q+p$ is even, and for $|G|\ge683$,
+\[
+ Q+p+2W+2a\le4m-2.
+\]
+See \id{Balance75.identity}, \id{Budget76.cost} and \id{Bridge91.vertical}. The earlier kernel bound \id{Sharp76.threeDeletions} gives $m\ge3$.
+
+Suppose $a=0$. Counting wedges gives $3m+Q_G\le Q+W$. Completing the square yields $4m\le\sum_x(5-d_R(x))_+^2+2W$ (\id{Sparse91.squarePrice}). For $m=3$, the sector budgets give the sum of squares at most $Q+p+1$ (\id{Extra91.bound}), contradicting the previous display. For $m=4$ the budgets force $p=2$, $W=Q_G=0$, $Q=12$, $Q'=4$. Thus all original degrees are five or six and all repaired degrees lie between two and six.
+
+Let $\kappa$ be the degree in the four deleted edges. If all repaired degrees are at least three, then $2q(d_R)\le3\kappa$ with equality at a touched vertex only for $\kappa=2$, $d_R=3$. The sums force equality. Four edges forming a degree-two graph would give a forbidden cycle (\id{FourCycle91.impossible}). Hence there is a center $x$ of repaired degree two. Since $2q(d_R)+3[\kappa>0]\le5\kappa$, at most five vertices are touched. At least three deletions meet $x$, so all four lie on its shore. The other shore consumes at least two units of folded charge, forcing the folded degree of $x$ to be between four and seven (\id{Find91.center}).
+
+For horizontal degrees $h$ in $R$, the sum over selected neighbors of $h$ plus the sum over missing neighbors of $7-h$ is 28. This follows by pairing the transverse contributions on odd squares. If $t=T(x)$ and $b_j$ are the folded horizontal bits at $x$, \id{Center91.bound} gives
+\[
+ 7+\sum_{j\ne k}(b_j\mathbin{\mathrm{XOR}}t)
+ \le 3h(x)+\sum_{y\sim_{\rm hor}x}(5-d_R(y))_+ .
+\]
+The last sum is at most four, by charging to deletions on one parity. For $t=0$ the folded degree is at most three. For $t=1$ it is at least eight. This proves Theorem 1.
+
+\newpage
+\section{One insertion}
+Put $U=G\cup R$. Let $F,O$ count full and opposite-pair horizontal squares in $U$. On a nonempty square the wedge count equals occupancy minus one, with correction $+1$ for full and $-1$ for opposite-only. Restoring three deletions adds $18+F-O$ horizontal wedges and at most $3+Y$ mixed wedges. Since $q(d)=\binom d2-5d+15$, this gives
+\[
+ 9+Q_U+O\le Q+Y+F\qquad(\id{Mix91.ledger}).
+\]
+Every full square uses the lone insertion and at least one deletion. Distinct squares through the insertion share no other edge. Thus $F\le3$ (\id{Pay91.cap}). The budgets and parity now give Table~1. Every row has $u=0$ and saturates the joined-slot inequality.
+
+\begin{center}
+\begin{tabular}{rrrrr}
+\toprule $F$ & $Q$ & $Y$ & $p$ & Maximum $Q_U$\\\midrule
+2&7&0&1&0\\
+3&7&0&1&1\\
+3&5&1&1&0\\
+3&6&0&2&0\\
+3&4&2&0&0\\\bottomrule
+\end{tabular}\\[3pt]
+Table 1. All numerical cases before placement.
+\end{center}
+
+Each full square uses exactly one deletion, by oddness and the deletion budget. For any deleted edge $xy$ let $b$ be one if it occurs in such a square and zero otherwise. Of the six transverse directions exactly $b$ have both arms present in $R$, since oddness then supplies the opposite side. Thus
+\[
+ d_R(x)+d_R(y)\le6+b+T(x)+T(y).
+\]
+If $F=2$, the unused deletion has sum at most seven. Unless it touches another deletion, both degrees are at least four by $Q_U=0$. This contradiction places all edits in one shore.
+
+Move the insertion to $(0,1)$ and the transverse bits to $2,4$ and possibly $8$. Each full square loses a left arm, right arm or parallel side. Reordering the bits and reversing the insertion leaves four pair patterns and six triple patterns. For a pair try every incident third deletion outside the full squares, allowing a new bit. The control expands these representatives to all 2,400 pair placements and 540 triple placements. Enumerate endpoint crossing bits and union degrees from four to seven. Subtract local deletion degrees and enforce the budgets on the remaining vertices and both parity sectors. In particular the last row cannot put four units of charge in a shore of capacity two.
+
+The resulting 679 assignments define 64 disjunctive formulas. Use horizontal slots incident to the endpoints, full-square vertices and their neighbors. Require oddness wherever visible, the fold equations, square-freeness in $G$, the joined-slot equality and degree budgets. Each shore glued to its fold with crossing bits $T$ gives an all-odd eight-cube. At every central vertex impose $\sum_{y\sim x}(2E_{xy}-1)(d(y)-4)=4$ in that cube. This identity follows by the same paired transverse count as in Section 2. Every actual graph supplies all bits, degrees and a selector. Forward DRAT checking refutes all 64 formulas.
+
+\newpage
+\section{Two further restrictions}
+Let $D$ count even squares, $v_i$ the number using direction $i$, and $\tau$ the fewest edge toggles making \emph{all} squares odd. The sum of the eight $v_i$ is $2D$. The earlier release \id{q8-defect59-v1} gives $D\ge59$ and $\tau\ge15$ at 683 edges by computational arguments.
+
+\paragraph{Theorem 3 (\id{Case91.five}, conditional).}
+For square-free graphs of size 683 with $D=59$, under the finite exclusions and initial distance hypothesis specified in the Lean statement, $\tau\in\{15,17\}$ and $v_i\ge5$ for every direction.
+
+The calculation projects onto a direction of minimum incidence and chooses a shortest word minimizing edits along that direction. For lengths at least 19 there are 41,791 terminal classes, the final two covered by \id{Rows91.lastTwo}. At length 15 a zero-loss edit would leave 14 edits with syndrome of size 52. Testing isolated edits first and intersecting possible touching positions over aligned realizations excludes this case. At incidence one the shores differ by one slot. At incidence three there is at most one vertical edit. With none, the shores differ on three slots. The length-17 horizontal enumeration gives 532,236 classes, including 207 treated directly by \id{Tri17Data91.terminals}. The length-17 incidence-one enumeration has six kernel terminals (\id{Unit91.lastSix}). Completeness and the remaining decisions are external computations.
+
+\paragraph{Theorem 4 (\id{Cross91.bound}).}
+If $\tau\ge15$ and a shore can be made odd in at most four changes, its cutting direction has $v_i\ge7$. Indeed copying the shore repair to its partner and correcting the crossing defects gives a word of length at most $8+v_i$.
+
+Apply this to A cut along an 85-edge direction, with a 297-edge shore having 51 heavy and one ordinary count of 38. The opposite shore has 301 edges. The two surviving sorted lists on the first shore are $(38,40,40,42,42,44,51)$ and $(38,40,42,42,42,42,51)$. Enumeration excludes the 599 remaining opposite classes at distance six, leaving distances at most four. In the intersection of the shores the 85 joins form an independent set. Its complement covers every matching, so restoring two edges permits a matching of size at most 45 (\id{Join91.capacity}). Native tests of 92 restored sources and two-site covers remove another 68,510 classes. The remaining counts are 56,105 and 38,966. No argument requires A to contain such a shore.
+
+\section{Reproduction and limits}
+Use \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-shore4-v1/jsp-000102/phase91}{the tagged sources}, Lean 4.19.0 and the commands in the README. The proof archive is 50,922 bytes. The second DRAT replay took 8.49 CPU seconds. The full A pilot returned UNKNOWN after 250,001 conflicts. The kernel checks use only standard axioms. The endpoint translation and DRAT checker are external, as are the finite enumerations. The previously known 682-edge witness passed independent checks. The \href{https://arxiv.org/abs/2611.27284v2}{reported upper bound of 683} has not been imported into Lean. Neither the direction-count conjecture nor the exact extremal number follows from these results.
+\end{document}
