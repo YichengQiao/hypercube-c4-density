@@ -1,0 +1,41 @@
+{
+ "Q3": 172,
+ "runs": [
+  {
+   "model": {
+    "name": "D59",
+    "variables": 43218,
+    "clauses": 304992,
+    "bytes": 14810394,
+    "sha256": "66ecc6d8a9b18932ba23f1271f95837dd8781fc1712f6f84d5296de0165f3676"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 19.11462242,
+   "stats": {
+    "restarts": 14283,
+    "conflicts": 250000,
+    "decisions": 1723121,
+    "propagations": 46937331
+   }
+  },
+  {
+   "model": {
+    "name": "D61plus",
+    "variables": 43218,
+    "clauses": 304986,
+    "bytes": 14810313,
+    "sha256": "40d6a483440207640df5dc4ebad71b2950743f905888b135a2ccb33333d6faa9"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 22.960373711000003,
+   "stats": {
+    "restarts": 14291,
+    "conflicts": 250000,
+    "decisions": 1735262,
+    "propagations": 46310272
+   }
+  }
+ ],
+ "cpu_s": 43.504033977,
+ "peak_kib": 240556
+}

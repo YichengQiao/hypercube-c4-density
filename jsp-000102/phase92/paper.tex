@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Five horizontal edits do not suffice in the eight-cube}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{2em}
+\title{Six horizontal changes are necessary in every direction distribution at 683 edges in the eight-cube}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For any cut of a square-free eight-cube graph with at least 683 edges, at least six edges must change within the two seven-dimensional faces to make all squares in those faces odd. This excludes a condition on all direction distributions, including $(88,85^7)$, $(87,86,85^6)$ and $(86^3,85^5)$. None of these three distributions is excluded in full. A tournament argument gives a kernel proof for five deletions. Two exact charge identities and a bound on full squares reduce mixed repairs to local configurations. We report independently replayed Boolean refutations and distinguish their scope from the graph statements proved in Lean. The eight-dimensional extremal number remains undetermined.
+\end{abstract}
+
+\section{The cut and the proof boundary}
+An edge flips one of eight bits. A simple cycle of length four must flip each used bit evenly and cannot undo a step immediately. Its two directions must alternate. Thus the 1,792 coordinate squares include all four-cycles. Removing edges preserves square-freeness. Among the 1,024 edges we can therefore seek exactly 683. If all eight counts are at least 85, their excesses partition three. Sorting gives exactly the profiles in the abstract (\id{Q8Directions.counterexample\_profile}).
+
+Cut in coordinate $k$ and denote the two seven-cubes by shores. An address $x$ is joined if the crossing edge at $x$ belongs to $G$. Write its bit as $T(x)$. A repair keeps these bits and gives a graph $R$ with an odd number of selected edges on every shore square. The crossing squares of $R$ are unrestricted. Put $M=G\setminus R$, $A=R\setminus G$, $m=|M|$, $a=|A|$ and $U=G\cup R$.
+
+\paragraph{Theorem 1 (\id{Pure92.five}).}
+For square-free $G$, if $a=0$ and $m\le5$ then $|G|\le682$.
+
+\paragraph{Theorem 2 (\id{Cases92.classify}, \id{Cases92.upper}).}
+If $G$ is square-free, $|G|\ge683$ and $m+a\le5$, then $|G|=683$ and $(m,a)$ is $(3,1),(3,2)$ or $(4,1)$, with the restrictions below. Exclusion of the eligible mixed cases implies $|G|\le682$ for any such repair.
+
+We prove the mixed exclusions by a geometric argument and a finite computation in Section 3. The second Lean implication takes the exclusion as a premise. The resulting bound of six applies to the two shores \emph{combined}, for any choice of the cut. It uses no external global upper bound.
+
+\newpage
+\section{Two identities and a tournament}
+Write $q(d)=(d-5)(d-6)/2$ and $Q_X=\sum_x q(d_X(x))$. Set $Q=Q_R$. The fold of $R$ toggles the horizontal slots with equal crossing bits at their ends. Write $Q'$ for its charge. In each shore the charge on one vertex parity plus the folded charge on the other is $1+3b$ for either parity, with $b\ge0$. Thus $Q+Q'=4+6p$ where $p$ sums the shore parameters (\id{Sectors76.bounds}).
+
+Call a horizontal position TT if both ends are joined. Write $Y$ for TT deletions, $u$ for non-TT insertions, $N$ for deletions with neither end joined, and $v$ for TT positions with neither horizontal copy selected in $G$. Let $F,O$ count full and opposite-pair shore squares of $U$.
+
+\paragraph{Theorem 3 (\id{Tight92.exactCost}, \id{Nil92.ledger}, \id{Fee92.cap}).}
+For any square-free $G$ and repair $R$,
+\begin{align*}
+ 4|G|+Q+p+2(u+Y+a+v)&=2730+4m,\\
+ 3m+Q_U+O+N&=Q+Y+F,\qquad F\le ma.
+\end{align*}
+For the first identity sum the two horizontal bits minus one on each TT position. In $R$ the sum is $a-u-Y-v$. Substitute in \id{Balance75.identity}. For the second identity count unordered incident edge pairs. Restoring $m$ edges gives $6m+F-O$ more horizontal pairs and $m+Y-N$ more mixed pairs. Use $q(d)=\binom d2-5d+15$. Each full square contains a deletion and an insertion, and two distinct edges specify at most one square.
+
+For Theorem 1 the case $m\le4$ is \id{Pure91.four}. At $m=5$ the only $(Q,Y,p)$ are $(16,0,2),(14,1,2),(15,0,3)$. Only the first permits $Q_G>0$, and then $Q_G=1$, $Q'=0$. At a vertex with $h$ horizontal repaired arms, let $n=7-h$ and $c=d_M$. Among its $n$ missing-arm neighbors write $B$ for the sum of horizontal repaired degrees, $w$ for the number unjoined and $L$ for the sum of deletion degrees. Then
+\[
+ 4n+w\le B+L+Q_G,\quad L\le5,\quad B+hc\le\tbinom n2+nh.
+\]
+The first uses $d+q(d)\ge5$. The neighbors lie on one parity. Each pair of missing arms gives exactly one opposite arm by oddness, orienting a tournament. A neighbor reached on a deletion cannot contribute an arm parallel to a selected arm at the center, since this would complete a square of $G$.
+
+A repaired degree at most two contradicts these bounds. For $Q_G=0$ use $c\ge3$. For $Q_G=1$ use $c\ge2$, and either $h\le1$, $w\ge c$ at a joined center or $h+w\ge5$ by its folded degree. Thus $d_R\ge3$ (\id{Tournament92.five}, \id{Tournament92.fiveOne}). Now $q(d_R)\le c+[c\ge2]+2q(d_G)$. On either parity $\sum c=5$, so at most two sites have $c\ge2$. If $Q_G=0$ then $Q\le14$. If $Q_G=1$, the parity without the unit of charge contributes at most seven, the other at most eight by the folded sector budget. This excludes $Q=16$.
+
+\newpage
+At $Q=14$ equality forces $c\le2$ everywhere. Each parity has two sites of deletion degree two, each of original degree five. At such a site, if joined, then $h=2$ and $w\ge1$ since $Y=1$. Otherwise $h=3$ and $w\ge1$ since $Q'=2$ forces folded degree at least four. The tournament bounds now give $L\ge5$ (\id{Path92.price}). Two distinct such centers on the same parity must therefore see all opposite deletion sites as neighbors. There are at least three such sites, impossible in the cube (\id{Square92.three}, \id{Three92.impossible}). This completes Theorem 1.
+
+\section{Mixed cases}
+The earlier bound \id{Sharp76.threeDeletions} gives $m\ge3$ when $|G|\ge683$. Theorem 3 then gives $v\le1$, $Q_U\le2$ and the following cases. Configurations assign endpoint degrees, crossing bits and charge budgets to normalized placements. Disjunctions share a single formula where the geometric inputs and residual charges agree.
+\begin{center}
+\begin{tabular}{crrrr}
+\toprule $(m,a)$ & $F$ & Configurations & Formulas & Proof bytes\\\midrule
+$(3,1)$ & 2--3 & 679 & 64 & 50,922\\
+$(3,2)$ & 4--6 & 6,455 & 370 & 293,548\\
+$(4,1)$ & 2--4 & 5,728 & 1,075 & 1,458,486\\\bottomrule
+\end{tabular}
+\end{center}
+For a deletion $xy$, let $s$ count squares with the other three edges present in $R$. Counting pairs of incident arms in the six transverse directions gives
+$d_R(x)+d_R(y)\le6+s+T(x)+T(y)$. Call these squares blockers.
+
+With one insertion every full square contains it. Normalize it to $(0,1)$, sort the transverse axes, and allow reversal of its ends. Each full square loses one edge, except for a possible triple deletion when $m=4,F=2$. This triple is included. For singleton deletions, try left, right and parallel positions. At $F=2,m=4$, $Q_U=0$ and $Y\le1$. An isolated unpaid deletion would have both repaired degrees at least four. The arm inequality makes it TT. Hence the two unpaid deletions cannot both be isolated. They may lie on either shore. The earlier $(3,1)$ proof has $Y=0$ at $F=2$, so the extra deletion must meet another deletion.
+
+With two insertions a triple deletion would leave at most two further full squares, since the other insertion can be cofacial with at most two edges of the triple. Thus each full square uses one deletion, and some deletion has two blockers, one per insertion. Normalize that deletion and its two transverse bits. An unpaid deletion requires $F=4$ and $Q_U=0$. If isolated, it uses the unique TT deletion and forces $Q=4$, $Q'=0$, and both insertions TT. Each shore must then spend two charges. The isolated deletion is on the opposite shore. An insertion meeting a paid deletion would leave total folded degree at most nine across that address, impossible. All four pairings must therefore be parallel translates. Their transverse blocker arms form a forbidden square. The remaining placements are local to one shore.
+
+\newpage
+Gluing a shore of $R$ to its fold with bits $T$ gives an all-odd eight-cube. If its edge bits are $E_{xy}$ and its degrees $d$, then
+\[
+ \sum_{y\sim x}(2E_{xy}-1)(d(y)-4)=4 .
+\]
+Pair the transverse terms for each incident square to see this. In a local neighborhood the encoders impose the signed identity at central sites, visible odd-square conditions, the fold equations, and degree and TT budgets. Missing constraints outside the neighborhood enlarge the feasible set. Sequential Boolean counters express sums of signed literals. Each physical realization would choose its own row and supply the local bits and counter values. The archived DRAT proofs refute all 1,509 formulas. Geometric controls independently expand the representatives into labelled placements, including opposite-shore deletions.
+
+\paragraph{Theorem 4 (\id{MixKernel92.all}, \id{Via92.four}).}
+Every one of the 64 materialized $(3,1)$ formulas is unsatisfiable. If the stated map from physical graphs to these formulas holds, any square-free graph admitting a repair of total length at most four has at most 682 edges.
+
+Lean verifies the one-based inclusion of 11,204 core clauses in the 4,717,289 materialized clauses and checks proof terms for the refutations. The map in Theorem 4 is an explicit hypothesis. The geometry, row generation and Boolean translation of all three patterns remain external. The two larger certificate collections use independent C checking in this release.
+
+\section{Direction profiles and what remains}
+Let $D$ count even squares, $v_i$ count those using axis $i$, and $\tau$ be the minimum full-cube repair distance. The earlier computation gives $\tau=15$ or 17 and $\min v_i\ge5$ for square-free 683-edge graphs with $D=59$.
+
+\paragraph{Theorem 5 (\id{Flat92.each}, \id{Flat92.signature}).}
+Given the finite price exclusions stated in Lean, at $D=59$ each axis of minimum incidence five admits a shortest full repair avoiding it. If one column has parity unlike all the others, that column alone has odd repair multiplicity in any such word.
+
+For the parity claim, each pair of columns of different parity shares at least one defect. The exceptional column therefore has incidence at least seven. All repaired columns have equal parity, which the unchanged column determines. The finite exclusions test positive crossing costs at both lengths. Among shortest horizontal repairs minimize the smaller list size. For A and B at length 15 the further horizontal calculation excludes the smaller-list shore having at least 26 defects for splits $5+10,6+9$, or at least 28 for $7+8$. At length 17 a six-edit shore can have only 18, 20, 22 or 24 defects, for any profile.
+
+In A two specific 297-edge distributions now have 94,331 open opposite classes after 740 further exclusions. Both A trials, $D=59$ and $D\ge61$, returned UNKNOWN at 250,000 conflicts each. See the \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-shore5-v1/jsp-000102/phase92}{tagged sources and detailed coverage arguments}. The original 682-edge graph passes both independent tests. The \href{https://arxiv.org/abs/2611.27284v2}{reported upper bound 683} has no complete Lean import here.
+\end{document}

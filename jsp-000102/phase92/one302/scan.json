@@ -1,0 +1,88 @@
+{
+ "2": {
+  "labels": 56105,
+  "unique_growing": 3760,
+  "grown_words": 103,
+  "links": 3766,
+  "direct_sizes": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    37,
+    75
+   ],
+   [
+    38,
+    26
+   ]
+  ],
+  "by_distance_axis": [
+   [
+    0,
+    6,
+    24
+   ],
+   [
+    2,
+    6,
+    888
+   ],
+   [
+    4,
+    6,
+    2854
+   ]
+  ],
+  "input_sha": "35d55df4e7e07523c75522cc5366d76ab24a595f64ac1c65436477811f4e53ce",
+  "words_sha": "77b017020215f7e9b764490103e5d563aec043b0791216768291e33ed28cedb6"
+ },
+ "7": {
+  "labels": 38966,
+  "unique_growing": 3612,
+  "grown_words": 104,
+  "links": 3626,
+  "direct_sizes": [
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    37,
+    69
+   ],
+   [
+    38,
+    28
+   ]
+  ],
+  "by_distance_axis": [
+   [
+    0,
+    6,
+    24
+   ],
+   [
+    2,
+    6,
+    888
+   ],
+   [
+    4,
+    6,
+    2714
+   ]
+  ],
+  "input_sha": "0133401ee731654663fa66f8b40f8b7d8bc88e86c55dd48e9be0277d49aa0fdb",
+  "words_sha": "bebc03cfd2a55fa0e7c93306b78036eb0a646cd709aea57477ff278b7a38fbd1"
+ }
+}

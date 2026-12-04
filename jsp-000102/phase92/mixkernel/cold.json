@@ -1,0 +1,126 @@
+{
+ "rows": [
+  {
+   "module": "MixKernel92",
+   "sha256": "a6d4ad78c5fde0ffe99f3fa7dd37a1548090c4a2407eaf773c7f5fb256474d9a",
+   "axioms": [
+    "'MixKernel92.transfer' depends on axioms: [propext, Quot.sound]"
+   ],
+   "wall": 1.6792550000245683
+  },
+  {
+   "module": "Panel0",
+   "sha256": "ea94e4781113b0206741502b78eff877f2adc46f631f5b5888c0d7a97dac4de9",
+   "axioms": [
+    "'MixKernel92.C0.impossible' does not depend on any axioms"
+   ],
+   "wall": 3.468509200029075
+  },
+  {
+   "module": "Panel1",
+   "sha256": "1386c880946ed662b1b4020ecd49519dfdd58d26371fbe191bd92917abc1f7da",
+   "axioms": [
+    "'MixKernel92.C1.impossible' does not depend on any axioms"
+   ],
+   "wall": 4.0623701000004075
+  },
+  {
+   "module": "Panel2",
+   "sha256": "22e6ee53206e1e318b63529bfe8e6f02278fac11db0a82cb15ddc7de28a68ee2",
+   "axioms": [
+    "'MixKernel92.C2.impossible' does not depend on any axioms"
+   ],
+   "wall": 3.71366529999068
+  },
+  {
+   "module": "Panel3",
+   "sha256": "9d4a4ac6b2a1d4175b1f903eee4002ea8ef933a24854487e4901a827a1737fb1",
+   "axioms": [
+    "'MixKernel92.C3.impossible' does not depend on any axioms",
+    "'MixKernel92.C4.impossible' does not depend on any axioms",
+    "'MixKernel92.C5.impossible' does not depend on any axioms",
+    "'MixKernel92.C6.impossible' does not depend on any axioms",
+    "'MixKernel92.C7.impossible' does not depend on any axioms",
+    "'MixKernel92.C8.impossible' does not depend on any axioms",
+    "'MixKernel92.C9.impossible' does not depend on any axioms",
+    "'MixKernel92.C10.impossible' does not depend on any axioms",
+    "'MixKernel92.C11.impossible' does not depend on any axioms",
+    "'MixKernel92.C12.impossible' does not depend on any axioms",
+    "'MixKernel92.C13.impossible' does not depend on any axioms",
+    "'MixKernel92.C14.impossible' does not depend on any axioms",
+    "'MixKernel92.C15.impossible' does not depend on any axioms",
+    "'MixKernel92.C16.impossible' does not depend on any axioms",
+    "'MixKernel92.C17.impossible' does not depend on any axioms",
+    "'MixKernel92.C18.impossible' does not depend on any axioms"
+   ],
+   "wall": 3.4530009000445716
+  },
+  {
+   "module": "Panel19",
+   "sha256": "c8665aa645054c8511af096a896e69cf0a6ee6c91da9d6e277fdd7d773b945ff",
+   "axioms": [
+    "'MixKernel92.C19.impossible' does not depend on any axioms",
+    "'MixKernel92.C20.impossible' does not depend on any axioms",
+    "'MixKernel92.C21.impossible' does not depend on any axioms",
+    "'MixKernel92.C22.impossible' does not depend on any axioms",
+    "'MixKernel92.C23.impossible' does not depend on any axioms",
+    "'MixKernel92.C24.impossible' does not depend on any axioms",
+    "'MixKernel92.C25.impossible' does not depend on any axioms",
+    "'MixKernel92.C26.impossible' does not depend on any axioms",
+    "'MixKernel92.C27.impossible' does not depend on any axioms",
+    "'MixKernel92.C28.impossible' does not depend on any axioms",
+    "'MixKernel92.C29.impossible' does not depend on any axioms",
+    "'MixKernel92.C30.impossible' does not depend on any axioms",
+    "'MixKernel92.C31.impossible' does not depend on any axioms",
+    "'MixKernel92.C32.impossible' does not depend on any axioms",
+    "'MixKernel92.C33.impossible' does not depend on any axioms",
+    "'MixKernel92.C34.impossible' does not depend on any axioms"
+   ],
+   "wall": 2.3627135999849997
+  },
+  {
+   "module": "Panel35",
+   "sha256": "8677811986c2e6051306d6b4bf45c947572d9bb765f75d9f60ae11146729aa0c",
+   "axioms": [
+    "'MixKernel92.C35.impossible' does not depend on any axioms",
+    "'MixKernel92.C36.impossible' does not depend on any axioms",
+    "'MixKernel92.C37.impossible' does not depend on any axioms",
+    "'MixKernel92.C38.impossible' does not depend on any axioms",
+    "'MixKernel92.C39.impossible' does not depend on any axioms",
+    "'MixKernel92.C40.impossible' does not depend on any axioms",
+    "'MixKernel92.C41.impossible' does not depend on any axioms",
+    "'MixKernel92.C42.impossible' does not depend on any axioms",
+    "'MixKernel92.C43.impossible' does not depend on any axioms",
+    "'MixKernel92.C44.impossible' does not depend on any axioms",
+    "'MixKernel92.C45.impossible' does not depend on any axioms",
+    "'MixKernel92.C46.impossible' does not depend on any axioms",
+    "'MixKernel92.C47.impossible' does not depend on any axioms",
+    "'MixKernel92.C48.impossible' does not depend on any axioms",
+    "'MixKernel92.C49.impossible' does not depend on any axioms",
+    "'MixKernel92.C50.impossible' does not depend on any axioms"
+   ],
+   "wall": 2.81904560001567
+  },
+  {
+   "module": "Panel51",
+   "sha256": "054f9224053afcff00e11c71ba02903ee38d7359b8aba665f775458ec4703b4a",
+   "axioms": [
+    "'MixKernel92.C51.impossible' does not depend on any axioms",
+    "'MixKernel92.C52.impossible' does not depend on any axioms",
+    "'MixKernel92.C53.impossible' does not depend on any axioms",
+    "'MixKernel92.C54.impossible' does not depend on any axioms",
+    "'MixKernel92.C55.impossible' does not depend on any axioms",
+    "'MixKernel92.C56.impossible' does not depend on any axioms",
+    "'MixKernel92.C57.impossible' does not depend on any axioms",
+    "'MixKernel92.C58.impossible' does not depend on any axioms",
+    "'MixKernel92.C59.impossible' does not depend on any axioms",
+    "'MixKernel92.C60.impossible' does not depend on any axioms",
+    "'MixKernel92.C61.impossible' does not depend on any axioms",
+    "'MixKernel92.C62.impossible' does not depend on any axioms",
+    "'MixKernel92.C63.impossible' does not depend on any axioms"
+   ],
+   "wall": 1.8221723000169732
+  }
+ ],
+ "archive_sha256": "0b9fa7ae76ddccf910a8d144e99475a6b9090d7eaf77f8180df095586fb7db06"
+}

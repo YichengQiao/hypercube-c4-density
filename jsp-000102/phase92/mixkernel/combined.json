@@ -1,0 +1,10 @@
+{
+ "source": "7a006821a6c6f6939bd7193dfe3eb5d184077fa1a6657e9c374dc8d609be3148",
+ "modules": 66,
+ "axioms": [
+  "'MixKernel92.indexControl' does not depend on any axioms",
+  "'MixKernel92.all' depends on axioms: [propext, Quot.sound]"
+ ],
+ "cpu": 1.71875,
+ "wall": 1.7317991000018083
+}

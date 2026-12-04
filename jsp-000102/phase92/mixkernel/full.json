@@ -1,0 +1,674 @@
+{
+ "files": {
+  "MixKernel92.lean": "a6d4ad78c5fde0ffe99f3fa7dd37a1548090c4a2407eaf773c7f5fb256474d9a",
+  "Dense92.lean": "76ddffa01c9b5e669a094f8d90f59745e14332d797ba81c189e4eb91e54815a5",
+  "dense.py": "ea0aaa8eff2597cd9e5d12603f11241f7e37be297c2eb3a669f4bb2ca3d90c20",
+  "full.py": "d2ec931ba547dd4161c7c832f1450b6f04988a414cf518e702bdc918555b3bee",
+  "extract.py": "1188a056bc7d704adf947a1ea2bfa3edf367f3700522f3004f97341aeca68600",
+  "prove.py": "9629944739e25045b4b905f7346389d79a56aa0bd0f4f1b5dd5d1b031fa5a58a",
+  "archive.py": "38391ea0a9d7b8ce10012959e48b602b91e6c7743f9d3b5b7f36e90b62a50c62",
+  "run.py": "45cb3d885d14ff787b5b43221211f41202451458f075de85ed29144fd6a7c5e5",
+  "../../phase91/mix3/index.json": "a1cccfd8cbb9d2b8e9c254d2780bb23cc4d779668c42ee0687565d91818ce2bb"
+ },
+ "archive": "0b9fa7ae76ddccf910a8d144e99475a6b9090d7eaf77f8180df095586fb7db06",
+ "modules": [
+  {
+   "module": "MixKernel92",
+   "sha256": "a6d4ad78c5fde0ffe99f3fa7dd37a1548090c4a2407eaf773c7f5fb256474d9a",
+   "axioms": [
+    "'MixKernel92.transfer' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.9375,
+   "wall": 1.8690247999620624
+  },
+  {
+   "module": "Dense92",
+   "sha256": "76ddffa01c9b5e669a094f8d90f59745e14332d797ba81c189e4eb91e54815a5",
+   "axioms": [
+    "'MixKernel92.subset' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.34375,
+   "wall": 1.3100621999474242
+  },
+  {
+   "module": "Full0",
+   "sha256": "e7ec6ec06df2f69bcb1f31da05f7b7e40e40ac0708e0dae31dd27ad5b3d995ac",
+   "axioms": [
+    "'MixKernel92.C0.included' does not depend on any axioms",
+    "'MixKernel92.C0.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 9.28125,
+   "wall": 8.754377699980978
+  },
+  {
+   "module": "Full1",
+   "sha256": "6c89531478489a94d71338da5fecbf754a98ca149a21a5a2c4075a11de3c34c1",
+   "axioms": [
+    "'MixKernel92.C1.included' does not depend on any axioms",
+    "'MixKernel92.C1.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 13.453125,
+   "wall": 13.133791800006293
+  },
+  {
+   "module": "Full2",
+   "sha256": "914a16ba94221968c5f6ccd406291c76b49636e8dac551800bd858c1e3120cc8",
+   "axioms": [
+    "'MixKernel92.C2.included' does not depend on any axioms",
+    "'MixKernel92.C2.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 11.65625,
+   "wall": 11.237172799999826
+  },
+  {
+   "module": "Full3",
+   "sha256": "30439c4cc483bbbcb1179b97f2432e7f5ab44804930d872e31ed1082f4a99372",
+   "axioms": [
+    "'MixKernel92.C3.included' does not depend on any axioms",
+    "'MixKernel92.C3.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.75,
+   "wall": 2.6104021000210196
+  },
+  {
+   "module": "Full4",
+   "sha256": "408172be75fd728ef604f03330ca8e66868b76abaf465457134c4d3489e1c6bb",
+   "axioms": [
+    "'MixKernel92.C4.included' does not depend on any axioms",
+    "'MixKernel92.C4.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 3.21875,
+   "wall": 3.050005399971269
+  },
+  {
+   "module": "Full5",
+   "sha256": "15db402bdeba418339d339b55c19f329386a2264f7a7e2562b4475b002b38e46",
+   "axioms": [
+    "'MixKernel92.C5.included' does not depend on any axioms",
+    "'MixKernel92.C5.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.53125,
+   "wall": 2.4663188999984413
+  },
+  {
+   "module": "Full6",
+   "sha256": "730aaf50bbb020c0e33f62b75ee785541cc447e8c2d78548652ca337fbe39212",
+   "axioms": [
+    "'MixKernel92.C6.included' does not depend on any axioms",
+    "'MixKernel92.C6.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.671875,
+   "wall": 2.5563566999626346
+  },
+  {
+   "module": "Full7",
+   "sha256": "63016317760d6c0a5728a9c45693eac131d1896eb25bcec4558490a261f7b190",
+   "axioms": [
+    "'MixKernel92.C7.included' does not depend on any axioms",
+    "'MixKernel92.C7.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.1875,
+   "wall": 2.2142254000063986
+  },
+  {
+   "module": "Full8",
+   "sha256": "66a821e1c1fe0787fe9c52c7377d4abad5905ba00f2748604178b2b38d29125b",
+   "axioms": [
+    "'MixKernel92.C8.included' does not depend on any axioms",
+    "'MixKernel92.C8.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.546875,
+   "wall": 1.5707296000327915
+  },
+  {
+   "module": "Full9",
+   "sha256": "9ba18e05d23b22bcc9d08d523a8ac6dc532b407fca6703cefe60ad6294d51140",
+   "axioms": [
+    "'MixKernel92.C9.included' does not depend on any axioms",
+    "'MixKernel92.C9.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 3.03125,
+   "wall": 2.8567809999804012
+  },
+  {
+   "module": "Full10",
+   "sha256": "872f3b9447f137926824b91bb5827c4f92462e281cd61fac4bbb6aa8c89a030e",
+   "axioms": [
+    "'MixKernel92.C10.included' does not depend on any axioms",
+    "'MixKernel92.C10.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.734375,
+   "wall": 1.727982599986717
+  },
+  {
+   "module": "Full11",
+   "sha256": "06f617a3bf1ab9b17f1aadd654dd400ba1bc0f9f736555cc050fc2508fa6f900",
+   "axioms": [
+    "'MixKernel92.C11.included' does not depend on any axioms",
+    "'MixKernel92.C11.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.0,
+   "wall": 1.956162000016775
+  },
+  {
+   "module": "Full12",
+   "sha256": "a17d2dd2985ba282e1c1a0ee2f914fc8684bc5c232488d6945577aabda89a2f0",
+   "axioms": [
+    "'MixKernel92.C12.included' does not depend on any axioms",
+    "'MixKernel92.C12.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.015625,
+   "wall": 2.0905453999876045
+  },
+  {
+   "module": "Full13",
+   "sha256": "75ee74f47fb587e455a51fb5804b687ed5d3f4739a65b8190e53aa55bf0dc6ba",
+   "axioms": [
+    "'MixKernel92.C13.included' does not depend on any axioms",
+    "'MixKernel92.C13.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.203125,
+   "wall": 2.2060207000467926
+  },
+  {
+   "module": "Full14",
+   "sha256": "49f88d25a7fed11d1860fd77c0015b6324d5bb9f6243d4be1b096a6ae22fda6c",
+   "axioms": [
+    "'MixKernel92.C14.included' does not depend on any axioms",
+    "'MixKernel92.C14.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.859375,
+   "wall": 1.890282800013665
+  },
+  {
+   "module": "Full15",
+   "sha256": "381c095a03fefef633656bf638e01d6dadc51268c31b8a1b06bee396f17b70e4",
+   "axioms": [
+    "'MixKernel92.C15.included' does not depend on any axioms",
+    "'MixKernel92.C15.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.84375,
+   "wall": 1.856032799987588
+  },
+  {
+   "module": "Full16",
+   "sha256": "c550b9fa7997aec9e4f066f4e63b6d63ab50fa66a0e884338fd9d385a5335338",
+   "axioms": [
+    "'MixKernel92.C16.included' does not depend on any axioms",
+    "'MixKernel92.C16.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.078125,
+   "wall": 2.075067500001751
+  },
+  {
+   "module": "Full17",
+   "sha256": "c31ccbad3a18dc7f14fdc08b1a7b0de2597a05006c421cc2110d1b9439f9e219",
+   "axioms": [
+    "'MixKernel92.C17.included' does not depend on any axioms",
+    "'MixKernel92.C17.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.9375,
+   "wall": 1.9828951000235975
+  },
+  {
+   "module": "Full18",
+   "sha256": "0e88eb4db3437abcbb96f2786c38aa35c19e6bd1069ab48568edddc55667d125",
+   "axioms": [
+    "'MixKernel92.C18.included' does not depend on any axioms",
+    "'MixKernel92.C18.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.78125,
+   "wall": 2.6163268000236712
+  },
+  {
+   "module": "Full19",
+   "sha256": "9e388fdcb24dd8813072e19f98d72fc0f1c258d4c6566938a3e88f5c97b1551b",
+   "axioms": [
+    "'MixKernel92.C19.included' does not depend on any axioms",
+    "'MixKernel92.C19.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.875,
+   "wall": 1.9119250000221655
+  },
+  {
+   "module": "Full20",
+   "sha256": "64c0e9cd5a818ce91eef38c66d85ebdb8881202882bc1e4b146dc0f75f25db81",
+   "axioms": [
+    "'MixKernel92.C20.included' does not depend on any axioms",
+    "'MixKernel92.C20.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.1875,
+   "wall": 2.1468137999763712
+  },
+  {
+   "module": "Full21",
+   "sha256": "85731b81c6b06660d9880bf7767655c34d4fed9b5dcfb10e1a5ca21077b89971",
+   "axioms": [
+    "'MixKernel92.C21.included' does not depend on any axioms",
+    "'MixKernel92.C21.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.875,
+   "wall": 1.8832001999835484
+  },
+  {
+   "module": "Full22",
+   "sha256": "44baee96763778d60506f69563c0e0f3ac19f11318fb93699891a44425d85593",
+   "axioms": [
+    "'MixKernel92.C22.included' does not depend on any axioms",
+    "'MixKernel92.C22.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.390625,
+   "wall": 2.463928000011947
+  },
+  {
+   "module": "Full23",
+   "sha256": "6490f5fd1990e1695d8f741aa187ca40aafe21361843021276f2e4272676382d",
+   "axioms": [
+    "'MixKernel92.C23.included' does not depend on any axioms",
+    "'MixKernel92.C23.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.296875,
+   "wall": 2.2006319999927655
+  },
+  {
+   "module": "Full24",
+   "sha256": "ff81165c060e6830e7d0e9b622fbe52a656b460b7d2e01cf6a98a71c0aabddb3",
+   "axioms": [
+    "'MixKernel92.C24.included' does not depend on any axioms",
+    "'MixKernel92.C24.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.03125,
+   "wall": 2.0901159000350162
+  },
+  {
+   "module": "Full25",
+   "sha256": "5e5ded98c5c72d89cb49d2d17497723bd7233b478e6eee6c45c12fae9c78583d",
+   "axioms": [
+    "'MixKernel92.C25.included' does not depend on any axioms",
+    "'MixKernel92.C25.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.09375,
+   "wall": 2.1162851999979466
+  },
+  {
+   "module": "Full26",
+   "sha256": "a94a42d9f0d93d9fbc93cc5f0294da553e5c9a1bf8ea7774166b81cf6b87e3ef",
+   "axioms": [
+    "'MixKernel92.C26.included' does not depend on any axioms",
+    "'MixKernel92.C26.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.03125,
+   "wall": 2.0226338999927975
+  },
+  {
+   "module": "Full27",
+   "sha256": "afe1d78ed8d5bcc4b86edbb4ff305bdd80d9e681428f470e79f9584cc2f78a66",
+   "axioms": [
+    "'MixKernel92.C27.included' does not depend on any axioms",
+    "'MixKernel92.C27.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.5,
+   "wall": 2.395919699978549
+  },
+  {
+   "module": "Full28",
+   "sha256": "f55fbfedf5e974bee8788a5be25ccdf44d26691e5c5978b2ca2a5fdbc16bd338",
+   "axioms": [
+    "'MixKernel92.C28.included' does not depend on any axioms",
+    "'MixKernel92.C28.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.984375,
+   "wall": 1.9575602000113577
+  },
+  {
+   "module": "Full29",
+   "sha256": "848bfb95f2273940406306bdf9741798499d320243233906aeae531bee8d722e",
+   "axioms": [
+    "'MixKernel92.C29.included' does not depend on any axioms",
+    "'MixKernel92.C29.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.84375,
+   "wall": 1.864754099980928
+  },
+  {
+   "module": "Full30",
+   "sha256": "b6f9f9c4e04b0c748078822df4c6bf4819e824b09040eccedbe9260b02f75dcb",
+   "axioms": [
+    "'MixKernel92.C30.included' does not depend on any axioms",
+    "'MixKernel92.C30.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.921875,
+   "wall": 1.919794199988246
+  },
+  {
+   "module": "Full31",
+   "sha256": "0582c00c77cc0f31ffa542e0b0ad4dff533ae210100e810fafdca9961b9b98a9",
+   "axioms": [
+    "'MixKernel92.C31.included' does not depend on any axioms",
+    "'MixKernel92.C31.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.046875,
+   "wall": 2.058529299974907
+  },
+  {
+   "module": "Full32",
+   "sha256": "6697ee7b009e54800d44ce3d6b34178ec0af17c4a92f0d240f3f2cb90f79e9df",
+   "axioms": [
+    "'MixKernel92.C32.included' does not depend on any axioms",
+    "'MixKernel92.C32.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.96875,
+   "wall": 2.0006306000286713
+  },
+  {
+   "module": "Full33",
+   "sha256": "9183fd90e1f6fa1b0decf2a66c4d3d6876c24bfafe03649925ad52980d24cfce",
+   "axioms": [
+    "'MixKernel92.C33.included' does not depend on any axioms",
+    "'MixKernel92.C33.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.8125,
+   "wall": 1.8651190999662504
+  },
+  {
+   "module": "Full34",
+   "sha256": "f6ea35cd609b4502d147b778829caac856890f3a4dafa5bb8bd8f8d47e73bb83",
+   "axioms": [
+    "'MixKernel92.C34.included' does not depend on any axioms",
+    "'MixKernel92.C34.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.859375,
+   "wall": 2.8509390999679454
+  },
+  {
+   "module": "Full35",
+   "sha256": "f28cc032404fa6c93011ae150849afe27189694259fa95971dee0ac7d72dbf9e",
+   "axioms": [
+    "'MixKernel92.C35.included' does not depend on any axioms",
+    "'MixKernel92.C35.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.21875,
+   "wall": 2.195958999975119
+  },
+  {
+   "module": "Full36",
+   "sha256": "208b4b87264770131d7b6a944c6cd66aeda8bcad9d09caa53d916b9e0126aec0",
+   "axioms": [
+    "'MixKernel92.C36.included' does not depend on any axioms",
+    "'MixKernel92.C36.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.140625,
+   "wall": 2.1545089000137523
+  },
+  {
+   "module": "Full37",
+   "sha256": "d5f2bf09d5955a870e93e8f9880eabf85a0afb598c04b02a2ed9b89cf19cbbfb",
+   "axioms": [
+    "'MixKernel92.C37.included' does not depend on any axioms",
+    "'MixKernel92.C37.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 3.03125,
+   "wall": 2.9138500000117347
+  },
+  {
+   "module": "Full38",
+   "sha256": "f73bd7087bfe8fd6c5f8bcabbebce9a14b37019eec4b139e16e4cfc0e87e88f2",
+   "axioms": [
+    "'MixKernel92.C38.included' does not depend on any axioms",
+    "'MixKernel92.C38.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.640625,
+   "wall": 2.6037187000038102
+  },
+  {
+   "module": "Full39",
+   "sha256": "201a2e573de21586dd1d2c6540ab824ee463f473f75d015bebfdf0a4805cb331",
+   "axioms": [
+    "'MixKernel92.C39.included' does not depend on any axioms",
+    "'MixKernel92.C39.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.796875,
+   "wall": 1.8685011999914423
+  },
+  {
+   "module": "Full40",
+   "sha256": "926cfb53fc8803be560028db58ffabb92197a4e3f36c90054bde72b1b7a12eb8",
+   "axioms": [
+    "'MixKernel92.C40.included' does not depend on any axioms",
+    "'MixKernel92.C40.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.953125,
+   "wall": 2.856594100012444
+  },
+  {
+   "module": "Full41",
+   "sha256": "57786252481ae4d4595ff33a55f70778e122014672eb1ec55e3863d8a3ca6e81",
+   "axioms": [
+    "'MixKernel92.C41.included' does not depend on any axioms",
+    "'MixKernel92.C41.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.859375,
+   "wall": 1.8953587000141852
+  },
+  {
+   "module": "Full42",
+   "sha256": "bcb4bbc63b8d5f6dedf2220c0d8d7999595a93b30ac63dc6a481fc362cf66411",
+   "axioms": [
+    "'MixKernel92.C42.included' does not depend on any axioms",
+    "'MixKernel92.C42.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.796875,
+   "wall": 2.7589057000004686
+  },
+  {
+   "module": "Full43",
+   "sha256": "d9e996f9e2b54c73a76a34cad393d88599b5ba0f708d1f64edff10329bac24fe",
+   "axioms": [
+    "'MixKernel92.C43.included' does not depend on any axioms",
+    "'MixKernel92.C43.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.75,
+   "wall": 1.79957860003924
+  },
+  {
+   "module": "Full44",
+   "sha256": "449e4b79e48501ea9420b4f2ad50f83e54f2def31129e491648a8ac96c6c672a",
+   "axioms": [
+    "'MixKernel92.C44.included' does not depend on any axioms",
+    "'MixKernel92.C44.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 3.140625,
+   "wall": 2.99926739995135
+  },
+  {
+   "module": "Full45",
+   "sha256": "eff170fb545be48795c84f14eb51cd5c4d9f8e6e5ee9e85d41e5896a41f7d541",
+   "axioms": [
+    "'MixKernel92.C45.included' does not depend on any axioms",
+    "'MixKernel92.C45.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.875,
+   "wall": 1.9439585999934934
+  },
+  {
+   "module": "Full46",
+   "sha256": "2445160d8f61386578c338e97b0ab9cc6d5eeb9d0c341ba42225bd3f4a050710",
+   "axioms": [
+    "'MixKernel92.C46.included' does not depend on any axioms",
+    "'MixKernel92.C46.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.75,
+   "wall": 2.6787582999677397
+  },
+  {
+   "module": "Full47",
+   "sha256": "04f6a4e9d2b76f9d0730534dbf64190f5fe36a19f409394fdcf5b43b9ca82169",
+   "axioms": [
+    "'MixKernel92.C47.included' does not depend on any axioms",
+    "'MixKernel92.C47.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.78125,
+   "wall": 1.8183348999591544
+  },
+  {
+   "module": "Full48",
+   "sha256": "0e4db89d749e855358ddf0a958b2c7b95db37a06c78696a95b07a727c30c9898",
+   "axioms": [
+    "'MixKernel92.C48.included' does not depend on any axioms",
+    "'MixKernel92.C48.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.484375,
+   "wall": 2.4550014000269584
+  },
+  {
+   "module": "Full49",
+   "sha256": "de2566b1173d6777c0fe33bc1feec3009e15081a99c4eb9a94d77dee550af5b7",
+   "axioms": [
+    "'MixKernel92.C49.included' does not depend on any axioms",
+    "'MixKernel92.C49.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.34375,
+   "wall": 2.333103399956599
+  },
+  {
+   "module": "Full50",
+   "sha256": "64c276ed48c8587c4088705707de4ed3d05addf6f8b34d254c7ce11ff9b54fae",
+   "axioms": [
+    "'MixKernel92.C50.included' does not depend on any axioms",
+    "'MixKernel92.C50.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.203125,
+   "wall": 2.0709452999872155
+  },
+  {
+   "module": "Full51",
+   "sha256": "953b945c75db7e3b07ac58d2f20325b6e3df087e8954c1af2965815d53743056",
+   "axioms": [
+    "'MixKernel92.C51.included' does not depend on any axioms",
+    "'MixKernel92.C51.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.140625,
+   "wall": 2.1541746000293642
+  },
+  {
+   "module": "Full52",
+   "sha256": "2dc466c8c9c9cae0326213ac1049b0fb3618ac985504b71ebd8fee8d35fb96ff",
+   "axioms": [
+    "'MixKernel92.C52.included' does not depend on any axioms",
+    "'MixKernel92.C52.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.859375,
+   "wall": 1.8463435999583453
+  },
+  {
+   "module": "Full53",
+   "sha256": "f76700acb0a5e3b16bc6e830c611955669d59ba12c4bae7708f0eb6e8d34c0e5",
+   "axioms": [
+    "'MixKernel92.C53.included' does not depend on any axioms",
+    "'MixKernel92.C53.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.296875,
+   "wall": 2.266243099991698
+  },
+  {
+   "module": "Full54",
+   "sha256": "4587d1a0c362f189a35dbae7fb030555f6609cba5ffd1c2f105fddddce287733",
+   "axioms": [
+    "'MixKernel92.C54.included' does not depend on any axioms",
+    "'MixKernel92.C54.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.0,
+   "wall": 2.0953267999575473
+  },
+  {
+   "module": "Full55",
+   "sha256": "8fa3a115d697c20b97d9a2aa02c56cd48c0bbd575c4d45d04438e5b21134c78e",
+   "axioms": [
+    "'MixKernel92.C55.included' does not depend on any axioms",
+    "'MixKernel92.C55.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.734375,
+   "wall": 2.6236910999868996
+  },
+  {
+   "module": "Full56",
+   "sha256": "8d232ee30da2ba9b030a0a51b78df2d3725d2965ee0d7187b81b10eaf624a9e2",
+   "axioms": [
+    "'MixKernel92.C56.included' does not depend on any axioms",
+    "'MixKernel92.C56.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.84375,
+   "wall": 1.9155558999627829
+  },
+  {
+   "module": "Full57",
+   "sha256": "cbdb9333eed4607c48093f6c20efc8f82a37d71fa6ce0b09b874889715f799da",
+   "axioms": [
+    "'MixKernel92.C57.included' does not depend on any axioms",
+    "'MixKernel92.C57.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.125,
+   "wall": 2.167200000025332
+  },
+  {
+   "module": "Full58",
+   "sha256": "c025e65d7e2476050a3baea745a221b096cc405487a45142b0b3aaa1629a65d6",
+   "axioms": [
+    "'MixKernel92.C58.included' does not depend on any axioms",
+    "'MixKernel92.C58.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.78125,
+   "wall": 1.8288586999988183
+  },
+  {
+   "module": "Full59",
+   "sha256": "3ffac7aac5583c9eacc0ceb6478e550aca634a7d6f3832be0f381645b8bab236",
+   "axioms": [
+    "'MixKernel92.C59.included' does not depend on any axioms",
+    "'MixKernel92.C59.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 1.734375,
+   "wall": 1.7640096999821253
+  },
+  {
+   "module": "Full60",
+   "sha256": "484e63f9c598aac8defbce4501dc123ff7f30e614b6f9035793c5a3d561fc8d0",
+   "axioms": [
+    "'MixKernel92.C60.included' does not depend on any axioms",
+    "'MixKernel92.C60.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.296875,
+   "wall": 2.3139423999818973
+  },
+  {
+   "module": "Full61",
+   "sha256": "39b7ddcad7cd27b416b448e6ef8a776645dbfc49cae02ea9207e0410903bc10b",
+   "axioms": [
+    "'MixKernel92.C61.included' does not depend on any axioms",
+    "'MixKernel92.C61.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.171875,
+   "wall": 2.1499137999489903
+  },
+  {
+   "module": "Full62",
+   "sha256": "491823cf7e089f357a9e7f083a7ac6b3f094e1196e99ce0469218703499d52ab",
+   "axioms": [
+    "'MixKernel92.C62.included' does not depend on any axioms",
+    "'MixKernel92.C62.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.046875,
+   "wall": 2.0453102000174113
+  },
+  {
+   "module": "Full63",
+   "sha256": "f07d5f6b3358f4fd4d8834bbab68bc113f1a0e371b0b69be5e0824c4374848b8",
+   "axioms": [
+    "'MixKernel92.C63.included' does not depend on any axioms",
+    "'MixKernel92.C63.noModel' depends on axioms: [propext, Quot.sound]"
+   ],
+   "cpu": 2.171875,
+   "wall": 2.152907000039704
+  }
+ ]
+}

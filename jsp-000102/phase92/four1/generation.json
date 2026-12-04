@@ -1,0 +1,44 @@
+[
+  {
+    "boards": 512,
+    "formulas": 267,
+    "proof_size": 233325,
+    "cpu": 54.079800999999996,
+    "wall": 55.059125734027475,
+    "peak_kib": 69016,
+    "F": 2,
+    "sources": {
+      "roles.py": "d742866064604bb11fffe9d1573574b601bb58ff4d9d92b8998a8994e8dd346b",
+      "model.py": "5a83876be5295d5b49e3037af2d8df5c2398e207e382c917771da906ef1931f0",
+      "replay.py": "ce23196bc2bea15c5beb555c651454572d9b90bbba0365c5a6935d34c88bfaa7"
+    }
+  },
+  {
+    "boards": 4180,
+    "formulas": 749,
+    "proof_size": 1181727,
+    "cpu": 199.659435,
+    "wall": 201.44053768197773,
+    "peak_kib": 94580,
+    "F": 3,
+    "sources": {
+      "roles.py": "d742866064604bb11fffe9d1573574b601bb58ff4d9d92b8998a8994e8dd346b",
+      "model.py": "5a83876be5295d5b49e3037af2d8df5c2398e207e382c917771da906ef1931f0",
+      "replay.py": "ce23196bc2bea15c5beb555c651454572d9b90bbba0365c5a6935d34c88bfaa7"
+    }
+  },
+  {
+    "boards": 1036,
+    "formulas": 59,
+    "proof_size": 43434,
+    "cpu": 15.0864,
+    "wall": 16.111736439052038,
+    "peak_kib": 108352,
+    "F": 4,
+    "sources": {
+      "roles.py": "d742866064604bb11fffe9d1573574b601bb58ff4d9d92b8998a8994e8dd346b",
+      "model.py": "5a83876be5295d5b49e3037af2d8df5c2398e207e382c917771da906ef1931f0",
+      "replay.py": "ce23196bc2bea15c5beb555c651454572d9b90bbba0365c5a6935d34c88bfaa7"
+    }
+  }
+]

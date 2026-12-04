@@ -1,0 +1,75 @@
+D = 59, shortest full repair length 15, least crossing incidence 5
+================================================================
+
+All tests exclude a free 683-edge physical graph. Each axis with
+five defects may be tested separately. The reductions and excluded
+cases below are computational, with the parity filter proved by
+Flat92.signature. The full check has two different scopes.
+
+Positive preferred cost, any profile
+------------------------------------
+Take a shortest word minimizing its number z of edits on the cut.
+Adapt phase87/arms/geo.py, join.cpp and the phase92/five17 argument.
+If z>0, each shore needs at least six edits, since copying five
+would give a zero-vertical word of length at most 15. Thus the
+splits (z,n,m) with n<=m are (3,6,6),(2,6,7),(1,7,7),(1,6,8).
+The horizontal defect counts now sum to 54. As before the z
+vertical sites have internal link count z-1 and at most two
+horizontal edits incident per site per shore. For the seed B of
+size m and boundary R of the vertical sites, the number of chosen
+A slots outside B XOR R is n-5-3z+z-1+|B intersect R|.
+Use both orders of this counting argument to justify the geometry.
+
+Phase91/zero excludes any edit on seven defective squares in
+a shortest word of length 15, even after a length-preserving cut.
+Reject a cut reducing length, tying and reducing vertical cost,
+or tying and introducing such a zero-loss edit. Check all column
+incidences and compare actual square sets up to isometry. The
+1,492,958 representatives yielded 14,046,959 role masks, with
+five depth-48 retries. None survived. No column counts were fixed.
+
+Zero preferred cost, profiles A and B
+------------------------------------
+Choose a horizontal shortest word with the smallest possible
+smaller shore size n. Both lists have at least five edits by
+copying, and differ on five slots. They share exactly five
+slots. For n<=6 the smaller list must itself be shortest in its
+shore. Otherwise copying a shorter repair gives a shorter full
+word or a split with smaller n. Its maximum degree is at most
+three. For all other lists allow four. Each pair of columns of
+different parity shares an odd number of defects. Thus the sole
+even column in A or B cannot be the cut, since it meets at least
+seven defects. The unchanged cut has odd size, so the all-odd
+target has all column counts odd. Only the exceptional column
+has odd edit count. Its name is unrestricted.
+
+Only the rows with at least 26 horizontal defects on the smaller
+list for n=5,6 or at least 28 for n=7 are tried. The natural
+maximum is 6n. Generate the larger list, choose the five common
+positions, then choose exterior positions. Use the positive-loss
+bound of phase91/zero on each exterior position. With r exterior
+positions yet to choose, their contribution to defect count is
+at most 5r. Each edit can change the number of odd edit columns
+by at most one. These two tests prune impossible prefixes. The
+4,781,077 representatives yielded 5,950,505 role masks, with
+131 depth-48 retries. None survived. Lower rows remain open.
+
+Replay on Linux with Python 3.11+ and g++ supporting C++20.
+Run from jsp-000102. Geometry and density workers were run
+separately. The last command rechecks every saved role retry
+using the scalar evaluator and samples each 811th physical word
+with a different square-indexing implementation. See samples.txt.
+
+    set -e
+    t=$(mktemp -d)
+    mkdir "$t/bin"
+    python3 -B phase91/zero/setup.py "$t/bin"
+    for s in five15 flat15; do
+      python3 -B "phase92/$s/geo.py" "$t/$s"
+      python3 -B "phase92/$s/solve.py" "$t/$s" "$t/bin"
+    done
+    python3 -B phase92/audit15.py "$t/five15" "$t/flat15" "$t/bin/scalar"
+
+Checks use full row hashes and contiguous batch counts. They
+rely on the inherited native generators and scoring algorithms.
+The limited sample of physical inputs is only a control.

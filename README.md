@@ -3,6 +3,8 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
+**At least six horizontal changes are necessary across every cut of a potential 683-edge square-free eight-cube graph.** Lean proves the five-deletion case directly. The mixed cases use geometric reductions and 1,509 verified Boolean refutations. The extremal number remains open. [Paper](jsp-000102/phase92/paper.pdf) · [Reproduction](jsp-000102/phase92/)
+
 **At least five horizontal edits across every cut of a potential 683-edge eight-cube graph.** Lean handles four deletions and reduces mixed repairs to five numerical cases. A local argument and 64 checked Boolean refutations complete the mixed case. A, B and C remain open. [Paper](jsp-000102/phase91/paper.pdf) · [Reproduction](jsp-000102/phase91/)
 
 **At least 59 even squares in any 683-edge square-free eight-cube graph.** The computational exclusion of 57 covers all directional profiles. A separate test excludes 57 opposite classes for two facet patterns in profile A. The Lean reductions take finite tests as premises. Profile A and the extremal value remain open. [Paper](jsp-000102/phase90/paper.pdf) · [Reproduction](jsp-000102/phase90/)

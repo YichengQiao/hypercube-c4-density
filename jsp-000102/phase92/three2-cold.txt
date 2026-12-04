@@ -1,0 +1,1 @@
+{'boards': 6455, 'formulas': 370, 'proof_size': 293548, 'cpu': 82.352033, 'wall': 81.84893584996462, 'peak_kib': 106668}
