@@ -3,6 +3,8 @@
 **yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
 [Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
 
+**At least 59 even squares in any 683-edge square-free eight-cube graph.** The computational exclusion of 57 covers all directional profiles. A separate test excludes 57 opposite classes for two facet patterns in profile A. The Lean reductions take finite tests as premises. Profile A and the extremal value remain open. [Paper](jsp-000102/phase90/paper.pdf) · [Reproduction](jsp-000102/phase90/)
+
 **Distance at least 17 from every optimal all-odd eight-cube graph.** A 683-edge square-free graph must differ in at least 17 edges from every 682-edge graph with odd occupancy on every square. Two additional facet distributions in profile A are excluded. At 57 even squares the minimum incidence equals 13. Lean independently checks a counting bound and one explicit obstruction. The larger exclusions rely on native computations. [Paper](jsp-000102/phase89/paper.pdf) · [Code and evidence](jsp-000102/phase89/)
 
 **A sharp bound for four parallel additions and two exclusions in profile A.** A mathematical argument bounds a specified exchange from an all-odd 682-edge graph by 680 edges. Lean verifies the equality witness. Two further facet distributions are excluded. At 57 even squares the least directional incidence is now at least nine. The eight-cube decision remains open. [Paper](jsp-000102/phase88/paper.pdf) · [Proofs and replay](jsp-000102/phase88/)

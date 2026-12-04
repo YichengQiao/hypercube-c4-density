@@ -1,0 +1,16 @@
+{
+  "checked": {
+    "input": "d5fb191633785a91a7810000b183fca0ebdd76b4d33de0b095f5f4838bf2ba23",
+    "charts": 10560,
+    "reference_roles": 5224,
+    "role_hash": "ebd6617fe33cc0554b80bbf1df720f95356189c6769f1ed4d2621f46f403de18",
+    "fresh_mask_hash": "fda41940538e50d45ba597ab002cbbef8f433c34f527fb0e08867fce5554f4fe",
+    "fresh_charts": 10539,
+    "fresh_masks": 367442,
+    "field_hash": "c1327e2b0a62af5f766fd192b45c916b52f6067a8c0dbf9ded0973e49855d027",
+    "nodes": 537904,
+    "remaining": 0
+  },
+  "cpu": 16.922799820999998,
+  "peak_child_KiB": 262692
+}

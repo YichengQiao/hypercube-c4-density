@@ -1,0 +1,55 @@
+{
+  "checked": {
+    "rare7": {
+      "labels": 3,
+      "first": 29145,
+      "screened": 15380,
+      "batches": 3,
+      "closed": 15380,
+      "initially_capped": 0,
+      "steps": 89179035,
+      "pre_cpu": 26.765562658,
+      "worker_cpu": 13.412758534000002,
+      "peak_kib": 461904
+    },
+    "high7": {
+      "labels": 23,
+      "first": 90498,
+      "screened": 41550,
+      "batches": 23,
+      "closed": 41550,
+      "initially_capped": 0,
+      "steps": 78664487,
+      "pre_cpu": 40.98966663899999,
+      "worker_cpu": 33.880475979,
+      "peak_kib": 460092
+    },
+    "rare2": {
+      "labels": 20,
+      "first": 37969,
+      "screened": 20636,
+      "batches": 14,
+      "closed": 20512,
+      "initially_capped": 1,
+      "steps": 385342826,
+      "pre_cpu": 35.638899803,
+      "worker_cpu": 28.823285521000003,
+      "peak_kib": 460128
+    },
+    "high2": {
+      "labels": 11,
+      "first": 19665,
+      "screened": 8582,
+      "batches": 11,
+      "closed": 8582,
+      "initially_capped": 0,
+      "steps": 6424076,
+      "pre_cpu": 39.732628578,
+      "worker_cpu": 12.417579826999997,
+      "peak_kib": 460648
+    }
+  },
+  "full": false,
+  "cpu": 5.989438166,
+  "peak_kib": 73104
+}

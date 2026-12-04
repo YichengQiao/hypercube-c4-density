@@ -1,0 +1,93 @@
+{
+  "checked": {
+    "rows": [
+      {
+        "m": 1,
+        "charts": 206826,
+        "rows": 7322,
+        "roles": 22831,
+        "steps": 51172,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 206766,
+        "blocks": 13
+      },
+      {
+        "m": 2,
+        "charts": 25081,
+        "rows": 332,
+        "roles": 761,
+        "steps": 838,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 25081,
+        "blocks": 2
+      },
+      {
+        "m": 3,
+        "charts": 54219,
+        "rows": 248,
+        "roles": 643,
+        "steps": 183,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 54219,
+        "blocks": 5
+      },
+      {
+        "m": 4,
+        "charts": 86802,
+        "rows": 544,
+        "roles": 1602,
+        "steps": 1690,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 86802,
+        "blocks": 7
+      },
+      {
+        "m": 5,
+        "charts": 20595,
+        "rows": 205,
+        "roles": 709,
+        "steps": 169,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 20595,
+        "blocks": 4
+      },
+      {
+        "m": 6,
+        "charts": 13645,
+        "rows": 20,
+        "roles": 75,
+        "steps": 49,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 13645,
+        "blocks": 2
+      },
+      {
+        "m": 7,
+        "charts": 9140,
+        "rows": 268,
+        "roles": 675,
+        "steps": 2011,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 9140,
+        "blocks": 3
+      }
+    ],
+    "controls": {
+      "controls": 1047,
+      "input": "03c0554343fa7b97cce8c5837b520a44b7e52b0e63128236b0b9c5d05c7cbfea",
+      "roles": "aebbbfac2ffed5cfef826bbdc137d51cf826097a1e62625870f536873b9b233a",
+      "retry_rows": 0,
+      "retry_roles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retry_input": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retry_output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "cpu": 21.291969174000002
+}

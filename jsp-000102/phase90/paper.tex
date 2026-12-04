@@ -1,0 +1,75 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Excluding 57 even squares in the eight-cube}}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{2em}
+\linespread{1.04}
+\title{Excluding 57 even squares for every direction distribution of a 683-edge square-free eight-cube graph}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A computer-assisted exclusion raises the minimum possible number of even-occupancy squares in a square-free 683-edge graph from 57 to 59. It applies to every distribution of edges among directions, including $(88,85^7)$, $(87,86,85^6)$ and $(86^3,85^5)$. None of these three distributions is excluded in full. Lean checks the reduction on actual edge labellings and the implication from finite tests to the new bound. The tests themselves and several earlier inputs require native programs.
+\end{abstract}
+
+\section{Question and result}
+An edge joins two binary strings of length eight differing in one bit. A closed four-step walk flips every bit an even number of times. On a simple cycle it cannot immediately retrace a step, so two distinct directions alternate. Thus the $\binom82 2^6=1792$ coordinate squares exhaust the four-cycles. Deleting edges preserves freedom from such cycles. To test the threshold of 683 it suffices to select exactly 683 of the 1024 edges.
+
+Let $D$ count squares with an even number of selected sides. Write $v_i$ for the number of these using direction $i$. Since each edge belongs to seven squares, $D$ has the parity of the edge count. Also $\sum_i v_i=2D$. If each direction contains at least 85 edges, the excess above $8\cdot85$ is three. Its integer partitions give the three profiles in the abstract (\id{Q8Directions.counterexample\_profile}).
+
+\medskip\noindent\textbf{Theorem 1 (\id{Bound90.no57}, \id{Bound90.bound}).}
+For a square-free 683-edge graph $G$, the previous reductions and the tests below imply $D\ne57$. Together with the previous floor $D\ge57$ they imply $D\ge59$.
+
+\medskip
+The Lean conclusions use a physical square sum equal to $8D$. The types explicitly require \id{Bound90.Before}, \id{Bound90.Tests} and, for the floor, \id{Stable89.floor}. The native exclusion concerns the target $G$ without requiring odd occupancy. The interval for the maximum edge count remains $[682,683]$ [1].
+
+\medskip\noindent\textbf{Profile A audit.}
+The separate native computation in \id{even/} examines cuts across an 85-edge direction with a 297-edge facet of counts $(38,40,42,42,42,42,51)$ or $(38,40,40,42,42,44,51)$, with 51 on the 88-edge axis. It rules out 26 of 63,234 and 31 of 101,003 opposite facets respectively. The other 301-edge facets have a unique nearest all-odd labelling within six edits. Their extendability remains open. This audit has no Lean certificate.
+
+\newpage
+\section{Choosing a direction without losing graphs}
+A repair $W$ is the set of toggles taking $G$ to a labelling with odd occupancy on every square. The odd-intersection squares of $W$ are precisely the even squares of $G$. Earlier computations [2] give minimum repair length 15 and $\min v_i=13$ when $D=57$. A separate counting proof (\id{Least89.upper}) ensures that some minimizing direction has at most three repair edges.
+
+\medskip\noindent\textbf{Theorem 2 (\id{Pivot90.choose}, \id{Pivot90.shores}).}
+Given the preceding reduction, one may minimize the pair $(z,n)$ over all length-15 repairs and all directions with $v_i=13$. Here $z$ counts edits parallel to that direction and $n$ is the smaller of the two facet edit counts. Then $z\le3$, and $2\le n\le6$ if $z\ge2$.
+
+\medskip
+Minimize the two integers in order. The selected repair still minimizes the vertical count for its chosen direction. Write $P$ for the 13 crossing defects projected to edges of the seven-cube. For any facet repair $U$, the opposite facet admits $U\triangle P$ as a repair by the vanishing mod-two sum of the six square parities on each three-cube. The resulting flat repair has length $13+2|U\setminus P|$. When $z>0$ this length exceeds 15 by minimality. Each facet thus needs at least two edits and $2n\le15-z$.
+
+\subsection*{Zero and one vertical edit}
+For $z=0$, the two facet lists of total length 15 share exactly one slot. Moving it to a fixed edge leaves $2\cdot6!$ relative motions. The generator tries all of them. On a square containing $r$ edits call $\lfloor r/2\rfloor$ its cancellation. Deleting an edit costs one cancellation on each incident square of positive even multiplicity. Peeling minimum-cost edits yields a recursion on shape representatives. In the longest list, of size 14 and cancellation 23, an auxiliary graph pairs edits on even squares. If minimum cost is three, some cost-three edit has two cost-three partners untouched by triple squares. After removing it, the partners have cost two. This supplies the needed three-step prefix bound. See \id{Flat90.redFork} for the incidence inequality and \id{Flat90.transfer} for the copying arithmetic.
+
+For $z=1$, let $R$ be the star of the vertical address and $A,B$ the facet lists with $|A|=n$. Exactly $4-|B\cap R|$ edits of $A$ lie in $B\triangle R$. Switching both vertices above an address changes the two lengths by $7-2d_A$ and $7-2d_B$. If $d_A=4$ then $d_B\le2$ by the two minima. See \id{Single90.placements} and \id{Single90.paired}.
+
+\newpage
+\section{Two and three vertical edits}
+Let $S$ be the set of vertical addresses, $R$ its edge boundary, $t$ its number of internal links and $h=|B\cap R|$. Each address has horizontal edit degree at most two on each side. Otherwise switching the eight-edge star at that endpoint shortens the repair or reduces $z$. We have $|R|=7z-2t$ and $P=A\triangle B\triangle R$. Hence
+\[
+ k=|A\setminus(B\triangle R)|=n-1-3z+t+h.
+\]
+If $o$ addresses have degree zero in $B$, then $h\le2(z-o)$ and $t\le z-1$ by triangle freedom.
+\id{Pivot90.sites} gives $k\le4$, $o\le2$, with $o=2$ forcing $n=6$, $t=z-1$ and $k=0$. The last case requires an adjacent pair or a three-vertex path. Both positions of the positive address on a path are generated.
+
+The two facet defect counts sum to 44. Enumerate $B$ up to cube motions, the addresses in its frame and all interior and exterior choices for $A$. In the two densest six-edit lists, the largest possible minimum distance between endpoints of two edits is computed directly from the 18 and 3 shapes. This bounds the interior search. The accompanying notes give all prefix and loss tests.
+
+\section{Finite evidence and limits}
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Vertical edits & Representatives & Deletion masks & Unresolved\\
+\midrule
+0 & 416,308 & 27,296 & 0\\
+1 & 164,844 & 27,526 & 0\\
+2 or 3 & 10,560 & 5,224 & 0\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each mask specifies which edits remove selected edges from the all-odd source. Necessary density and square tests constrain the source and the target. The last group was also checked with a separately generated superset of 367,442 masks and a scalar version of the same propagation logic. Placement cross-checks are sampled. These are replayable computational tests. Lean does not certify the executables or discharge their hypotheses.
+
+A SAT run for $(88,85^7)$ with $D\ge59$ stopped after 250,000 conflicts without a decision. No 683-edge witness or full-profile refutation was obtained. The public upper bound has no end-to-end Lean import in this project.
+
+\medskip\noindent [1] \href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2}, \href{https://github.com/lisresearchgroup/math-rsi/tree/v6/plugins/hypercube-extremal/archive/q8-683}{upper-bound archive}.\\
+{}[2] \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-distance17-v1/jsp-000102/phase89}{Previous reductions} and \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-defect59-v1/jsp-000102/phase90}{current code, evidence and Lean 4.19.0 logs}.
+\end{document}

@@ -1,0 +1,19 @@
+{
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "sha256": "e82794b3044434ef33f30248caa2f20c8d0f0e9aa1e53fc33fa2724a12eeb6c9",
+  "cpu_s": 189.781,
+  "wall_s": 185.322,
+  "exit_code": 0,
+  "axioms": [
+    "'Flat90.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Flat90.redFork' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Single90.placements' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Single90.paired' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Pivot90.choose' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Pivot90.shores' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Pivot90.sites' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Bound90.no57' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Bound90.bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "peak_kib": 2592448
+}
