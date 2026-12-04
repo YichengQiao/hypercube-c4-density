@@ -1,0 +1,71 @@
+{
+  "checked": {
+    "rows": [
+      {
+        "m": 3,
+        "charts": 12743770,
+        "rows": 1110710,
+        "roles": 6929520,
+        "steps": 20021426,
+        "retry_rows": 10,
+        "retry_roles": 17,
+        "degree_four": 12667032,
+        "blocks": 780
+      },
+      {
+        "m": 4,
+        "charts": 7074874,
+        "rows": 1066300,
+        "roles": 4784940,
+        "steps": 16151576,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 7041167,
+        "blocks": 435
+      },
+      {
+        "m": 5,
+        "charts": 6988396,
+        "rows": 693091,
+        "roles": 2970763,
+        "steps": 7677317,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 6970214,
+        "blocks": 429
+      },
+      {
+        "m": 6,
+        "charts": 6105460,
+        "rows": 532256,
+        "roles": 2664865,
+        "steps": 5040265,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 6083231,
+        "blocks": 374
+      },
+      {
+        "m": 7,
+        "charts": 4906323,
+        "rows": 556783,
+        "roles": 2249871,
+        "steps": 5729837,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 4899357,
+        "blocks": 302
+      }
+    ],
+    "controls": {
+      "controls": 2013,
+      "input": "35025a92f633f70b452ae35b8dc32f7c13dfaaa434ffc8101c159b73a615262f",
+      "roles": "55af9312b84b72865ec5243efa9d27dcf6be5ad0550e290613a04826530e33ff",
+      "retry_rows": 10,
+      "retry_roles": "dd2bd7b09e161dd8a167be3202135b167e35d053d6b7da655a19142f02ca29b0",
+      "retry_input": "adb6d02fc972968127ea745f919821a29ddce3a92bc18de5e00af24c2d135160",
+      "retry_output": "1e05a2b9091f124b45b246f5d8d370f31d4f3814b76cc90c67a7f06969c387a5"
+    }
+  },
+  "cpu": 22.334424593999998
+}

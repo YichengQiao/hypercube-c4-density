@@ -1,0 +1,38 @@
+{
+  "checked": {
+    "rows": [
+      {
+        "m": 3,
+        "charts": 1138966,
+        "rows": 88485,
+        "roles": 692940,
+        "steps": 643132,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 1129679,
+        "blocks": 71
+      },
+      {
+        "m": 4,
+        "charts": 1557242,
+        "rows": 117351,
+        "roles": 482368,
+        "steps": 600267,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 1553929,
+        "blocks": 98
+      }
+    ],
+    "controls": {
+      "controls": 866,
+      "input": "e177e8a7fe004594128908fb21d1c7c51632dc966e18ac0c53591716eb555f6a",
+      "roles": "5f5acabcfc2556be46a407e1da2a6669160b6086911f94fc189d7fe1e3141970",
+      "retry_rows": 0,
+      "retry_roles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retry_input": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retry_output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "cpu": 28.594537401999997
+}

@@ -1,0 +1,24 @@
+{
+ "9": {
+  "faces": 91,
+  "square_histogram": [
+   15,
+   9064,
+   937,
+   51136,
+   0
+  ],
+  "source": "dc97f4187f54c7f76511394430d6d8345b66c0f9c1030c7486df33afeeeef48c"
+ },
+ "8": {
+  "faces": 161,
+  "square_histogram": [
+   57,
+   15734,
+   2171,
+   90230,
+   0
+  ],
+  "source": "dc97f4187f54c7f76511394430d6d8345b66c0f9c1030c7486df33afeeeef48c"
+ }
+}

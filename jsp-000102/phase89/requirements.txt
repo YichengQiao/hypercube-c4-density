@@ -1,0 +1,3 @@
+numpy==2.4.4
+six==1.17.0
+python-sat==1.9.dev25

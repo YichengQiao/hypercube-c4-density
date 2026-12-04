@@ -1,0 +1,12 @@
+{
+  "status": "UNSAT",
+  "conflicts": 39,
+  "p": "9",
+  "sha": "4b021e7e902cefd986d685e21485cf188a9a2d32b57495bde8f90758ed5f8444",
+  "bytes": 499131,
+  "clauses": 24569,
+  "proof_sha": "3aa3d64ef33bea3f104304b41670de9aa944252833c06d423274484e892a2842",
+  "proof_bytes": 6165,
+  "make_cpu_s": 0.039710473999999996,
+  "check_cpu_s": 0.634470247
+}

@@ -1,0 +1,24 @@
+{
+ "Q3": 172,
+ "runs": [
+  {
+   "model": {
+    "name": "fullA",
+    "variables": 41454,
+    "clauses": 297650,
+    "bytes": 14607046,
+    "sha256": "fd1bf9c6f7f3dce587a1a016b4dd1ef60aab204b92d603ed6eef5aa282eac0f7"
+   },
+   "result": "UNKNOWN",
+   "cpu_s": 12.587765739,
+   "stats": {
+    "restarts": 14546,
+    "conflicts": 250000,
+    "decisions": 1749375,
+    "propagations": 45171633
+   }
+  }
+ ],
+ "cpu_s": 13.326458428,
+ "peak_kib": 229280
+}

@@ -1,0 +1,151 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs,hyperref}
+\hypersetup{hidelinks,pdfauthor={yicheng qiao},pdftitle={Facet exclusions and a distance bound in the eight-cube}}
+\newtheorem{thm}{Theorem}
+\newcommand{\id}[1]{\texttt{\small #1}}
+\setlength{\emergencystretch}{3em}
+\linespread{1.07}
+\title{Excluding $(38,41,41,42,42,42,51)$ and\\
+$(38,41,41,41,42,43,51)$ facets of $(88,85^7)$\\
+and a distance bound in the eight-cube}
+\author{yicheng qiao}
+\date{4 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+In the direction profile $(88,85^7)$ we exclude the seven-dimensional facet distributions $(38,41,41,42,42,42,51)$ and $(38,41,41,41,42,43,51)$ across an 85-edge direction. Independently of profile, any four-cycle-free subgraph of the eight-cube with at least 683 edges differs in at least 17 edges from every 682-edge graph of odd occupancy on all squares. At size 683 and 57 squares of even occupancy the least number of such squares using any direction must equal 13. These bounds use computer-assisted exclusions. We also give a direct counting proof, checked in Lean, that a 15-edge repair in the last case uses at most three edges in some minimizing direction. Whether 683 edges are attainable remains open here.
+\end{abstract}
+\section{The eight-cube}
+Vertices are binary strings of length eight. An edge changes one bit. A closed walk of length four changes each bit an even number of times. In a simple cycle, consecutive steps cannot undo each other, so the steps alternate between two directions. Thus the four-cycles are exactly the $\binom82 2^6=1,792$ coordinate squares. There are $8\cdot128=1,024$ edges. Call a graph \emph{free} if it contains no full square. Deletion preserves this property.
+
+The published bounds are $682\le\mathrm{ex}(Q_8,C_4)\le683$ [1]. To force a direction of size at most 84 in any free 683-edge graph, it suffices to exclude $(88,85^7)$, $(87,86,85^6)$ and $(86^3,85^5)$. Indeed, subtract 85 from each sorted count and partition the three excess edges (\id{Q8Directions.counterexample\_profile}). We call the first profile A. We restrict particular facets of A and separately study edits from all-odd graphs. These two arguments do not require each other's computational results.
+\newpage
+\section{An ordinary cut of profile A}
+\begin{thm}[Computer-assisted, \id{Facet89.forbidden}, \id{Facet89.even}]
+Suppose a free graph of profile A has a 297-edge facet perpendicular to an 85-edge direction, with 51 edges on the distinguished direction and 38 on another. The six ordinary counts in that facet must be $(38,40,40,42,42,44)$ or $(38,40,42,42,42,42)$ up to permutation.
+\end{thm}
+Identify the two facets by translation along the cut direction. A crossing edge can be selected at a set of sites precisely when that set is independent in the common horizontal graph. For any matching in that graph one site per matched edge must be omitted. By the bipartite matching theorem the largest crossing set has size 128 minus the maximum matching size. Thus 85 crossings require matching size at most 43.
+
+The opposite facet has 301 edges since the facets total 598. Subtract the near count from the whole direction count to obtain every opposite quota. The previous facet classification and exclusions [2] leave the two listed cases and the two distributions in the title. The finite opposite atlases for the latter are indexed in \id{Roots89.far9} and \id{Roots89.far8}. Their respective 91 and 161 masks are checked bit by bit for the opposite quotas by \id{Facet89.nine} and \id{Facet89.eight}. Relabel the entire graph by the motion taking its opposite facet to an atlas member. The other facet and all crossing sites move with it. No choice of independent rotations of the facets is allowed.
+
+Cut the near facet in its 38-edge direction. Its 13 missing distinguished edges split as $5+8$ or $6+7$ [2]. The two resulting six-dimensional parts have 208 ordinary edges between them. Their mutual matching must have size at most 26. Matchings to their corresponding far parts have a combined allowance of 43. Within each part we can bound omissions by splitting it again and summing two independent matching bounds. Every permitted reading is a necessary inequality, even if different readings attain their minima at different placements.
+
+For the first distribution there are 299 admissible quota pairs. The final regular tests need 410 groups. A second pass finishes 25 initially capped groups. For the second distribution 258 of 259 quota pairs allow the same low-deficit cuts. Of 1,066 regular groups, 53 need a second pass. The independent sets of connectors are coupled. If a fixed edge and three proposed connectors complete a square, we branch over all possible omissions among the three. Matching is recomputed after each restriction.
+
+In the exceptional pair, each of four cuts gives two five-cube deficits summing to three. Generate the side of deficit zero or one in either orientation. Check the physical bits on every shared four-cube. A matching in the known edges can be added to a cover bound in the unseen cube because their vertex sets are disjoint. Relax the unspecified edges of a partial placement and reject when the matching or rectangle constraints already fail. Nine placements needed separate decisions. The last required 2,327,765,171 comparisons. No placement remains [3].
+\newpage
+\section{Separation from every optimal odd source}
+\begin{thm}[Computer-assisted, \id{Stable89.bound}]
+Let $H$ have 682 edges and odd occupancy on every square. For every free $G$ of size at least 683, $|H\setminus G|\ge8$ and $|G\setminus H|\ge9$. In particular $|G\triangle H|\ge17$.
+\end{thm}
+Trim edges in $G\setminus H$ down to size 683 (\id{Trim89.trim}). The earlier distance bound 15 [2] leaves only the case of seven deletions $M=H\setminus G$ and eight additions $A=G\setminus H$. Put $U=H\cup G$. Write $F,O,Z$ for the numbers of full, opposite-pair-only and empty squares of a graph, $D$ for the number of even squares of $G$, and $Q=\sum_x(d_x-5)(d_x-6)/2$ for the degree charge.
+
+Counting pairs of selected edges at each vertex counts the corners of the squares. On a nonempty square the corner count is its edge count minus one, plus the full indicator minus the opposite-pair indicator. Every union square is nonempty. Thus $F(U)=22+Q(U)+O(U)$. On square $s$ let $w_s$ be the number of edits. Since $H$ is odd, $\sum_s\lfloor w_s/2\rfloor=(105-D)/2$. Each full union square meets both roles. Consequently
+\[
+ Q(U)+\sum_s\big(\lfloor w_s/2\rfloor+O_s(U)-F_s(U)\big)
+ = (105-D)/2-22\le2,
+\]
+using the prior $D\ge57$. Each summand is nonnegative. Multiple additions or a deletion on a square with a single source edge and an addition consume at least one unit (\id{Payer89.square\_cost}).
+
+A deletion lies on at least four full squares because $22>3\cdot7$. Mark four of these. A full square has either one or three additions. If $s$ of the marked squares have three and $l,r$ have one lateral addition at the two respective ends, then
+\[
+ s+\binom{l+s}{2}+\binom{r+s}{2}\le2.
+\]
+After exchanging the ends take $l\ge r$. The four-parallel obstruction [2] excludes $s=l=r=0$. Five local refutations and the bound above leave just $s=0$ and $(l,r)=(1,0),(1,1),(2,0),(2,1)$. Two of the five strengthen the test at allowance one. The enumeration retains all four at allowance two.
+
+For an addition $xy$, its original blockers are squares through it with the other three edges in $H$. Their number is $d_H(x)+d_H(y)-7+n$, where $n$ counts missing pairs of transverse arms. Each bipartition class of $H$ has charge one [2]. Hence every addition has a blocker.
+\newpage
+\subsection*{Generating and checking the deletion lists}
+For the four marked additions enumerate both endpoint stars. Joint consistency is tested by vertex bits. Indeed a fixed odd labeling selects an edge along axis $i$ according to the sum modulo two of the preceding bits. Its difference from any other odd labeling has even parity on squares. Summing the difference on paths defines vertex bits, since consecutive steps can be commuted and doubled steps removed. The sums of the endpoint bits recover the edge difference.
+
+Record the marked blocker masks. A permutation of axes that preserves the roles acts on the whole configuration, so we may choose a least mask. After the central deletion, start with an inclusion-minimal cover of the remaining marked blockers contained in the true deletion set. Each prefix preserves a private blocker for every member (\id{Payer89.seed}). Four further refutations show the cover needs at least four deletions, leaving at most two to locate.
+
+Let $S$ be the located deletions and $T$ the remaining ones. Restoring a nonempty set $S$ requires removing more than $|S|$ additions to maintain freedom, by the earlier distance bound (\id{Stable89.restore}). Count all additions on newly full squares. For $T$ count only unmarked additions. This is sufficient since marked blockers were already paid in $S$ and three marks never share a square. The two lists overlap by their sizes (\id{Payer89.crossing}). Thus an unmarked addition on a square with a located deletion leads to a next deletion through another square. This proves the coverage of the extension rule. All unmarked additions must meet some deletion on a blocker.
+
+\begin{center}
+\begin{tabular}{crrr}
+\toprule
+$(l,r)$ & Physical lists & Full-square choices & Binary splits\\
+\midrule
+$(1,0)$&11,240&206,926&0\\
+$(1,1)$&154,409&2,063,111&1,937\\
+$(2,0)$&35,151&130,739&20\\
+$(2,1)$&46,820&161,199&65\\
+\bottomrule
+\end{tabular}
+\end{center}
+The second checker computes all possible full squares from the physical edges. It omits at most two and imposes the source parity relations by breadth-first traversal. Only degree intervals consistent with the charge bounds, blocker identities and the signed degree equation [2] can remain. It uses $Z(G)\ge 1+Q(G)$ and tries both values of an unsettled edge when necessary. All lists fail. The original test used a disjoint-set structure with a different fixed odd labeling. The independent replay verifies the terminal lists. Their generation still relies on the preceding argument and native code.
+\newpage
+\section{One explicit obstruction and a smaller source}
+An edge code is $8x+i$, with $x$ the smaller endpoint and $0\le i<8$ its axis.
+\begin{thm}[Kernel-checked, \id{Word89.forbidden}]
+No free graph $G$ of size 683 arises from an all-odd graph by exactly the deletions and additions
+\begin{align*}
+ M&=\{0,33,65,37,320,258,353\},\\
+ A&=\{1,32,64,128,97,256,291,321\}.
+\end{align*}
+\end{thm}
+\noindent\textit{Proof.} Count each square meeting both roles with multiplicity its number of deletions. For these lists the count is 22. Each full union square contributes at least one, and the corner identity requires at least 22. Equality holds on every square by \id{Sweep89.saturated}. In particular the squares below are full in the union.
+\[
+ \{33,1,2,18\},\quad\{65,97,66,82\},\quad
+ \{65,1,3,19\},\quad\{37,101,35,291\}.
+\]
+The edges $2,66,3,35$ are therefore in the source. They form a square, a contradiction. The kernel checks the count and the complete graph argument.\hfill$\square$
+
+\begin{thm}[Computer-assisted, \id{Six89.allowed}]
+If a free graph of size 683 differs from an all-odd graph of size 680 in 15 edges, then $D$ is one of $57,59,61,63$.
+\end{thm}
+There are six deletions and nine additions. The same corner identity gives $F(U)=19+Q(U)+O(U)$ and $D\le67$. For $D=67,65$ the cancellations number 19, 20 respectively. Either all are necessary to account for full squares or there is just one extra. The extra may come from deletion multiplicities, a mixed square that is not full, or one square carrying multiple additions. All these cases are enumerated [3].
+
+Assign one deletion to each original blocker. For a fixed addition, different blockers have different assigned deletions. The number of deletion pairs counted with multiplicity is thus $\sum_e\binom{b_e}2$ for blocker counts $b_e$. This gives lower bounds on the five most strongly interacting deletions (\id{PairPay89.thresholds}, \id{PairPay89.triple}). The normalized capacities are checked by \id{Links89.parallel}, \id{Links89.cross}, \id{Links89.incident} and \id{Links89.zero}. Enumerate the five by their ternary vertex coordinates and try every sixth edge. In the one-unit cases the completion permits an addition with no original blocker when not ruled out by the degree bounds. The two independent endpoint checks reject 747,623 lists, including extra zero-charge cases below 65.
+\newpage
+\section{At exactly 57 even squares}
+Let $v_i$ count even squares using direction $i$. These are distinct statistics from the numbers of selected edges. Their sum is $2D$, and all are odd at 683 edges (\id{Parity81.physical}).
+\begin{thm}[Computer-assisted, \id{Least89.thirteen}]
+If $G$ is free with 683 edges and $D=57$, the least $v_i$ equals 13 and the distance to the set of all-odd graphs is 15.
+\end{thm}
+Earlier work [2] gives distance 15 and least incidence 9, 11 or 13. Choose a minimizing axis and minimize its edit count $z$ among shortest repairs. Write $B,A$ for its two horizontal edit lists, with sizes $m\ge n$. Let $R$ be the edge boundary of the vertical sites in the projected seven-cube. Then $|A\triangle B\triangle R|=v_i$ and $m+n+z=15$.
+
+When $z=0$ the lists share three slots at incidence nine and two at eleven. Copying a facet of repair size $s$ gives a whole repair of size at most $2s+v_i$. The gain from a common crossing slot can be counted exactly (\id{Flat89.transfer}, \id{Eleven89.transfer}). Transfer to a smaller flat case is used only after that case has been covered. The estimate is strict for $z>0$ because equality would provide a shortest repair with $z=0$. At each vertical site, either horizontal list has degree at most two, by switching all edges at one vertex.
+
+For $1\le z\le3$ generate a larger list up to cube motion, place the sites, choose entries from $B\triangle R$, then complete with exactly
+\[
+ (n+v_i-|B\triangle R|)/2
+\]
+exterior edits. Positive loss on an exterior edit requires a horizontal cancellation. This bounds the minimum total gain in the remaining positions (\id{Single89.reserve}). At four sites a square of sites cannot supply enough cancellations (\id{Nine89.square}, \id{Least89.square}). At eleven a path or a star is also possible. In either case the lists partition eleven of the 22 cut edges. The program checks both shapes without reducing the unused axes.
+\begin{center}
+\begin{tabular}{crrrrr}
+\toprule
+Least $v_i$ & $z=0$ & $z=1$ & $z=2$ & $z=3$ & $z=4$\\
+\midrule
+9 &37,818,823&15,862,397&\multicolumn{2}{c}{1,281,069 combined}&0\\
+11&15,295,059&5,973,383&1,593,433&49,783&136,968\\
+\bottomrule
+\end{tabular}
+\end{center}
+These counts include repeated charts. No role survived. An independent placement test found a missing state reset in an early flat-eleven run. The reported counts use the corrected engine and complete rechecks.
+\newpage
+\section{A minimizing axis with few edits}
+\begin{thm}[Kernel-checked, \id{Least89.upper}, \id{Least89.first}]
+Let an arbitrary 683-edge graph have $D=57$, all $v_i\ge13$, and a 15-edge repair to an all-odd graph $H$. At least one axis with $v_i=13$ uses at most three edits. In profile A, if the size in $H$ of the distinguished direction is odd, at least one such axis uses at most two edits.
+\end{thm}
+\noindent\textit{Proof.} Put $k_i$ equal to the number of edits along $i$. For $i\ne j$, sum $\lfloor w_s/2\rfloor$ on their squares to get $c_{ij}$, and set $c_{ii}=0$. Counting edits by direction and counting cancellations give
+\[
+ 2c_{ij}\le k_i+k_j,\qquad v_i+2\sum_j c_{ij}=15+6k_i,
+ \qquad \sum_{i,j}c_{ij}=48.
+\]
+There are at least three axes with $v_i=13$ since the eight odd counts total 114. Let $p$ be their number, $K$ their combined edit count. Twice their row sum counts internal entries twice and is bounded by the whole matrix sum plus the internal sum. The pair bound thus gives
+\[
+ 2p+6K\le48+(p-1)K
+\]
+(\id{Triple89.dependency}). If each such axis had at least four edits, then $p=3$ and $K\ge12$, contradicting this bound. In the second case all source direction counts are odd by square parity. Edits on ordinary axes then have even size. If every minimizing axis had at least three edits, $K\ge4p-1$ and $p=3$ or 4. Both contradict the inequality.\hfill$\square$
+
+\section{Scope and reproduction}
+Theorems 3 and 6 use only standard Lean axioms. The Lean statements for Theorems 1, 2, 4 and 5 take explicit inputs for finite tests and earlier bounds. Their proofs here rely on the native programs and their coverage arguments. The upper bound of 683 is external. Both remaining facet distributions, other facets, and global profiles A, B and C are open. All 15 limited decisions on A or its slices returned UNKNOWN. Reproduction instructions, costs, counterexamples used as controls, raw edit tables and the axiom logs are in [3].
+
+\small
+\noindent [1] \href{https://arxiv.org/abs/2611.27284v2}{Zhou et al., arXiv:2611.27284v2}, \href{https://github.com/lisresearchgroup/math-rsi/tree/v6/plugins/hypercube-extremal/archive/q8-683}{author archive}, \href{https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json}{known 682-edge witness}.\\{}
+[2] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-parallel-bound-v1/jsp-000102}{proofs, classifications and computable inputs through phase 88}.\\{}
+[3] yicheng qiao, \href{https://github.com/YichengQiao/hypercube-c4-density/tree/q8-distance17-v1/jsp-000102/phase89}{this paper's code, data and Lean 4.19.0 build logs}.
+\end{document}

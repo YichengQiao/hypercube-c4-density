@@ -1,0 +1,82 @@
+{
+  "checked": {
+    "rows": [
+      {
+        "m": 2,
+        "charts": 3624946,
+        "rows": 165402,
+        "roles": 628783,
+        "steps": 1290859,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 3621301,
+        "blocks": 222
+      },
+      {
+        "m": 3,
+        "charts": 3463053,
+        "rows": 240190,
+        "roles": 1079225,
+        "steps": 1693825,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 3454718,
+        "blocks": 213
+      },
+      {
+        "m": 4,
+        "charts": 3564737,
+        "rows": 141037,
+        "roles": 480890,
+        "steps": 1348960,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 3563932,
+        "blocks": 220
+      },
+      {
+        "m": 5,
+        "charts": 1928615,
+        "rows": 58144,
+        "roles": 223292,
+        "steps": 506182,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 1927822,
+        "blocks": 119
+      },
+      {
+        "m": 6,
+        "charts": 1403611,
+        "rows": 27880,
+        "roles": 198905,
+        "steps": 283594,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 1401416,
+        "blocks": 86
+      },
+      {
+        "m": 7,
+        "charts": 1310097,
+        "rows": 22889,
+        "roles": 97371,
+        "steps": 166888,
+        "retry_rows": 0,
+        "retry_roles": 0,
+        "degree_four": 1309600,
+        "blocks": 82
+      }
+    ],
+    "controls": {
+      "controls": 265,
+      "input": "0be092e7292f7e180519b25f7cde3ba14033dd3137f56a771c50c1b7e2328ee1",
+      "roles": "ea6a58cba44cb46c6c815500feccc4ab0cc1e312df65a1f27a0c7ba6192c5a9b",
+      "retry_rows": 0,
+      "retry_roles": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retry_input": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "retry_output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "cpu": 24.200248586999997
+}

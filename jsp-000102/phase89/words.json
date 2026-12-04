@@ -1,0 +1,34 @@
+{
+ "rows": {
+  "10": {
+   "sha256": "d695e27e7ecbe6d0eb66b7b4fccf42a6426733e480a3574f7704d1fe8469eb3c",
+   "rows": 11240,
+   "choices": 206926,
+   "splits": 0,
+   "unresolved": 0
+  },
+  "11": {
+   "sha256": "36276ba4f29b04bc131f7597bbc4c581dd634f0971dc9dd5b7cb1f037f79829f",
+   "rows": 154409,
+   "choices": 2063111,
+   "splits": 1937,
+   "unresolved": 0
+  },
+  "20": {
+   "sha256": "8865165dc926e65d0fbbca8bf7ff45d12cccb28748462982f1614d16cccf63a3",
+   "rows": 35151,
+   "choices": 130739,
+   "splits": 20,
+   "unresolved": 0
+  },
+  "21": {
+   "sha256": "9143c255ac4357dafbff46e2249e82364ffefed754515c5908721fe4c8550b29",
+   "rows": 46820,
+   "choices": 161199,
+   "splits": 65,
+   "unresolved": 0
+  }
+ },
+ "cpu_children": 2.316562,
+ "peak_kib": 119448
+}

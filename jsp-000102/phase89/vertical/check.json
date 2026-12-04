@@ -1,0 +1,46 @@
+{
+ "coverage": {
+  "large": {
+   "charts": 1281069,
+   "masks": 7154504,
+   "first_nodes": 9270665,
+   "retries": 0,
+   "cpu": 530.575
+  },
+  "14": {
+   "charts": 2423261,
+   "masks": 3513046,
+   "first_nodes": 4357042,
+   "retries": 0,
+   "cpu": 266.564
+  },
+  "15": {
+   "charts": 4972909,
+   "masks": 6457860,
+   "first_nodes": 9278398,
+   "retries": 7,
+   "cpu": 730.457
+  },
+  "16": {
+   "charts": 5540917,
+   "masks": 6929421,
+   "first_nodes": 8069000,
+   "retries": 3,
+   "cpu": 1067.326
+  },
+  "17": {
+   "charts": 2925310,
+   "masks": 3430644,
+   "first_nodes": 4135004,
+   "retries": 0,
+   "cpu": 388.204
+  }
+ },
+ "scalar": {
+  "words": 8,
+  "fast": 7356,
+  "nodes": 7356,
+  "input": "090a3cbd416ae98f3f8785cd301d2905780bbb278cd251f7398bb9a97eb58442",
+  "output": "8dc718efb70aa1972dcfb0ead64dcbd46ae28c4dc9dd4b335ccff1ab543bc4e9"
+ }
+}

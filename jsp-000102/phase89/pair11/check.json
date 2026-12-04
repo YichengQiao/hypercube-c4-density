@@ -1,0 +1,18 @@
+{
+ "coverage": {
+  "large": {
+   "charts": 1593433,
+   "masks": 2555054,
+   "first_nodes": 2876437,
+   "retries": 0,
+   "cpu": 768.901
+  }
+ },
+ "scalar": {
+  "words": 0,
+  "fast": 0,
+  "nodes": 0,
+  "input": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "output": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+ }
+}
