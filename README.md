@@ -1,9 +1,61 @@
-# Local restrictions and edge density in square-free hypercubes
+# How many edges can a hypercube keep without a four-cycle?
 
-**yicheng qiao** · Research preprint and reproducibility code · 3 December 2026  
-[Paper (PDF)](paper/paper.pdf) · [Paper (Markdown)](paper/paper.md) · [中文导读](README.zh-CN.md) · [Citation](CITATION.cff)
+**yicheng qiao** · [中文导读](README.zh-CN.md) · [Reproduce](#reproduce) · [Citation](CITATION.cff)
 
-**At least six horizontal changes are necessary across every cut of a potential 683-edge square-free eight-cube graph.** Lean proves the five-deletion case directly. The mixed cases use geometric reductions and 1,509 verified Boolean refutations. The extremal number remains open. [Paper](jsp-000102/phase92/paper.pdf) · [Reproduction](jsp-000102/phase92/)
+## Eight dimensions
+
+**682 ≤ ex(Q₈, C₄) ≤ 683.** A graph with 682 edges is known. Whether a graph with 683 edges exists remains open.
+
+The eight-cube has 1,024 edges and 1,792 coordinate squares. Every four-cycle is one of these squares, so the task is to keep at most three edges of each square.
+
+- **Lower bound.** Lean checks [Minamoto’s 682-edge example](lean4/Main.lean).
+- **Upper bound.** We cite [Zhou et al.](https://arxiv.org/abs/2611.27284v2) for 683. This bound has not been formalized here.
+
+### What a 683-edge graph would require
+
+Cut the cube along any coordinate. To make every square inside the two resulting seven-cubes contain an odd number of edges, **at least six edges must change in total**. Edges crossing the cut stay fixed.
+
+Lean proves the deletion-only bound. When both additions and deletions are allowed, the proof also uses geometric reductions and 1,509 checked Boolean refutations.
+
+[Eight-cube paper (PDF)](jsp-000102/phase92/paper.pdf) · [Lean sources, certificates and replay](jsp-000102/phase92/)
+
+## Limiting edge density
+
+Let **eₙ = ex(Qₙ, C₄)** be the largest number of edges that can be kept without a four-cycle. Let π be the limit of the fraction eₙ / (n · 2ⁿ⁻¹) as n tends to infinity.
+
+**½ ≤ π ≤ 0.590882363799161605**
+
+The displayed upper bound is rounded up from an exact rational. Its proof refines the flag inequalities of Zhou et al. and uses their seven-dimensional covering theorem. Whether π equals ½ remains open.
+
+[Density paper (PDF)](paper/paper.pdf) · [Read online](paper/paper.md) · [Exact bound](jsp-000102/phase55/bound/terminal.json) · [Independent verification](jsp-000102/phase55/bound-audit/README.md)
+
+## Results and evidence
+
+<details>
+<summary>Further results and checks from the density paper</summary>
+
+### A restriction on six-dimensional faces
+
+Call a six-face eligible if its subgraph occurs as a facet of one of ten specified seven-dimensional types. Thirteen eligible facets in a square-free seven-cube force the entire seven-cube to be one of those types. At most 68 of the 112 six-faces of an eight-cube can be eligible, or 64 when it contains no such seven-dimensional type. [Geometry and two enumeration methods](jsp-000102/phase55/flat/README.md)
+
+### Two parallel squares at distance two
+
+For any sequence of square-free graphs with limiting lower edge density at least 0.59088, at least 0.15658% of random pairs of parallel squares at transverse distance two, in the limit inferior, each retain three edges and have missing edges in different directions. The paper also gives a bound for finite dimension. [Theorem, exact constants and verification](jsp-000102/phase55/labels/README.md)
+
+### The eight-dimensional search
+
+The published interval is 682 ≤ e₈ ≤ 683. For 894 specified seeds of size 682, varying the edges in each designated 512-edge region and any one exterior edge never gives more than 682. The primary search covered all 166,612,992 such cases. A separate program checked all 325,416 base regions and 12,352 nontrivial exterior changes. [Coverage and controls](jsp-000102/phase55/build/README.md) · [Published eight-dimensional bound](https://arxiv.org/abs/2611.27284v2)
+
+### Lean 4.19.0
+
+The kernel checks the public 682-edge witness, the correspondence between four-cycles and coordinate squares, and the reduction from at least 683 edges to exactly 683. It also verifies a 96-edge six-cube with no four-cycle and 40 edges in each five-facet. The asymptotic results use mathematical arguments and exact computational checks. [Eight-dimensional formal statement](lean4/Main.lean) · [Six-dimensional certificate](jsp-000102/phase55/window/Physical96.lean)
+
+</details>
+
+<details>
+<summary>Earlier eight-cube papers and proofs (phases 72–91)</summary>
+
+These entries record the status at each release, newest first. Later results supersede some of the earlier bounds.
 
 **At least five horizontal edits across every cut of a potential 683-edge eight-cube graph.** Lean handles four deletions and reduces mixed repairs to five numerical cases. A local argument and 64 checked Boolean refutations complete the mixed case. A, B and C remain open. [Paper](jsp-000102/phase91/paper.pdf) · [Reproduction](jsp-000102/phase91/)
 
@@ -45,26 +97,11 @@
 
 **Finite eight-cube result.** In profile (88,85⁷), every side of every ordinary cut contains 37–51 edges of the 88-edge direction. At 51, adding any missing edge of that direction completes a square locally. The previous twelve-hole branch is excluded. Two independent scans support the explicit enumeration inputs of the Lean theorem. The eight-cube maximum remains 682 or 683. [Previous paper (PDF)](jsp-000102/phase72/paper.pdf) · [Proofs and replay instructions](jsp-000102/phase72/README.md) · [Sharp seven-cube results](jsp-000102/phase71/README.md)
 
-How much of a hypercube can survive after deleting enough edges to break every four-cycle? For the maximum number of surviving edges in dimension $n$, write $e_n=\operatorname{ex}(Q_n,C_4)$. The results here give
-
-$$
-\frac12\ \le\ \lim_{n\to\infty}\frac{e_n}{n2^{n-1}}\ \le\ 0.590882363799161605 .
-$$
-
-The upper endpoint is an exact rational rounded **up** for display. The proof refines Zhou et al.'s flag inequalities and uses their seven-dimensional covering theorem. The conjectured limiting value $1/2$ and the existence of a 683-edge square-free subgraph of $Q_8$ both remain open. [Exact upper bound](jsp-000102/phase55/bound/terminal.json) · [Independent verification](jsp-000102/phase55/bound-audit/README.md) · [Zhou et al., v2](https://arxiv.org/abs/2611.27284v2)
-
-## Results and evidence
-
-| Result | What was checked |
-|---|---|
-| A restriction on six-dimensional faces | Call a six-face eligible if its subgraph occurs as a facet of one of ten specified seven-dimensional types. Thirteen eligible facets in a square-free seven-cube force the entire seven-cube to be one of those types. At most 68 of the 112 six-faces of an eight-cube can be eligible, or 64 when it contains no such seven-dimensional type. [Geometry and two enumeration methods](jsp-000102/phase55/flat/README.md) |
-| Two parallel squares at distance two | For any sequence of square-free graphs with limiting lower edge density at least 0.59088, at least 0.15658% of random pairs of parallel squares at transverse distance two, in the limit inferior, each retain three edges and have missing edges in different directions. The paper also gives a bound for finite dimension. [Theorem, exact constants and verification](jsp-000102/phase55/labels/README.md) |
-| The eight-dimensional search | The published interval is $682\le e_8\le683$. For 894 specified seeds of size 682, varying the edges in each designated 512-edge region and any one exterior edge never gives more than 682. The primary search covered all 166,612,992 such cases. A separate program checked all 325,416 base regions and 12,352 nontrivial exterior changes. [Coverage and controls](jsp-000102/phase55/build/README.md) · [Published eight-dimensional bound](https://arxiv.org/abs/2611.27284v2) |
-| Lean 4.19.0 | The kernel checks the public 682-edge witness, the correspondence between four-cycles and coordinate squares, and the reduction from at least 683 edges to exactly 683. It also verifies a 96-edge six-cube with no four-cycle and 40 edges in each five-facet. The asymptotic results use mathematical arguments and exact computational checks. [Eight-dimensional formal statement](lean4/Main.lean) · [Six-dimensional certificate](jsp-000102/phase55/window/Physical96.lean) |
+</details>
 
 ## Reproduce
 
-From the repository root, Python alone can check Minamoto's 682-edge example. The checker reports 301 squares containing one edge, 1,491 containing three, and zero four-cycles among all 1,792 squares. The tests also add the edge $\{0,8\}$ and find five four-cycles. [Witness source](https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json)
+From the repository root, Python alone can check Minamoto's 682-edge example. The checker reports 301 squares containing one edge, 1,491 containing three, and zero four-cycles among all 1,792 squares. The tests also add the edge {0, 8} and find five four-cycles. [Witness source](https://github.com/minamominamoto/c4free-hypercube/blob/918025df85b509c4311675e0d1ba65f26f23d98d/q8_odd_square_682.json)
 
 ~~~sh
 python3 -B verification/verify.py verification/q8_odd_square_682.json --edges 682
@@ -78,7 +115,7 @@ python3 -B lean4/replay.py
 lean -j 1 jsp-000102/phase55/window/Physical96.lean
 ~~~
 
-The complete computational replay uses Linux or WSL, Python 3.12, NumPy, g++ with C++20, and an x86-64 CPU supporting the BMI2 instructions used by the enumerators. The fetch step retrieves and verifies the pinned external inputs. To run only the eight-dimensional region search, use the finite suite.
+The replay for the density paper uses Linux or WSL, Python 3.12, NumPy, g++ with C++20, and an x86-64 CPU supporting the BMI2 instructions used by the enumerators. The fetch step retrieves and verifies the pinned external inputs. To run only the eight-dimensional region search, use the finite suite.
 
 ~~~sh
 python3 -m venv .venv
